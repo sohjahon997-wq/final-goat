@@ -1,0 +1,56 @@
+{
+  "suite": "Stage106 browser-client contract and privacy unit tests",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "checks": [
+    {
+      "name": "Module exposes the correct release and four criteria for both tasks",
+      "pass": true
+    },
+    {
+      "name": "May 2023 rubric map loads all ten band cues for the criterion reference UI",
+      "pass": true
+    },
+    {
+      "name": "All four sample anchors are identified but not described as statistical calibration",
+      "pass": true
+    },
+    {
+      "name": "Privacy contract requires explicit consent and keeps keys off the client",
+      "pass": true
+    },
+    {
+      "name": "Serverless path remains disabled until endpoint and public Turnstile key are configured",
+      "pass": true
+    },
+    {
+      "name": "Unconfigured UI explains deployment requirement and disables the AI action",
+      "pass": true
+    },
+    {
+      "name": "UI explains the uploaded task-level benchmark limitation and local comparison",
+      "pass": true
+    },
+    {
+      "name": "Task1 and Task2 use distinct criterion names",
+      "pass": true
+    },
+    {
+      "name": "Initialisation and rendering never submit essays to an external provider",
+      "pass": true
+    },
+    {
+      "name": "Calling assess while unconfigured does not issue a network request",
+      "pass": true
+    },
+    {
+      "name": "Cloudflare Worker config contains placeholders rather than a live secret or guessed user origin",
+      "pass": true
+    },
+    {
+      "name": "Browser assets contain no server API key literal",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "release": "108.0.0-speaking-exam-recording-mode",
+  "suite": "Stage107 Chromium acceptance through actual Stage87 Writing UI and mocked local dependencies",
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "checks": [
+    {
+      "name": "Real Stage87 and Stage107 modules initialise with Stage86/ACL/105/106 dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 Writing Assessment embeds both existing Stage106 AI card and new Stage107 revision panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Analysis shows the weakest paragraph, word/paragraph stats and honest heuristic disclaimer",
+      "pass": true,
+      "detail": "62\nessay words\n2\nparagraphs\n2\nACL source entries\n0\nAWL families imported\nENG USTUVOR QAYTA ISHLASH\nParagraf 2 · 43/100\n\nO‘rta revision ustuvorligi. Bu IELTS band emas; faqat kuzatilgan signallar bo‘yicha ustuvorlik.\n\nWeakest paragraph’ni tanlash\nParagraf 1\nRevision priority 14/100\n\nPublic authorities should support practical recycling programmes. These programmes can help local communities build useful habits. Citizens can also support local action.\n\n22 words · 3 sentences · Past revision ustuvorligi\nParagraf qisqa — rivojlantirishni tekshir — Task 2 body paragraph uchun fikr, sabab va izoh yetarliligini ko‘rib chiq.\nMazmunli so‘z takrorlari — support ×2, programmes ×2, local ×2\nUshbu paragrafni tanlash\nParagraf 2\nRevision priority 43/100\n\nMany people is worried about this important issue."
+    },
+    {
+      "name": "Prompt echo, repeated terms and grammar signals render",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ACL exact matches and near-match manual review are separated",
+      "pass": true,
+      "detail": "ammatika bo‘yicha tekshiruv signallari — 3 ta heuristic signal; avtomatik hukm emas.\nEng zaif paragrafni qayta ishlash\nPrompt repetition & lexical echo\npeople ×4\nimportant ×3\nreduce household waste — draft’da 1 marta uchraydi. Faqat zarur bo‘lsa, fikrni qayta tuzing; muhim terminlarni majburan almashtirmang.\nreduce household — draft’da 1 marta uchraydi. Faqat zarur bo‘lsa, fikrni qayta tuzing; muhim terminlarni majburan almashtirmang.\nhousehold waste — draft’da 1 marta uchraydi. Faqat zarur bo‘lsa, fikrni qayta tuzing; muhim terminlarni majburan almashtirmang.\n\nParaphrase — ma’noni saqlab, gap tuzilishi yoki ifoda usulini o‘zgartirish; har bir keyword’ni sinonimga almashtirish emas.\n\nContextual paraphrase candidates\nPossible synonym replacement review\nGrammar pattern review\nACL collocation"
+    },
+    {
+      "name": "Potential synonym substitution is cautionary and never automatically replaced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weakest paragraph opens a before/after revision workspace with targeted coaching",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Save revision stores before/after history locally and leaves the live essay unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Apply revision updates only the selected paragraph and saves a Stage86 draft revision",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Revision history identifies locally applied and unapplied revisions and updates visible count",
+      "pass": true,
+      "detail": "{'history_texts': ['Paragraf 2 · Essay’ga qo‘llangan\\n11/27/2026, 2:42:31 AM\\nBefore\\n\\nMany people is worried about this important issue. The government should discuss about the important situation because people people people need a solution. Citizens should reduce household waste and schools can carry out research. The policy is important for everyone.\\n\\nAfter\\n\\nMany residents are concerned about the issue. Local authorities should explain practical steps and support community recycling through clear public information. A further example illustrates the result.', 'Paragraf 2 · Revision saqlangan\\n11/27/2026, 2:42:31 AM\\nBefore\\n\\nMany people is worried about this important issue. The government should discuss about the important situation because people people people need a solution. "
+    },
+    {
+      "name": "Learner-provided AWL CSV import verifies all 570 family/sublist counts without bundling source data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only same-origin contextual-bank GET is made; essay and AWL import cause no outbound POST",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "375px Android-sized viewport has no horizontal overflow and uses a one-column paragraph grid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser or console errors occurred",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner-controlled HTML remains escaped in Stage107 report output",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses real Stage87 and Stage107 modules, with deterministic local Core/ACL/Stage86 fixtures. It verifies UI, revision persistence and AWL import shape; no live cloud AI, semantic examiner, or physical Android acceptance is claimed."
+}

@@ -1,0 +1,65 @@
+{
+  "release": "104.0.0-fsrs6-study-plan",
+  "suite": "Stage104 Chromium user-journey smoke",
+  "passed": 11,
+  "failed": 0,
+  "total": 11,
+  "checks": [
+    {
+      "name": "Stage104 runtime initializes over the existing Stage89 scheduler, not a second scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FSRS screen opens and shows the existing due card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Fresh learner retention starts at 90 percent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recognition and application counts are visibly separated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day exam window and local date are saved and correctly classified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing review card remains present after setting the exam date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner can change retention without changing scheduler identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Again rating updates the existing recognition card and append-only history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Clearing exam date removes deadline policy but preserves cards and all review rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage104 exam planning screen remains usable on mobile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser or console errors during the Stage104 user journey",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses actual Stage89, Stage104 and Stage90 browser modules, deterministic in-memory Core storage and a legacy due card fixture. Does not claim physical Android or Node24 ts-fsrs package execution."
+}

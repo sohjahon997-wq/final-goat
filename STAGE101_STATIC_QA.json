@@ -1,0 +1,144 @@
+{
+  "release": "101.0.0-mock-diagnostic-action-plan",
+  "suite": "Stage101 evidence-based Full Mock diagnostic and 7-day plan static QA",
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Stage101 public module, CSS and config identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 diagnostic config schema and guardrails",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 loads after the completed Stage100 engine through registry dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 style and runtime are both loaded on demand exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 resources are runtime-cached on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA cache and release advance to Stage101 while stable shared caches remain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 production diagnostics use Stage101 cache without changing base release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest and index identify Stage101 while keeping Final GOAT repository identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Diagnostic source is Stage100 completed history only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All four skills have explicit evidence-specific interpretation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No composite band, cross-skill average, automatic examiner or speech analysis is claimed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Seven-day plan has seven action templates with rationale and evidence fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Plans are editable and persisted through Stage95 core state adapter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Plan storage avoids storing essay drafts and audio clips",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only completed 4/4 sessions can create a plan; partial history is excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading displays coverage only; it never derives correctness from answer count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing word minima are process checks and kept per task",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speaking self-ratings validate 1–9 and are clearly labelled learner reflection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Diagnostic source history bounded to last 10 completed mocks and plan retention bounded to 20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Launcher appears only on dashboard and after Stage100 Full Mock card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog includes accessibility semantics, focus trap and Escape restore",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User text is escaped before HTML rendering",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive and reduced-motion rules are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release diagnostic validates Stage101 module and configuration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 unit, static and browser suites are part of full CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI full regression boundaries and workflow ranges cover all 90 groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage101 JavaScript syntax passes Node check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

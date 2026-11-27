@@ -1,0 +1,210 @@
+{
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "suite": "Stage106 IELTS source alignment, backend security, privacy, calibration, PWA and release static QA",
+  "passed": 40,
+  "failed": 0,
+  "total": 40,
+  "checks": [
+    {
+      "name": "Stage106 config declares correct four IELTS Academic criteria for both tasks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every criterion has equal within-task weight and band scale uses half-band increments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 1/Task 2 weighting is 1:2 only when combined; AI overall score is rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Uploaded sample material is represented by four correct whole-task anchors only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No false statistical calibration claim or automatic score adjustment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "May 2023 band guidance is paraphrased and correctly scoped to Task1/Task2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser consumes and validates the May 2023 band map and exposes ten band cues per criterion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Programmatic checks → AI scoring → evidence validation → uncertainty → human comparison pipeline is explicit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloudflare Worker fails closed on non-allowlisted Origin and exact CORS origin only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "API secrets are read only from server-side Worker environment bindings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Provider request disables application storage and Worker does not log or persist learner content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Consent, Turnstile verification, rate limiting, request caps and upstream timeout are enforced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Turnstile result hostname is checked against server-side hostname allowlist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Provider uses strict task-specific Structured Outputs schema with four criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1 schema excludes Task Response; Task2 schema excludes Task Achievement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Server recalculates word count instead of trusting submitted client statistics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every criterion quote must match the learner draft and explanation/action have minimum content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Server calculates the task mean and does not accept AI-provided overall score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Uncertainty index is a heuristic, not a probability or score deduction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker exposes stateless health endpoint and generic failure responses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser only enables AI after endpoint and public site key are deliberately configured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser sends only after explicit consent, valid prompt/draft and Turnstile token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser never contains server API key, uses no credentials, no-store and no referrer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 assessment UI embeds Stage106 and persists only assessment metadata via its existing save bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Human comparison is local-only and cannot change score or retrain the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner-facing copy clearly disclaims official examiner status and probability interpretation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 boot registration declares Stage87 and Stage105 dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 boots after Stage105 and validates the benchmark/consent/key-safety contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 is declared required by the Final GOAT release contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 CSS, JS and JSON configs are present in PWA shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Current PWA shell, manifest and Stage91 diagnostics identify Stage106",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public package includes no live Cloudflare credentials or provider key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deployment guide discloses setup steps and lack of live deployment credentials",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub Actions runs pinned Node 26 and Stage106 worker/client/static/browser suites",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Full regression runner appends Stage106 worker, client, static and browser tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI merger covers ten adjacent ranges through command 90",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage115 Reading source migration is narrowly manifested and non-Reading vocabulary remains outside its changed top-level keys",
+      "pass": true,
+      "detail": "app-data SHA pinned; top-level changed keys=['meta', 'readingSourcePacks', 'stage64Curriculum', 'stage96Index']; 61 Articles vocabulary entries=668/668"
+    },
+    {
+      "name": "No publisher books, IELTS source PDFs, or audio archives are bundled in public release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All Stage106 and affected runtime JavaScript files pass syntax checks",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "New worker/client test runners pass syntax checks",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "Backend and frontend are implemented but not deployed to a live Cloudflare/OpenAI account. The learner-facing live AI action intentionally remains disabled until the project owner configures the Worker URL, Turnstile public site key, and server-side secrets."
+}

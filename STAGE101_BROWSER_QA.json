@@ -1,0 +1,65 @@
+{
+  "release": "101.0.0-mock-diagnostic-action-plan",
+  "suite": "Stage101 Chromium full mock diagnostic and 7-day action plan smoke",
+  "passed": 11,
+  "failed": 0,
+  "total": 11,
+  "checks": [
+    {
+      "name": "Stage101 launcher mounts once immediately after Stage100 card slot and preserves dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accessible Diagnostic Lab opens and completed-only history excludes partial session",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four skill-specific diagnostics use actual raw evidence and show interpretation limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Lowest Listening part and Speaking self-reflection are labelled as relative/self-report evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Seven-day personalized plan creates exactly seven actions with rationale and source evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner reflection note persists through Stage95 local-state adapter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task completion updates persistent progress from 0/7 to 1/7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Plan JSON export includes source session and seven editable action rows without private clips/drafts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile layout keeps diagnostic and plan usable within viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes dialog and restores launcher focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser console or uncaught JS errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses deterministic completed Stage100 section evidence and a stubbed Stage95 local storage adapter; this does not imply official IELTS scoring or real Android/GitHub Pages acceptance."
+}

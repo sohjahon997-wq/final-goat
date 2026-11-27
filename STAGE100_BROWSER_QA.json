@@ -1,0 +1,105 @@
+{
+  "release": "100.1.0-full-mock-timed-sequence",
+  "suite": "Stage100 Chromium four-skill Full Mock conductor smoke with deterministic engine adapters",
+  "passed": 19,
+  "failed": 0,
+  "total": 19,
+  "checks": [
+    {
+      "name": "Dashboard launcher mounts once and leaves the old dashboard content intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four-section ordered flow and 164-minute duration guidance render in the dialog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Full Mock dialog uses accessible modal semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Starting a new session saves a timed 164-minute session and global timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Strict section order locks Reading, Writing and Speaking until Listening is submitted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global timer can be manually paused and future sections remain locked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global timer resumes without resetting its remaining budget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening action invokes existing Stage98 module, not a duplicate mock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening becomes complete only after fresh submitted /40 record and unlocks Reading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading reports answers and passages, not key-based accuracy, and unlocks Writing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing report distinguishes Task1 and Task2 word counts and unlocks Speaking",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four completed native engines produce a single 4/4 Full Mock report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Report explains no overall band and preserves section-specific scales",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON report export includes all four section result records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Incomplete sessions archive as partial without marking missing sections complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global timer expiry archives an honest timed_out partial session",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile viewport keeps Full Mock dialog and sticky countdown usable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes Full Mock, restores focus and auto-pauses the active test timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No JavaScript console or page errors in complete flow",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Existing Stage97/98/99 engines are represented by deterministic browser adapters for orchestration coverage. This does not simulate official IELTS content, actual microphone/speaker fidelity, or live GitHub Pages acceptance."
+}

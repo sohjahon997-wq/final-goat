@@ -1,0 +1,81 @@
+{
+  "release": "103.0.0-academic-collocation-lab",
+  "suite": "Stage103 ACL Collocation unit and parser tests",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Initializes Stage 103 manifest and original starter pack",
+      "pass": true
+    },
+    {
+      "name": "Source category counts reconcile to 2,469 without bundling item text",
+      "pass": true
+    },
+    {
+      "name": "Layout-preserved text parser keeps prefix/suffix notation and POS fields",
+      "pass": true
+    },
+    {
+      "name": "CSV parser supports quoted fields, header and stable IDs",
+      "pass": true
+    },
+    {
+      "name": "JSON parser reads the documented import envelope",
+      "pass": true
+    },
+    {
+      "name": "Partial import remains explicitly partial",
+      "pass": true
+    },
+    {
+      "name": "Complete 1–2469 contiguous import passes exact integrity gate",
+      "pass": true
+    },
+    {
+      "name": "Duplicate IDs fail full-import integrity",
+      "pass": true
+    },
+    {
+      "name": "Application validator requires both components in correct order and a full sentence",
+      "pass": true
+    },
+    {
+      "name": "Application checker requires a contiguous collocation, not distant words",
+      "pass": true
+    },
+    {
+      "name": "Parenthesised Pearson additions remain optional when checking the core phrase",
+      "pass": true
+    },
+    {
+      "name": "Application evidence persists separately from Stage 88 vocabulary state",
+      "pass": true
+    },
+    {
+      "name": "Application evidence rejects excessive sentence length",
+      "pass": true
+    },
+    {
+      "name": "FSRS reviews use existing Stage 89 scheduler and ACL-prefixed IDs",
+      "pass": true
+    },
+    {
+      "name": "Application rating uses a separate ACL FSRS card from recognition",
+      "pass": true
+    },
+    {
+      "name": "No competing scheduler is created by Stage 103",
+      "pass": true
+    },
+    {
+      "name": "Starter set remains clearly separate from Pearson ACL import",
+      "pass": true
+    }
+  ],
+  "sourceAudit": {
+    "performed": false,
+    "note": "Publisher source PDF is not required by public CI; user can import a lawful personal copy."
+  }
+}

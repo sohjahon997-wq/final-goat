@@ -1,0 +1,100 @@
+{
+  "release": "108.0.0-speaking-exam-recording-mode",
+  "suite": "Stage108 Chromium browser acceptance with synthetic MediaRecorder and clock",
+  "passed": 18,
+  "failed": 0,
+  "total": 18,
+  "checks": [
+    {
+      "name": "Stage108 contract reports ready against the real Stage99 engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part1 first question opens with a 30-second pacing clock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part1 timer expiry warns but does not auto-advance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner can explicitly restart the current 30-second question timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Next Part1 prompt starts its own independent 30-second timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Eight Part1 prompts lead to Part2 cue card without changing source bank",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 preparation begins at exactly 1:00",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 recording unlocks after the full 60-second preparation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 120-second speaking clock begins only after microphone permission and recorder start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "At two minutes the active recording auto-stops and saves local audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part3 remains blocked until Part2 is complete, then opens correctly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part3 per-question timer runs at 45 seconds and does not auto-skip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saved Part2 audio reappears in read-only history with playback and deletion controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Historical Part2 audio can be deleted from the shared IndexedDB/memory adapter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 timer can run without microphone recording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Text-only Part2 timer completes at two minutes and unlocks Part3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile viewport keeps question and recording controls visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes the modal and browser console stays clean",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "limits": "MediaRecorder/getUserMedia are simulated. This validates UI, timing, state and adapter behavior but not microphone quality or a physical-device IndexedDB implementation; Stage111 real Android acceptance remains required."
+}

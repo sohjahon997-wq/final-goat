@@ -1,0 +1,144 @@
+{
+  "release": "102.0.0-mock-progress-evidence-timeline",
+  "suite": "Stage102 longitudinal full mock evidence and progress comparison static QA",
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Stage102 module, CSS and config identify the same version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 config is schema-validated and has evidence-specific restrictions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 loads after Stage100 and Stage101 dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 public module/style/config appear exactly once in the lazy loader",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 JS, CSS and JSON are runtime-cached on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA shell and extension use Stage102 identity while shared caches remain stable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 production config points at Stage102 shell without changing compatibility release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index, manifest and production check show Stage102 and retain final-goat identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timeline uses only complete Stage100 Full Mock sessions and Stage101 evidence API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening test form identity is resolved from exact Stage98 submit timestamp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening raw score deltas are withheld when form IDs differ or are adaptive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading is explicitly answer coverage, not correctness",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing comparisons are restricted to word counts and reference minimum flags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speaking comparisons are labelled self-report and not examiner scoring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recurring signals require two or more completed mocks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "History is bounded to ten sessions and notes to 600 characters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "State persistence uses existing local Stage95 adapter and excludes private essays/audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON and CSV exports expose only compact metric data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timeline table, comparison controls, repeated signals and learner note are rendered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 launcher is inserted after Stage101 launcher without replacing dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog accessibility includes modal semantics, Escape and focus trapping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User-entered notes and all visible session fields are escaped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive and reduced-motion styles exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release preflight fetches and validates Stage102 assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 unit, static and browser tests are in CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Full CI ranges cover all 90 groups with adjacent ranges in GitHub Actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage102 JavaScript passes Node syntax validation",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

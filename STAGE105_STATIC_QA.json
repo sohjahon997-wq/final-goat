@@ -1,0 +1,136 @@
+{
+  "release": "110.0.0-weekly-mentor-review-export",
+  "tested_feature": "106.0.0-calibrated-writing-ai-scoring",
+  "suite": "Stage105 guardrails, IELTS-source alignment, privacy, boot, PWA and regression static QA",
+  "passed": 25,
+  "failed": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Config pins IELTS Academic minima, 1:2 weighting, and all requested deterministic checks",
+      "pass": true,
+      "detail": "Task 1 150; Task 2 250; T1=1/3, T2=2/3; connected prose, list/note, visual overview/key features, unsupported speculation, mechanical listing."
+    },
+    {
+      "name": "All automated signals remain advisory and never output an IELTS band or examiner claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Word count uses the exact Stage86 token contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Academic Task1 visuals have separate chart, graph, table, process, map and other heuristics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Visual numeric and causal checks explicitly disclose source limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mechanical number-listing flag is a heuristic rather than a deterministic IELTS penalty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 integrates the Stage105 report into AI prompt generation and response validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task weighting is explicit in learner UI and AI prompt; both criteria sets retain equal within-task shares",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Visual data brief, prompt and draft are not stored as new Stage105 essay records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 AI bridge remains manual with no automatic essay upload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage105 module is registered as required and boots after Stage87 but before Stage88",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Module registry entry declares Stage86/87 dependencies and the correct version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot rejects missing config, wrong minima, wrong weights, or official-score mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker cache, shell and relative assets align to Stage105",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest and index identify Stage105 while preserving the existing final-goat base",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 production diagnostics point at the current Stage105 PWA shell and preserve local storage policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release-check validates the Stage105 shell and writes Stage105 extension identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI runs Stage103/104 checks and historical Stage105 suite; deploy waits for exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Full regression runner includes the Stage105 unit, static and Chromium tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI merger covers all ten adjacent ranges through command 90",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage115 source-only Reading transition is explicit and limited to the two approved day-shard fields",
+      "pass": true,
+      "detail": "84/84 day shards; changed fields are narrowly scoped"
+    },
+    {
+      "name": "Current app-data SHA remains pinned to the Stage115 integrity contract",
+      "pass": true,
+      "detail": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "name": "Stage105 Writing guardrail config and module are still their original version",
+      "pass": true,
+      "detail": "Stage115 Reading transition did not alter the Stage105 Writing rules"
+    },
+    {
+      "name": "Public Stage105 package does not contain private publisher PDF or audio source archives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All Stage105-modified JavaScript files pass syntax validation",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "Source-aligned advisory programmatic feedback only. Stage105 does not calculate IELTS band scores, replace human assessment, auto-upload drafts, or alter protected curriculum/article vocabulary."
+}

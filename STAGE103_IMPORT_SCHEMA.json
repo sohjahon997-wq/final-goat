@@ -1,0 +1,22 @@
+{
+  "format": "IELTSBoost.ACLImport",
+  "schema_version": 1,
+  "source": "Pearson Academic Collocation List (personal lawful copy)",
+  "entries": [
+    {
+      "id": 1,
+      "prefix": "(optional; e.g. grammatical addition shown before the first component)",
+      "component1": "first component as printed",
+      "pos1": "adj | n | v | adv",
+      "component2": "second component as printed",
+      "pos2": "adj | n | v | adv | vpp",
+      "suffix": "(optional; grammatical addition shown after the second component)"
+    }
+  ],
+  "notes": [
+    "For a complete list, IDs must run from 1 through 2469 without duplicates or gaps.",
+    "Do not remove parenthetical material from component1 or component2.",
+    "A .txt file should be created from the learner's own PDF with layout/column spacing preserved.",
+    "A partial import is allowed for testing but is not reported as a complete ACL import."
+  ]
+}

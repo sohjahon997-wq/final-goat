@@ -1,0 +1,70 @@
+{
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "suite": "Stage105 Chromium interaction smoke through Stage87 assessment bridge",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "checks": [
+    {
+      "name": "Actual Stage87 and Stage105 modules initialize with the shipped config files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1 assessment UI visibly shows both exact Writing task shares",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Academic Task1 panel exposes visual type and learner-transcribed data brief controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1 run flags possible unsupported values and causal speculation as review-only signals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1 report displays overview/key-feature and word-count evidence without awarding a band",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Generated AI prompt contains Stage105 warnings, visual-source limits and official 1:2 task weighting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No automatic POST or remote draft upload occurs during local analysis and prompt generation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 UI changes to connected-text guardrails and omits Task1-only visual data controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 checks 249/250 words and detects bullet/numbered-list form without blocking practice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 results do not show Academic Task1 overview or visual-value controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage105 Task2 assessment panel fits a 375px mobile viewport without horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage105 output is safely escaped and no uncaught browser/console errors occurred",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses actual Stage87/105 render and interaction modules with deterministic in-memory Writing Studio/Core fixtures. It does not claim semantic IELTS grading, live AI-service integration, or physical Android acceptance."
+}

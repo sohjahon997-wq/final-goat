@@ -1,0 +1,109 @@
+{
+  "release": "110.0.0-weekly-mentor-review-export",
+  "suite": "Stage110 static and release contract QA",
+  "passed": 20,
+  "failed": 0,
+  "total": 20,
+  "checks": [
+    {
+      "name": "Stage110 config version/schema and exactly two Writing plus one Speaking requirements",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Calendar-week policy is Monday through Sunday using browser-local saved timestamps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage110 is registered, booted after Stage109 and mandatory in Stage92 gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage110 dependencies include Writing, Speaking, analysis and backup modules",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing is selected by savedAt and assessments are matched through exact draftId",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speaking is paired by exact attemptId, part and clipId through existing Stage99 audio bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No second audio database or write/delete access is added to Stage99 store",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exports metadata/transcript but does not embed binary audio; ZIP contains audio attachment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PDF path uses native browser print and explicitly says Save as PDF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Explicit export confirmation gates PDF, JSON, audio and ZIP outputs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Source records are never mutated or deleted and all exports stay local",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PDF/print, JSON, raw audio and offline ZIP actions are exposed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Teacher comment persists in a Stage110-only local namespace with a character cap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile UI, focus trap, Escape close and reduced-motion styles exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index keeps Stage110 feature assets while app release identity advances to Stage111",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker precaches Stage110 feature assets under the Stage111 shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA manifest identifies Stage110 and keeps relative GitHub Pages paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage110 unit, static and browser tests run in historical CI runner; deploy waits for exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final GOAT runner includes Stage110 tests and updated group count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage110 JavaScript syntax passes node --check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

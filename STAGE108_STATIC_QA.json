@@ -1,0 +1,119 @@
+{
+  "release": "108.0.0-speaking-exam-recording-mode",
+  "suite": "Stage108 Speaking Exam Mode static, persistence, privacy and PWA QA",
+  "passed": 22,
+  "failed": 0,
+  "total": 22,
+  "checks": [
+    {
+      "name": "Stage108 CSS and contract script are linked/loaded once in correct architecture path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 release ID is consistent across config, module, Service Worker and manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 is mandatory in Stage92 release gate and registered in boot dependency registry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 readiness is initialized after Stage84 and before Final GOAT release gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part1 and Part3 question pacing targets are exactly 30 and 45 seconds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 preparation and continuous speaking are exactly 60 and 120 seconds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Question timers persist per prompt and do not auto-advance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timer restart and elapsed evidence are persisted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 timer starts after successful microphone permission when using recorder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 timeout stops recorder and caps clip duration at 120 seconds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part3 is blocked until Part2 speaking turn completes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing Stage99 IndexedDB database/store is reused without a second database",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage95 Backup Manager v3 continues to include existing Stage99 Speaking DB",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio recording is explicit-click-only, local-only and size-limited",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Playback, download and delete are available for active and historical clips",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "IndexedDB errors retry safely and version changes close the connection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy Stage99 active attempts normalize without losing existing prompt/audio evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No cloud upload, transcription, AI examiner or unofficial band claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive and reduced-motion styles are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 files are in offline shell and release diagnostics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 unit/static/browser suites are part of full regression CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Core boot and Stage108 JS syntax pass Node check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "release": "107.0.0-writing-revision-lexical-intelligence",
+  "suite": "Stage107 local-first revision triage, contextual lexical review, ACL/AWL imports and revision persistence",
+  "passed": 26,
+  "failed": 0,
+  "total": 26,
+  "checks": [
+    {
+      "name": "Stage107 initializes only after Stage86/87, ACL, Stage105 and Stage106 dependency contracts exist",
+      "pass": true
+    },
+    {
+      "name": "Initialisation performs only the existing contextual-bank GET and never sends an essay",
+      "pass": true
+    },
+    {
+      "name": "Task 2 is split into paragraphs and the weakest paragraph is identified as a local priority, not a band",
+      "pass": true
+    },
+    {
+      "name": "Prompt phrase echo and repeated content words are detected conservatively",
+      "pass": true
+    },
+    {
+      "name": "Grammar patterns flag examples such as people is and discuss about as advisory signals",
+      "pass": true
+    },
+    {
+      "name": "Exact ACL collocation evidence and separated-component hints are kept distinct",
+      "pass": true
+    },
+    {
+      "name": "Correct ACL/AWL presence does not increase weakest-paragraph priority",
+      "pass": true
+    },
+    {
+      "name": "Contextual alternative bank is loaded and explains nuance instead of offering blind synonym swaps",
+      "pass": true
+    },
+    {
+      "name": "Candidate synonym replacement usage is flagged for manual context review without declaring it wrong",
+      "pass": true
+    },
+    {
+      "name": "No synonym is automatically rewritten in the learner draft",
+      "pass": true
+    },
+    {
+      "name": "Task 1 accepts a separately supplied visual brief and only flags unmatched numeric claims for manual review",
+      "pass": true
+    },
+    {
+      "name": "Paragraph coaching returns specific revision actions based on findings",
+      "pass": true
+    },
+    {
+      "name": "570-family AWL expected structure validates as 60×9 sublists plus 30 in Sublist 10, without claiming canonical source authentication",
+      "pass": true
+    },
+    {
+      "name": "Partial AWL import remains explicitly partial and is never labelled complete",
+      "pass": true
+    },
+    {
+      "name": "validateAWL rejects malformed sublist fields safely",
+      "pass": true
+    },
+    {
+      "name": "Duplicate and out-of-range sublist records are rejected",
+      "pass": true
+    },
+    {
+      "name": "CSV, TXT and JSON import parsers preserve word-family forms and source sublist",
+      "pass": true
+    },
+    {
+      "name": "Personal AWL import stores source provenance, hash and rows only in local Stage107 state",
+      "pass": true
+    },
+    {
+      "name": "Revision history saves before/after pair while leaving the source essay untouched",
+      "pass": true
+    },
+    {
+      "name": "Applying a reviewed revision updates only the selected paragraph through Stage86 saveDraft",
+      "pass": true
+    },
+    {
+      "name": "Revision history is capped to the newest 200 records and preserves task/day separation",
+      "pass": true
+    },
+    {
+      "name": "Learner-controlled text is HTML-escaped in revision UI",
+      "pass": true
+    },
+    {
+      "name": "Protected curriculum sentinel and unrelated Stage86 state survive all Stage107 writes",
+      "pass": true
+    },
+    {
+      "name": "Stage107 does not send drafts or imported AWL data over the network",
+      "pass": true
+    },
+    {
+      "name": "Contextual substitute review is paragraph-local and does not let a source headword elsewhere hide it",
+      "pass": true
+    },
+    {
+      "name": "Indexed ACL matcher retains separated-component suggestions and exact hits without duplication",
+      "pass": true
+    }
+  ],
+  "notes": [
+    "Weakest paragraph priority is a heuristic and not an IELTS band.",
+    "AWL 570-family test fixture validates import shape only; the learner-supplied original AWL file is not bundled.",
+    "ACL/AWL hits do not prove contextual correctness; no automatic synonym substitution is performed.",
+    "All draft analysis, imported AWL data and revision history remain in local Core state."
+  ]
+}

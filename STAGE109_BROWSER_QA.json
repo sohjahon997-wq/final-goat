@@ -1,0 +1,70 @@
+{
+  "release": "109.0.0-speaking-performance-intelligence",
+  "suite": "Stage109 Chromium browser acceptance with synthetic local AudioContext; Azure cloud disabled",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "checks": [
+    {
+      "name": "Stage109 initializes against existing Stage99 evidence and shared IndexedDB bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloud Azure is disabled by default and no guardian code field is exposed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Analysis panel opens from Stage99 Part2 evidence without creating another recorder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local RMS analysis finds the synthetic 800 ms internal pause",
+      "pass": true,
+      "detail": "Source: Stage99 learner-entered manual transcript · not ASR · Locale: — · Provider: Local browser analysis\n6\nTranscript words\n180 WPM\nWords per minute · full clip\n300 WPM\nEstimated active-speech pace\n1\nEstimated pauses · Local RMS estimate\n0\nLong pauses · ≥1.2"
+    },
+    {
+      "name": "Existing manual transcript feeds local WPM and lexical evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Analysis summary persists in Stage109 local progress namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No non-local network request occurred for local analysis",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Stage99 clip remains readable; Stage109 did not delete or duplicate audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deleting analysis removes only its local analysis row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile analysis panel remains within viewport and action buttons are visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard-accessible status and error areas use live regions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser console/page errors during local analysis",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "limits": "Browser audio is synthetic; no real microphone, Android device, Azure resource, live Worker or cloud upload was used. This validates local analysis UI/state only."
+}

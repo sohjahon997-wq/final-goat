@@ -1,0 +1,139 @@
+{
+  "release": "104.0.0-fsrs6-study-plan",
+  "suite": "Stage104 static contracts, migration policy, CI and PWA assets",
+  "passed": 26,
+  "failed": 0,
+  "total": 26,
+  "checks": [
+    {
+      "name": "Stage104 config pins FSRS-6, 90% initial retention, 84 days and one scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ts-fsrs package and transitive override are exactly pinned for Node 24+",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only Stage89 exposes the FSRS review scheduler; Stage104 is a policy facade",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage89 does not cap review history and appends every review row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy state migration preserves cards, reviews and unknown fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recognition/application are independent ACL card IDs and separate stats",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy ACL cards remain mapped to recognition dimension; new application cards map separately",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing retention is preserved; fresh profile gets 90%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exam date is strict local YYYY-MM-DD and past dates are rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day study window includes exam day and starts 83 days earlier",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review due date does not run beyond configured exam day",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage90 interface exposes date, retention and dimension controls using same scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot order and dependency graph are Stage89 → Stage104 → Stage90 → Stage103",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker cache and offline shell include Stage104 JS and config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA manifest and browser title identify Stage104",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release preflight probes Stage104 module and config at correct indices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI pins Node 26 and runs ts-fsrs FSRS-6 conformance; deploy waits for exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main regression harness includes Stage104 unit, static and browser suites",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage104 test report covers migration, dimensions, retention, exam date and single scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All changed JS parses without syntax error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/stages/stage89-fsrs-scheduler.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/stages/stage104-fsrs-study-plan.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/stages/stage90-learning-loop.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/stages/stage103-acl-collocation.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/core/boot.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JS syntax assets/js/release-check.js",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "release": "103.0.0-academic-collocation-lab",
+  "suite": "Stage103 ACL Collocation static QA",
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "checks": [
+    {
+      "name": "Manifest: ACL target is exactly 2,469 across eight POS patterns",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest POS distribution matches the supplied ACL infographic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher full-list content is not bundled; user imports their own copy locally",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original practice examples are separated from the Pearson ACL source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Import supports layout text, CSV and JSON with strict IDs, duplicates and category gates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recognition/application evidence and FSRS review cards are separate; application history is not silently truncated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 uses one Stage89 FSRS-6 scheduler with separate recognition and application card IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application checker does not claim semantic or grammar validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application text length and minimum-sentence checks are enforced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Vocabulary Master launcher is present and existing Stage88 namespace is not mutated by Stage103",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 is a required module in the final release gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Offline shell caches Stage103 JS, CSS, manifest and original practice seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 does not replace or edit the 12-day Reading source data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest and seed are JSON-valid and starter pack has minimum count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All modified JavaScript files pass Node syntax validation",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "Publisher full-list content is intentionally not included in the public package. A lawful personal ACL copy can be imported locally and verified for all 2,469 IDs and category counts."
+}

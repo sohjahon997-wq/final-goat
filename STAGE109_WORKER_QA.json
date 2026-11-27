@@ -1,0 +1,8 @@
+{
+  "release": "109.0.0-speaking-performance-intelligence",
+  "suite": "Stage109 Worker fail-closed security tests",
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "limitations": "Azure and Turnstile endpoints are mocked; this is not live deployment acceptance."
+}

@@ -1,0 +1,85 @@
+{
+  "release": "103.0.0-academic-collocation-lab",
+  "suite": "Stage102 Chromium longitudinal mock timeline and evidence comparison smoke",
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "checks": [
+    {
+      "name": "Stage102 launcher mounts once after Stage101 without replacing dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accessible modal opens and filters out partial Full Mock history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timeline displays four skill metrics in separate columns",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Default comparison selects two distinct sessions and displays separate deltas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Same form ID enables raw Listening delta with retake caveat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Changing baseline recomputes comparison with valid form evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Changing target updates metric values without inventing composite progress",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Different Listening form IDs explicitly show Not comparable and no score delta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repeated process signals are visible without labelling them official skill weaknesses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner context note persists only under Stage102 local metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export includes history, comparison and method rules but no private essay/audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV export is UTF-8 and includes one row per complete session",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile view remains within 375px viewport with stacked compare controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes dialog and restores launcher focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser console or uncaught JavaScript errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses deterministic fixture sessions and a stubbed local Stage95 adapter; it does not imply official IELTS score prediction, physical Android acceptance or public GitHub Pages deployment."
+}

@@ -1,0 +1,75 @@
+{
+  "release": "100.1.0-full-mock-timed-sequence",
+  "sessionId": "s100-1795747671662-dpexxt",
+  "status": "completed",
+  "startedAt": "2026-11-27T02:47:51.662Z",
+  "completedAt": "2026-11-27T02:47:53.609Z",
+  "timerMode": "timed",
+  "timedOutAt": null,
+  "timeBudgetMs": 9840000,
+  "remainingMs": 9839218,
+  "pauseCount": 1,
+  "durationElapsedMs": 782,
+  "sections": {
+    "listening": {
+      "label": "Listening",
+      "status": "completed",
+      "completedAt": "2026-11-27T02:47:53.143Z",
+      "result": {
+        "score": 32,
+        "total": 40,
+        "sectionScores": [
+          8,
+          8,
+          7,
+          9
+        ],
+        "engine": "native",
+        "testTitle": "Listening Mock 01",
+        "interpretation": "Raw score only; not an IELTS band."
+      }
+    },
+    "reading": {
+      "label": "Reading",
+      "status": "completed",
+      "completedAt": "2026-11-27T02:47:53.317Z",
+      "result": {
+        "answered": 36,
+        "unanswered": 4,
+        "passageCount": 3,
+        "interpretation": "Answer coverage only. No automatic correctness or band score is available without an answer key."
+      }
+    },
+    "writing": {
+      "label": "Writing",
+      "status": "completed",
+      "completedAt": "2026-11-27T02:47:53.451Z",
+      "result": {
+        "task1Words": 151,
+        "task2Words": 260,
+        "task1ReferenceMinimumMet": true,
+        "task2ReferenceMinimumMet": true,
+        "interpretation": "Word counts are process checks, not Writing band scores."
+      }
+    },
+    "speaking": {
+      "label": "Speaking",
+      "status": "completed",
+      "completedAt": "2026-11-27T02:47:53.609Z",
+      "result": {
+        "title": "Speaking Mock 01",
+        "audioParts": 3,
+        "selfReflectionMean": 6.5,
+        "selfRatings": {
+          "fluency": 6,
+          "lexical": 7,
+          "grammar": 6,
+          "pronunciation": 7
+        },
+        "ratedCriteria": 4,
+        "interpretation": "Learner reflection only; not an examiner-assigned band."
+      }
+    }
+  },
+  "interpretation": "This is a completion and practice-evidence report, not an official IELTS result. Section metrics retain their own scales; no overall band or cross-skill average is calculated."
+}

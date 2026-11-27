@@ -1,0 +1,82 @@
+{
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "suite": "Stage105 deterministic guardrail engine, visual checks, weighting and security-safe rendering",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Stage105 config and Stage86/87 dependencies initialize",
+      "pass": true
+    },
+    {
+      "name": "Task 1 150-word minimum uses Stage86-compatible token count",
+      "pass": true
+    },
+    {
+      "name": "Task 2 250-word minimum is flagged below threshold without blocking practice",
+      "pass": true
+    },
+    {
+      "name": "Bullet and numbered lists are detected as non-connected response format",
+      "pass": true
+    },
+    {
+      "name": "Note-form fragments are detected without classifying complete paragraphs as notes",
+      "pass": true
+    },
+    {
+      "name": "Task 1 detects overview and key-feature language but does not claim semantic correctness",
+      "pass": true
+    },
+    {
+      "name": "Task 1 missing overview signal creates an advisory warning",
+      "pass": true
+    },
+    {
+      "name": "Visual numeric claims absent from the learner-entered brief are flagged for manual source check",
+      "pass": true
+    },
+    {
+      "name": "Causal explanations not supplied by the visual brief are flagged as possible speculation",
+      "pass": true
+    },
+    {
+      "name": "Causal wording already contained in the visual brief is not automatically flagged",
+      "pass": true
+    },
+    {
+      "name": "Mechanical number listing is heuristically flagged when figures dominate without comparison",
+      "pass": true
+    },
+    {
+      "name": "Process visual uses stage-sequence markers rather than chart trend verbs",
+      "pass": true
+    },
+    {
+      "name": "Map visual uses location and change markers",
+      "pass": true
+    },
+    {
+      "name": "Task 1 and Task 2 weighting is exactly one-third and two-thirds",
+      "pass": true
+    },
+    {
+      "name": "AI prompt addendum explains heuristic limits and source-grounding policy",
+      "pass": true
+    },
+    {
+      "name": "Rendered guardrail report escapes untrusted learner-controlled text",
+      "pass": true
+    },
+    {
+      "name": "Empty drafts are clearly reported and never represented as successful checks",
+      "pass": true
+    }
+  ],
+  "notes": [
+    "Findings are advisory heuristics only; no automatic band deduction or official score claim.",
+    "Task 1 visual data brief is learner-transcribed and is never represented as independently verified.",
+    "Task 1 / Task 2 practice weighting is 1/3 and 2/3 when both scores exist."
+  ]
+}

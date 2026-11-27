@@ -1,0 +1,46 @@
+{
+  "release": "108.0.0-speaking-exam-recording-mode",
+  "tested_feature": "106.0.0-calibrated-writing-ai-scoring-owner-handoff",
+  "suite": "Stage106 owner-operated Cloudflare deployment readiness and secret hygiene",
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "checks": [
+    {
+      "name": "Stage106 remains intentionally unconfigured until owner secrets, Worker URL and Turnstile key exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker health route exposes only safe readiness fields and never secret values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Wrangler file contains only placeholders and server-side variable names",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original deployment guide clearly requires owner-controlled secrets and exact origin allowlist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final handoff identifies live deployment as pending and defines acceptance conditions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live health verifier requires HTTPS URLs via environment only and never accepts API secrets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No credential or provider API key is present in public source tree",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "This is a static handoff/security check. It does not prove a live Worker deployment or provider round trip; those require the project owner account and secrets."
+}

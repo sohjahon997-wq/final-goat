@@ -1,0 +1,115 @@
+{
+  "release": "110.0.0-weekly-mentor-review-export",
+  "suite": "Stage110 Chromium browser acceptance with synthetic learner data/audio; exports remain local",
+  "passed": 21,
+  "failed": 0,
+  "total": 21,
+  "checks": [
+    {
+      "name": "Module initializes on existing Writing/Speaking bridges and advertises local-only policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Navigation and mobile entry points are installed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weekly mentor dialog opens and identifies calendar-week scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only two Writing drafts and one Speaking audio from the selected week appear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only Speaking clips with both transcript and exact Stage109 analysis are selectable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exact draftId assessment linkage is visible without score inference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Explicit export checkbox blocks exports before consent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Teacher comment is saved only in Stage110 weekly namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Teacher comment survives closing and reopening the mentor report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export contains exactly two Writing works and one Speaking part with linked transcript/analysis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export has no embedded audio binary and no invented official IELTS result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Separate audio export downloads the original Stage99 bridge blob",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ZIP evidence bundle has valid CRC and includes JSON, print HTML and actual audio bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PDF route opens a print-ready report with Writing, Speaking evidence and mentor comment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile report fits 390px viewport without horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog exposes live status, accessible labels and keyboard close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes dialog and returns focus to opener",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original Writing drafts, assessments, Speaking audio metadata and analyses remain unchanged",
+      "pass": true,
+      "detail": "read-only source snapshot comparison"
+    },
+    {
+      "name": "No non-local network requests were made by Stage110",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "No browser console or uncaught page errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Print-ready report can be rendered to an A4 PDF in Chromium",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "limits": "Synthetic learner records/audio were used. Chromium print-to-PDF validated generated report rendering; no real learner progress, real audio, Android device, teacher account or external server was used."
+}

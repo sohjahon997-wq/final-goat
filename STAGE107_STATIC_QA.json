@@ -1,0 +1,150 @@
+{
+  "release": "110.0.0-weekly-mentor-review-export",
+  "suite": "Stage107 revision/lexical functionality, privacy, source integrity, boot/PWA wiring and Stage106 handoff",
+  "passed": 28,
+  "failed": 0,
+  "total": 28,
+  "checks": [
+    {
+      "name": "Stage107 module is versioned and exposes analysis, AWL import, revisions and truthful limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weakest-paragraph ranking is driven by risk signals and does not penalise correct ACL/AWL use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Prompt phrase echo and repeated content terms are visible, but required technical terms are not forced into synonyms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contextual paraphrase bank uses the existing 50 nuanced Stage58 concepts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Possible synonym substitutions are review candidates, never auto-labelled as wrong or auto-replaced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ACL matcher uses the Stage103 import bank and distinguishes exact hits from separated-component hints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage107 keeps complete Pearson ACL list out of public data and expects learner local import",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AWL importer validates source rows, duplicates, sublists and full 570-family distribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No full AWL publisher/source dump is embedded; only the learner 50-item contextual bank is built in",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Grammar checks are explicitly heuristic, advisory and not presented as exhaustive proofreading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Revision workspace requires learner edit and explicit save/replace; it does not auto-rewrite the essay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Revision history is namespaced, local, bounded and records before/after provenance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Applying a paragraph is conflict-checked against the latest current draft before Stage86 save",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No essay/AWL upload, API key, XMLHttpRequest or beacon call exists in Stage107 module",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only the existing contextual vocabulary JSON is fetched with same-origin GET and no draft is serialized to network",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 Writing Assessment renders Stage107 under the current task/draft context",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot registry declares correct version and dependencies after Stage103 and before Final GOAT release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 required-module gate includes Stage107 without changing Stage92 compatibility release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage107 CSS is responsive and linked in the app head",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker shell caches Stage107 JS/CSS and advances cache identity while preserving shared audio/data caches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest, index, Stage91 config and preflight agree on Stage107 shell; stable repository scope stays final-goat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI runs the historical Stage107 regression and handoff checks; Pages deploy waits for the exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final regression runner and report merger cover 90 command groups in ten adjacent batches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Node package scripts expose Stage107 and retain Stage106 tests; Node24 requirement for FSRS6 remains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 owner handoff and live-health script are included without any API secret or production key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage115 Reading transition is precisely scoped; Stage106/107 Writing and vocabulary source data remain intact",
+      "pass": true,
+      "detail": "app-data pin verified; changed top-level keys=['meta', 'readingSourcePacks', 'stage64Curriculum', 'stage96Index']; article vocabulary=668/668"
+    },
+    {
+      "name": "No publisher PDF, RAR, API secret or learner progress dump is included in public package source tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All repository JavaScript files pass Node syntax checking",
+      "pass": true,
+      "detail": "183/183; []"
+    }
+  ],
+  "scope_note": "Heuristic revision triage is not an IELTS band or a complete grammar checker. ACL/AWL evidence does not prove correct usage. Full Pearson ACL and AWL source lists are not redistributed; learner imports lawful personal copies locally. Stage106 live deployment remains an owner-operated external activation."
+}

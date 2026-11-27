@@ -1,0 +1,139 @@
+{
+  "release": "109.0.0-speaking-performance-intelligence",
+  "suite": "Stage109 static and security contract QA",
+  "passed": 26,
+  "failed": 0,
+  "total": 26,
+  "checks": [
+    {
+      "name": "Stage109 manifest has fixed version and Stage108 source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloud speech is disabled in public configuration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guardian approval and per-clip upload consent are both required",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner-enable path still requires HTTPS endpoint and all adult consent controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio decoding has a bounded ten-minute duration ceiling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Default British English locale is supported and prosody separation is declared",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage109 reuses Stage99 audio database/store without copying blobs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage99 bridge is read-only and exposes no put/delete methods to Stage109",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage109 is registered with Stage108, ACL and AWL dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage109 initializes only after Stage107 and before Final GOAT release gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 release gate requires Stage109 readiness",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA shell uses Stage109 cache identity and includes CSS, JS and config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index and manifest expose Stage109 style/release metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speech SDK is pinned and lazy-loaded only after cloud path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speech analysis uses continuous mode and omits miscue calculation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pronunciation pass explicitly sets locale on SDK recognizer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local pause analysis and transcript WPM never claim IELTS band",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AWL and ACL are read from learner-local sources and match caveats are visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker rejects audio/transcript payload and only issues token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker requires exact origin, Turnstile, guardian hash and rate-limit binding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker applies IP rate limit before guardian-code verification and rejects insecure origins",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker is disabled by default and has placeholder origins only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No live key, token, or credentials are embedded in browser source/config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Privacy and Azure setup docs are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage109 CSS is responsive and reduced-motion aware",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser, unit and Worker suites are part of the package and historical CI runner",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "release": "109.0.0-speaking-performance-intelligence",
+  "suite": "Stage109 deterministic local analysis unit tests",
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "limitations": "No real audio device, Azure resource or cloud upload is used in this suite."
+}

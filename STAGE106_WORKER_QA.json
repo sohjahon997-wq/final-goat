@@ -1,0 +1,100 @@
+{
+  "suite": "Stage106 Cloudflare Worker security, schema, evidence and calibration unit tests",
+  "passed": 23,
+  "failed": 0,
+  "total": 23,
+  "checks": [
+    {
+      "name": "Health endpoint reports stateless API health without revealing secrets",
+      "pass": true
+    },
+    {
+      "name": "Unknown origin is rejected and receives no permissive CORS header",
+      "pass": true
+    },
+    {
+      "name": "OPTIONS preflight reflects only the configured exact origin",
+      "pass": true
+    },
+    {
+      "name": "Unknown API route returns 404",
+      "pass": true
+    },
+    {
+      "name": "Missing rate-limit binding fails closed with 503",
+      "pass": true
+    },
+    {
+      "name": "Rate-limit rejection returns 429 before provider calls",
+      "pass": true
+    },
+    {
+      "name": "Missing server secret fails closed without exposing configuration",
+      "pass": true
+    },
+    {
+      "name": "Malformed JSON is rejected",
+      "pass": true
+    },
+    {
+      "name": "Non-JSON request content type is rejected",
+      "pass": true
+    },
+    {
+      "name": "Explicit learner consent is mandatory",
+      "pass": true
+    },
+    {
+      "name": "Missing Turnstile token is rejected",
+      "pass": true
+    },
+    {
+      "name": "Turnstile hostname mismatch fails closed",
+      "pass": true
+    },
+    {
+      "name": "Failed Turnstile challenge blocks model call",
+      "pass": true
+    },
+    {
+      "name": "Oversized prompt is rejected before provider call",
+      "pass": true
+    },
+    {
+      "name": "Task 1 uses strict task-specific four-criterion schema and provider store=false",
+      "pass": true
+    },
+    {
+      "name": "Task 2 schema uses Task Response rather than Task Achievement",
+      "pass": true
+    },
+    {
+      "name": "AI-invented quote is rejected and no score is returned",
+      "pass": true
+    },
+    {
+      "name": "Invalid half-band value is rejected",
+      "pass": true
+    },
+    {
+      "name": "AI-supplied overall band and unknown schema properties are rejected defensively",
+      "pass": true
+    },
+    {
+      "name": "Server recomputes minimum-word uncertainty rather than trusting client-supplied statistics",
+      "pass": true
+    },
+    {
+      "name": "Incomplete criterion explanation is rejected",
+      "pass": true
+    },
+    {
+      "name": "Provider failure returns a generic safe error",
+      "pass": true
+    },
+    {
+      "name": "Uncertainty is marked heuristic and missing visual brief is not converted into a band deduction",
+      "pass": true
+    }
+  ]
+}

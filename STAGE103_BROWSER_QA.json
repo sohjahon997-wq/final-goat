@@ -1,0 +1,95 @@
+{
+  "release": "103.0.0-academic-collocation-lab",
+  "suite": "Stage103 Chromium interaction smoke",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Stage103 module loads from the real source bundle and verifies the 2,469-entry ACL manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Vocabulary launcher opens one accessible modal and moves focus inside",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Source status clearly reports local import still pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Starter library shows separately-labelled original seed records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing/Speaking selection updates the original contextual prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original sentence application persists as learner-confirmed evidence in Stage103 state only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application rating controls are separate from recognition review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application Hard rating creates only the dedicated application card and saves separate evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Practice session builds up to ten multiple-choice cloze questions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered question exposes shared FSRS-6 Again/Hard/Good/Easy rating controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review rating calls Stage89 FSRS exactly once with an ACL-prefixed card ID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Next question resets the single-rating guard for the next card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local CSV import accepts a valid partial list without falsely declaring full ACL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Import preserves earlier learner evidence and does not clear the FSRS card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile dialog fits a 375px viewport without horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes Stage103 and restores focus to the opening control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser or console errors during tested user journeys",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "Uses the actual Stage103 JS/CSS with a deterministic 16-entry original seed and stub Stage95/89 interfaces. It does not claim a real Android device test or full 2,469-record import in the production browser."
+}

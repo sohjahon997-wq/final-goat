@@ -1,0 +1,254 @@
+{
+  "release": "102.0.0-mock-progress-evidence-timeline",
+  "exportedAt": "2026-11-27T02:47:56.938Z",
+  "sessions": [
+    {
+      "id": "mock-three",
+      "startedAt": 300000,
+      "completedAt": 1200000,
+      "timerMode": "timed",
+      "listening": {
+        "score": 32,
+        "total": 40,
+        "testId": "form-A",
+        "testTitle": "Practice Test",
+        "sectionScores": [
+          8,
+          7,
+          9,
+          10
+        ]
+      },
+      "reading": {
+        "answered": 37,
+        "unanswered": 3
+      },
+      "writing": {
+        "task1Words": 155,
+        "task2Words": 265,
+        "task1MinimumMet": true,
+        "task2MinimumMet": true
+      },
+      "speaking": {
+        "ratings": {
+          "fluency": 7,
+          "lexical": 6,
+          "grammar": 7,
+          "pronunciation": 7
+        },
+        "ratedCriteria": 4
+      }
+    },
+    {
+      "id": "mock-two",
+      "startedAt": 200000,
+      "completedAt": 1100000,
+      "timerMode": "timed",
+      "listening": {
+        "score": 29,
+        "total": 40,
+        "testId": "form-A",
+        "testTitle": "Practice Test",
+        "sectionScores": [
+          7,
+          6,
+          8,
+          9
+        ]
+      },
+      "reading": {
+        "answered": 34,
+        "unanswered": 6
+      },
+      "writing": {
+        "task1Words": 145,
+        "task2Words": 245,
+        "task1MinimumMet": false,
+        "task2MinimumMet": false
+      },
+      "speaking": {
+        "ratings": {
+          "fluency": 6,
+          "lexical": 5,
+          "grammar": 6,
+          "pronunciation": 6
+        },
+        "ratedCriteria": 4
+      }
+    },
+    {
+      "id": "mock-one",
+      "startedAt": 100000,
+      "completedAt": 1000000,
+      "timerMode": "timed",
+      "listening": {
+        "score": 27,
+        "total": 40,
+        "testId": "form-B",
+        "testTitle": "Practice Test",
+        "sectionScores": [
+          6,
+          5,
+          7,
+          8
+        ]
+      },
+      "reading": {
+        "answered": 32,
+        "unanswered": 8
+      },
+      "writing": {
+        "task1Words": 130,
+        "task2Words": 240,
+        "task1MinimumMet": false,
+        "task2MinimumMet": false
+      },
+      "speaking": {
+        "ratings": {
+          "fluency": 5,
+          "lexical": 4,
+          "grammar": 6,
+          "pronunciation": 5
+        },
+        "ratedCriteria": 4
+      }
+    }
+  ],
+  "comparison": {
+    "valid": true,
+    "beforeId": "mock-one",
+    "afterId": "mock-three",
+    "metrics": [
+      {
+        "label": "Listening raw score",
+        "before": "27/40",
+        "after": "32/40",
+        "delta": null,
+        "status": "not-comparable",
+        "interpretation": "Test form ID bir xil va aniq emas (yoki adaptive). Turli testlar qiyinligi tasdiqlanmagan, delta ko‘rsatilmaydi.",
+        "group": "listening"
+      },
+      {
+        "label": "Reading answered coverage",
+        "before": "32/40",
+        "after": "37/40",
+        "delta": 5,
+        "status": "process-comparable",
+        "interpretation": "Faqat javob qamrovi. To‘g‘rilik yoki Reading proficiency emas.",
+        "group": "reading"
+      },
+      {
+        "label": "Task 1 word count",
+        "before": "130 words",
+        "after": "155 words",
+        "delta": 25,
+        "status": "process-comparable",
+        "interpretation": "Faqat matn uzunligi. Ko‘proq so‘z yozish sifat yoki band oshganini bildirmaydi.",
+        "group": "writing"
+      },
+      {
+        "label": "Task 2 word count",
+        "before": "240 words",
+        "after": "265 words",
+        "delta": 25,
+        "status": "process-comparable",
+        "interpretation": "Faqat matn uzunligi. Ko‘proq so‘z yozish sifat yoki band oshganini bildirmaydi.",
+        "group": "writing"
+      },
+      {
+        "label": "Task 1 · 150-word reference",
+        "before": "Below minimum",
+        "after": "Minimum met",
+        "delta": null,
+        "status": "requirement-status",
+        "interpretation": "Bu topshiriq reference minimumi holati, Writing band bahosi emas.",
+        "group": "writing"
+      },
+      {
+        "label": "Task 2 · 250-word reference",
+        "before": "Below minimum",
+        "after": "Minimum met",
+        "delta": null,
+        "status": "requirement-status",
+        "interpretation": "Bu topshiriq reference minimumi holati, Writing band bahosi emas.",
+        "group": "writing"
+      },
+      {
+        "label": "Speaking · Fluency & Coherence",
+        "before": "5/9 self",
+        "after": "7/9 self",
+        "delta": 2,
+        "status": "self-report",
+        "interpretation": "O‘quvchining o‘z bahosi. O‘zini baholash kalibrovkasi o‘zgarishi mumkin; examiner bahosi emas.",
+        "group": "speaking"
+      },
+      {
+        "label": "Speaking · Lexical Resource",
+        "before": "4/9 self",
+        "after": "6/9 self",
+        "delta": 2,
+        "status": "self-report",
+        "interpretation": "O‘quvchining o‘z bahosi. O‘zini baholash kalibrovkasi o‘zgarishi mumkin; examiner bahosi emas.",
+        "group": "speaking"
+      },
+      {
+        "label": "Speaking · Grammatical Range & Accuracy",
+        "before": "6/9 self",
+        "after": "7/9 self",
+        "delta": 1,
+        "status": "self-report",
+        "interpretation": "O‘quvchining o‘z bahosi. O‘zini baholash kalibrovkasi o‘zgarishi mumkin; examiner bahosi emas.",
+        "group": "speaking"
+      },
+      {
+        "label": "Speaking · Pronunciation",
+        "before": "5/9 self",
+        "after": "7/9 self",
+        "delta": 2,
+        "status": "self-report",
+        "interpretation": "O‘quvchining o‘z bahosi. O‘zini baholash kalibrovkasi o‘zgarishi mumkin; examiner bahosi emas.",
+        "group": "speaking"
+      }
+    ],
+    "summary": "Skill’lar alohida shkalada ko‘rsatiladi. Overall band, skill’lararo o‘rtacha yoki avtomatik progress balli hisoblanmaydi."
+  },
+  "recurringSignals": [
+    {
+      "skill": "reading",
+      "label": "So‘nggi 3 ta mock’da javobsiz savollar bo‘lgan",
+      "evidence": "3/40 blank · 6/40 blank · 8/40 blank",
+      "limit": "Javob qamrovi signali; javoblar to‘g‘riligini bildirmaydi."
+    },
+    {
+      "skill": "writing",
+      "label": "Writing Task 1 reference minimumi 2 ta mock’da bajarilmagan",
+      "evidence": "145 words · 130 words",
+      "limit": "150 so‘z reference minimumi; bu sifat yoki band xulosasi emas."
+    },
+    {
+      "skill": "writing",
+      "label": "Writing Task 2 reference minimumi 2 ta mock’da bajarilmagan",
+      "evidence": "245 words · 240 words",
+      "limit": "250 so‘z reference minimumi; bu sifat yoki band xulosasi emas."
+    },
+    {
+      "skill": "speaking",
+      "label": "Lexical Resource self-rating 3 ta mock’da eng past mezonlardan biri bo‘lgan",
+      "evidence": "3 ta to‘liq 4/4 self-review",
+      "limit": "Faqat takrorlangan learner self-rating signali; examiner bahosi emas."
+    },
+    {
+      "skill": "listening",
+      "label": "Part 2 kamida 3 mock’da o‘sha mock ichida eng past natija bo‘lgan",
+      "evidence": "Faqat mavjud 4-part sectionScores bo‘yicha ichki taqqoslash.",
+      "limit": "Mocklar o‘rtasidagi difficulty bir xil deb olinmaydi."
+    }
+  ],
+  "methodology": {
+    "listening": "Raw /40 only compared when the exact non-adaptive test form ID matches. Different forms are not directly compared.",
+    "reading": "Answered coverage /40 only; no correctness inference.",
+    "writing": "Task word counts and reference minimum flags only; no quality inference.",
+    "speaking": "Learner self-ratings only; subjective and not examiner-assigned.",
+    "composite": "No overall IELTS band, cross-skill average or composite progress score."
+  }
+}

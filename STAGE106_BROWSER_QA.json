@@ -1,0 +1,105 @@
+{
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "suite": "Stage106 Chromium acceptance through real Stage87/105/106 UI with mocked stateless Worker",
+  "passed": 19,
+  "failed": 0,
+  "total": 19,
+  "checks": [
+    {
+      "name": "Actual Stage87, Stage105 and Stage106 runtime modules initialize",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 Writing panel embeds the Stage106 AI scoring card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner can inspect May 2023 criterion-specific paraphrased bands 0–9",
+      "pass": true,
+      "detail": "May 2023 Band Descriptors — mezonlar bo‘yicha qo‘llanma\n\nQuyidagi band tavsiflari yuklangan IELTS Writing Band Descriptors (May 2023) hujjatining qisqa parafrazalari. Ular rasmiy matnning nusxasi emas va avtomatik band hukmi hisoblanmaydi.\n\nTask Achi"
+    },
+    {
+      "name": "No assessment POST occurs while opening or rendering the panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Turnstile widget mounts with the configured public site key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Without explicit consent the learner draft is not sent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Missing Turnstile response blocks provider submission after consent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Explicit consent + Turnstile + click triggers exactly one serverless assessment request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser sends task prompt/draft only in the consented POST and no provider key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "POST omits credentials, referrer and caching of the learner request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result shows four criteria, calculated task mean, heuristic uncertainty and official-score disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing Stage87 review history saves only local assessment metadata and Stage106 calibration state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Human-vs-AI comparison computes zero MAE for matching criterion scores and stores locally",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Human comparison does not train or modify the saved AI review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 renders Task Response and does not expose Academic Task1 visual brief fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 rubric reference shows Task Response plus the three shared criteria",
+      "pass": true,
+      "detail": "May 2023 Band Descriptors — mezonlar bo‘yicha qo‘llanma\n\nQuyidagi band tavsiflari yuklangan IELTS Writing Band Descriptors (May 2023) hujjatining qisqa parafrazalari. Ular rasmiy matnning nusxasi emas va avtomatik band hukmi hisoblanmaydi.\n\nTask Resp"
+    },
+    {
+      "name": "Benchmark panel labels whole-task anchors and discloses lack of criterion-level calibration",
+      "pass": true,
+      "detail": "Benchmark manbalari va cheklovi\n\nYuklangan IELTS sample javoblaridan Task 2 Band 5.5 va Task 2 Band 7.5 anchorlari ishlatiladi. Bu umumiy task bandlari; to‘rtta mezon bo‘yicha alohida examiner ballari emas. Shu sababli model statistika bo‘yicha kalibrlangan deb ko‘rsatilmaydi."
+    },
+    {
+      "name": "Stage106 UI fits a 375px mobile viewport without horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage106 render and interactions produce no uncaught browser or console errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "scope_note": "The browser test uses a deterministic mock Worker response and Turnstile stub; it validates consent, request gating, local integration, result rendering and human comparison. It does not deploy a live Cloudflare Worker, call the paid AI provider, or claim real examiner accuracy."
+}

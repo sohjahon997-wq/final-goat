@@ -1,0 +1,77 @@
+{
+  "release": "103.0.0-academic-collocation-lab",
+  "compatibility_release": "92.0.0-final-goat",
+  "legacy_regression": {
+    "expected_command_groups": 64,
+    "passed": 64,
+    "failed": 0,
+    "verified_batches": [
+      [
+        1,
+        22
+      ],
+      [
+        23,
+        43
+      ],
+      [
+        44,
+        64
+      ]
+    ],
+    "all_command_groups_passed": true,
+    "http_smoke_checks": 159
+  },
+  "stage103": {
+    "unit_parser": {
+      "passed": 17,
+      "failed": 0,
+      "source_audit": {
+        "performed": true,
+        "fullImportCount": 2469,
+        "expectedDistribution": {
+          "adj-n": 1773,
+          "v-n": 310,
+          "adv-adj": 124,
+          "adv-vpp": 124,
+          "n-n": 62,
+          "v-adj": 30,
+          "v-adv": 29,
+          "adv-v": 17
+        }
+      }
+    },
+    "static": {
+      "passed": 15,
+      "failed": 0
+    },
+    "chromium_browser": {
+      "passed": 15,
+      "failed": 0
+    }
+  },
+  "production_checks": {
+    "service_worker_simulation": {
+      "passed": 14,
+      "failed": 0
+    },
+    "stage93_protected_baseline": {
+      "passed": 14,
+      "failed": 0
+    },
+    "final_preflight": {
+      "passed": 43,
+      "failed": 0
+    },
+    "http_smoke": {
+      "passed": 159,
+      "failed": 0
+    }
+  },
+  "limitations": [
+    "Physical Android device acceptance was not performed in Stage 103.",
+    "Live GitHub Pages deployment acceptance was not performed in Stage 103.",
+    "The full Pearson ACL publisher list is not bundled; a lawful personal copy is imported locally.",
+    "The sentence application checker confirms contiguous phrase presence and a minimum sentence length, not semantic or grammatical correctness."
+  ]
+}

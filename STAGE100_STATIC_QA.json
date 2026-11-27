@@ -1,0 +1,154 @@
+{
+  "release": "100.1.0-full-mock-timed-sequence",
+  "suite": "Stage100 full mock orchestration, evidence attribution, privacy, accessibility and PWA static QA",
+  "passed": 29,
+  "failed": 0,
+  "total": 29,
+  "checks": [
+    {
+      "name": "Stage100 config has exact release, schema, order and four unique sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 section timings, 164-minute total and native engine bindings are coherent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No overall band or cross-skill average is allowed by config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 CSS and script are loaded on demand after Stage97–99 dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 assets and config are dynamically cached on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker shell and release versions are current Stage101 while Stage100 engine stays version-pinned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 production diagnostics point at Stage100 shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest and entry page identify Stage100 while preserving Final GOAT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 reads the three prior engine contracts directly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Session baseline excludes old attempts before a new full mock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening completes only from a fresh submitted Stage98 history record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading completion requires a new native Finish timestamp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading reports answer coverage without inventing key-based accuracy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing completion requires native Finish and reports each task word count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speaking completion requires a new complete Stage99 attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No combined score or band prediction is emitted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Session state uses the core local-first updateState adapter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ordered section lock, timed and untimed modes, resume, incomplete archive and JSON export are implemented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Launcher is mounted only on the existing dashboard route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog semantics, Escape close and keyboard focus trap are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dynamic source text and test identifiers are escaped before markup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timed mode auto-pauses on hidden tabs and exposes a global accessible timer control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy Stage100 schema-v1 sessions migrate as untimed rather than expiring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive mobile and reduced-motion styles are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 diagnostics are part of browser release preflight",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 unit, static and browser suites are part of full CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub workflows cover all 90 CI command groups in ten adjacent batches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 Listening MP3 source files remain present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage100 JavaScript passes Node syntax check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

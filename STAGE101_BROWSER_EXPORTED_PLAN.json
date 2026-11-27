@@ -1,0 +1,190 @@
+{
+  "release": "101.0.0-mock-diagnostic-action-plan",
+  "exportedAt": "2026-11-27T02:47:55.013Z",
+  "plan": {
+    "id": "s101-1795747674790-25txue",
+    "sourceSessionId": "s100-complete-fixture",
+    "sourceStartedAt": 1700000000000,
+    "sourceCompletedAt": 1700009600000,
+    "createdAt": 1795747674790,
+    "status": "active",
+    "diagnostic": {
+      "evidence": {
+        "sessionId": "s100-complete-fixture",
+        "startedAt": 1700000000000,
+        "completedAt": 1700009600000,
+        "timerMode": "timed",
+        "listening": {
+          "score": 31,
+          "total": 40,
+          "sectionScores": [
+            8,
+            6,
+            9,
+            8
+          ],
+          "testTitle": "Listening Mock A"
+        },
+        "reading": {
+          "answered": 37,
+          "unanswered": 3,
+          "passages": 3
+        },
+        "writing": {
+          "task1Words": 132,
+          "task2Words": 278,
+          "task1MinimumMet": false,
+          "task2MinimumMet": true
+        },
+        "speaking": {
+          "ratings": {
+            "fluency": 6,
+            "lexical": 5,
+            "grammar": 7,
+            "pronunciation": 6
+          },
+          "ratedCriteria": 4,
+          "audioParts": 3
+        }
+      },
+      "analysis": {
+        "findings": [
+          {
+            "skill": "listening",
+            "level": "relative",
+            "label": "Part 2 ushbu testdagi boshqa Listening qismlaridan pastroq",
+            "evidence": "Part 2: 6/10; eng yuqori qism: 9/10",
+            "explanation": "Bu faqat shu mock ichidagi nisbiy farq; band darajasi yoki umumiy benchmark emas."
+          },
+          {
+            "skill": "reading",
+            "level": "coverage",
+            "label": "3 ta Reading savoliga javob kiritilmagan",
+            "evidence": "37/40 answered",
+            "explanation": "Bu javob qamrovi, to‘g‘rilik ko‘rsatkichi emas."
+          },
+          {
+            "skill": "writing",
+            "level": "task-requirement",
+            "label": "Writing Task 1 reference minimum yetmagan",
+            "evidence": "132 / 150 words",
+            "explanation": "150 so‘z — topshiriq bo‘yicha reference minimum; bu band score emas."
+          },
+          {
+            "skill": "speaking",
+            "level": "self-report",
+            "label": "Speaking self-review’da eng past mezon: Lexical Resource",
+            "evidence": "5/9 (learner self-rating)",
+            "explanation": "Bu o‘quvchining o‘z bahosi; examiner bahosi yoki avtomatik pronunciation tahlili emas."
+          }
+        ],
+        "lowestListeningPart": {
+          "part": 2,
+          "score": 6,
+          "maximum": 9,
+          "spread": 3
+        },
+        "lowestSpeaking": {
+          "criteria": [
+            "lexical"
+          ],
+          "score": 5,
+          "ratedCount": 4
+        },
+        "evidenceTypes": {
+          "listening": "raw-and-relative-section",
+          "reading": "answer-coverage-only",
+          "writing": "word-count-process-only",
+          "speaking": "learner-self-report-only"
+        }
+      }
+    },
+    "actions": [
+      {
+        "id": "day-1",
+        "day": 1,
+        "skill": "listening",
+        "title": "Listening — natijani dalil bilan tahlil qilish",
+        "instruction": "Part 2 savollari va transcript’ni ko‘rib chiqing. Javobdagi xatolarni “eshitmadim / distractor / spelling / savolni noto‘g‘ri tushundim” kabi o‘zingiz aniqlagan sabab bilan belgilang.",
+        "rationale": "Raw score va mavjud section breakdown faqat mashq signali; to‘g‘ri javoblar bo‘yicha xato diagnostikasi transcript/answer key tekshirilgandagina aniq bo‘ladi.",
+        "evidence": "31/40 raw; Part 2=6/10",
+        "status": "done",
+        "note": "Bugun Part 2 transcriptini tekshirdim.",
+        "completedAt": 1795747674930
+      },
+      {
+        "id": "day-2",
+        "day": 2,
+        "skill": "reading",
+        "title": "Reading — pacing va javob qamrovi",
+        "instruction": "Oldingi mock’da javobsiz qolgan 3 savolga e’tibor bering. Yangi Reading practice’da 60 daqiqani uch passage orasida rejalashtiring; har bir tanlov uchun matndan dalil satrini yozib qo‘ying.",
+        "rationale": "Full Mock hisobotida faqat javob kiritilganlari sanaladi; correctness hisoblanmaydi.",
+        "evidence": "37/40 answered; 3 unanswered",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      },
+      {
+        "id": "day-3",
+        "day": 3,
+        "skill": "writing",
+        "title": "Writing Task 1 — aniq overview va tanlangan dalillar",
+        "instruction": "Task 1 promptni qayta o‘qing. 3–4 daqiqada asosiy trend/overview yoki asosiy taqqoslashlarni rejalang, keyin javobni yozing. Matnni taskga moslik, aniq dalil va mantiqiy guruhlash bo‘yicha tekshiring; 150 so‘z reference minimumini alohida nazorat qiling.",
+        "rationale": "Task 1 so‘z soni jarayon signali xolos; javob sifati bu hisobotda baholanmaydi.",
+        "evidence": "132 words; reference minimum not met",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      },
+      {
+        "id": "day-4",
+        "day": 4,
+        "skill": "writing",
+        "title": "Writing Task 2 — pozitsiya va argumentlar",
+        "instruction": "Task 2 savoliga aniq pozitsiya tanlang. Ikki asosiy argumentni sabab va misol bilan rejalang, har body paragraph bitta asosiy g‘oyani rivojlantirsin. Yakunda taskga javob berganingizni, mantiqiy bog‘lanishni va 250 so‘z reference minimumini tekshiring.",
+        "rationale": "Task 2 so‘z soni jarayon signali xolos; band score chiqarilmaydi.",
+        "evidence": "278 words; reference minimum met",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      },
+      {
+        "id": "day-5",
+        "day": 5,
+        "skill": "speaking",
+        "title": "Speaking — audio asosida self-review",
+        "instruction": "Lexical Resource mezoniga e’tibor qarating. Saqlangan javoblaringizni qayta tinglang, shu mezonda kuchli va yaxshilanishi kerak bo‘lgan 2 ta aniq joyni yozing; keyin bitta javobni qayta yozib, farqni solishtiring.",
+        "rationale": "To‘rtta mezon bo‘yicha baho faqat o‘quvchining o‘z refleksiyasi sifatida ishlatiladi.",
+        "evidence": "4/4 criteria rated; lowest self-rating 5/9",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      },
+      {
+        "id": "day-6",
+        "day": 6,
+        "skill": "writing",
+        "title": "Writing — asosiy bo‘shliqni qayta ishlash",
+        "instruction": "Eng kam reference minimumga yetmagan writing taskni qayta yozing. Avval promptga javob beradigan reja tuzing, asosiy g‘oyalarni dalil va misollar bilan rivojlantiring, so‘ng task talabini va so‘z sonini tekshiring.",
+        "rationale": "Bu kun uchun yo‘nalish mavjud dalildagi eng yaqqol amaliy signalga qarab tanlandi; turli skill shkalalari bir-biriga qo‘shilmadi.",
+        "evidence": "Task 1: 132/150; Task 2: 278/250",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      },
+      {
+        "id": "day-7",
+        "day": 7,
+        "skill": "reading",
+        "title": "Yangi Full Mock bilan qayta tekshirish",
+        "instruction": "Stage 100’da yangi timed Full Mock topshiring. Avvalgi sessiya bilan bir xil turdagi dalillarni solishtiring: Listening raw/40 va section breakdown, Reading answered count, Writing task word counts, Speaking self-ratings. Faqat mavjud o‘lchovlarni qiyoslang; umumiy IELTS band hisoblamang.",
+        "rationale": "Qayta o‘lchash reja natijasini kuzatadi, ammo bitta mashq rasmiy IELTS natijasini kafolatlamaydi.",
+        "evidence": "New Stage100 completed session required.",
+        "status": "pending",
+        "note": "",
+        "completedAt": 0
+      }
+    ]
+  },
+  "interpretation": "Study plan generated from section-specific Stage100 evidence; not an IELTS band estimate."
+}

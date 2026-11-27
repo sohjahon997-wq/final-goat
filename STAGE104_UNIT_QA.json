@@ -1,0 +1,64 @@
+{
+  "release": "104.0.0-fsrs6-study-plan",
+  "suite": "Stage104 migration, retention, dimension and exam-plan tests",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "checks": [
+    {
+      "name": "Stage104 initializes on the existing Stage89 FSRS-6 instance",
+      "pass": true
+    },
+    {
+      "name": "Legacy 725 review rows and every old card are preserved without rewriting",
+      "pass": true
+    },
+    {
+      "name": "Existing learner retention preference is preserved rather than reset to 90%",
+      "pass": true
+    },
+    {
+      "name": "Review history is append-only and no longer capped at 500",
+      "pass": true
+    },
+    {
+      "name": "Recognition and application have distinct stable card IDs and progress counters",
+      "pass": true
+    },
+    {
+      "name": "Review history can be safely paginated and filtered by learning dimension",
+      "pass": true
+    },
+    {
+      "name": "84-day plan starts exactly 83 days before exam and includes the exam day",
+      "pass": true
+    },
+    {
+      "name": "Exam date validation rejects impossible, malformed and past dates",
+      "pass": true
+    },
+    {
+      "name": "Scheduler due dates are capped at the end of configured exam day",
+      "pass": true
+    },
+    {
+      "name": "Exam date clearing removes deadline policy without deleting FSRS cards or history",
+      "pass": true
+    },
+    {
+      "name": "No duplicate scheduler API is created by Stage104",
+      "pass": true
+    },
+    {
+      "name": "Fresh learner receives 90% desired retention as the initial setting",
+      "pass": true
+    }
+  ],
+  "notes": [
+    "725 legacy review rows retained; no destructive migration.",
+    "Existing learner retention preference preserved; fresh profile defaults to 0.90.",
+    "Recognition and application use separate card IDs in a single Stage89 FSRS-6 scheduler.",
+    "Review log is append-only and unbounded.",
+    "84-day exam window includes exam day; due dates do not run beyond exam day."
+  ]
+}
