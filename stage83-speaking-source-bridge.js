@@ -1,0 +1,9 @@
+/* IELTS Boost Stage 83 · Verified Speaking Source Bridge */
+(function(global){'use strict';
+ const VERSION='83.0.0-speaking-source-bridge',URL='./data/stage83-speaking-source-bridge.json';let data=null;
+ async function init(){if(data)return info();if(!global.IELTSBoostStage72Speaking)throw new Error('Stage83 requires Stage72 Speaking intelligence.');const r=await fetch(URL,{cache:'no-cache',credentials:'same-origin'});if(!r.ok)throw new Error('Stage83 source map HTTP '+r.status);const d=await r.json();if(d.stage!==83||d.release!==VERSION||d.days?.length!==84||d.weekly_rotation?.length!==12||d.official_sources?.filter(x=>x.parts?.some(p=>['part1','part2','part3'].includes(p))).length!==3)throw new Error('Stage83 source bridge schema invalid.');if(d.days.some((x,i)=>x.day!==i+1||!x.source_id||!x.part_focus?.length))throw new Error('Stage83 84-day route is incomplete.');if(d.user_sources.filter(x=>x.available).length!==17)throw new Error('Stage83 verified source count changed.');if(d.user_sources.some(x=>x.id==='barrons_test5'&&x.available))throw new Error('Unverified Barrons Test 5 cannot be active.');if(d.days.some(x=>x.source_id==='barrons_test5'))throw new Error('Unverified source is scheduled.');data=d;return info();}
+ function info(){return {ready:!!data,days:data.days.length,activeSources:data.user_sources.filter(x=>x.available).length,weeklyRotation:data.weekly_rotation.length,officialSampleParts:3,unverifiedExcluded:true,sourcePolicy:data.policy.source_policy};}
+ function getDay(d){return data?.days?.find(x=>x.day===Math.max(1,Math.min(84,Number(d)||1)))||null;}
+ function getSource(id){return data?.user_sources?.find(x=>x.id===id)||data?.official_sources?.find(x=>x.id===id)||null;}
+ global.IELTSBoostStage83SpeakingSource=Object.freeze({version:VERSION,init,info,getDay,getSource,getData:()=>data});
+})(window);
