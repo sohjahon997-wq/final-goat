@@ -1,0 +1,104 @@
+{
+  "release": "72.0.0-speaking-intelligence",
+  "suite": "Stage72 source PDF provenance, 84-day Speaking route, core-state workflows, transcript metrics, scoring guardrails and UI render tests",
+  "passed": 19,
+  "failed": 0,
+  "total": 19,
+  "checks": [
+    {
+      "name": "Module initializes with verified source data",
+      "pass": true,
+      "detail": "13 active sources"
+    },
+    {
+      "name": "All source page locators have real PDF and printed-page numbers",
+      "pass": true,
+      "detail": "13/13 active locators"
+    },
+    {
+      "name": "Barrons Test 5 is honestly excluded",
+      "pass": true,
+      "detail": "No guessed page"
+    },
+    {
+      "name": "12-week rotation covers the requested 84-day plan",
+      "pass": true,
+      "detail": "12 weeks × 7 days; 65 minutes/day"
+    },
+    {
+      "name": "Weekly source mapping preserves unique first-attempt test sets",
+      "pass": true,
+      "detail": "12 unique source tests"
+    },
+    {
+      "name": "User-provided weekday Speaking plan retained",
+      "pass": true,
+      "detail": "Monday–Sunday tasks verified"
+    },
+    {
+      "name": "Phrase and synonym PDFs are linked without copying phrase text",
+      "pass": true,
+      "detail": "100 phrase slots + 50 contextual synonyms"
+    },
+    {
+      "name": "Transcript analyzer counts words, filler and speed transparently",
+      "pass": true,
+      "detail": "{\"wordCount\":16,\"sentenceCount\":3,\"fillerCount\":1,\"repeatedWords\":[{\"word\":\"think\",\"count\":3}],\"wordsPerMinute\":32}"
+    },
+    {
+      "name": "Transcript analyzer does not invent pronunciation assessment",
+      "pass": true,
+      "detail": "No pronunciation score"
+    },
+    {
+      "name": "Four criterion self-check is correctly averaged only as 0–10",
+      "pass": true,
+      "detail": "7.5/10; not mapped to IELTS band"
+    },
+    {
+      "name": "Pronunciation weakness recommendation requires audio",
+      "pass": true,
+      "detail": "Transcriptga qarab ball qo‘yma: audio tinglab word stress, sentence stress, chunking va intonationni tekshir."
+    },
+    {
+      "name": "Panel renders source, session, review and error workflows",
+      "pass": true,
+      "detail": "All principal panels present"
+    },
+    {
+      "name": "Source panel only uses a local temporary PDF object URL",
+      "pass": true,
+      "detail": "Local browser preview; no server upload"
+    },
+    {
+      "name": "Core progress persistence stores Stage72 data",
+      "pass": true,
+      "detail": "Stored in core state and backup-compatible"
+    },
+    {
+      "name": "65-minute checklist persists",
+      "pass": true,
+      "detail": "Completed step saved"
+    },
+    {
+      "name": "Criterion score persists",
+      "pass": true,
+      "detail": "Grammar self-rating saved"
+    },
+    {
+      "name": "Error category and repair evidence persist",
+      "pass": true,
+      "detail": "Repair note saved"
+    },
+    {
+      "name": "Wrong publisher PDF filename is blocked before preview",
+      "pass": true,
+      "detail": "Mismatched PDF refused; no object URL created"
+    },
+    {
+      "name": "Local PDF selection opens the right physical PDF page",
+      "pass": true,
+      "detail": "blob:stage72/Cambridge IELTS 10.pdf#page=57&toolbar=1&navpanes=0"
+    }
+  ]
+}

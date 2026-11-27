@@ -1,0 +1,97 @@
+{
+  "release": "86.0.0-writing-studio",
+  "suite": "Task1/Task2 workflow, source provenance, local drafts, evidence review, readiness gate, Task2 weighting and Error Lab integration",
+  "passed": 22,
+  "failed": 0,
+  "total": 22,
+  "checks": [
+    {
+      "name": "Studio initializes and exposes all 84-day sections",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 and Task 2 each have four equally weighted criteria",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 double weighting remains distinct from per-task criteria",
+      "status": "PASS"
+    },
+    {
+      "name": "Official timing and minimum word counts are correct",
+      "status": "PASS"
+    },
+    {
+      "name": "Daily learning-design load totals 70 minutes and is separate from exam timers",
+      "status": "PASS"
+    },
+    {
+      "name": "Writing weekly schedule retains established Monday-to-Sunday rotation",
+      "status": "PASS"
+    },
+    {
+      "name": "Word count and paragraph count are deterministic",
+      "status": "PASS"
+    },
+    {
+      "name": "Criterion average uses valid 0–9 half-band practice values",
+      "status": "PASS"
+    },
+    {
+      "name": "Readiness gate is 9/10 internal and enforces minimum words separately",
+      "status": "PASS"
+    },
+    {
+      "name": "Review rejects missing evidence and out-of-range criterion values",
+      "status": "PASS"
+    },
+    {
+      "name": "Review requires evidence for all four criterion ratings",
+      "status": "PASS"
+    },
+    {
+      "name": "Task-specific criterion keys reject generic or mismatched IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 draft saves with source/page provenance and minimum-word status",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 short draft can be saved for learning but cannot pass readiness gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Four-criterion self-review saves evidence, summary and explicit non-examiner provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "Official sample source exposure is never mislabelled as first-seen publisher material",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 is weighted twice in the combined formative index",
+      "status": "PASS"
+    },
+    {
+      "name": "Error repair validates content then writes to Stage75-compatible error ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "Publisher payload policy excludes prompts, samples, candidate essays and answers",
+      "status": "PASS"
+    },
+    {
+      "name": "Drafts are local core-state records and not sent through network APIs",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 and Task2 state namespaces remain separate",
+      "status": "PASS"
+    },
+    {
+      "name": "Draft typing is debounced and flushed to local core state",
+      "status": "PASS"
+    }
+  ]
+}

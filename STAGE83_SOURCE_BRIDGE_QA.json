@@ -1,0 +1,61 @@
+{
+  "release": "83.0.0-speaking-source-bridge",
+  "suite": "Source provenance, official sample page verification, 84-day / 12-week Speaking source mapping, no-prompt copyright policy",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Stage83 module initializes with required Stage72 dependency",
+      "status": "PASS"
+    },
+    {
+      "name": "All 84 days map in strict chronological order",
+      "status": "PASS"
+    },
+    {
+      "name": "12 weekly source rotations are preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "17 active user PDF locators are present after Stage112 additions",
+      "status": "PASS"
+    },
+    {
+      "name": "All active sources contain verified page locators and all three parts",
+      "status": "PASS"
+    },
+    {
+      "name": "Unverified Barron’s Test 5 is excluded from source rotation",
+      "status": "PASS"
+    },
+    {
+      "name": "All three official IELTS Speaking sample pages are mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Official Speaking format and descriptor links are mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Daily weekday rotation preserves the seven user-specified tasks",
+      "status": "PASS"
+    },
+    {
+      "name": "84-day crosswalk exactly follows Stage72 12-week source rotation",
+      "status": "PASS"
+    },
+    {
+      "name": "Source registry contains no copied task prompt text",
+      "status": "PASS"
+    },
+    {
+      "name": "Copyright, local PDF and Collins audio provenance are explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy Stage72 source records are preserved rather than overwritten",
+      "status": "PASS"
+    }
+  ]
+}

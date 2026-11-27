@@ -1,0 +1,149 @@
+{
+  "release": "72.0.0-speaking-intelligence",
+  "suite": "Stage72 source PDF provenance, day-plan fidelity, core-state workflows, scoring/pronunciation guardrails, PWA integration and regression QA",
+  "passed": 28,
+  "failed": 0,
+  "total": 28,
+  "checks": [
+    {
+      "name": "Stage72 data schema and exact release identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13 visually verified source locators and one explicit excluded source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PDF page index and printed page index are distinct and verified",
+      "pass": true,
+      "detail": "{'cam10_test1': (33, 32), 'cam10_test2': (57, 56), 'cam10_test3': (80, 79), 'cam10_test4': (104, 103), 'cam18_test1': (33, 31), 'cam18_test2': (56, 54), 'cam18_test3': (79, 77), 'cam18_test4': (100, 98), 'barrons_test1': (32, 23), 'barrons_test2': (62, 62), 'barrons_test3': (94, 101), 'barrons_test4': (125, 141), 'barrons_test6': (186, 220)}"
+    },
+    {
+      "name": "12-week plan uses unique first-attempt verified source sets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day schedule derives from 12 weeks × 7 daily patterns",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "65-minute guidance is structured without a forced global timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User-provided Monday–Sunday Speaking plan is preserved",
+      "pass": true,
+      "detail": "weekdays=7; exact weekly workflow remains source-led"
+    },
+    {
+      "name": "Three development phases are represented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "100 phrase PDF maps all ten original category pages without republishing phrases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "50 contextual synonyms link to the existing verified vocabulary data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All four official criteria and 0–10 non-band safeguard are explicit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pronunciation guidance requires audio evidence rather than transcript-only scoring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Transcript analyzer reports observable counts only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error-free sentence ratio validates numerator against denominator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Core-state save path supports 84-day progress and backup integration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local PDF is previewed through temporary browser object URL only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Source selector, local PDF iframe and PDF restrictions are surfaced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PDF filename must match selected publisher edition before page preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main Speaking route mounts Stage72 from demand-loaded Speaking module while Stage66 record/ASR tools remain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage66 legacy duplicate navigator is no longer rendered by its top panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "UI principal functions and accessibility support are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot loads Stage72 after Stage71 and verifies module counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage72 JS/CSS/JSON are precached by current Stage115 service-worker release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA entry points include Stage72 CSS and current Stage115 app title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No Cambridge/Barron PDF or copied cue-card prompts are included in public ZIP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage96 bootstrap SHA matches contract and original curriculum canonical fingerprint is preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage65 Reading Studio keeps source-only workflows and typed PDF bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Node syntax checks for all changed JavaScript runtime files",
+      "pass": true,
+      "detail": "8/8 PASS"
+    }
+  ]
+}

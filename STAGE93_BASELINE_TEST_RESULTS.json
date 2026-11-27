@@ -1,0 +1,95 @@
+{
+  "stage": 93,
+  "parent_release": "92.0.0-final-goat",
+  "suite": "Baseline freeze, protected data/audio integrity and scope lock",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Stage 93 baseline manifest has the expected schema and parent release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original Stage 92 ZIP provenance is recorded with SHA-256 and a clean CRC result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Historical Stage 92 file inventory is complete and unique",
+      "pass": true,
+      "detail": "650 tracked paths; missing=[]"
+    },
+    {
+      "name": "All protected files remain byte-identical except documented Stage96/98/112/115/118 changes",
+      "pass": true,
+      "detail": "unchanged=1/93; Stage98 media=85; Stage112 Listening=['data/stage81-listening-source-bridge.json', 'data/stage82-listening-studio.json']; Stage115 Reading=['data/stage64-curriculum.json', 'data/stage79-reading-source-bridge.json', 'data/stage80-reading-studio.json']; Stage118 vocabulary registry=True; missing=[]; changed=[]"
+    },
+    {
+      "name": "Historical Stage92 app-data/canonical SHA fingerprints are preserved as provenance",
+      "pass": true,
+      "detail": "original app=2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3; original canonical=dd8279c060dcd158866d588f6977ffa57fc6957dd913e4528313e3cfde4ef962"
+    },
+    {
+      "name": "Stage115 day shards and patterns reconstruct the exact current source-only canonical payload",
+      "pass": true,
+      "detail": "84 shards + patterns=864; canonical=d23f6981687abc995e66611099da37eea0c6633227a7ae0178d92beb9a7294fe; errors=[]"
+    },
+    {
+      "name": "Stage114 transition manifest records exactly 84 controlled Reading-only day-shard changes",
+      "pass": true,
+      "detail": "84 day rows; allowed changes=plan.modules.reading + core.reading; errors=[]"
+    },
+    {
+      "name": "84-day primary curriculum is unchanged and structurally complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading source route retains 61 Articles and 23 National Geographic sessions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing Article vocabulary is preserved without filling gaps or fabricating words",
+      "pass": true,
+      "detail": "668 current Article entries / 61 article groups / 64 shortfall slots retained as-is"
+    },
+    {
+      "name": "Daily Reading article vocabulary metadata remains source-linked at 12-item target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage118 Stage88 registry update is a narrowly pinned manifest-pointer change",
+      "pass": true,
+      "detail": "Stage93 original SHA=7abcce5b3cf679cbd8d942464979bffcd37a98c4dcf86f38daa85de2e89a9a5f; Stage118 exact SHA=30420e88e250668feb196ff2e62170c67c3ff11627d9d4627af1f82741e73981"
+    },
+    {
+      "name": "Canonical vocabulary index remains 19,000 unique forms and curated IDs remain 9,000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing 84-day vocabulary route remains 84 × 8 entries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage98 refreshes all 84 Listening MP3 renditions with verified hashes and distinct male/female profiles",
+      "pass": true,
+      "detail": "84/84 tracks; Stage98 media manifest and dual profiles verified; errors=[]"
+    },
+    {
+      "name": "Stage 92 release identity is preserved; Stage 93 does not prematurely bump production version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public package still excludes publisher PDF files",
+      "pass": true,
+      "detail": "publisher PDFs found: 0"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "release": "68.0.0-academic-writing-task2-masterclass",
+  "status": "PASS",
+  "suites": [
+    {
+      "name": "Stage 68 Task 2 source/workflow/rubric contract",
+      "passed": 46,
+      "total": 46,
+      "failed": 0
+    },
+    {
+      "name": "Stage 67 Task 1 backward compatibility",
+      "passed": 42,
+      "total": 42,
+      "failed": 0
+    },
+    {
+      "name": "Stage 68 release/source/rights contract",
+      "passed": 45,
+      "total": 45,
+      "failed": 0
+    },
+    {
+      "name": "Stage 68 Service Worker VM simulation",
+      "passed": 16,
+      "total": 16,
+      "failed": 0
+    },
+    {
+      "name": "Stage 59 scoring engine",
+      "passed": 43,
+      "total": 43,
+      "failed": 0
+    },
+    {
+      "name": "Stage 60 Listening engine",
+      "passed": 19,
+      "total": 19,
+      "failed": 0
+    },
+    {
+      "name": "Stage 65 Reading engine",
+      "passed": 396,
+      "total": 396,
+      "failed": 0
+    },
+    {
+      "name": "Stage 65 Reading runtime integration",
+      "passed": 14,
+      "total": 14,
+      "failed": 0
+    },
+    {
+      "name": "Stage 66 Speaking Studio",
+      "passed": 42,
+      "total": 42,
+      "failed": 0
+    },
+    {
+      "name": "Backup/Restore",
+      "passed": 14,
+      "total": 14,
+      "failed": 0
+    },
+    {
+      "name": "Local /finally-/ HTTP smoke",
+      "passed": 118,
+      "total": 118,
+      "failed": 0
+    },
+    {
+      "name": "JavaScript syntax",
+      "passed": 50,
+      "total": 50,
+      "failed": 0
+    }
+  ],
+  "passed": 845,
+  "total": 845,
+  "failed": 0,
+  "not_tested": [
+    "Chromium visual acceptance: ERR_BLOCKED_BY_ADMINISTRATOR",
+    "Physical Android/iOS acceptance",
+    "Public GitHub Pages deployment",
+    "Real PDF rendering on physical browser",
+    "Browser microphone/ASR end-to-end test"
+  ]
+}

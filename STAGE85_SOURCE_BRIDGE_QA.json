@@ -1,0 +1,61 @@
+{
+  "release": "85.0.0-writing-source-bridge",
+  "suite": "84-day Writing source crosswalk, publisher page locators, provenance and copyright contract",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Bridge initializes with expected source counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 and Task 2 maps retain independent 84-day routes",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 contains 48 scheduled days and 12 first attempts",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 2 contains 60 scheduled days and 10 timed Friday first attempts",
+      "status": "PASS"
+    },
+    {
+      "name": "Each publisher source has unique id and valid page locators",
+      "status": "PASS"
+    },
+    {
+      "name": "Four carried-forward Task 2 locators are not mislabelled newly inspected",
+      "status": "PASS"
+    },
+    {
+      "name": "Official Task 1, Task 2 and candidate benchmark references are complete",
+      "status": "PASS"
+    },
+    {
+      "name": "Copyright contract excludes prompts, visuals, essays and keys",
+      "status": "PASS"
+    },
+    {
+      "name": "Bridge API returns cloned data so consumers cannot mutate canonical map",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown ids and non-writing skill return null/empty safely",
+      "status": "PASS"
+    },
+    {
+      "name": "Scheduled day rows preserve exposure labels; learner-supplied tasks are not given invented page locators",
+      "status": "PASS"
+    },
+    {
+      "name": "Sources refer to user-local PDFs and carry exact expected filenames",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 and Task2 are not collapsed into one shared task bank",
+      "status": "PASS"
+    }
+  ]
+}

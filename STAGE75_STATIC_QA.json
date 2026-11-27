@@ -1,0 +1,236 @@
+{
+  "release": "78.0.0-curriculum-protected",
+  "suite": "Stage75 unified error aggregation, adaptive confidence, learner-evidence arena, low-distraction UX, accessibility, migration, backups, SW/manifest and integrity",
+  "passed": 37,
+  "failed": 0,
+  "total": 37,
+  "checks": [
+    {
+      "name": "Stage 75 config identity, four subviews, five skill domains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage 75 app contract alignment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage75 boot dependency registration and ordered init",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Single Advanced Studio Focus tab, no duplicated Error/Adaptive tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy saved Errors/Adaptive tab migration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Old error sources are read-only aggregated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing Task 1 and Task 2 source provenance retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 1 and Task 2 self-review scores feed distinct adaptive lanes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stable ID deduplication prevents double counting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Unknown legacy skill values are not misclassified as Task 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive confidence uses the selected skill sample count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive recommendations remain deterministic and transparent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No automatic IELTS band or language correctness claims",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Unified Error Lab add writes to canonical core error state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Resolve and reopen logic respects original resolved state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena completion requires real unresolved issue and user transfer evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena blocks duplicate transfer attempts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena progress saved in core backup state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No fabricated publisher questions, leaderboard or forced timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No forced timer / no timed penalties in player-facing interface",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error Lab offers skill, status and text search filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Search/filter interaction uses change event without keystroke-by-keystroke writes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accessible tablist, tabpanel and roving focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard navigation supports arrows, Home and End",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Focus visibility and reduced motion styles exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive mobile breakpoints and low-distraction compact navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Progressive disclosure keeps forms/method behind details",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No nested main landmark in Focus Hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No PDF, screenshot or publisher task source bundled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage75 CSS linked by index and service worker precache",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage75 JS and config cached by service worker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker uses unique Stage75 shell cache",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest identity updated for Stage 75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release preflight covers Stage 75 assets and migration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main curriculum data hash matches Stage90 contract after audio metadata update",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "19K vocabulary index digest preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All changed JavaScript syntax clean",
+      "pass": true,
+      "detail": "assets/js/stages/stage75-unified-focus.js: PASS; assets/js/modules/advanced-studio.js: PASS; assets/js/core/boot.js: PASS; assets/js/core/contract.js: PASS; assets/js/core/module-registry.js: PASS; assets/js/release-check.js: PASS; sw.js: PASS; tests/run_stage75_unified_focus.js: PASS"
+    }
+  ],
+  "syntax_files": [
+    [
+      "assets/js/stages/stage75-unified-focus.js",
+      true,
+      ""
+    ],
+    [
+      "assets/js/modules/advanced-studio.js",
+      true,
+      ""
+    ],
+    [
+      "assets/js/core/boot.js",
+      true,
+      ""
+    ],
+    [
+      "assets/js/core/contract.js",
+      true,
+      ""
+    ],
+    [
+      "assets/js/core/module-registry.js",
+      true,
+      ""
+    ],
+    [
+      "assets/js/release-check.js",
+      true,
+      ""
+    ],
+    [
+      "sw.js",
+      true,
+      ""
+    ],
+    [
+      "tests/run_stage75_unified_focus.js",
+      true,
+      ""
+    ]
+  ]
+}

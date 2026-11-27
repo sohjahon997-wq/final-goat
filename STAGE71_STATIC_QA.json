@@ -1,0 +1,165 @@
+{
+  "release": "72.0.0-speaking-intelligence",
+  "suite": "Stage71 static integration, official-format, source integrity, privacy, accessibility and non-regression contracts",
+  "passed": 31,
+  "failed": 0,
+  "total": 31,
+  "checks": [
+    {
+      "name": "Stage71 data schema and release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Parent contract is current Stage90 release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Module registered after Stage70 with correct dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot awaits and validates all Stage71 assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ten unique official Listening task types",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All task types include 4+ steps, trap and evidence check",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official exam format: four parts, forty items, approx 30 minutes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four part structure uses distinct everyday/education/academic contexts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Single-play and question-order guidance explicit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day track index matches canonical day shards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Track audio refs and per-day question count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "420 original questions represented without question text duplication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every bundled track labelled synthetic and non-official",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher material or official audio copied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage71 metrics explicitly raw, local-only and no band estimate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive review stored through existing core progress/backup API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weakness profile does not infer question type from overall score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage60 has public Day launcher and Stage71 strict one-play bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage60 core Listening engine remains present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage71 navigation and main Reading/Listening coexistence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker includes Stage71 CSS, JS and JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker still keeps existing Stage60 and Stage70 assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive mobile and reduced-motion styles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 audio assets exist and are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 MP3 files decode and report duration",
+      "pass": true,
+      "detail": "validated=84/84; total_duration_seconds=15104"
+    },
+    {
+      "name": "Stage96 bootstrap SHA and original Stage90 curriculum canonical fingerprint match",
+      "pass": true,
+      "detail": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "name": "Stage65 Reading Studio keeps prior source-only workflows and typed PDF bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No public publisher PDFs included",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release preflight uses the current 100-step progress display and retains at least 97 checks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub Pages path final-goat retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax on all touched runtime files",
+      "pass": true,
+      "detail": "7/7 PASS"
+    }
+  ],
+  "audioDurationSeconds": 15104
+}

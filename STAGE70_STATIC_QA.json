@@ -1,0 +1,134 @@
+{
+  "release": "70.0.0-reading-intelligence",
+  "suite": "Stage 70 static integration, copyright, mobile layout and non-regression contracts",
+  "passed": 25,
+  "failed": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Stage70 registry schema / release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11 unique official task groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every task group has strategy, trap and evidence rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "T/F/NG and Y/N/NG separated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Matching Information and Matching Headings separated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "60m / 40q / 3 section official format",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Six calibration dimensions and six error codes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local-only copyright policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage70 module is registered after Stage69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot awaits and validates Stage70 init",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage70 module remains versioned under current Stage90 parent contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage70 module remains registered under current architecture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index links Stage70 stylesheet",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker precaches Stage70 code and data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive mobile layout",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive engine uses Stage65 logs and Stage70 evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Evidence fields have validation and local-state writes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Timer has start/pause/reset and expiry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage65 Reading module retains source-only behavior and adds typed PDF bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage96 bootstrap SHA and original curriculum fingerprint match Stage90 source",
+      "pass": true,
+      "detail": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "name": "No publisher PDFs copied into public ZIP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release check preserves at least 97 gates and 100-step progress target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Finally repository base retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage72 Speaking route is preserved in demand-loaded module and Stage91 update-safe SW registration remains",
+      "pass": true,
+      "detail": "3bc1cae6dc1016d27585a3f695dd0b2812f89190df021eadff133120162975d1"
+    },
+    {
+      "name": "Advanced Studio keeps existing Task 2 and error/scoring workflows",
+      "pass": true,
+      "detail": "b96d4ece4773fc255e6871a77ba75d7ffdd8668c02bae821d39447ca4a16858e"
+    }
+  ]
+}

@@ -1,0 +1,3931 @@
+{
+  "schema_version": 1,
+  "stage": 93,
+  "stage_name": "Baseline Freeze & Scope Lock",
+  "parent_release": {
+    "stage": 92,
+    "version": "92.0.0-final-goat",
+    "repository_slug": "final-goat",
+    "pages_base_path": "/final-goat/"
+  },
+  "baseline_origin": {
+    "file_name": "IELTS_Boost_final-goat_GITHUB_READY.zip",
+    "sha256": "9efa2bc727fa3c9d7c16f6febae13a4fadb29a9a25e9ef4425a8d565478fe146",
+    "zip_entries_including_directories": 650,
+    "original_files": 650,
+    "original_uncompressed_bytes": 90317450,
+    "zip_crc_test": "PASS"
+  },
+  "inventory_policy": "This is a historical SHA-256 snapshot of the complete Stage 92 repository before Stage 93 documentation/test files were added. It is not a blanket ban on all future planned edits; selected protected paths below are guarded by automated regression checks.",
+  "original_file_inventory": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 700,
+      "sha256": "637972e9a0b0f6a0dff02f9bfe28b4d255b92a29afd911314d4d960953032f62"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "size_bytes": 1111,
+      "sha256": "a0358ff1b656eefc7efb37ef080858aa26c234ce345653b9a82ed07ceeefd018"
+    },
+    {
+      "path": ".nojekyll",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "FINAL_GOAT_GITHUB_ACTIONS_CODE_UZ.md",
+      "size_bytes": 2914,
+      "sha256": "bcc3683980be50ebe88dd6e8adfb69070390a64959b0024dc397e49180fa35c1"
+    },
+    {
+      "path": "FINAL_GOAT_PRODUCTION_CHECKLIST_UZ.md",
+      "size_bytes": 1634,
+      "sha256": "4795c3a1bb2223339a098855eae878c709f453e8fdb84a60ab85c6844f8b7c7c"
+    },
+    {
+      "path": "FINAL_STAGE_REPOSITORY_ROOT_LAYOUT.txt",
+      "size_bytes": 1011,
+      "sha256": "7a76c303aef8d02f79f68d2f4411077d7f67015556101f42d0b9af0da224ee16"
+    },
+    {
+      "path": "GITHUB_UPLOAD_GUIDE_UZ.md",
+      "size_bytes": 2787,
+      "sha256": "cf9e47e4501020256664853853ed0051a1f75b085c06dc20bcd0a8e8e77fa5e1"
+    },
+    {
+      "path": "IELTS_Boost_Stage73_QA_REPORT_UZ.md",
+      "size_bytes": 679,
+      "sha256": "50e8cb4889213a3a50ab695fb6bba9283e4c5503822b663cfaf67acca8a548f2"
+    },
+    {
+      "path": "IELTS_Boost_Stage74_QA_REPORT_UZ.md",
+      "size_bytes": 3938,
+      "sha256": "bd711e3aed54dbebc3394d6f90186cc67d7210829f3f00e34ccd3139d5e023c4"
+    },
+    {
+      "path": "IELTS_Boost_Stage83_84_QA_REPORT_UZ.md",
+      "size_bytes": 4194,
+      "sha256": "3cf4ad016a0b176df32c700bec736684b0c0d0ff1f52e02e49bb0ee9f8c041d7"
+    },
+    {
+      "path": "IELTS_Boost_Stage85_86_QA_REPORT_UZ.md",
+      "size_bytes": 4910,
+      "sha256": "46b88eeae67904d153a39cd2bc3e8b9f5c8b63de57a92af9383da5b0ee6d0eab"
+    },
+    {
+      "path": "IELTS_Boost_Stage87_88_QA_REPORT_UZ.md",
+      "size_bytes": 7276,
+      "sha256": "fe6058a3cf1e282bdef7d5dc27ff966a286be7be289e7ff61428b0e5f8ac5055"
+    },
+    {
+      "path": "IELTS_Boost_Stage89_90_QA_REPORT_UZ.md",
+      "size_bytes": 4537,
+      "sha256": "cd8f7a45fe2a18726b06cd1d1d3a626a6ff8b824f222b699382739ba240f07a6"
+    },
+    {
+      "path": "INSTALL_FINAL_STAGE_UZ.md",
+      "size_bytes": 1727,
+      "sha256": "b6f4bfc66166b2d482d42b4850128dee7301aeefab6c393bd0dfeeaccbf92ce7"
+    },
+    {
+      "path": "LISTENING_AUDIO_VOICE_NOTES_UZ.md",
+      "size_bytes": 2411,
+      "sha256": "dda641e1190859d573870d060c5020c8b0d241ced3f141171c454320d5e22ef3"
+    },
+    {
+      "path": "QA_REPORT_UZ.md",
+      "size_bytes": 5921,
+      "sha256": "c2b3f6254a7b611c252429265d9c87fb8374ccb5ce72bf38645e295c6fab1884"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4509,
+      "sha256": "4d7eab290859034988f482443fb4af0a4842fbc4c65d842a0c74a1911c609038"
+    },
+    {
+      "path": "README_UZ.md",
+      "size_bytes": 4959,
+      "sha256": "cb782cea2a76f75a5d4b5a424e83582f413d7380cc558c9067cefb6c0b7d37ae"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 64350,
+      "sha256": "1f20e94cee2c09955f7c62f7a5d0f4bd51a14899c16662e2785b6ba97f8a7886"
+    },
+    {
+      "path": "STAGE36_CONTENT_AUDIT.json",
+      "size_bytes": 1747,
+      "sha256": "f5bc97ecb8f2d3f490fd9d08803a10a6d8e75c9bc9be18bd736e852379c67ddc"
+    },
+    {
+      "path": "STAGE36_FEATURES_UZ.md",
+      "size_bytes": 2818,
+      "sha256": "c04dedb47930d4e00302c512c0910ca1759249535d6bf344e76de63e4523a297"
+    },
+    {
+      "path": "STAGE36_SOURCES_UZ.md",
+      "size_bytes": 2441,
+      "sha256": "76696bfca109ba783972b6af131dae9eac46c67e161fdfe8a72c022159bf2eb5"
+    },
+    {
+      "path": "STAGE58_ADAPTIVE_MASTER_REPORT_UZ.md",
+      "size_bytes": 5547,
+      "sha256": "02d27bc6532ac0d720b17c1f8938a64f1dbaac5a61e147b82545b13491f6d91e"
+    },
+    {
+      "path": "STAGE58_SOURCES_UZ.md",
+      "size_bytes": 3703,
+      "sha256": "851eb222f0d5d4c36c020d74f4d1be8a30d143621def9ab4ce2bf11ad82c84d2"
+    },
+    {
+      "path": "STAGE58_VOCABULARY_AUDIT_UZ.md",
+      "size_bytes": 1367,
+      "sha256": "2733600aabdf7dd40a1941d88329d74cd5b4b110f662ba4500cc3b7d6c2ce8db"
+    },
+    {
+      "path": "STAGE63_RELEASE_NOTES_UZ.md",
+      "size_bytes": 848,
+      "sha256": "8b17d1cebbb6650c33bb41bb7686922f0fa5c7a300da4755d4e792e6d653b903"
+    },
+    {
+      "path": "STAGE64_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1282,
+      "sha256": "1d40eab9fd2810c926f29b964c1ba75b6804cf111e99c59844386a354ad1f351"
+    },
+    {
+      "path": "STAGE65_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1308,
+      "sha256": "8d2acfe5f9d8c26b895eade04d0a33917bcf4896f09e7deb21ce48e72f409f81"
+    },
+    {
+      "path": "STAGE66_RELEASE_NOTES_UZ.md",
+      "size_bytes": 3152,
+      "sha256": "98a70a49eb937ab9e4e02c1d5fa15b112c93e3293b7b903546fb32604bc654c5"
+    },
+    {
+      "path": "STAGE67_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1475,
+      "sha256": "311fcf498e6f3c83f19e03ee1c4a03475203461f96f1b00f51c73a29e9775358"
+    },
+    {
+      "path": "STAGE68_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1228,
+      "sha256": "46d2224435f6e731b8ef12843165facc1e66254a4cf7adcead41701d9c2a8b4a"
+    },
+    {
+      "path": "STAGE69_RELEASE_NOTES_UZ.md",
+      "size_bytes": 3848,
+      "sha256": "90d85ab24c58f268907e737ef49523a8a9ef41cd7f52050af1112ddf0f6698d6"
+    },
+    {
+      "path": "STAGE70_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2703,
+      "sha256": "cd5e1c97e913079b0d97868788bf1b8dac323b6ef4ee68cf983ab2436560f959"
+    },
+    {
+      "path": "STAGE71_RELEASE_NOTES_UZ.md",
+      "size_bytes": 3477,
+      "sha256": "37c3f3537d14336c752541a95371288b4f00c1f3d4f6182d1efd4b71a54ed6f6"
+    },
+    {
+      "path": "STAGE72_RELEASE_NOTES_UZ.md",
+      "size_bytes": 7060,
+      "sha256": "5133fab4a4a1f49201082a41f4d77cfbcaaecb3d6c0e447701e779077937955b"
+    },
+    {
+      "path": "STAGE73_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2043,
+      "sha256": "fd710852f4316430fb165dcaef5047868c177e7449b62f8b16f6f01ba1a54b6c"
+    },
+    {
+      "path": "STAGE74_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2361,
+      "sha256": "fdbf1de7e561caf7f38c6e35a25e1bcd5dd80d12d86ef3113547ce058741f441"
+    },
+    {
+      "path": "STAGE75_RELEASE_NOTES_UZ.md",
+      "size_bytes": 3843,
+      "sha256": "793baed0ed6e04773781c944e4d7c952eb92e82ec53ce42aabc0dfdd4a03ac33"
+    },
+    {
+      "path": "STAGE76_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1471,
+      "sha256": "a3af7b06c0d4705c79804328c261cf5eef70fbef2d9bbd46989b17bf99acfeb9"
+    },
+    {
+      "path": "STAGE77_78_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1514,
+      "sha256": "7274774706e75beb0fb6399fe57f2de0b4c9606a26546327b2e1d780c4e07984"
+    },
+    {
+      "path": "STAGE79_80_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2932,
+      "sha256": "3b3823f3cff589540ff68ff91f8d6c7e56b407a74b322920d2b03f6cf6187a1d"
+    },
+    {
+      "path": "STAGE81_82_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2779,
+      "sha256": "10c85d0d9cc47f0438a284d60b50440fadd25d34e0c9769d2f577d83435479f4"
+    },
+    {
+      "path": "STAGE83_84_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1662,
+      "sha256": "064f33e06b1224d1d88cc81dedbf0bddc212e9f6b16d18bedf35c4bd5d490997"
+    },
+    {
+      "path": "STAGE85_86_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1258,
+      "sha256": "5c4f7d0152c618df4c657689d9562b6bec8d658551b8c923818c89721886f61a"
+    },
+    {
+      "path": "STAGE87_88_RELEASE_NOTES_UZ.md",
+      "size_bytes": 3382,
+      "sha256": "7280ac71e158d87323da665c1ecea55feff3d38fa10dafd34bcffac6528c3cd2"
+    },
+    {
+      "path": "STAGE89_90_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2218,
+      "sha256": "5ef2419dc21040dd9d61b39ff1e440ac98cd91767a31db2adcf8a43a1d87af20"
+    },
+    {
+      "path": "STAGE91_92_RELEASE_NOTES_UZ.md",
+      "size_bytes": 1928,
+      "sha256": "c23dbf1e859867729f3ba5efb6da15f21f20a896399fd5e7b5590e571c5c0c4b"
+    },
+    {
+      "path": "VOCABULARY_POLICY_UZ.md",
+      "size_bytes": 1222,
+      "sha256": "bc800b0a7848af7b550bc5d15637736bf313e3d369835a861c07d18490606769"
+    },
+    {
+      "path": "assets/css/app-core.css",
+      "size_bytes": 87921,
+      "sha256": "51e77c48ec4191e2e4bef7569e95328ab962345262cc89fefab9b47d4a365bbf"
+    },
+    {
+      "path": "assets/css/release-check.css",
+      "size_bytes": 2229,
+      "sha256": "366bf8fc4b8f7cc8c4bb872916600cb94909f05d434d20f21398b6e9718ba922"
+    },
+    {
+      "path": "assets/css/stage40-50.css",
+      "size_bytes": 14217,
+      "sha256": "7c57b07e4b658a3eaadef8014dc06bf01bb2d7f1b088cef49423e63cc40a411c"
+    },
+    {
+      "path": "assets/css/stage51.css",
+      "size_bytes": 12207,
+      "sha256": "00fbe4a4e1aff8fe686c0f9459015315e3127d78b1362cd438e286880e274a84"
+    },
+    {
+      "path": "assets/css/stage56.css",
+      "size_bytes": 2818,
+      "sha256": "6fedcd6cd9626f2390e05f1fe29552ee0f6fe0496862f3131fcae85c8b8d2e0b"
+    },
+    {
+      "path": "assets/css/stage58.css",
+      "size_bytes": 12105,
+      "sha256": "b9f73131f5fd7aeb0eec0d08b6c3263c1b84f5f4cececd09b003c80c0a1409a6"
+    },
+    {
+      "path": "assets/css/stage59-scoring.css",
+      "size_bytes": 3498,
+      "sha256": "9937f2c40cd1e308f1fbac3cdaa7ab8a883b5eb21c69d7ea6276d9ccfb300de4"
+    },
+    {
+      "path": "assets/css/stage60-listening.css",
+      "size_bytes": 13685,
+      "sha256": "94602d22a6312558e13574034d9b3d00124bc45c81f6285e10844c499bf9a245"
+    },
+    {
+      "path": "assets/css/stage64-curriculum.css",
+      "size_bytes": 1412,
+      "sha256": "b8de99681024248faeb57daaf588ec62589742f0e191e7ed0927e01190c32bc0"
+    },
+    {
+      "path": "assets/css/stage65-reading.css",
+      "size_bytes": 6113,
+      "sha256": "42e6dc1afc1411542803024284c4606f33c314b7c5b1b3eee27002489a54c4ae"
+    },
+    {
+      "path": "assets/css/stage66-speaking.css",
+      "size_bytes": 5142,
+      "sha256": "aa43da5cccc2dbb0391697aacb600400405001463c70cde0781abc88e8241615"
+    },
+    {
+      "path": "assets/css/stage67-task1.css",
+      "size_bytes": 5082,
+      "sha256": "639b8edd94dd7e7e9fe9ccc450dc8c436e31d345222d32030cb5a5c6138adead"
+    },
+    {
+      "path": "assets/css/stage68-task2.css",
+      "size_bytes": 4934,
+      "sha256": "0176b2864d3efea3c1800b33592c6a2b23f39d35334d6bd9f6511164569f0980"
+    },
+    {
+      "path": "assets/css/stage69-resource-intelligence.css",
+      "size_bytes": 6243,
+      "sha256": "72c75a0f1de17d1d338e158998ac0e1ef5c06dfd9a2f3d7aa5302110f16c1099"
+    },
+    {
+      "path": "assets/css/stage70-reading-intelligence.css",
+      "size_bytes": 7151,
+      "sha256": "5ef6a9b183b83b9a0c9e40f3ab88817fd20f5506a04ea5f1995e995060cd4010"
+    },
+    {
+      "path": "assets/css/stage71-listening-intelligence.css",
+      "size_bytes": 12456,
+      "sha256": "c32f332b8a0b5a2d6fdaff1a8c3da0eff40f4787439706c7b1650de998622cfa"
+    },
+    {
+      "path": "assets/css/stage72-speaking-intelligence.css",
+      "size_bytes": 6462,
+      "sha256": "3d2862da9d5bb3f8d5e245c77bf4e2be4ae41e0b25885c0445089a304e2ddf9f"
+    },
+    {
+      "path": "assets/css/stage73-task1-ultimate.css",
+      "size_bytes": 2644,
+      "sha256": "aa372ac8c1a1efe072635b5fe92a8d91627d38bd90cca148f890c5d4a2b95844"
+    },
+    {
+      "path": "assets/css/stage74-task2-ultimate.css",
+      "size_bytes": 1818,
+      "sha256": "4b7641d58dda728664e1c3029f0f0b3cfe23977403f8986aa9ca54861c0fafdd"
+    },
+    {
+      "path": "assets/css/stage75-unified-focus.css",
+      "size_bytes": 9336,
+      "sha256": "ff58ac551e4c72f488e58a925695890da962770f56051337721748e9d2673e37"
+    },
+    {
+      "path": "assets/css/stage78-curriculum.css",
+      "size_bytes": 3444,
+      "sha256": "4d739a816fd8cc07bf924ccee892787f0d377f21482d1a2aa784c40386f73cb2"
+    },
+    {
+      "path": "assets/css/stage79-reading-source-bridge.css",
+      "size_bytes": 2495,
+      "sha256": "d3feb9a2027003ad0879af6fc23d88bc9c722f2f9c96f4fe1ec71f9a162edf6e"
+    },
+    {
+      "path": "assets/css/stage80-reading-studio.css",
+      "size_bytes": 6322,
+      "sha256": "7954ad2a2c05bdfd90025068bec1f6142f94cd16885ac354fd01d2b1a4195eec"
+    },
+    {
+      "path": "assets/css/stage81-listening-source-bridge.css",
+      "size_bytes": 268,
+      "sha256": "1a66011302fe62e493b5bfb38ae6a3f509ebc6e06fcd4256acfbee3102852e51"
+    },
+    {
+      "path": "assets/css/stage82-listening-studio.css",
+      "size_bytes": 9637,
+      "sha256": "4bf01a70b1cc0c55993b4040582d2785ab04f6f3de5a15f10c887975b6cce71f"
+    },
+    {
+      "path": "assets/css/stage84-speaking-studio.css",
+      "size_bytes": 7522,
+      "sha256": "eb508632e941b320eb594909d94c1e2318d4a4df76d59417d62004ca5bc40f07"
+    },
+    {
+      "path": "assets/css/stage85-writing-source-bridge.css",
+      "size_bytes": 356,
+      "sha256": "c5f5174fc1141caee1f95fdfc5446cbde6d58ddcddc1b4affe91c7c0f660fbc7"
+    },
+    {
+      "path": "assets/css/stage86-writing-studio.css",
+      "size_bytes": 9621,
+      "sha256": "7b5d57660fd50d2d359e356e750562244c0e8d19b0eec5202f5ee88c18470458"
+    },
+    {
+      "path": "assets/css/stage87-writing-assessment.css",
+      "size_bytes": 2498,
+      "sha256": "fb34729c268d97f58a130353027d64d6af117f54b2da01e07362a99268a59010"
+    },
+    {
+      "path": "assets/css/stage88-vocabulary-master.css",
+      "size_bytes": 4170,
+      "sha256": "d02ffe86b98fb4705ed5b4a8168cf88e2d424aacd524c155f08a05faf84b6b39"
+    },
+    {
+      "path": "assets/css/stage89-90-learning-loop.css",
+      "size_bytes": 5879,
+      "sha256": "1ebc4745c8669436c1b102390cc5f06ee4f73ee926798a1ff68fa75d18a03c7b"
+    },
+    {
+      "path": "assets/css/stage91-92-final-goat.css",
+      "size_bytes": 374,
+      "sha256": "0209d29f21c49980b165073ec9a8e9e35bc2500e49ae1a5201f0479f283695e3"
+    },
+    {
+      "path": "assets/js/compat/legacy-core.js",
+      "size_bytes": 675563,
+      "sha256": "2eb11a12cddec7a1fc9758403c31e18843025ed50b5c114699850eb112a1e052"
+    },
+    {
+      "path": "assets/js/core/boot.js",
+      "size_bytes": 41378,
+      "sha256": "7b3160421fe0a9eb7a13a26f1732c70611d2b4d339edb2f9527b2f0f22b88b1d"
+    },
+    {
+      "path": "assets/js/core/contract.js",
+      "size_bytes": 953,
+      "sha256": "d93daadddee46d773b1cc991aac98ed1c676fbe3434532a1b5f433809c6dd6cc"
+    },
+    {
+      "path": "assets/js/core/module-registry.js",
+      "size_bytes": 2287,
+      "sha256": "7cc0364f69cca110e44afc2c07f7773c25c67ba9e131aa33652e7c1d0d1ee95f"
+    },
+    {
+      "path": "assets/js/modules/advanced-studio.js",
+      "size_bytes": 172667,
+      "sha256": "112ca0403a680af27b4ba0146707e0cff95eb47877fbea5956281888447ca19b"
+    },
+    {
+      "path": "assets/js/modules/backup-manager.js",
+      "size_bytes": 20095,
+      "sha256": "7b803d570ebed27127f4baadc268aebb61babb33aee2592d2a62d2fb5bd84d6b"
+    },
+    {
+      "path": "assets/js/release-check.js",
+      "size_bytes": 69556,
+      "sha256": "25bf7903061849729631d52ed98da6bb63b673141968da9d890dc1ccac210d97"
+    },
+    {
+      "path": "assets/js/stage40-50.js",
+      "size_bytes": 698,
+      "sha256": "aa441982defb72eb88f81e44472eed36e565e0dc016727cd6ba837c9f287d6d1"
+    },
+    {
+      "path": "assets/js/stages/stage58-adaptive.js",
+      "size_bytes": 63472,
+      "sha256": "7d09645fe7387469ce81cd053ccacd0671c748e06ec1d5ec6805e6063c8c1d10"
+    },
+    {
+      "path": "assets/js/stages/stage59-scoring-engine.js",
+      "size_bytes": 14114,
+      "sha256": "859035a1ba09211f6a2e352c49551b7bbbc4b9bb4cc9c989e37f29447e87856d"
+    },
+    {
+      "path": "assets/js/stages/stage60-listening-hub.js",
+      "size_bytes": 71945,
+      "sha256": "bcb24feb39c1cf91d482998103d414f20d434a050457fa1bdbc6883f832c7ef8"
+    },
+    {
+      "path": "assets/js/stages/stage65-reading-studio.js",
+      "size_bytes": 30270,
+      "sha256": "eb1424d729dd0dda87e88b2bfd2707770d9150516d9157257dd8eedce3fe838e"
+    },
+    {
+      "path": "assets/js/stages/stage66-speaking-studio.js",
+      "size_bytes": 29572,
+      "sha256": "e6804c5b3d62c3e3045c3dafe695635ffaab507480dbeec5dd26d89f3c7fd104"
+    },
+    {
+      "path": "assets/js/stages/stage69-resource-intelligence.js",
+      "size_bytes": 17194,
+      "sha256": "538828bf6709775b07832ceddd04c493a0a2ca773ac7a0665146b0511143f10e"
+    },
+    {
+      "path": "assets/js/stages/stage70-reading-intelligence.js",
+      "size_bytes": 20176,
+      "sha256": "befb892c3842f59ce0260193f3c804c4f065d7cbf0fcff5e97232152d6408615"
+    },
+    {
+      "path": "assets/js/stages/stage71-listening-intelligence.js",
+      "size_bytes": 31186,
+      "sha256": "8133ea0f07286f13b9c7817b1e6f9f18c5f8a29672a3a1b9656deb03ff722cc0"
+    },
+    {
+      "path": "assets/js/stages/stage72-speaking-intelligence.js",
+      "size_bytes": 32959,
+      "sha256": "560a667d04fad5bf2ab6f2db4126bb3f8759a29f76585c7b805966400bb4c67a"
+    },
+    {
+      "path": "assets/js/stages/stage73-writing-task1.js",
+      "size_bytes": 4392,
+      "sha256": "74e8fa4a5139e5f264bf08096bff11c57398668b0c09810a94a6a84ef969139e"
+    },
+    {
+      "path": "assets/js/stages/stage74-writing-task2.js",
+      "size_bytes": 5643,
+      "sha256": "746e232adf0952231aa405ca5a29a8351e86cb2998d16b7f991651536e5afe0a"
+    },
+    {
+      "path": "assets/js/stages/stage75-unified-focus.js",
+      "size_bytes": 35995,
+      "sha256": "f3006fecd84076f00794b6da3402e1cc2b19d06aa7ff69f1526ac316953db116"
+    },
+    {
+      "path": "assets/js/stages/stage77-integrity-guard.js",
+      "size_bytes": 6197,
+      "sha256": "73d290f4945c922641d5670f933c1cee69cb6ca763fc85249f8a83c611494a68"
+    },
+    {
+      "path": "assets/js/stages/stage78-curriculum-route.js",
+      "size_bytes": 6945,
+      "sha256": "295e1c6367796251c9833ef67439fb580eaa71449d5115dbc816ae518fc05c76"
+    },
+    {
+      "path": "assets/js/stages/stage79-reading-source-bridge.js",
+      "size_bytes": 7998,
+      "sha256": "f1aca6940d7b318bc7b0bb8380ea24ec310f46917b422fced1468dd38b942f79"
+    },
+    {
+      "path": "assets/js/stages/stage80-reading-studio.js",
+      "size_bytes": 14764,
+      "sha256": "2b798463c16be93616ddaf964f169f9881c942cf8e28538371780264a7aabc66"
+    },
+    {
+      "path": "assets/js/stages/stage81-listening-source-bridge.js",
+      "size_bytes": 2751,
+      "sha256": "7623593cd12c4fba8f825de856f06663148bfbbbbc16f87d2cbd4d556f3fc753"
+    },
+    {
+      "path": "assets/js/stages/stage82-listening-studio.js",
+      "size_bytes": 25440,
+      "sha256": "665c25ec313a098edbf6822c8e93f6d787684e76751d04e2f1e51acf04d290cd"
+    },
+    {
+      "path": "assets/js/stages/stage83-speaking-source-bridge.js",
+      "size_bytes": 1849,
+      "sha256": "b3c611aadaae304061d986402bfda1ca7c2d78ebccbc3b53fcfac3b1a804ddfb"
+    },
+    {
+      "path": "assets/js/stages/stage84-speaking-studio.js",
+      "size_bytes": 33772,
+      "sha256": "fda7b19413ec1e3340e409718a46d009d328d625b935926a3620ebbbb17426d1"
+    },
+    {
+      "path": "assets/js/stages/stage85-writing-source-bridge.js",
+      "size_bytes": 3960,
+      "sha256": "0ac6178307c92da43f81ec6138dfd297eec4cb6ccddadbf177d0dc0bffdc04c2"
+    },
+    {
+      "path": "assets/js/stages/stage86-writing-studio.js",
+      "size_bytes": 35773,
+      "sha256": "9e3bc4885a827effe4752e70f0dca299ee6fdd98eeac16428ea9e228f55c2b6b"
+    },
+    {
+      "path": "assets/js/stages/stage87-writing-assessment.js",
+      "size_bytes": 14393,
+      "sha256": "4b28f6966ded87bbcca57bb571308e41efe8899766c81b642ad12f26e5e8562f"
+    },
+    {
+      "path": "assets/js/stages/stage88-vocabulary-master.js",
+      "size_bytes": 13990,
+      "sha256": "2ce41eaf9c2b02442f21c07217adad7967f9279340ecaa408248c3bb76c3c40c"
+    },
+    {
+      "path": "assets/js/stages/stage89-fsrs-scheduler.js",
+      "size_bytes": 10039,
+      "sha256": "7e321d37c031f7859474706a7d4f347a729f6501a2af05c3a6cbb21ec4c241bd"
+    },
+    {
+      "path": "assets/js/stages/stage90-learning-loop.js",
+      "size_bytes": 16870,
+      "sha256": "df3340359c74a07eafbda2e46bab934d0308088a64722b388c6764351d700a62"
+    },
+    {
+      "path": "assets/js/stages/stage91-production-hardening.js",
+      "size_bytes": 4589,
+      "sha256": "8f8ed1d17053bf53e66440024324e6c70bd10d84e434b2c19a4b37217063d098"
+    },
+    {
+      "path": "assets/js/stages/stage92-final-release.js",
+      "size_bytes": 2927,
+      "sha256": "de26f94baeac62554f0f1da079c382d1c993b3ec5256e8864e4462f0ffc8fcb7"
+    },
+    {
+      "path": "audio/listening-day-01.mp3",
+      "size_bytes": 917788,
+      "sha256": "dcade65bbe8614221e20f39034ffda3d44c3a12e65065a430d7cb35d690c6914"
+    },
+    {
+      "path": "audio/listening-day-02.mp3",
+      "size_bytes": 889314,
+      "sha256": "ee8952e96a41320ff4ed1f8825161010f16804c3b384b528635ce03004b97e91"
+    },
+    {
+      "path": "audio/listening-day-03.mp3",
+      "size_bytes": 882392,
+      "sha256": "c60610bc282ebda35b1e23978fd0ad0b12cc92b29bbd01463610e15c2c60d64a"
+    },
+    {
+      "path": "audio/listening-day-04.mp3",
+      "size_bytes": 908645,
+      "sha256": "0437b225845abbe7fd478aaca9a6c0649dbe01c873ae4db466e86a3b38eb2ea1"
+    },
+    {
+      "path": "audio/listening-day-05.mp3",
+      "size_bytes": 886571,
+      "sha256": "a5388f3b20a473d03087cad302729755d522447955bbd1974c73dc0bc300e2ff"
+    },
+    {
+      "path": "audio/listening-day-06.mp3",
+      "size_bytes": 880955,
+      "sha256": "e83880d6736b76b4441ec42759ba244ab81851f7ae3022d15183266514dd75f3"
+    },
+    {
+      "path": "audio/listening-day-07.mp3",
+      "size_bytes": 902506,
+      "sha256": "129dd9cdf73e75ed8e85ced89325822d466a1fe73668a1bf45cd41088855d66f"
+    },
+    {
+      "path": "audio/listening-day-08.mp3",
+      "size_bytes": 886963,
+      "sha256": "6721a55e997bbf2830eee5efb5f7a403c7a9a4fc114512d76ebf8aa3c0aca29b"
+    },
+    {
+      "path": "audio/listening-day-09.mp3",
+      "size_bytes": 857184,
+      "sha256": "f81a1cd3e77fe1853d7f1cc1ed719a8c341bc02cf05e81ba912c599144ffbfb8"
+    },
+    {
+      "path": "audio/listening-day-10.mp3",
+      "size_bytes": 924841,
+      "sha256": "072610696160a6aa9e1f26b8679db4645f07b641309cd9d27789c2ea41f12dc4"
+    },
+    {
+      "path": "audio/listening-day-11.mp3",
+      "size_bytes": 879257,
+      "sha256": "09d979b4902646272256187dcffd14fe1623734270275baaa4c4574278475f5b"
+    },
+    {
+      "path": "audio/listening-day-12.mp3",
+      "size_bytes": 887616,
+      "sha256": "ee1a49837fe9dc12465b3b87e51150c7aeb654a368a3c75ee45cede8519662ad"
+    },
+    {
+      "path": "audio/listening-day-13.mp3",
+      "size_bytes": 395077,
+      "sha256": "53941dfee2ef82fa07ce3896d62b4bc1e67d4fade7bd5ba4a99121979260de9b"
+    },
+    {
+      "path": "audio/listening-day-14.mp3",
+      "size_bytes": 321282,
+      "sha256": "adf39bbc708cbb86ea3696d149fca3238ced6514a08154d6e4ed70d2a3bb082f"
+    },
+    {
+      "path": "audio/listening-day-15.mp3",
+      "size_bytes": 396906,
+      "sha256": "c9917026505fa02d845d38ad052da51f25f96d35a063a9002f22f86add9697cd"
+    },
+    {
+      "path": "audio/listening-day-16.mp3",
+      "size_bytes": 298555,
+      "sha256": "b19b46a07648aee3740b9339322ff4444682d169da3712c2e2b4e7e5f2d2f80e"
+    },
+    {
+      "path": "audio/listening-day-17.mp3",
+      "size_bytes": 298033,
+      "sha256": "b5d1145425c015a436412ce962e72a5e9871381ae4e30a746a255222f8fda949"
+    },
+    {
+      "path": "audio/listening-day-18.mp3",
+      "size_bytes": 334212,
+      "sha256": "74ef9a58bb5e949ed0190c076fd234586a855cf6b6d27584796a3cfed0013bcf"
+    },
+    {
+      "path": "audio/listening-day-19.mp3",
+      "size_bytes": 310049,
+      "sha256": "f58aadb514694f3027a060d9a9588195995664f552463f6ea7ca426c05a17ff9"
+    },
+    {
+      "path": "audio/listening-day-20.mp3",
+      "size_bytes": 322196,
+      "sha256": "b9675f15a056ff7b2e6fb94a11c13e3b5a23273e96e8a900cdbd7e3b34fa7a3b"
+    },
+    {
+      "path": "audio/listening-day-21.mp3",
+      "size_bytes": 312400,
+      "sha256": "616c05fe8b5c873de9917ad287a34a8283247a499aa7b33dec33f2d350631aba"
+    },
+    {
+      "path": "audio/listening-day-22.mp3",
+      "size_bytes": 283665,
+      "sha256": "09c4831b4eef4a66356d7ba9f47131fc76b6384049589c1db22e2cb29c320b1e"
+    },
+    {
+      "path": "audio/listening-day-23.mp3",
+      "size_bytes": 228416,
+      "sha256": "8d9e11925ff7bea4d93bafaf8b7d54c86dd342c1da405a38bfd1b62ed07e74cc"
+    },
+    {
+      "path": "audio/listening-day-24.mp3",
+      "size_bytes": 255714,
+      "sha256": "4e479f00558753736855ce5a439280d032a0e73fd90cea7146cc425849120294"
+    },
+    {
+      "path": "audio/listening-day-25.mp3",
+      "size_bytes": 944955,
+      "sha256": "4788eefe360c645f42bb9b1ffad1319bb67084d9050f3170e99051ddc74992a5"
+    },
+    {
+      "path": "audio/listening-day-26.mp3",
+      "size_bytes": 906816,
+      "sha256": "08c5f51c43581936e681af50fb7528d5297244832552ce7da6cd6de88ef04719"
+    },
+    {
+      "path": "audio/listening-day-27.mp3",
+      "size_bytes": 872726,
+      "sha256": "40837d9a89fdcc36a4a4604693ece6afec634bc1bce63335e0c8b8a68b364f08"
+    },
+    {
+      "path": "audio/listening-day-28.mp3",
+      "size_bytes": 888008,
+      "sha256": "4069b527e3fa283cd4ae1e97adfd35711bf9e6ccfc93fba7e72cdb97c5ce77c8"
+    },
+    {
+      "path": "audio/listening-day-29.mp3",
+      "size_bytes": 905118,
+      "sha256": "4c34a3c89ad55424a09e24ce5861071f904fd00353d14d47867fc1a508da2378"
+    },
+    {
+      "path": "audio/listening-day-30.mp3",
+      "size_bytes": 883828,
+      "sha256": "73379ade85fc308b8bfde4427ba9b679ece073fa269ce057e50d0b0227af9170"
+    },
+    {
+      "path": "audio/listening-day-31.mp3",
+      "size_bytes": 913216,
+      "sha256": "0a8ffc3b42bc9021413f0a0c7daa384d706003d921b571be23b090c1488183fb"
+    },
+    {
+      "path": "audio/listening-day-32.mp3",
+      "size_bytes": 885657,
+      "sha256": "15945a775d1a7127e54c2295663ebbbdff4cf4128c594f6d4fb7b99cd8f198bb"
+    },
+    {
+      "path": "audio/listening-day-33.mp3",
+      "size_bytes": 898980,
+      "sha256": "fe2dee6d0e7d2bde92db4843545724aaf4844be0ce1c52d47d7635998ab660b7"
+    },
+    {
+      "path": "audio/listening-day-34.mp3",
+      "size_bytes": 907077,
+      "sha256": "35bc6a944be9eb6b6e17776ab36a9fb83b0b08f9370b38e474c0655d767c3ac0"
+    },
+    {
+      "path": "audio/listening-day-35.mp3",
+      "size_bytes": 883828,
+      "sha256": "796bf1ebeb89ec503210ad1da96a44b14a86fb6dfcbb31b523bf11764cd29b46"
+    },
+    {
+      "path": "audio/listening-day-36.mp3",
+      "size_bytes": 888269,
+      "sha256": "d9ab8e92494f69fb6bbc03ce69f12a40756da7e503a53056a129eaa6d34c577a"
+    },
+    {
+      "path": "audio/listening-day-37.mp3",
+      "size_bytes": 925233,
+      "sha256": "688e1d6f3aba57784f4df67f0c39a4f8de49e56e7a73749076d7d63cea66f73c"
+    },
+    {
+      "path": "audio/listening-day-38.mp3",
+      "size_bytes": 924841,
+      "sha256": "010049eed5d13cd01f3a8e76a0403e4223956b04edc7e682ab7767910e005093"
+    },
+    {
+      "path": "audio/listening-day-39.mp3",
+      "size_bytes": 869461,
+      "sha256": "a8bc0724f00e483d39f85d97f1334a5727622bdb7182d05e60e065b44ce1cdee"
+    },
+    {
+      "path": "audio/listening-day-40.mp3",
+      "size_bytes": 905118,
+      "sha256": "c1d736c31bd8dd5bb1888dc86c4dea6e11da9d3d265af95a60856cdb8829aea3"
+    },
+    {
+      "path": "audio/listening-day-41.mp3",
+      "size_bytes": 614767,
+      "sha256": "71364c4766a97d8f73f3adffda35195127bb333c8be788bbb6de3d78ff6e5d86"
+    },
+    {
+      "path": "audio/listening-day-42.mp3",
+      "size_bytes": 382147,
+      "sha256": "f6b125f7ea784954208aa626f0947ded46c73fa0a89d385110e13c855d8488a8"
+    },
+    {
+      "path": "audio/listening-day-43.mp3",
+      "size_bytes": 339828,
+      "sha256": "ab490d9898e8552c4f3c5722ed58dc1d24658835d57ecd7bc16c20649e50e5e3"
+    },
+    {
+      "path": "audio/listening-day-44.mp3",
+      "size_bytes": 317102,
+      "sha256": "1c4ac2ede2e06668cf9d5bd868533d29ae9ea3c78d613a3e65b1ce24819f870e"
+    },
+    {
+      "path": "audio/listening-day-45.mp3",
+      "size_bytes": 892710,
+      "sha256": "e62c4193dc55c733a889284511fbceea60b38cc704e02e1cd0e7883049a149e8"
+    },
+    {
+      "path": "audio/listening-day-46.mp3",
+      "size_bytes": 899633,
+      "sha256": "68042dbb5e0f585ace045a9cdd8501723691042c711590298a864a12db03ce10"
+    },
+    {
+      "path": "audio/listening-day-47.mp3",
+      "size_bytes": 872726,
+      "sha256": "14916d64994817615a448cfc074bf8b2f7a3e9f777429b538f79d13e9d0aa8b8"
+    },
+    {
+      "path": "audio/listening-day-48.mp3",
+      "size_bytes": 877298,
+      "sha256": "a1853452257e77be718143fccc4bef30403ce13c351d44e336f8b221ba5079d8"
+    },
+    {
+      "path": "audio/listening-day-49.mp3",
+      "size_bytes": 901592,
+      "sha256": "b68798f96ce4dfac0476f7cc6fa6b1e51d7372fc0c6003e7187572e1fcf4bc15"
+    },
+    {
+      "path": "audio/listening-day-50.mp3",
+      "size_bytes": 909690,
+      "sha256": "ec2db9b5d5c275d3a4608f0e5a7fce2935c01917ed5c11017f4ef36677075379"
+    },
+    {
+      "path": "audio/listening-day-51.mp3",
+      "size_bytes": 885657,
+      "sha256": "d23f973f9980a866cb76d84b33d386f8cb94fff9cfb93815771e97042c7520ca"
+    },
+    {
+      "path": "audio/listening-day-52.mp3",
+      "size_bytes": 879649,
+      "sha256": "2f2cb25140f7462df1a434dc2f9c7686a86353a19982b084cd9a039c75d83897"
+    },
+    {
+      "path": "audio/listening-day-53.mp3",
+      "size_bytes": 903420,
+      "sha256": "f74e527ccec717b2a68510543f655e33f3ce30955f21627fe4ef1ae3ea34a7e3"
+    },
+    {
+      "path": "audio/listening-day-54.mp3",
+      "size_bytes": 877428,
+      "sha256": "f735ba5646dbeab43c30e7a1df1e45357efd99a467668884af8bcf439278d10b"
+    },
+    {
+      "path": "audio/listening-day-55.mp3",
+      "size_bytes": 925363,
+      "sha256": "e2236e95deb2d12b0f075024f2869db6a6c288be7a10702e6c3dc399080ab59b"
+    },
+    {
+      "path": "audio/listening-day-56.mp3",
+      "size_bytes": 871812,
+      "sha256": "898559a60bfbd11790021b0101e96da82e3244430cb3fd6c17676fc29d63b5f2"
+    },
+    {
+      "path": "audio/listening-day-57.mp3",
+      "size_bytes": 910865,
+      "sha256": "dc19d511b989712fcc08f02c8d57dc07213974bd90040b15372db57ba060d040"
+    },
+    {
+      "path": "audio/listening-day-58.mp3",
+      "size_bytes": 921575,
+      "sha256": "6ff4cf4fa4f8de8d580a282f82c3b1fb0e16c494da7ba0fb2ffd79fbabed91b6"
+    },
+    {
+      "path": "audio/listening-day-59.mp3",
+      "size_bytes": 938555,
+      "sha256": "d3fb8d61bc92625ca93f231e2e2ee007cb012a624e31a37be9ba43f262c0f8f9"
+    },
+    {
+      "path": "audio/listening-day-60.mp3",
+      "size_bytes": 912955,
+      "sha256": "a578d160667891ec201ad7766b1f2b96fb7f48ee97deae022f4f6cf1b0e8501a"
+    },
+    {
+      "path": "audio/listening-day-61.mp3",
+      "size_bytes": 912171,
+      "sha256": "2405a7613fd0ee9680bbae23409d70158f75c97553d1cc9bb413b8f22a67992f"
+    },
+    {
+      "path": "audio/listening-day-62.mp3",
+      "size_bytes": 931633,
+      "sha256": "259ff383bce7aeca857f392e5c0ef0ac2dae2d01377dc15f55135cfd4cc375bc"
+    },
+    {
+      "path": "audio/listening-day-63.mp3",
+      "size_bytes": 880563,
+      "sha256": "0bd0ceea6df0fa193dfd5a3c55b72937413f3804af4e4a7538f437b4915c2cb5"
+    },
+    {
+      "path": "audio/listening-day-64.mp3",
+      "size_bytes": 968726,
+      "sha256": "8a2d91b66bfc9a62f0215af476533e6f17fe2d39dceba7bd1cbf4b65328ec432"
+    },
+    {
+      "path": "audio/listening-day-65.mp3",
+      "size_bytes": 914261,
+      "sha256": "40585ddfe74e88d59c5a6157cb9c56876071aeab5e488e9906d6e2147efb8c69"
+    },
+    {
+      "path": "audio/listening-day-66.mp3",
+      "size_bytes": 872988,
+      "sha256": "71f0d4217e17e3be69e149b5bcd530dc9cb056ac4ca480be40f53e4ed59a3403"
+    },
+    {
+      "path": "audio/listening-day-67.mp3",
+      "size_bytes": 919355,
+      "sha256": "4c76e9cf5e0083ca78b966b97c18b2c200acbd6c5f93860761690dd890885c19"
+    },
+    {
+      "path": "audio/listening-day-68.mp3",
+      "size_bytes": 891535,
+      "sha256": "d76f4315e94cec7793c3d0096a0435bad1958171eb1967a62af156534b67f37c"
+    },
+    {
+      "path": "audio/listening-day-69.mp3",
+      "size_bytes": 862800,
+      "sha256": "0297a02d8e7a2cc4834bf51492991ee5c53dc69cb6b0d38060d5c456f7974420"
+    },
+    {
+      "path": "audio/listening-day-70.mp3",
+      "size_bytes": 911257,
+      "sha256": "7b5c1d7731efb290e210c42588b2576222845e865e7b6e99386c50381d2adbd9"
+    },
+    {
+      "path": "audio/listening-day-71.mp3",
+      "size_bytes": 907469,
+      "sha256": "a8d3c49c9160d112b068bcdcefb8481fa801bcd17ec60d7233d4fd4cd10d82f3"
+    },
+    {
+      "path": "audio/listening-day-72.mp3",
+      "size_bytes": 871812,
+      "sha256": "01712505ba8a815f90ca5aaafffa320be71d0cbe26a64a065746c71d0645957e"
+    },
+    {
+      "path": "audio/listening-day-73.mp3",
+      "size_bytes": 924971,
+      "sha256": "bcec17d907378e6d3d5bd98c8fd6a9c44f29bea68e44ee4e3d8e6e9137bc35ea"
+    },
+    {
+      "path": "audio/listening-day-74.mp3",
+      "size_bytes": 942735,
+      "sha256": "e0f092a7ac07ccec22b6deaac1ac4d806d48246e91bd0e9632363421ebc59a3e"
+    },
+    {
+      "path": "audio/listening-day-75.mp3",
+      "size_bytes": 916482,
+      "sha256": "d6fbb97bf7b73822a30c391f8bff4cbc9990edc294a0212b46ad192db88722d3"
+    },
+    {
+      "path": "audio/listening-day-76.mp3",
+      "size_bytes": 871159,
+      "sha256": "9363cae2c6f057695902f86675e407da1417237d20a4562b1fc6cf16c0f567f9"
+    },
+    {
+      "path": "audio/listening-day-77.mp3",
+      "size_bytes": 893886,
+      "sha256": "61fac54b45314a9720349c0b7ac856b488d3ef6633fb9ccbedf09ca75150438e"
+    },
+    {
+      "path": "audio/listening-day-78.mp3",
+      "size_bytes": 916612,
+      "sha256": "f9ce819499f12909875b73d99fb5a6137b4a263fb8b11d98d91e2ab78ff6b5a2"
+    },
+    {
+      "path": "audio/listening-day-79.mp3",
+      "size_bytes": 931763,
+      "sha256": "1b98bfdc3cb4adf67dd89255dab192a0f2d125b2ea9cbfa267c6c98ce5d9780e"
+    },
+    {
+      "path": "audio/listening-day-80.mp3",
+      "size_bytes": 903812,
+      "sha256": "2de4d0b4163bcb7fbb25bda8553581fc8d5b1db71a6243ec050c5150ffeb17d7"
+    },
+    {
+      "path": "audio/listening-day-81.mp3",
+      "size_bytes": 887094,
+      "sha256": "63f1ef3dfc43a88de86a21581d25e95861650ec02aa7d569f11d638a2116043c"
+    },
+    {
+      "path": "audio/listening-day-82.mp3",
+      "size_bytes": 931110,
+      "sha256": "2edc8537ff8f619c47c35e34e2cf83c95109bdb4929acf15ceb24dafc169a706"
+    },
+    {
+      "path": "audio/listening-day-83.mp3",
+      "size_bytes": 885788,
+      "sha256": "dc9877dbf0ecf80cc10bdedee48e56a2fe228c365fed2e164bb3c6f85848ba65"
+    },
+    {
+      "path": "audio/listening-day-84.mp3",
+      "size_bytes": 883698,
+      "sha256": "2500d07b7b70e5bb1aef3349e7e24d7174ebebebfb6465bdd196b923ef6084b1"
+    },
+    {
+      "path": "data/app-data.json",
+      "size_bytes": 5494208,
+      "sha256": "2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3"
+    },
+    {
+      "path": "data/listening-voice-manifest.json",
+      "size_bytes": 113032,
+      "sha256": "5db989fe8a2442ede019161f82e58777527e5b2a064de9d39b1adefa16784525"
+    },
+    {
+      "path": "data/stage47-listening-companions.json",
+      "size_bytes": 96981,
+      "sha256": "9212335881ce266e6ab23d01c682925782b1d938278e4357c413a887d1743d17"
+    },
+    {
+      "path": "data/stage47-skill-resources.json",
+      "size_bytes": 323007,
+      "sha256": "070f548cbb9807f774152988f2f6fa98d95cc12ee2e3d565b63a9301835da7a8"
+    },
+    {
+      "path": "data/stage47-task1-datasets.json",
+      "size_bytes": 81349,
+      "sha256": "a718a72e61ce8dde056d11e915f013a6fa3ea2e32c2fb2154ce9ffe520f24045"
+    },
+    {
+      "path": "data/stage48-vocabulary-coverage.json",
+      "size_bytes": 975,
+      "sha256": "60c351453017a4146366be0db0940cb18f00581bcf457c8b700edc2fc381520e"
+    },
+    {
+      "path": "data/stage58-vocabulary.json",
+      "size_bytes": 47562,
+      "sha256": "dde62cc821a033ab8d1805818362a15978d719033a46597417bdca51711f76da"
+    },
+    {
+      "path": "data/stage63-resource-map.json",
+      "size_bytes": 98498,
+      "sha256": "aaa299e054df8fd5397a6c6aaea985ee7b4bc0dfb0413bdcdfcca22d1c6cc8a4"
+    },
+    {
+      "path": "data/stage63-speaking-phrase-bank.json",
+      "size_bytes": 23893,
+      "sha256": "70e99751f6e23599204a7407a0c214669bc0957474ab643554d4b8be2ddee5a1"
+    },
+    {
+      "path": "data/stage64-curriculum.json",
+      "size_bytes": 401520,
+      "sha256": "5afeaf2c7fcebca3dff06b9262ab49a0287d85c1aca0b9bb5ba11e8dfd9a32db"
+    },
+    {
+      "path": "data/stage65-national-geographic-vocabulary.json",
+      "size_bytes": 44267,
+      "sha256": "dc3fa0d3042d9f98d474cd78f1870ab79c1956b3f702c5202eed2234e2aebf77"
+    },
+    {
+      "path": "data/stage66-speaking-source-registry.json",
+      "size_bytes": 18392,
+      "sha256": "16df9daec07c97e11903079618e5a2b557f41ba5dae576071015f5908a9a9df7"
+    },
+    {
+      "path": "data/stage67-task1-day-map.json",
+      "size_bytes": 53017,
+      "sha256": "8c0d0bdb8d4c734f1a5b3fedd31292a8eb1697dbf25d6f2c79fa3c63ee78a290"
+    },
+    {
+      "path": "data/stage67-task1-source-bank.json",
+      "size_bytes": 7409,
+      "sha256": "8ecd36231c574b2e2d2b7e03994fcbfa8f22fc12d6830683e149ac977dde9243"
+    },
+    {
+      "path": "data/stage68-task2-day-map.json",
+      "size_bytes": 52353,
+      "sha256": "ce6e5fef5d28589bc7dcf9a77e373e87b6234afff3238c68593daf4f59b9bac0"
+    },
+    {
+      "path": "data/stage68-task2-source-bank.json",
+      "size_bytes": 8200,
+      "sha256": "9db95f48f3a2234461bdb9c4721c7027803f525fc9300ace2f43e6013a866f53"
+    },
+    {
+      "path": "data/stage69-resource-intelligence.json",
+      "size_bytes": 195690,
+      "sha256": "e7ada34b3667a5ac9bbb57b80aa8dae7fce2891951102eabd5372d845c05c919"
+    },
+    {
+      "path": "data/stage70-reading-intelligence.json",
+      "size_bytes": 13308,
+      "sha256": "f3a9ab190895cc0d0f90a8b4572a664165974fe06a4113a2bf91e59bf0b0644c"
+    },
+    {
+      "path": "data/stage71-listening-intelligence.json",
+      "size_bytes": 96355,
+      "sha256": "6d504bc263c483d5b113d9358a379d8b00835d69ba7528982969d4eeeb116a16"
+    },
+    {
+      "path": "data/stage72-speaking-intelligence.json",
+      "size_bytes": 19452,
+      "sha256": "d75a2b6e7f03de3bcf4b90f85e9dc689aed349d69ae4353feb58e2353e09ac68"
+    },
+    {
+      "path": "data/stage73-task1-ultimate.json",
+      "size_bytes": 85119,
+      "sha256": "6ea64c1f6ba6d2f7fc4b1086dc3be9f5c11b18cbc3ded55cb6435028d4c12e75"
+    },
+    {
+      "path": "data/stage74-task2-ultimate.json",
+      "size_bytes": 93771,
+      "sha256": "079257ef60c1b637cb772dbf2aa3c9cb7c2f8513835a6a287516d3f7897b0b2a"
+    },
+    {
+      "path": "data/stage75-focus-arena.json",
+      "size_bytes": 1228,
+      "sha256": "06f5ddda96dcf3cb43c49a2201d2ae9fa21f81f55c062b6fffceb6a998a2dec1"
+    },
+    {
+      "path": "data/stage78-learning-route.json",
+      "size_bytes": 292391,
+      "sha256": "e5eb9dc1ecc91c9f6a0c393e3077fe96c92fe4b19a1793eefa95bd8f791b322d"
+    },
+    {
+      "path": "data/stage79-reading-source-bridge.json",
+      "size_bytes": 90476,
+      "sha256": "ed6d8392f696ca5375905639bf2c4ae280aa6ab21fe134a49878ff1092997734"
+    },
+    {
+      "path": "data/stage80-reading-studio.json",
+      "size_bytes": 73457,
+      "sha256": "525d81e2ab4447f80c6469cb38f5d71c7cbbe2f347a65b0091574755812fc693"
+    },
+    {
+      "path": "data/stage81-listening-source-bridge.json",
+      "size_bytes": 166958,
+      "sha256": "6b78f5f21ed7b51b39de358fe3f8853646c464c1b1f8942ad497e2725e9c357d"
+    },
+    {
+      "path": "data/stage82-listening-studio.json",
+      "size_bytes": 22967,
+      "sha256": "60694a4270f5a87b53e03ec707879dfe9adc436a83b97ff9ee68eb66f289cbd5"
+    },
+    {
+      "path": "data/stage83-speaking-source-bridge.json",
+      "size_bytes": 76163,
+      "sha256": "ed4a058c9c6d9fac3007710f1602355194dac81469aa6c6f2a46a61b75218bce"
+    },
+    {
+      "path": "data/stage84-speaking-studio.json",
+      "size_bytes": 39888,
+      "sha256": "c5c158d6d0b23154f214ad29e3afe4a9f6fbef4d574f915e47dfc264ef5ada20"
+    },
+    {
+      "path": "data/stage85-writing-source-bridge.json",
+      "size_bytes": 146900,
+      "sha256": "452b51c9b9d385e2c80b3eec6fea86ca47ca9096c3300cf76ddeeff980bfb3ae"
+    },
+    {
+      "path": "data/stage86-writing-studio.json",
+      "size_bytes": 108616,
+      "sha256": "429754040fb82bf6c44b57e3bc8d4756fdb521d27161f831f8f045072808951b"
+    },
+    {
+      "path": "data/stage87-writing-assessment.json",
+      "size_bytes": 5096,
+      "sha256": "afc11286ec48e9145ccc77b0c827e3402bf0282afe725932fd920fb3c73f13a4"
+    },
+    {
+      "path": "data/stage88-vocabulary-master.json",
+      "size_bytes": 290406,
+      "sha256": "7abcce5b3cf679cbd8d942464979bffcd37a98c4dcf86f38daa85de2e89a9a5f"
+    },
+    {
+      "path": "data/stage89-fsrs.json",
+      "size_bytes": 1486,
+      "sha256": "e4ef43c694fbf455afa6741a310231a8a1b3121e9dd809c1e48d9c2f380fb8f0"
+    },
+    {
+      "path": "data/stage90-learning-loop.json",
+      "size_bytes": 637,
+      "sha256": "2ca6ceb0b8fbbccd03c43e1c9bc1685e86dfd190e07e2bc5c5fbd37e41d92615"
+    },
+    {
+      "path": "data/stage91-production-hardening.json",
+      "size_bytes": 1345,
+      "sha256": "c100ac346eee3c7d65d6b93c5bfe6d38aba2c5502cfefe8e5e4982ace7d96e5d"
+    },
+    {
+      "path": "data/stage92-final-release.json",
+      "size_bytes": 1585,
+      "sha256": "83fa334ee78f94f124bcabc07cb2f1552ca0853255bf17f3167d19067b8a4fbf"
+    },
+    {
+      "path": "data/vocabulary-index.json",
+      "size_bytes": 9627303,
+      "sha256": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "path": "docs/ACCEPTANCE_SUITE_SUMMARY_57_0.json",
+      "size_bytes": 1231,
+      "sha256": "231438d5e261c21a30070cbb1b9d2816e577285e8faf7d58ff7e0683e14e1032"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_54.json",
+      "size_bytes": 2236,
+      "sha256": "4884f745b30f2d361e3436260aa157fc5c6ccf44370e8f192160c2af833b55b6"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_60_0.json",
+      "size_bytes": 2807,
+      "sha256": "f5370373c6e226a864aa6c6c8496886131c75445ec25d62bac02f68649eb19f1"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_TESTS_54_0.json",
+      "size_bytes": 871,
+      "sha256": "3ccc33293f359ea947db9c55ab30254173549884d4349ca820e53572b1a8cae6"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_TESTS_56_0.json",
+      "size_bytes": 749,
+      "sha256": "25706bfbab86901f65e6bc61f4375b6c210de4e7ee3c2e784d0c81b4b61b00ff"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_TESTS_57_0.json",
+      "size_bytes": 737,
+      "sha256": "4b7c97ccccc50aef30bf54eb22beda9dbead5d33db6bc27d1c771090d2dd4fa0"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_TESTS_58_0.json",
+      "size_bytes": 871,
+      "sha256": "80dd5e1eeaad6fb394596c395c1229173d9760f1273e47ec1f38bde5d2dbe944"
+    },
+    {
+      "path": "docs/ARCHITECTURE_CONTRACT_TESTS_59_0.json",
+      "size_bytes": 1219,
+      "sha256": "4ec47e9c17b5057ecc3700a1a78991857b47b813f57f968334a0a02c7a03a8a2"
+    },
+    {
+      "path": "docs/AUDIO_DECODE_57_0.json",
+      "size_bytes": 305,
+      "sha256": "7501ff879dc3a5eafd85a3be3a47a008d1e4eafefc9fed86383adc894688a898"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_55_0.json",
+      "size_bytes": 1947,
+      "sha256": "d9403f8c33a04af693d419d1b9c404cbf1f1decccefb2617d34efee84f4b19cd"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_56_0.json",
+      "size_bytes": 1959,
+      "sha256": "e0eb1205ad98527e57734576a85c1d9538d5ba8736e60b36528df2c8cf3d7b38"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_57_0.json",
+      "size_bytes": 1947,
+      "sha256": "2553891d5427a191d11a7d2839a02817840182f6d8c8902e770855776629ad11"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_58_0.json",
+      "size_bytes": 1950,
+      "sha256": "b6a117bf57aed9537383557452a8016b28b54967d065499c610bd339b28e055c"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_59_0.json",
+      "size_bytes": 1951,
+      "sha256": "c01196bba912a65760b896fce66298c857a03b45583860fadf46c801b71db24b"
+    },
+    {
+      "path": "docs/BACKUP_MANAGER_TESTS_60_0.json",
+      "size_bytes": 1948,
+      "sha256": "ba17c4a8600683ef61a91a57a2af8bdb60d0048c80569e62e10905b0447fd836"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_54_0.json",
+      "size_bytes": 6039,
+      "sha256": "7c99bee8d58fc09e0cd91294a6404e75f39a930ef30010cbb69f354142e20ba8"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_55_0.json",
+      "size_bytes": 6516,
+      "sha256": "1bd15ead18db6b3e3dc83c40b7d37b5b5c62bf1807b4b84c43ee39879720ccc0"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_56_0.json",
+      "size_bytes": 11278,
+      "sha256": "c53e83c21e122c84eb76643faa839687599e33908ab5b781d2132c597f35b42b"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_57_0.json",
+      "size_bytes": 11266,
+      "sha256": "6747c273cb4dc530d9ff94ead766b203be1abc0824ad9db9167081b1c40c0a93"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_58_0.json",
+      "size_bytes": 7128,
+      "sha256": "e9581c41bbb2de425fb79fa6ca74802e85dc06dff105573e9d256765c7197dc8"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_59_0.json",
+      "size_bytes": 10996,
+      "sha256": "1da1423590564877fd3e6307eacc568ccaec0f9a195aa92c99c3936a0a09a14c"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_60_0.console.txt",
+      "size_bytes": 23964,
+      "sha256": "e8c983574d2d2b73f6f831d44b1da59281788a2f990446c30143d6f0930d6d3a"
+    },
+    {
+      "path": "docs/BROWSER_RUNTIME_60_0.json",
+      "size_bytes": 16449,
+      "sha256": "92939aea029d52f93b1576558a7faf6d4bff9b74de98ca757dc68d62798df63c"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE.json",
+      "size_bytes": 3570,
+      "sha256": "9b995d27f06b3c0aa314a811bc8c4e381b245fc13f1b52b29ea6f76fb47a5bd9"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE_52_0.json",
+      "size_bytes": 24348,
+      "sha256": "862276680b462bc48f298af42749ba06f0fa6e5b56a9776bb2e8ceadf329bc52"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE_54_0.json",
+      "size_bytes": 2792,
+      "sha256": "74d66a619a8fefe6581ac01dfaab2029259198398691536a189e9786348bf143"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE_55_0.json",
+      "size_bytes": 1810,
+      "sha256": "b0292b467f59d0cd3ee253a56f669b5ed51d67110a3dfb1d9827e647888c12ca"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE_56_0.json",
+      "size_bytes": 1910,
+      "sha256": "717c31694ad0ed227581c0a8f724f6e914cdc24328ae31ef333fb374619e676a"
+    },
+    {
+      "path": "docs/BUILD_PROVENANCE_57_0.json",
+      "size_bytes": 4249,
+      "sha256": "6937296577f7e192dd023e25dd502753290fd4671a0877d0667c9ce8a8a35f99"
+    },
+    {
+      "path": "docs/FINAL_GOAT_CI_REPORT.json",
+      "size_bytes": 5312,
+      "sha256": "eaf7b95ef015ee7a7368d0beab104b996f2cb7a2c3b593c2de0b37e6b5b645de"
+    },
+    {
+      "path": "docs/FINAL_GOAT_HTTP_SMOKE.json",
+      "size_bytes": 17861,
+      "sha256": "46a545d8cfa7a56fc342475b5a22f48087fbb5436fafdc29b94d30ff7f703e7e"
+    },
+    {
+      "path": "docs/FINAL_GOAT_PREFLIGHT.json",
+      "size_bytes": 3543,
+      "sha256": "70729275f17271fc69aaa4cd802f5ac2c1d4d206d60c2c3d0b8d0dd105fb5e59"
+    },
+    {
+      "path": "docs/FINAL_RELEASE_INTEGRITY_57_0.md",
+      "size_bytes": 694,
+      "sha256": "6181997465a72a49f999f5871f5fa8f0c0e9ae4bc8eea5a43b8e31b7586bf32c"
+    },
+    {
+      "path": "docs/FINAL_RELEASE_INTEGRITY_60_0.md",
+      "size_bytes": 988,
+      "sha256": "2b82a4f1272171a6dd86b536f5029707b32aa3f90e0583d692e9eab9dff1d8af"
+    },
+    {
+      "path": "docs/FINAL_STAGE_51_CHANGELOG_UZ.md",
+      "size_bytes": 2635,
+      "sha256": "7188f8cc73e0f82e8f5694b0667361f9e1fd671fdcdaa35806814726289688f0"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_50_2_ARCHIVE.json",
+      "size_bytes": 1634,
+      "sha256": "7ee8f5d1ca64643adecebdd61eec6e69fc447fe9f171bcc1de9fd26301772479"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_51_0_ARCHIVE.json",
+      "size_bytes": 2765,
+      "sha256": "5cd911b57943eb881603916a1090c896d6a96a0c5f51e6af6ee39557106e5ad8"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_51_1.json",
+      "size_bytes": 2765,
+      "sha256": "702d7af049152643683976fcb97341aed08f6aa1ded030166db519693baf4920"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_52_0.json",
+      "size_bytes": 2765,
+      "sha256": "5a442005220f29aeeab88b6f61e8f0046749013373e41ddd26c6769fc8c912cf"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_54_0.json",
+      "size_bytes": 20417,
+      "sha256": "58b998191f08f9f81b3710a113be62ea3e5aee86c5768233033a999c428ffd2e"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_55_0.json",
+      "size_bytes": 20630,
+      "sha256": "88db09892f0720c22a52896341b65f7ca39d0a81d09b930445890ab4756dbba7"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_56_0.json",
+      "size_bytes": 21028,
+      "sha256": "73817d5dfd66f3ed290a2aa06ec83cbfcc1f82973d33db25031f83034c1d14ea"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_57_0.json",
+      "size_bytes": 21582,
+      "sha256": "a80951739504dbefab5cd9365993f302b14d86dfc84883b6571bb53f0ac115a4"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_58_0.json",
+      "size_bytes": 22183,
+      "sha256": "f4dff81bb05c8e43a2fc36be473ac4fc811cfad642ad2e9b7199e8710c636c3e"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_59_0.json",
+      "size_bytes": 22591,
+      "sha256": "266fcfd92ed4bca71a8ba007f95e72f21be065c2c1c149d5c6689487e71e7a9a"
+    },
+    {
+      "path": "docs/HTTP_SMOKE_60_0.json",
+      "size_bytes": 22997,
+      "sha256": "406ba812a867e8994a4dcaa8c169123bbc73bdafdaab09a65a65013f213a2aa1"
+    },
+    {
+      "path": "docs/MODULE_DEPENDENCY_MAP_54_UZ.md",
+      "size_bytes": 2461,
+      "sha256": "97dfbd8bcc8e96461569804755d816e4f4d67e5ad5f7de4582ef8c5478b78231"
+    },
+    {
+      "path": "docs/NODE_SYNTAX_55_0.json",
+      "size_bytes": 1445,
+      "sha256": "0a9542818ff6f2159103bf7b21fd90c57c3b0a08c38814446c466ff7484465b2"
+    },
+    {
+      "path": "docs/NODE_SYNTAX_59_0.json",
+      "size_bytes": 1189,
+      "sha256": "2b279de2e8f560f35d25b04e9e192f487e9eef147e562ec83866b3f1cc3feebf"
+    },
+    {
+      "path": "docs/NODE_SYNTAX_60_0.json",
+      "size_bytes": 1297,
+      "sha256": "ddeb18f8b15622b8093da4a3e76500af3ddb123e5bf0271d5b5645dfb9f77595"
+    },
+    {
+      "path": "docs/PAGE_RENDER_CHECK_57_0.json",
+      "size_bytes": 1008,
+      "sha256": "fd5944bc0dfbac2eec73e327501532a916a305c5726a9f3564d46a62b472aec5"
+    },
+    {
+      "path": "docs/PERFORMANCE_PROFILE_56_0.json",
+      "size_bytes": 1038,
+      "sha256": "aabfc57afecf617f8bd6a1a03b376529756455281d83451d45832a37378875d0"
+    },
+    {
+      "path": "docs/PRODUCTION_ACCEPTANCE_CHECKLIST_UZ.md",
+      "size_bytes": 5323,
+      "sha256": "eaaa9dce186cf4ec5d15693680e275d04c8ae2abbe49e6570d13ddd3bea0576b"
+    },
+    {
+      "path": "docs/RELEASE_50_2_CHANGES_UZ.md",
+      "size_bytes": 1160,
+      "sha256": "bee9d38dac6304ffec4c2bfaae0087d8db6512d6db9290bc400534f05a2a13bf"
+    },
+    {
+      "path": "docs/RELEASE_52_0_CHANGELOG_UZ.md",
+      "size_bytes": 1239,
+      "sha256": "f9c464c237579d3cc4b63013f141a33699ee4eb0110a72abe0bd018388784dd2"
+    },
+    {
+      "path": "docs/RELEASE_54_0_CHANGELOG_UZ.md",
+      "size_bytes": 1538,
+      "sha256": "bbefe86b9f2bfc9922fa0a1e0aba1c492b48eb1a1f8e286bf7328bb13ec591fe"
+    },
+    {
+      "path": "docs/RELEASE_55_0_CHANGELOG_UZ.md",
+      "size_bytes": 1742,
+      "sha256": "40238b1e374302a485c4a6284eaaf9d843fdf6eafddd91fa60c44f6f321a68d2"
+    },
+    {
+      "path": "docs/RELEASE_56_0_CHANGELOG_UZ.md",
+      "size_bytes": 1544,
+      "sha256": "31bc9516cae13a52422da05f50a88b5ac57b90228061af0c80e8757950bf47c9"
+    },
+    {
+      "path": "docs/RELEASE_57_0_NOTES_UZ.md",
+      "size_bytes": 926,
+      "sha256": "6957cba6406a66cf765a85a80092da5c0a69ec67394dea374a9b6c377e2c303d"
+    },
+    {
+      "path": "docs/RELEASE_AUDIT_50_1.json",
+      "size_bytes": 6378,
+      "sha256": "ef2063af6d3fc2789c40b0a7ed69a09fcebf92be70306b5080e85ac18e5c1d05"
+    },
+    {
+      "path": "docs/RELEASE_AUDIT_50_2_ARCHIVE.json",
+      "size_bytes": 767,
+      "sha256": "2a83c5c898359631208859b232a3c03abeccc28cb50289418ed461b9e65db620"
+    },
+    {
+      "path": "docs/RELEASE_CHECK_HARNESS_57_0.json",
+      "size_bytes": 3907,
+      "sha256": "0ca042b54ee7f2929e126d913f5d011ecb9a2b8670424f1bb1b2e8d39e68a204"
+    },
+    {
+      "path": "docs/RELEASE_CHECK_HARNESS_58_0.json",
+      "size_bytes": 4206,
+      "sha256": "050eb79bee34fa822a94f2ed57cbe729e852c42bd32b1c4a0e7eac32f4a313d4"
+    },
+    {
+      "path": "docs/RELEASE_CHECK_HARNESS_59_0.json",
+      "size_bytes": 4401,
+      "sha256": "3c065369be8d40d8a49019be7a306c219bc9a9b345bc08ba772ddd8531cdb435"
+    },
+    {
+      "path": "docs/RELEASE_CHECK_HARNESS_60_0.json",
+      "size_bytes": 11938,
+      "sha256": "b923da082921c9a44b5be7cc2706202aa84b96836528e97196e1700f04a2e383"
+    },
+    {
+      "path": "docs/ROADMAP_STAGE46_TO_50_UZ.md",
+      "size_bytes": 5741,
+      "sha256": "92ab79c19cf9ed52285af95f28b6f8a027c415917feaa47b457dc0b53abbed62"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_54_0.json",
+      "size_bytes": 1300,
+      "sha256": "d14d1642c15dbb4faefcad9e8504e790d85dd5e3c3a31429fecb6b59c1aa14e8"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_55_0.json",
+      "size_bytes": 1306,
+      "sha256": "264f49a0aaeca3541998cd46610323c4ab48adb5353580d5579a5063ed69d930"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_56_0.json",
+      "size_bytes": 1578,
+      "sha256": "54d5a3d5a2c4970cbca96037186f3366fbb6c099e7ed550e2ccb97216b3c41aa"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_57_0.json",
+      "size_bytes": 1595,
+      "sha256": "81b754d899d751eb98afab97c635a0b032d4182548ae043144118797873e1f3c"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_58_0.json",
+      "size_bytes": 1615,
+      "sha256": "26a59da37d2ab8ff66ca253036d7a5bf613e235666863d0443c307e21a476067"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_59_0.json",
+      "size_bytes": 1616,
+      "sha256": "0c6c742dd1a50f51cdf3a258706e8a24ca0c08ba536a5867e796a17388183396"
+    },
+    {
+      "path": "docs/SERVICE_WORKER_SIM_60_0.json",
+      "size_bytes": 1627,
+      "sha256": "bf4d7a494f7a6f108226430dfd61db56be664f958a4e68fd9a41307134e912d7"
+    },
+    {
+      "path": "docs/STAGE36_FEATURES_UZ.md",
+      "size_bytes": 2818,
+      "sha256": "c04dedb47930d4e00302c512c0910ca1759249535d6bf344e76de63e4523a297"
+    },
+    {
+      "path": "docs/STAGE36_SOURCES_UZ.md",
+      "size_bytes": 2441,
+      "sha256": "76696bfca109ba783972b6af131dae9eac46c67e161fdfe8a72c022159bf2eb5"
+    },
+    {
+      "path": "docs/STAGE40_50_INTEGRATION_NOTES_UZ.md",
+      "size_bytes": 3626,
+      "sha256": "0598158e89b8baf81bd8710db358819e75da05710a343321afd6928003399b1b"
+    },
+    {
+      "path": "docs/STAGE41_MASTER_AUDIT_UZ.md",
+      "size_bytes": 7785,
+      "sha256": "3069d78f4f29269eb406e0fc9a5ef11afe95d2e237eb44494a899748a8d9d3e4"
+    },
+    {
+      "path": "docs/STAGE42_QA_RESULTS.json",
+      "size_bytes": 3087,
+      "sha256": "61964d4eea1250ca15a6fdb11f735dcd0517b11f8a9b3a8d214ca8ca15295a67"
+    },
+    {
+      "path": "docs/STAGE43_ARCHITECTURE_UZ.md",
+      "size_bytes": 5077,
+      "sha256": "e0ad807ccf7ae2687d9a9760a51b18bdb593c37e31a55175d2b19c13dc2df167"
+    },
+    {
+      "path": "docs/STAGE44_MASTER_REPORT_UZ.md",
+      "size_bytes": 6023,
+      "sha256": "1637017e0edae94d4e91ef0551b90839603a449a3fcedbf98db2d98ebedd9ec5"
+    },
+    {
+      "path": "docs/STAGE45_MASTER_REPORT_UZ.md",
+      "size_bytes": 5899,
+      "sha256": "b35cce151cd9a9a4d4b2d6587827d9d62608b21effd55e5d605b0d9e1dd9aa97"
+    },
+    {
+      "path": "docs/STAGE46_MASTER_REPORT_UZ.md",
+      "size_bytes": 5304,
+      "sha256": "3f7e2e70d2cdfc773dd13661f833b6922ba8b02fddd981d03a13e29da9767948"
+    },
+    {
+      "path": "docs/STAGE47_336_SKILL_RESOURCE_AUDIT_UZ.csv",
+      "size_bytes": 234930,
+      "sha256": "e9868b847885a15bb63d98bab72ce23af570a4c37f01cf2a5e87caff765aba1e"
+    },
+    {
+      "path": "docs/STAGE47_LISTENING_CURATION_UZ.md",
+      "size_bytes": 10839,
+      "sha256": "16e5cae2784bbd80e99da15572f17a6daecba26468ab78dba05c90a06102648f"
+    },
+    {
+      "path": "docs/STAGE47_MASTER_REPORT_UZ.md",
+      "size_bytes": 7077,
+      "sha256": "dc234c531efac320bded8c8637b911da66b55528426c2016ad7c4308f90ff6ab"
+    },
+    {
+      "path": "docs/STAGE47_REGRESSION_REPORT_UZ.md",
+      "size_bytes": 2095,
+      "sha256": "04fe976536529297860d767c7f2b970111f84b84a2633d30c6f1f3651fda6b24"
+    },
+    {
+      "path": "docs/STAGE47_RESOURCE_INTEGRATION_SPEC_UZ.md",
+      "size_bytes": 6203,
+      "sha256": "312913f9936d1e8e1804511a675aa82c2dd791b1d34e4fc04f0e549688631367"
+    },
+    {
+      "path": "docs/STAGE47_TASK1_84_VISUAL_AUDIT_UZ.csv",
+      "size_bytes": 66866,
+      "sha256": "c969c9386fb799f6636932d188b44b005ccbe5e5ed32e5869315c4309ff00f31"
+    },
+    {
+      "path": "docs/STAGE47_TASK1_MASTERCLASS_UZ.md",
+      "size_bytes": 4646,
+      "sha256": "ed8761df79c2632d47ea56e9e9c96fce5d6e9e3f9c75de1275f0cdcb2728eb61"
+    },
+    {
+      "path": "docs/STAGE54_MASTER_REPORT_UZ.md",
+      "size_bytes": 5985,
+      "sha256": "05603839072d8563e02573519eaca4a2af06f3a85bb0d3f37fdabf76baa3cac2"
+    },
+    {
+      "path": "docs/STAGE54_MODULE_MATRIX.csv",
+      "size_bytes": 1891,
+      "sha256": "5f8d99cbab0a8b590fd517a05dc17b24992e68a5981192138440fc40b62891cb"
+    },
+    {
+      "path": "docs/STAGE54_TEST_COVERAGE_MATRIX.csv",
+      "size_bytes": 1289,
+      "sha256": "0488c1b2a396e32aa3c1bf34800b46b3bca7d3fc7bda27700396474d26665b32"
+    },
+    {
+      "path": "docs/STAGE55_BACKUP_FORMAT_UZ.md",
+      "size_bytes": 3672,
+      "sha256": "5bf5ab0f5e703aecfb6defb611966bdcd58de958689576e11b8b52cc4f864201"
+    },
+    {
+      "path": "docs/STAGE55_MASTER_REPORT_UZ.md",
+      "size_bytes": 3084,
+      "sha256": "8a6d52893390c1b7f7528cd0298bf8e74e0f8727d93dc4794a452413933477cd"
+    },
+    {
+      "path": "docs/STAGE55_MODULE_MATRIX.csv",
+      "size_bytes": 771,
+      "sha256": "85e055df5306747115ee04fea0024273c456ce3093a8fd265603fa49e648dae6"
+    },
+    {
+      "path": "docs/STAGE55_RELEASE_CHECKLIST_UZ.md",
+      "size_bytes": 1775,
+      "sha256": "85e92cf2cf3bcdaa6e0e0f690dc0f0683d31d661215299d0ab11ed2d6f6d4184"
+    },
+    {
+      "path": "docs/STAGE55_STORAGE_MAP_UZ.csv",
+      "size_bytes": 2071,
+      "sha256": "cf0b1b796ad220e4835da9fbf7afca0188f5128ca55d8c6a9e52e94d111b1a1e"
+    },
+    {
+      "path": "docs/STAGE55_STORAGE_RECOVERY_ARCHITECTURE_UZ.md",
+      "size_bytes": 2039,
+      "sha256": "c0428bb61e1c8939768dd99505aa4003911c77bd3bd52d9f800ae54d483d4fb2"
+    },
+    {
+      "path": "docs/STAGE56_A11Y_PERFORMANCE_MATRIX.csv",
+      "size_bytes": 2405,
+      "sha256": "de7c9d514f4c0be78ce3c24a1c63534f1cd96f1d7975b2bf3bf157785a4d2831"
+    },
+    {
+      "path": "docs/STAGE56_ACCEPTANCE_STATUS.json",
+      "size_bytes": 1482,
+      "sha256": "6e2a086f40b682ea5485b7fd5a39e2c1e0e74771e29fb2833ce0fd5653246dae"
+    },
+    {
+      "path": "docs/STAGE56_MASTER_REPORT_UZ.md",
+      "size_bytes": 5383,
+      "sha256": "73075318ac5d76affeda4c6c6430e50c7ed2698a7ff54c50d87c4e9e33442fd7"
+    },
+    {
+      "path": "docs/STAGE57_MASTER_REPORT_UZ.md",
+      "size_bytes": 7019,
+      "sha256": "3060a25f14cfa99b5e4a4d61ecaae50e74a10da5c26c18a3c35a6d006087c8e6"
+    },
+    {
+      "path": "docs/STAGE59_INSTALLATION_UZ.md",
+      "size_bytes": 2932,
+      "sha256": "32e76bd2c2796adbb4b2f51d0ab1fdb602e55aa409b4b445d6aa3f9e53c67eeb"
+    },
+    {
+      "path": "docs/STAGE59_MASTER_REPORT_UZ.md",
+      "size_bytes": 8248,
+      "sha256": "16e40fbdeb61aa320f8c348f82e7ad094263f6a14e92acaca987fe9be4e4fe6d"
+    },
+    {
+      "path": "docs/STAGE59_QA_REPORT_UZ.md",
+      "size_bytes": 4502,
+      "sha256": "32077e84e82c59c39c61abf78d9096aa1e8f3d3f9d74d6468de5e0eb95b70ac3"
+    },
+    {
+      "path": "docs/STAGE59_SCORING_ENGINE_TESTS.json",
+      "size_bytes": 4929,
+      "sha256": "5437e63ef3875b22bbf7f8eb8cd9654798225934c053411b7f33cce73bdd1a08"
+    },
+    {
+      "path": "docs/STAGE59_SOURCES_UZ.md",
+      "size_bytes": 4495,
+      "sha256": "4254dbff440b550fa52107c8738d7cf4ecb47d355fbd0a8d26178fa6a44f7905"
+    },
+    {
+      "path": "docs/STAGE60_LISTENING_ENGINE_TESTS.json",
+      "size_bytes": 2593,
+      "sha256": "4f9e7ebc2fd3a558c77205153bcf28c60275c0ce05e9d8d0ca6f4a2660988ae5"
+    },
+    {
+      "path": "docs/STAGE60_MASTER_REPORT_UZ.md",
+      "size_bytes": 6899,
+      "sha256": "e054ba3b01dac69b020570efd8fa64f03f827112257c613557c3068a3feb7c0d"
+    },
+    {
+      "path": "docs/STAGE60_QA_REPORT_UZ.md",
+      "size_bytes": 6083,
+      "sha256": "4030368b2da215c8ff1bff4dad3405cc878a1f5d13e8a66a53a0d86f86cd1a12"
+    },
+    {
+      "path": "docs/STAGE60_RESOURCE_HUB_GUIDE_UZ.md",
+      "size_bytes": 4158,
+      "sha256": "d626511043b2ff8fbc92db59d7b738a20e920a6f4e962e27cfeb30c963c4070c"
+    },
+    {
+      "path": "docs/STAGE60_SOURCES_UZ.md",
+      "size_bytes": 3654,
+      "sha256": "174a0cf7bb2bc1129e31204d8d32918e0565139d698b74ff11d01e5fc84f44a9"
+    },
+    {
+      "path": "docs/STAGE63_QA.json",
+      "size_bytes": 2170,
+      "sha256": "4f75b8c19aabef6c485fa8162afec724141e8f9a0a7af62cb5509585cf36dff5"
+    },
+    {
+      "path": "docs/STAGE63_RESOURCE_AUDIT_UZ.md",
+      "size_bytes": 8746,
+      "sha256": "ec93f19be5e570b54a8808769c19356ca0308afa8eb7577cf37b6c572fbc5282"
+    },
+    {
+      "path": "docs/STAGE63_SOURCE_MAP_84_DAYS_UZ.csv",
+      "size_bytes": 50303,
+      "sha256": "4a1e74b55703eff05c2ef137b3c13e929572adc4dd3e56d95095434af94137cf"
+    },
+    {
+      "path": "docs/STAGE64_CURRICULUM_SOURCE_MAP_UZ.csv",
+      "size_bytes": 47637,
+      "sha256": "1bee07105896c7f7c76c64c5a3c8bed80bc23d94ed10b168c94953915612a8f3"
+    },
+    {
+      "path": "docs/STAGE64_HTTP_SMOKE.json",
+      "size_bytes": 19707,
+      "sha256": "e4fa11cae014b8fbc8fcdbdae666b6f0e97d1f6a28db084b9cc10f6edde7eca0"
+    },
+    {
+      "path": "docs/STAGE64_MASTER_REPORT_UZ.md",
+      "size_bytes": 4851,
+      "sha256": "2ec2d267e6944bcdca4d6ef1e1408f4e34951f285930d5b7f4bd67a844526b77"
+    },
+    {
+      "path": "docs/STAGE64_QA.json",
+      "size_bytes": 4237,
+      "sha256": "63318602e2454bd3645664cbb64aa6511af433ac6574513d63995fd98e8536dc"
+    },
+    {
+      "path": "docs/STAGE64_QA_REPORT_UZ.md",
+      "size_bytes": 3795,
+      "sha256": "4f1b10e1ded47fbd8a2c7c6797de3ae44d511049a6bbdc422936afe70a23b18f"
+    },
+    {
+      "path": "docs/STAGE64_SERVICE_WORKER_SIM.json",
+      "size_bytes": 1630,
+      "sha256": "3a0a9c52edee94debb0fdaa0298a86e537535fc64adb6b719350e7b50a4c9863"
+    },
+    {
+      "path": "docs/STAGE65_BACKUP_REGRESSION.json",
+      "size_bytes": 1948,
+      "sha256": "ba17c4a8600683ef61a91a57a2af8bdb60d0048c80569e62e10905b0447fd836"
+    },
+    {
+      "path": "docs/STAGE65_BROWSER_ACCEPTANCE.json",
+      "size_bytes": 2595,
+      "sha256": "f3cb8769042ac9556aee08e0407f84725e0acae41d2f6329f24a43c6b897ac26"
+    },
+    {
+      "path": "docs/STAGE65_BUILD_MANIFEST.json",
+      "size_bytes": 59075,
+      "sha256": "cc0f319d7beb41a9056be437228c8ae8f8574a1ad1fadfcaebd4f0f3f83b1e49"
+    },
+    {
+      "path": "docs/STAGE65_CURRICULUM_QA.json",
+      "size_bytes": 4693,
+      "sha256": "5f7a6327d514ea7ef62b393af6daa5f14c221b969faf858cafe3efa9ba99187a"
+    },
+    {
+      "path": "docs/STAGE65_HTTP_SMOKE.json",
+      "size_bytes": 16712,
+      "sha256": "0361e60dc23734c5bf831187cac77ead1f55d45173bd6927e7ea73f35fa8aae6"
+    },
+    {
+      "path": "docs/STAGE65_MASTER_REPORT_UZ.md",
+      "size_bytes": 5013,
+      "sha256": "641b2eaf5419cb6ddff3e0fa42bc1a87402f50b73313f7ac8565c06a31f33209"
+    },
+    {
+      "path": "docs/STAGE65_NODE_SYNTAX.json",
+      "size_bytes": 7383,
+      "sha256": "e14ca528b1ff02b45d51079e4b142a8adb54f21e502cd3d858a4baa7632810e7"
+    },
+    {
+      "path": "docs/STAGE65_QA_REPORT_UZ.md",
+      "size_bytes": 1645,
+      "sha256": "28b0297884469377bca799744247b6d810dd5ed42a18d504da711e846af30f3e"
+    },
+    {
+      "path": "docs/STAGE65_READING_SOURCE_MAP_UZ.csv",
+      "size_bytes": 13288,
+      "sha256": "91cf11cd6234370e5e2630199ddb67011358e3f757fa1a5b8183d9afc29db86c"
+    },
+    {
+      "path": "docs/STAGE65_READING_SOURCE_ONLY_QA.json",
+      "size_bytes": 42565,
+      "sha256": "788ca7548c755ade448ea655d05c31ce409f8a6ed13cc0d60a161f40fa03b1f5"
+    },
+    {
+      "path": "docs/STAGE65_RUNTIME_INTEGRATION.json",
+      "size_bytes": 1630,
+      "sha256": "c81af0de95206f774cbf5fa8a0893feea6a0bedfcad6ea77c7b83d6d04571968"
+    },
+    {
+      "path": "docs/STAGE65_RUNTIME_INTEGRATION_NOTES_UZ.md",
+      "size_bytes": 905,
+      "sha256": "2692b8a1bb912501285ad048118a81f4826fd9b7ce798eb049c1e8ec398a39c3"
+    },
+    {
+      "path": "docs/STAGE65_STAGE59_REGRESSION.json",
+      "size_bytes": 108,
+      "sha256": "8594ccbb0bba69ac2bbe11e0e483a533dd38c1bb83d53af9e30426a906f0e741"
+    },
+    {
+      "path": "docs/STAGE65_STAGE60_REGRESSION.json",
+      "size_bytes": 2593,
+      "sha256": "4f9e7ebc2fd3a558c77205153bcf28c60275c0ce05e9d8d0ca6f4a2660988ae5"
+    },
+    {
+      "path": "docs/STAGE66_BROWSER_ACCEPTANCE.json",
+      "size_bytes": 583,
+      "sha256": "54bdb4e45dfea8412d43887ff25693713832be3545b661351341529dd41c07fe"
+    },
+    {
+      "path": "docs/STAGE66_BUILD_MANIFEST.json",
+      "size_bytes": 1762,
+      "sha256": "f24145cf0764d3f1eac0c4ea556caa71108acc6ed25affe9a23caea225fcf05d"
+    },
+    {
+      "path": "docs/STAGE66_CONTRACT_QA.json",
+      "size_bytes": 4512,
+      "sha256": "a31c10c03607e886df3cb0216199ac0ef0f7607ca6b16f167a9447098a0ea105"
+    },
+    {
+      "path": "docs/STAGE66_HTTP_SMOKE.json",
+      "size_bytes": 16353,
+      "sha256": "bf053f254501b2003466a6b728f6a3e9cf83ddddd810f2dfb4369ff2c788fa1b"
+    },
+    {
+      "path": "docs/STAGE66_MASTER_REPORT_UZ.md",
+      "size_bytes": 7882,
+      "sha256": "dfe22a2756b11f02000e28c2a11a7d187cd212de4e5c84ef48553e9f4e9947f0"
+    },
+    {
+      "path": "docs/STAGE66_NODE_SYNTAX.json",
+      "size_bytes": 7690,
+      "sha256": "0e7f99bc20e8de056f965922896c0f1218b4d7f909a3a8002ab511e602ec896e"
+    },
+    {
+      "path": "docs/STAGE66_QA_SUMMARY.json",
+      "size_bytes": 2814,
+      "sha256": "638801a21151649c8c3ad22cfb3f8c172b7c7210620942fee6af6519c4103abc"
+    },
+    {
+      "path": "docs/STAGE66_READING_SERVICE_WORKER_COMPAT.json",
+      "size_bytes": 1672,
+      "sha256": "282b26575d4c54d8b9412dcc886632ada07b440d67b173e09b8e64fd5b95bf25"
+    },
+    {
+      "path": "docs/STAGE66_RUNTIME_TEST.json",
+      "size_bytes": 4259,
+      "sha256": "c9643b46be7c83d6e4c0b3756354188ece24c181386ab01dfe8baa3447d04aaf"
+    },
+    {
+      "path": "docs/STAGE66_SERVICE_WORKER_SIM.json",
+      "size_bytes": 716,
+      "sha256": "e9e34e7ba57dbb3fd550f0f765c98613f7ec83ce6fa38a72bdd2cdbb122592ce"
+    },
+    {
+      "path": "docs/STAGE66_SPEAKING_SOURCE_MAP_84_DAYS_UZ.csv",
+      "size_bytes": 27788,
+      "sha256": "ba42f41d7ae4c4264c342c1ae134d0f3a78973022198081941ce1f5433c7245c"
+    },
+    {
+      "path": "docs/STAGE67_BUILD_MANIFEST.json",
+      "size_bytes": 2272,
+      "sha256": "06fecb924b2887ab271d89fc198e42999dee5cbbf8d10261818b29169e856be0"
+    },
+    {
+      "path": "docs/STAGE67_CURRICULUM_QA.json",
+      "size_bytes": 4756,
+      "sha256": "62131219bc8230278cd1577ea57348370169d7df34b63f3a970d93ace4dca7fa"
+    },
+    {
+      "path": "docs/STAGE67_DATA_SYNC.json",
+      "size_bytes": 398,
+      "sha256": "b5f041f5282bd5098a2c51781878c5eb232d34e145a99469de015c75ddff76a4"
+    },
+    {
+      "path": "docs/STAGE67_HTTP_SMOKE.json",
+      "size_bytes": 18223,
+      "sha256": "3985bbd53ff1ccc482dc28adf4071b70f4d4d6053a189b404780fd0fb4bb78f0"
+    },
+    {
+      "path": "docs/STAGE67_NODE_SYNTAX.json",
+      "size_bytes": 5520,
+      "sha256": "c0bca5ee09d63abb756ff9aa8fd58cb5297d50e7f6d015e3c75343affaa082a7"
+    },
+    {
+      "path": "docs/STAGE67_QA_SUMMARY.json",
+      "size_bytes": 697,
+      "sha256": "58f5a20a8afc5121307609f928772a6c5e77fb109fd4fdd8caa3c52d19b72ef1"
+    },
+    {
+      "path": "docs/STAGE67_SERVICE_WORKER_SIM.json",
+      "size_bytes": 1516,
+      "sha256": "8d1b9e26f8da79feb8268ce0ac15ea537a68e662c526ca2e1d2e9f2b058a851f"
+    },
+    {
+      "path": "docs/STAGE67_TASK1_CONTRACT_QA.json",
+      "size_bytes": 4542,
+      "sha256": "0f59daca5be446196d1b2f85c9408784f6c911f463c226da18b6661a1808e1d6"
+    },
+    {
+      "path": "docs/STAGE67_TASK1_MASTERCLASS_UZ.md",
+      "size_bytes": 4513,
+      "sha256": "e3bf785bda914ac29e2e75498cc0c97ff8d27aa00c7b8ac7b0e5f7b10c7becaa"
+    },
+    {
+      "path": "docs/STAGE67_TASK1_QA_REPORT_UZ.md",
+      "size_bytes": 668,
+      "sha256": "167c11a77121d9653f76d9870d01045920a1f64858dca7ec9b32dae19b5ab14a"
+    },
+    {
+      "path": "docs/STAGE67_TASK1_SOURCE_MAP_84_DAYS_UZ.csv",
+      "size_bytes": 26179,
+      "sha256": "480d6767587c6453dbd78abe67a238c1ab26eae605c74748007107ee86927c9d"
+    },
+    {
+      "path": "docs/STAGE67_TASK1_SOURCE_POLICY_UZ.md",
+      "size_bytes": 969,
+      "sha256": "2e55f72ea1ce3723f2b71a2e8e29b8157f9904ce51601c9f52d7da6346f217a3"
+    },
+    {
+      "path": "docs/STAGE68_BUILD_MANIFEST.json",
+      "size_bytes": 2095,
+      "sha256": "93557a419957d0c374d6d804785a87c60cf6455a0c5f07581713dc86066e2773"
+    },
+    {
+      "path": "docs/STAGE68_MASTER_REPORT_UZ.md",
+      "size_bytes": 3938,
+      "sha256": "a95d228c14c8b0f4d1766eb25ad697ad6089499ffb6d26c67b4d18b13200e0c9"
+    },
+    {
+      "path": "docs/STAGE68_NODE_SYNTAX.json",
+      "size_bytes": 7696,
+      "sha256": "bb4cf22b51fd2e20167890d819e6f5095ef8e3a0931fa4ddb84d19b7631eef3a"
+    },
+    {
+      "path": "docs/STAGE68_QA_REPORT_UZ.md",
+      "size_bytes": 4468,
+      "sha256": "8d878a7f29960af4f1bc4694e53c98e2dcefba53a30c9b32914c1cafa0d7bcda"
+    },
+    {
+      "path": "docs/STAGE68_SERVICE_WORKER_SIM.json",
+      "size_bytes": 1511,
+      "sha256": "31fa86d933ee7a05375d1bb6a24186b352cda0567c74d94c9791a007dfcc2824"
+    },
+    {
+      "path": "docs/STAGE68_TASK2_CONTRACT_QA.json",
+      "size_bytes": 5122,
+      "sha256": "0de71c8cac96d7adab472d31a61c7fd1e83b466b687ee879886aebf315c09710"
+    },
+    {
+      "path": "docs/STAGE68_TASK2_MASTERCLASS_UZ.md",
+      "size_bytes": 6020,
+      "sha256": "1f3ce2062fd7b460741f45bb10f97b1bdb87b7063a71263e0df10da54695f1f3"
+    },
+    {
+      "path": "docs/STAGE68_TASK2_SOURCE_MAP_84_DAYS_UZ.csv",
+      "size_bytes": 18769,
+      "sha256": "8282e41df1541f0192c6aa7f6880c286980bad302cf1cb028b557abcb7533edd"
+    },
+    {
+      "path": "docs/STAGE68_TEST_RESULTS.json",
+      "size_bytes": 1812,
+      "sha256": "0c0c69a050573ca082cc98339d23325408b51c1bbfec855adb213f341b8454c4"
+    },
+    {
+      "path": "docs/STAGE69_BUILD_MANIFEST.json",
+      "size_bytes": 4081,
+      "sha256": "7334b0e6c01a2b42ea361e39d555de2f38bb40aabd2dcce51f3e64658560d67d"
+    },
+    {
+      "path": "docs/STAGE69_CURRICULUM_COMPATIBILITY_QA.json",
+      "size_bytes": 4803,
+      "sha256": "1c1364e14a330b04e1ee9840d2468e3d892c8f341f48b04ddf78a3070457be2d"
+    },
+    {
+      "path": "docs/STAGE69_QA_REPORT_UZ.md",
+      "size_bytes": 5283,
+      "sha256": "bf668884c43f85b7521596ca437bba16a0be149ad6e602b1f373f62691706ffd"
+    },
+    {
+      "path": "docs/STAGE69_RESOURCE_AUDIT_QA.json",
+      "size_bytes": 4856,
+      "sha256": "cc75ab5ebb51fac9032564f0a64751bf5f3d4867d8838c056fad0ff83804d06f"
+    },
+    {
+      "path": "docs/STAGE69_RESOURCE_AUDIT_UZ.md",
+      "size_bytes": 3543,
+      "sha256": "df8febe80ea99698e1a7723692e697956fecf1c6ebd165bdaf8880ccfbc9f607"
+    },
+    {
+      "path": "docs/STAGE69_RESOURCE_CATALOGUE_UZ.csv",
+      "size_bytes": 4776,
+      "sha256": "306e59c130c41285b2f7d5fc316e31d55c3ca6eeec93c207bed807599f7e0bce"
+    },
+    {
+      "path": "docs/STAGE69_RESOURCE_MAP_UZ.csv",
+      "size_bytes": 50742,
+      "sha256": "16eba4c2e176deef302eab24b259930fa2269b56f2a252cc104d92f1e88fd28e"
+    },
+    {
+      "path": "docs/STAGE69_RESOURCE_UI_QA.json",
+      "size_bytes": 1572,
+      "sha256": "56c8d854875c7e6eb9932d3afc55e3d8e490d0f057455226574cc858f141a9fb"
+    },
+    {
+      "path": "docs/STAGE70_BROWSER_ACCEPTANCE.json",
+      "size_bytes": 2542,
+      "sha256": "e8789804ff372b93f53d6e3eff4d3649df3bd6df32876afce40598caf58a895d"
+    },
+    {
+      "path": "docs/STAGE70_QA_REPORT_UZ.md",
+      "size_bytes": 4005,
+      "sha256": "c6c6d631b116c7922d7ba463a4dfbebd2a305f464936c84b9075f54853859faf"
+    },
+    {
+      "path": "docs/STAGE70_RUNTIME_QA.json",
+      "size_bytes": 2135,
+      "sha256": "ef844ae8fa80055862309104debedd862b55dac17fe0f995cfa2f8b4973aee9f"
+    },
+    {
+      "path": "docs/STAGE70_STATIC_QA.json",
+      "size_bytes": 3348,
+      "sha256": "e366f48574cb37cf5eaf90e214b359e9a6a2eb50d7e324a6d01ac6feb896dd8a"
+    },
+    {
+      "path": "docs/STAGE71_BROWSER_ACCEPTANCE.json",
+      "size_bytes": 2481,
+      "sha256": "3d13ca030b3c0e06d8a9dcc4b1e366f3b0c9c82b821ce77e29072e3c2daaaed0"
+    },
+    {
+      "path": "docs/STAGE71_HTTP_SMOKE.json",
+      "size_bytes": 14410,
+      "sha256": "34448cd465a87a884dbc93d810bd34027f841fc544641069c35403d28336a144"
+    },
+    {
+      "path": "docs/STAGE71_QA_REPORT_UZ.md",
+      "size_bytes": 4995,
+      "sha256": "e664c62b9de05ac9d080d03abb4643665c7e8ce1de48212a00f3f3fd7d366ce9"
+    },
+    {
+      "path": "docs/STAGE71_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 10850,
+      "sha256": "5ede4302004f5b2b5700cd7abfce35bd63a7a6240c9b7a80dbf2c7208eab4dc8"
+    },
+    {
+      "path": "docs/STAGE71_RUNTIME_QA.json",
+      "size_bytes": 3325,
+      "sha256": "40f8f3f5de0d50a5a63130320adec0e3e5746d4c21fce2db672006b208686e81"
+    },
+    {
+      "path": "docs/STAGE71_STATIC_QA.json",
+      "size_bytes": 4231,
+      "sha256": "2922c6f0486dc418d44af0fb6926e809dbcbc8effe45e8206b82bb007402022f"
+    },
+    {
+      "path": "docs/STAGE72_HTTP_SMOKE.json",
+      "size_bytes": 16194,
+      "sha256": "9f8287d248075b88e955e812c85894ca01f24f805959f94c699e303cb8501b0c"
+    },
+    {
+      "path": "docs/STAGE72_QA_REPORT_UZ.md",
+      "size_bytes": 6182,
+      "sha256": "7a8b3feb7dfe5f76617dd5eafc8d01fa4b2caf69f5ce206a1232472006d395bc"
+    },
+    {
+      "path": "docs/STAGE72_RUNTIME_QA.json",
+      "size_bytes": 3302,
+      "sha256": "a0cb382c1211ec8405042c7d3a4938862f87bba06e1fef3ba6c2f19df0eb997f"
+    },
+    {
+      "path": "docs/STAGE72_STATIC_QA.json",
+      "size_bytes": 4439,
+      "sha256": "864bdb8eecb633df797468ef4097cb1bab4b95d9d99070e66fb4d31f6582718d"
+    },
+    {
+      "path": "docs/STAGE73_CURRICULUM_COMPATIBILITY_QA.json",
+      "size_bytes": 4759,
+      "sha256": "6260044890e093270026d582c084a80845eb580ff0a9849140bb1406dc0a5210"
+    },
+    {
+      "path": "docs/STAGE73_HTTP_SMOKE.json",
+      "size_bytes": 19118,
+      "sha256": "558d098248faa9aae996ed270b456f79f1471110a5dd944441045fe9c2ab0ada"
+    },
+    {
+      "path": "docs/STAGE73_QA_REPORT_UZ.md",
+      "size_bytes": 3931,
+      "sha256": "385b4cd45c08d50fd6eae4385d04007f7570b550b94dca43d243c3e3b1991320"
+    },
+    {
+      "path": "docs/STAGE73_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17581,
+      "sha256": "8979bb1bd1ebeb77ffbf43e9d659c07f083b538ed12969db217b32fa1ad40738"
+    },
+    {
+      "path": "docs/STAGE73_STATIC_QA.json",
+      "size_bytes": 5330,
+      "sha256": "de9c0063f7266ae91e9e924a52d56efcae5f6fa697337d8879aa66e21a4b455f"
+    },
+    {
+      "path": "docs/STAGE73_TASK1_MASTERCLASS_UZ.md",
+      "size_bytes": 11367,
+      "sha256": "feb2150ea6b80af761ee2dc88c320cbe62ad7c96bb054edabdb3064aaa3696bc"
+    },
+    {
+      "path": "docs/STAGE73_TASK1_RUNTIME_QA.json",
+      "size_bytes": 2987,
+      "sha256": "c9ca449efff9bf00ada0df1bc393b848d17cbaa664521b58fd12c4ca8a0e13e4"
+    },
+    {
+      "path": "docs/STAGE74_HTTP_SMOKE.json",
+      "size_bytes": 17543,
+      "sha256": "d2d080f85714a4efde74744f3cf846497c86ad8821d55da686ed8cb049e51ecd"
+    },
+    {
+      "path": "docs/STAGE74_PLATFORM_QUALITY_SCORE_UZ.md",
+      "size_bytes": 3075,
+      "sha256": "b5ea69ed339ea7432af4f2647b0966f8911996b4eb3a9d850e77646983c0e591"
+    },
+    {
+      "path": "docs/STAGE74_QA_REPORT_UZ.md",
+      "size_bytes": 3938,
+      "sha256": "bd711e3aed54dbebc3394d6f90186cc67d7210829f3f00e34ccd3139d5e023c4"
+    },
+    {
+      "path": "docs/STAGE74_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17581,
+      "sha256": "8979bb1bd1ebeb77ffbf43e9d659c07f083b538ed12969db217b32fa1ad40738"
+    },
+    {
+      "path": "docs/STAGE74_STATIC_QA.json",
+      "size_bytes": 6043,
+      "sha256": "2c15aea5667049b4bac0b69ef53c0df2942b5f62ec82f82fff4a8432d3f3a338"
+    },
+    {
+      "path": "docs/STAGE74_TASK2_84_DAY_MAP.csv",
+      "size_bytes": 25378,
+      "sha256": "ac41cd03e18281502591cafd4dd72042cacd400f517fc3bacaa026eb1e450762"
+    },
+    {
+      "path": "docs/STAGE74_TASK2_MASTERCLASS_UZ.md",
+      "size_bytes": 14238,
+      "sha256": "936d05b2cbcedb53300379d45c57bb49918ec1682e83167eee99342f8754634a"
+    },
+    {
+      "path": "docs/STAGE74_TASK2_SOURCE_INDEX.csv",
+      "size_bytes": 3187,
+      "sha256": "c80c2668a7e03b0426478a859a478aff95d030a25284b8e9397722f03ae98df3"
+    },
+    {
+      "path": "docs/STAGE75_HTTP_SMOKE.json",
+      "size_bytes": 18399,
+      "sha256": "3abc0437908383dd4749e3a1897e1e14a55b059c8072a99bd09486ba3ea748f4"
+    },
+    {
+      "path": "docs/STAGE75_PLATFORM_QUALITY_SCORE_UZ.md",
+      "size_bytes": 2621,
+      "sha256": "fed9945dd83791ae4e0f91fb5120299fe17ffd3c876ae6714a59967b7e6081fd"
+    },
+    {
+      "path": "docs/STAGE75_QA_REPORT_UZ.md",
+      "size_bytes": 3716,
+      "sha256": "55741ee3246074ded7767d61d3df64764e615ee112fcd8f79fa3b24e7aa3d478"
+    },
+    {
+      "path": "docs/STAGE75_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 16518,
+      "sha256": "3352b23484a0ee932c5f338e19e360fbddffda1bfa155dc1bf3a1006b6b10bb5"
+    },
+    {
+      "path": "docs/STAGE75_RUNTIME_QA.json",
+      "size_bytes": 3619,
+      "sha256": "3a033d16276772064ecdab2b2256e8070802cbfa89cc88b72fbfd321438590e5"
+    },
+    {
+      "path": "docs/STAGE75_STATIC_QA.json",
+      "size_bytes": 5721,
+      "sha256": "dd1c0dffbda8b6da9093d984cb854fd2f3094d6c61d1a419549d715a17e8af91"
+    },
+    {
+      "path": "docs/STAGE75_USER_GUIDE_UZ.md",
+      "size_bytes": 1815,
+      "sha256": "dfb4aeb21ed5f7430681abfbac7fc2b6dc93c06e5acce226532d96ac295f1c21"
+    },
+    {
+      "path": "docs/STAGE76_BROWSER_ACCEPTANCE.json",
+      "size_bytes": 482,
+      "sha256": "266999fd2dcf7a4a3f56cf2c16af7e2f74b192fa72f02aa2e95f56031c4df589"
+    },
+    {
+      "path": "docs/STAGE76_BUILD_PREFLIGHT.json",
+      "size_bytes": 2325,
+      "sha256": "73fb37e152a857c79c4ace9c28ecfa75573b144d3318d0ba69e0334931637ac3"
+    },
+    {
+      "path": "docs/STAGE76_HTTP_SMOKE.json",
+      "size_bytes": 18425,
+      "sha256": "e6d5f861d26fff4c5e3e4db8dd0d01d3f30e14e08cb7361aeacfd970e846b6ba"
+    },
+    {
+      "path": "docs/STAGE76_QA_REPORT_UZ.md",
+      "size_bytes": 5345,
+      "sha256": "dd00a89b1c2ad3b0873fd4e15af67136187f5e08e51f942846e39927049e6c05"
+    },
+    {
+      "path": "docs/STAGE76_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17207,
+      "sha256": "82e37091c77888b3c69e8bf4b0c4d07de482e485b216b8698ad932fb9f1b9426"
+    },
+    {
+      "path": "docs/STAGE77_78_QA_REPORT_UZ.md",
+      "size_bytes": 5481,
+      "sha256": "5f8cb78dbffdb63f4bb3f81fcfd89933ad0989e0d087830a0ae7d536a06d9301"
+    },
+    {
+      "path": "docs/STAGE78_BUILD_PREFLIGHT.json",
+      "size_bytes": 3372,
+      "sha256": "393341bfef7a5001627fe0c7a890b77c3d7ca616efa40c1db26e4b5b120b8363"
+    },
+    {
+      "path": "docs/STAGE78_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17581,
+      "sha256": "8979bb1bd1ebeb77ffbf43e9d659c07f083b538ed12969db217b32fa1ad40738"
+    },
+    {
+      "path": "docs/STAGE79_80_QA_REPORT_UZ.md",
+      "size_bytes": 6503,
+      "sha256": "75792bc1cc8035fddefb33f2343f5cc52af2def38d688d4493fb3374cd112f86"
+    },
+    {
+      "path": "docs/STAGE79_SOURCE_VERIFICATION_UZ.md",
+      "size_bytes": 2827,
+      "sha256": "19dbbf6f5eeef6d9675b68973669f7f0e2f2a529acc9670c8313794224f27912"
+    },
+    {
+      "path": "docs/STAGE80_BUILD_PREFLIGHT.json",
+      "size_bytes": 5278,
+      "sha256": "5d58dde9ceaf96b771208fe4bde80ea1d95577c13ca409b8256e4f1069ea519c"
+    },
+    {
+      "path": "docs/STAGE80_HTTP_SMOKE.json",
+      "size_bytes": 3535,
+      "sha256": "5e6f01aaecf8fe532af28a611ecce31c6fa32431363236e85e3b63ff67e86c49"
+    },
+    {
+      "path": "docs/STAGE80_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17757,
+      "sha256": "d361becd6a7bd70c35e0ff1af3fc7d091044cd24bfcd1afd0c6f97ea16abdf06"
+    },
+    {
+      "path": "docs/STAGE81_82_QA_REPORT_UZ.md",
+      "size_bytes": 4968,
+      "sha256": "c2c687a5a6ca57fd7c1081233c5474a1e307591a1f85504b2c380e3dbdce820a"
+    },
+    {
+      "path": "docs/STAGE81_SOURCE_VERIFICATION_UZ.md",
+      "size_bytes": 4399,
+      "sha256": "3ec9e1c4dd12df5f213756f9797136c4527d88c2d750e2912c66251c722648ae"
+    },
+    {
+      "path": "docs/STAGE81_WEEKLY_LISTENING_SOURCE_MAP.csv",
+      "size_bytes": 4414,
+      "sha256": "926bc0c15e7180a048abf744766dd783e9801a2a5a11385cded5140f036e93c3"
+    },
+    {
+      "path": "docs/STAGE82_BUILD_PREFLIGHT.json",
+      "size_bytes": 8443,
+      "sha256": "d0f9376c318b039558a0b9ccf12b97d1d1fa266cac8c8d5a77108ee759524f40"
+    },
+    {
+      "path": "docs/STAGE82_HTTP_SMOKE.json",
+      "size_bytes": 4514,
+      "sha256": "d1d149236bfe830c06f194aa526728613be1f081a00fb69105a6ed8a402ab85d"
+    },
+    {
+      "path": "docs/STAGE82_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 17957,
+      "sha256": "4cbeb1ba98df8b644d8a1075523f7004cf294cc3c31865b82bf40f597a34304a"
+    },
+    {
+      "path": "docs/STAGE83_SOURCE_BRIDGE_QA.json",
+      "size_bytes": 1681,
+      "sha256": "653d9c8a5d0e5e2cf613f3f3e8e5532eaf5e54811761740c7e4ca0cf9665a6dc"
+    },
+    {
+      "path": "docs/STAGE84_BUILD_PREFLIGHT.json",
+      "size_bytes": 11273,
+      "sha256": "5a28c03d39370bcdb70689f944232a160eba6448c4965eac0543145c44ae0a68"
+    },
+    {
+      "path": "docs/STAGE84_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 18702,
+      "sha256": "60183954500d2f9462aa55db10b9bc57f26ffd73f4fddf0bfe3fde87ff4b9001"
+    },
+    {
+      "path": "docs/STAGE84_RUNTIME_QA.json",
+      "size_bytes": 2388,
+      "sha256": "eccf0510df193962ad266bea39b673937afd43ccb968d4750813c8e1125498a8"
+    },
+    {
+      "path": "docs/STAGE85_SOURCE_BRIDGE_QA.json",
+      "size_bytes": 1766,
+      "sha256": "b3715bae2f8c077e803ccfc848d1496ba0ed1ff29f1ea171a928df02095ebfce"
+    },
+    {
+      "path": "docs/STAGE86_HTTP_SMOKE.json",
+      "size_bytes": 2968,
+      "sha256": "6589e3c361c7c476110cd7872927c715f58274ed6e997de0970c2a8a2915b0e1"
+    },
+    {
+      "path": "docs/STAGE86_PREFLIGHT.json",
+      "size_bytes": 5839,
+      "sha256": "0317e17cf6f4dfe8c80838c2757ce8a03dd5a30b38b205638b92313911e35d59"
+    },
+    {
+      "path": "docs/STAGE86_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 19610,
+      "sha256": "6e120303498050649ba90312f55cb24fedc0b17b9dc7c15b2af1d9704433c01b"
+    },
+    {
+      "path": "docs/STAGE86_WRITING_STUDIO_QA.json",
+      "size_bytes": 2863,
+      "sha256": "219ba24f8305ae2c892a5d576a270b74e7bd16956fd50049748c8a8526711d1d"
+    },
+    {
+      "path": "docs/STAGE87_88_HTTP_SMOKE.json",
+      "size_bytes": 4523,
+      "sha256": "84c41e2753bb268d07a6e6aa0c842bc6c3b60f51a947af88ff45fa44887bd967"
+    },
+    {
+      "path": "docs/STAGE87_88_PREFLIGHT.json",
+      "size_bytes": 8138,
+      "sha256": "b21790fbdd1dea35244c056d2187cddf1fee54fdc1bd789330fd415242310efa"
+    },
+    {
+      "path": "docs/STAGE87_88_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 21028,
+      "sha256": "f8f046ec92ec6ff36f5c456970b4802c20159bad391260ecce12937428fe14ea"
+    },
+    {
+      "path": "docs/STAGE89_90_HTTP_SMOKE.json",
+      "size_bytes": 5940,
+      "sha256": "3af47b4d3954cc3b38bbb0c3cadf6bddd3c4b2edae35df2131e890ee219b2695"
+    },
+    {
+      "path": "docs/STAGE89_90_RELEASE_CHECK_HARNESS.json",
+      "size_bytes": 22756,
+      "sha256": "c2bf32499a8395b50accc02cca393a3f64573c9270c7712b9d6c1abfd7ef01c7"
+    },
+    {
+      "path": "docs/STATIC_QA_50_2_ARCHIVE.json",
+      "size_bytes": 6083,
+      "sha256": "359bf966e2ab34e27baf7bdfb258c776e8d651b7737c1bf9aaf17944f5c9d980"
+    },
+    {
+      "path": "docs/STATIC_QA_51_0_56_ARCHIVE.json",
+      "size_bytes": 7636,
+      "sha256": "91abc5f8a9690c084b12f88a3662adeba14a321d6075e95a51faa313688b4c13"
+    },
+    {
+      "path": "docs/STATIC_QA_51_0_ARCHIVE.json",
+      "size_bytes": 8490,
+      "sha256": "705df6a5a4aaf08680ea5ee4d9b4e62af45df8108261ea8bce60241d454433ef"
+    },
+    {
+      "path": "docs/STATIC_QA_51_1.json",
+      "size_bytes": 8781,
+      "sha256": "ed6275931725631b5ade9ddcf829c544e3f0caf935e313cdf0529c0694f29ffc"
+    },
+    {
+      "path": "docs/STATIC_QA_52_0.json",
+      "size_bytes": 9858,
+      "sha256": "9ed82d0a6ce2423d8c820bc1390b275e1b1f109f63d952f7ec81b604a1de3cd1"
+    },
+    {
+      "path": "docs/STATIC_QA_54_0.json",
+      "size_bytes": 7380,
+      "sha256": "e408be701f9f3ad054a2481a0ab2610bf4416dc4c2803e7006a2aedb3eb17e6e"
+    },
+    {
+      "path": "docs/STATIC_QA_55_0.json",
+      "size_bytes": 8401,
+      "sha256": "35b41802a32d731dbc7639989d8ccdcea3c14629de4b62e1d666d7e62e211691"
+    },
+    {
+      "path": "docs/STATIC_QA_56_0.json",
+      "size_bytes": 8224,
+      "sha256": "6242eafe80d4ee42cf5b365932e75313e0c808509ade758bf0f13154ba038008"
+    },
+    {
+      "path": "docs/STATIC_QA_57_0.json",
+      "size_bytes": 9879,
+      "sha256": "643d1b10ea16d60a0d7add5c67799b9261c5dab4f0c7b19626825cabddd23d75"
+    },
+    {
+      "path": "docs/STATIC_QA_58_0.json",
+      "size_bytes": 1380,
+      "sha256": "787905db898fddfb71447d63b9df8bcd60505eeb1c0859f3e74f2d57414a514c"
+    },
+    {
+      "path": "docs/STATIC_QA_59_0.json",
+      "size_bytes": 2944,
+      "sha256": "3b5e1c0af2107783023a2b631a6cc669b0b89e4edce0f757a469f3c62da7e711"
+    },
+    {
+      "path": "docs/STATIC_QA_60_0.json",
+      "size_bytes": 3655,
+      "sha256": "97b2733028d2c03a1f6ec25ec00573edc7d3f85c53dd2636976c6257528159ee"
+    },
+    {
+      "path": "docs/TARGET_REPOSITORY_STATUS_UZ.md",
+      "size_bytes": 1857,
+      "sha256": "4f8f47892990871778c738792ebb939ff1775af67b7b5070995955aba03ebf76"
+    },
+    {
+      "path": "docs/VOCABULARY_POLICY_UZ.md",
+      "size_bytes": 1222,
+      "sha256": "bc800b0a7848af7b550bc5d15637736bf313e3d369835a861c07d18490606769"
+    },
+    {
+      "path": "docs/historical/README.md",
+      "size_bytes": 678,
+      "sha256": "2377e496d6190aa58fc0509505a9ab595180ec726196163c711cd4f2c33a5a23"
+    },
+    {
+      "path": "docs/historical/STAGE68_HTTP_SMOKE_PRE_STAGE74.json",
+      "size_bytes": 17751,
+      "sha256": "147344291cf6eae9b470a1fd372287b6f1fb061c1a419115e050aaec1c6df7e5"
+    },
+    {
+      "path": "docs/historical/STAGE69_HTTP_SMOKE_PRE_STAGE74.json",
+      "size_bytes": 18229,
+      "sha256": "b137cb355a6290d2bb35cf597f444139b3b68d78f131d8df0e23cd02c4f961fd"
+    },
+    {
+      "path": "favicon.svg",
+      "size_bytes": 297,
+      "sha256": "aa99863126d675c8a3d26b4b93adfecd20205cfb78ceb2acc17940c6f856476b"
+    },
+    {
+      "path": "icons/icon-192-maskable.png",
+      "size_bytes": 5046,
+      "sha256": "761b0cf1e29633c543333b8bf03d03f4aa9c3a890cbc0cbdea3c8de3d2acb628"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "size_bytes": 7582,
+      "sha256": "7c95acb0ffc745469cae4823d67b333ed43a2e1453af35f7fb8a41336ab5a0ce"
+    },
+    {
+      "path": "icons/icon-512-maskable.png",
+      "size_bytes": 12418,
+      "sha256": "e69ba39457afe2d2a3ecc2e332df2c2986edc0305b41a072f6ac568c37a462e1"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "size_bytes": 21985,
+      "sha256": "6e39334257ef68071b5e1c8504b1924678e7c3aeba5ccf82878d469f6cc1b9f1"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 4061,
+      "sha256": "e9739a715a9c107d88a5371ff1932595795284c459f4f38623cef8bf1bf0c3b7"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size_bytes": 1184,
+      "sha256": "58d36fce9d3700054e735d727afd64720dc9dc35775e81b0dde1319d4f8dc524"
+    },
+    {
+      "path": "release-check.html",
+      "size_bytes": 2408,
+      "sha256": "02b42cd01f956f3f0e32c70d92a9fc1afbdeaf5c080bfdf647056e3a2fdb63cb"
+    },
+    {
+      "path": "sw.js",
+      "size_bytes": 11875,
+      "sha256": "6ebba7ea8e4c945984d120b5cf1fec2efdc819e0440261dbbbf430ada800e21e"
+    },
+    {
+      "path": "tests/run_architecture_contract_54.js",
+      "size_bytes": 3815,
+      "sha256": "dae46b8592b7ac4bb03c671490ba54c3a1f630d6afbb87b78838e93a84923cff"
+    },
+    {
+      "path": "tests/run_architecture_contract_56.js",
+      "size_bytes": 3851,
+      "sha256": "911adfe897b40dc4be3fe92e5676686115c89fa929cda96fd0f57169600ce907"
+    },
+    {
+      "path": "tests/run_architecture_contract_57.js",
+      "size_bytes": 3827,
+      "sha256": "7e713108ea2390d35d378b916d3e3b1b85d6d4db7255741f5a7cf48c1cd4f149"
+    },
+    {
+      "path": "tests/run_architecture_contract_58.js",
+      "size_bytes": 4413,
+      "sha256": "0b523289a51fc03ced115f3a882a5a57f1d6fd5af3f1ef1c5915891713033931"
+    },
+    {
+      "path": "tests/run_architecture_contract_59.js",
+      "size_bytes": 6119,
+      "sha256": "0db535bf4c6914c4ddbeb93ad2a291a95b3bc5834a275199519c0500cfbf580b"
+    },
+    {
+      "path": "tests/run_architecture_contract_60.js",
+      "size_bytes": 6858,
+      "sha256": "2f64782e9e82cd5aa76844c6b0eb689a0011617de5af71f83c35247055bf0b5c"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_55.js",
+      "size_bytes": 15382,
+      "sha256": "fb2df46a3359ffc5976f8a12048aeb4a7506fc4d08f8a07bbe91753e94bf0bc3"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_56.js",
+      "size_bytes": 15394,
+      "sha256": "ab16eca0f12e164989edd60add3026cebfed4b83d1eb5b4ca9b7a6220d55e273"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_57.js",
+      "size_bytes": 15382,
+      "sha256": "752dd027db6454cb85852bae206522f216a7675cad0ededeeec8917bf9852cf7"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_58.js",
+      "size_bytes": 15720,
+      "sha256": "8b05d3c37540e92d0965ef34ac4bb3e35fab2a6f8cfac48e42aa4f4beb11f5e1"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_59.js",
+      "size_bytes": 16064,
+      "sha256": "9ba2ca749c806f280e5adb0dfe08f9f546d771109df499827e8ed34961d36bef"
+    },
+    {
+      "path": "tests/run_backup_manager_tests_60.js",
+      "size_bytes": 17157,
+      "sha256": "649b0cfb2cac395dd3a101cd8bced60bba903eeab42ba47f19b525b8cc4ec886"
+    },
+    {
+      "path": "tests/run_browser_acceptance_54.py",
+      "size_bytes": 15480,
+      "sha256": "9fe4a8492ac660a7226dc866182d0f266b81fd54a873d6d00b24d156e63022d8"
+    },
+    {
+      "path": "tests/run_browser_acceptance_55.py",
+      "size_bytes": 17466,
+      "sha256": "5d254cfc06f2c37924b054a0b80b93702099cac95f621a881f661324058a1daf"
+    },
+    {
+      "path": "tests/run_browser_acceptance_56.py",
+      "size_bytes": 25095,
+      "sha256": "8a5f16119f0374cc260a834efe6b85777d2b25650551808e8016ab86ef149600"
+    },
+    {
+      "path": "tests/run_browser_acceptance_57.py",
+      "size_bytes": 25074,
+      "sha256": "bc2866b116e0f5d8138aa5a71d501b4c04e1ede83c282435177d09f81051b370"
+    },
+    {
+      "path": "tests/run_browser_acceptance_58.py",
+      "size_bytes": 18384,
+      "sha256": "e4f28807c2ff6f33527ed199ec9756aa5c0bc54d046f0d8dbad400cb0273d5a6"
+    },
+    {
+      "path": "tests/run_browser_acceptance_59.py",
+      "size_bytes": 27623,
+      "sha256": "7cb331bb6cb509520b14252be55df84e9397ba9018f77a507325f03176971cca"
+    },
+    {
+      "path": "tests/run_browser_acceptance_60.py",
+      "size_bytes": 39070,
+      "sha256": "1c142dd8279adeff7f3f9a2a8c1a6988b1a5ee7a8a9ba7cd14df78c8dafca8e4"
+    },
+    {
+      "path": "tests/run_final_goat_ci.py",
+      "size_bytes": 3204,
+      "sha256": "d448317bfb6451882c75a6663e5f73cacf1182bbc277ca8911a7640960078924"
+    },
+    {
+      "path": "tests/run_final_goat_http_smoke.py",
+      "size_bytes": 4023,
+      "sha256": "75a39e54ca79c2c7382f01e419400f508fbd41ef7856a578efacc1fd23f625ee"
+    },
+    {
+      "path": "tests/run_final_goat_preflight.py",
+      "size_bytes": 8697,
+      "sha256": "97a4819ddc9111ab18a153ee55a352bcd6e9dd7d57977ce7253527da773a1535"
+    },
+    {
+      "path": "tests/run_final_goat_release_check.js",
+      "size_bytes": 2415,
+      "sha256": "64e7d2100eb898da28376145cd4a552a774a99de6448417c1e90ffaf18958b08"
+    },
+    {
+      "path": "tests/run_http_smoke.py",
+      "size_bytes": 2239,
+      "sha256": "bef8538a07656988f2a37252282ab63c0c42b6e6f76333ed40ca876f10f40545"
+    },
+    {
+      "path": "tests/run_http_smoke_52.py",
+      "size_bytes": 2239,
+      "sha256": "657dda3aaf239e7c840ec358c22fa7b425d6d9a59ebd566a3a1e55ba53c3e439"
+    },
+    {
+      "path": "tests/run_http_smoke_54.py",
+      "size_bytes": 2664,
+      "sha256": "88fe0a71d37583ad9b72d118c6b211b6d16ae7e0654ff1ba39210a245f39a592"
+    },
+    {
+      "path": "tests/run_http_smoke_55.py",
+      "size_bytes": 2708,
+      "sha256": "121f8f264c1d79b1bedee592e64a1a2c60d066e7acac61cb464ae81a080c9a49"
+    },
+    {
+      "path": "tests/run_http_smoke_56.py",
+      "size_bytes": 2774,
+      "sha256": "b0aee14323e36218788901c99a8e3a3dc5d22fadbabe1e657ea80e2244df0d33"
+    },
+    {
+      "path": "tests/run_http_smoke_57.py",
+      "size_bytes": 2840,
+      "sha256": "d30233bdc9ea06bb17c91985255861ed12298320069855b61949102f81fd3bd5"
+    },
+    {
+      "path": "tests/run_http_smoke_58.py",
+      "size_bytes": 2938,
+      "sha256": "a266d650759a451d8a0bf17b1ff5d40d9d3deb2ab110bc7a123c7d5a1afa8f8b"
+    },
+    {
+      "path": "tests/run_http_smoke_59.py",
+      "size_bytes": 3017,
+      "sha256": "20c6127c6466c42f990acf86d9f75ad2360eef0f00d13d1f4d15bfca8471b341"
+    },
+    {
+      "path": "tests/run_http_smoke_60.py",
+      "size_bytes": 3094,
+      "sha256": "37af6992244f4bc71bbc47385cfd291abab66615a6dda63469a4910a73eded58"
+    },
+    {
+      "path": "tests/run_node_syntax_59.py",
+      "size_bytes": 913,
+      "sha256": "b5950d01550491a36dfbc9c16ee818e3f6ccbcf18fc4dc937cc7eb24c7f8a973"
+    },
+    {
+      "path": "tests/run_node_syntax_60.py",
+      "size_bytes": 910,
+      "sha256": "4f0e3dd000173edf8924e39c38683280993de867145ce0bf9f8d7d645bcd9437"
+    },
+    {
+      "path": "tests/run_release_check_harness_57.js",
+      "size_bytes": 5076,
+      "sha256": "628a7c71a906a32464a6e4397764afa5c453a45960589284037ab42a691e77e9"
+    },
+    {
+      "path": "tests/run_release_check_harness_58.js",
+      "size_bytes": 5388,
+      "sha256": "40c1545636f10954cfbe43c796de4f0b9fbca748169af5cb2b55a801ff30fd1f"
+    },
+    {
+      "path": "tests/run_release_check_harness_59.js",
+      "size_bytes": 5680,
+      "sha256": "43e55c72c7fc2169655e16710f4af710bdbe466d94f90e9e481c527d96921716"
+    },
+    {
+      "path": "tests/run_release_check_harness_60.js",
+      "size_bytes": 6659,
+      "sha256": "762da6ff9287b7d36cf4b0fcfa98b368de7499986ca9f72ac997e0865f6e0d21"
+    },
+    {
+      "path": "tests/run_service_worker_sim_54.js",
+      "size_bytes": 6767,
+      "sha256": "fdd31d5df57f25f15b469fb8145567775a589a62dcb0e72a557af8937dbd7196"
+    },
+    {
+      "path": "tests/run_service_worker_sim_55.js",
+      "size_bytes": 6812,
+      "sha256": "2da9b54c801cd6947c6666b8eed262c77f874934f1f33a70be297c569c3b6362"
+    },
+    {
+      "path": "tests/run_service_worker_sim_56.js",
+      "size_bytes": 8462,
+      "sha256": "1fe466228498d35219b07fe2d432c040cb65ad72f49e58291f4375c9577859b1"
+    },
+    {
+      "path": "tests/run_service_worker_sim_57.js",
+      "size_bytes": 8826,
+      "sha256": "13a9f38f9aaa94d302032c3ef53dd18f69d8416fa132688725d6aaffb21b71db"
+    },
+    {
+      "path": "tests/run_service_worker_sim_58.js",
+      "size_bytes": 8961,
+      "sha256": "d568fee9c50a7956b733d42e0ae950e3ba0a84187a8063b9803009a5dbd148f8"
+    },
+    {
+      "path": "tests/run_service_worker_sim_59.js",
+      "size_bytes": 9042,
+      "sha256": "e443d7febe15007197472eb3bcb63ed5584b5606c71715f5c1185f5e2bec89ff"
+    },
+    {
+      "path": "tests/run_service_worker_sim_60.js",
+      "size_bytes": 9139,
+      "sha256": "0374fbe92a95fc24f7d25ed639e990ae71fa3e2843ee47989c0ae08c73daa8ec"
+    },
+    {
+      "path": "tests/run_service_worker_sim_final_goat.js",
+      "size_bytes": 5963,
+      "sha256": "f999531f9d4d692967af2ef13063a7dfe547bb785893b18094579adb4997ffc3"
+    },
+    {
+      "path": "tests/run_stage59_scoring_engine.js",
+      "size_bytes": 10650,
+      "sha256": "6dd79e341d62fc0df8952309ca7a9f4df599330997d0ddbc1e80126dab9a67b9"
+    },
+    {
+      "path": "tests/run_stage60_listening_engine.js",
+      "size_bytes": 5721,
+      "sha256": "3b8946c4a86844ab40565932f59236a96948e833f809c01a596ff06f46775cd2"
+    },
+    {
+      "path": "tests/run_stage64_curriculum.py",
+      "size_bytes": 8783,
+      "sha256": "23469c4ca6d6d6a2a8c8993c33f5080415bf3512db33c07c7e9f62b1c51bb922"
+    },
+    {
+      "path": "tests/run_stage64_http_smoke.py",
+      "size_bytes": 3582,
+      "sha256": "6db0be626908193503a6b72c081b272ba0b500c354c227152002a4f2152f5282"
+    },
+    {
+      "path": "tests/run_stage64_service_worker_sim.js",
+      "size_bytes": 9260,
+      "sha256": "ea9c38991723f624b476f4b5b88a84189c99c9c378127923fa1ebcad469de7e7"
+    },
+    {
+      "path": "tests/run_stage65_browser_acceptance.py",
+      "size_bytes": 4762,
+      "sha256": "e179c8b9742dc26bc9e3c2cb9367ac38235e6cfef620346cd7df7f79ae8d2af3"
+    },
+    {
+      "path": "tests/run_stage65_curriculum.py",
+      "size_bytes": 8493,
+      "sha256": "eb81ca2396b8f09f5afd7839f99c29ca1b14297502e9205b494b290249823a59"
+    },
+    {
+      "path": "tests/run_stage65_http_smoke.py",
+      "size_bytes": 3366,
+      "sha256": "06a7ad76a473ab8b2b5adde5cbb11043049a5d94af0d71b23b972039d484d7be"
+    },
+    {
+      "path": "tests/run_stage65_node_syntax.py",
+      "size_bytes": 1048,
+      "sha256": "2fb9d10d115905a75b90fc4efa12c1444e84d13971fe329ad3280965a01fc302"
+    },
+    {
+      "path": "tests/run_stage65_reading_tests.js",
+      "size_bytes": 6167,
+      "sha256": "5acc3c1450c48de13d032ae8211b3530a2cdd43659fb066c2ab126f0cad8bd47"
+    },
+    {
+      "path": "tests/run_stage65_runtime_integration.js",
+      "size_bytes": 4492,
+      "sha256": "a7d2fc121edd918b9a542ac40bb0965f09ba828079c502045860cb9b391c49b7"
+    },
+    {
+      "path": "tests/run_stage65_service_worker_sim.js",
+      "size_bytes": 9705,
+      "sha256": "fade0aa6792686f8a9bb930b8a23358fa6591f1341538133fb52c69b28b79c85"
+    },
+    {
+      "path": "tests/run_stage66_browser_acceptance.py",
+      "size_bytes": 7452,
+      "sha256": "91091db4a4bd829125a17b19e5c799711ef09d60ded8b61a8070c4da45d8bada"
+    },
+    {
+      "path": "tests/run_stage66_contract.js",
+      "size_bytes": 10056,
+      "sha256": "acb2012303ae2c143d5dac237c78ffb93c8672868509f4f6d93594ed89de2ed6"
+    },
+    {
+      "path": "tests/run_stage66_http_smoke.py",
+      "size_bytes": 4002,
+      "sha256": "18035d00d12dd47d886b3e5edaf91316b6e52720bb6a30295edbc7a117f79e39"
+    },
+    {
+      "path": "tests/run_stage66_node_syntax.py",
+      "size_bytes": 1254,
+      "sha256": "187e11e3606dfb1b9228738d3dd8861fd7c51b10de5e3841fce9bc90d02f4460"
+    },
+    {
+      "path": "tests/run_stage66_service_worker_sim.js",
+      "size_bytes": 4594,
+      "sha256": "d904393217eed2e3a2b8d7726196434250228cd48d2215924b8e63f8fcef9541"
+    },
+    {
+      "path": "tests/run_stage66_speaking_studio.js",
+      "size_bytes": 9788,
+      "sha256": "eb4f47a992e9366aed82550e5f75f6956186bd9b384d970bf0c48696e38b2e60"
+    },
+    {
+      "path": "tests/run_stage67_curriculum.py",
+      "size_bytes": 9802,
+      "sha256": "5d58bac59c7910cbee07f0882ff9fab56137f8c51305becf05d4d57a1a6127b9"
+    },
+    {
+      "path": "tests/run_stage67_http_smoke.py",
+      "size_bytes": 5016,
+      "sha256": "8f1d370deda1f6c9ceeb0a660d75ed67524b20788a8d83d829c0435c99a6e789"
+    },
+    {
+      "path": "tests/run_stage67_node_syntax.py",
+      "size_bytes": 1260,
+      "sha256": "8ddc32a9ff1507e99e2876960365af079d23887d84cf3935c73aeda6b30f8324"
+    },
+    {
+      "path": "tests/run_stage67_release_contract.js",
+      "size_bytes": 10420,
+      "sha256": "6713e7d42efb5949c7037d2feb10d68f785a50f861d3bebf12d13c5d16eefb8f"
+    },
+    {
+      "path": "tests/run_stage67_service_worker_sim.js",
+      "size_bytes": 5070,
+      "sha256": "62bdbd54547908781f8e9370989c18a7567c89ef249e5d54ccecfc7508795090"
+    },
+    {
+      "path": "tests/run_stage67_task1.js",
+      "size_bytes": 9397,
+      "sha256": "06ccd3822511163053430f1d3b09b7786e1709c4bb7b43929be170909d7358fb"
+    },
+    {
+      "path": "tests/run_stage68_task2_contract.js",
+      "size_bytes": 13656,
+      "sha256": "275cca38caac3980afacd70942ba50193324f345fb003cf45126adde695eea67"
+    },
+    {
+      "path": "tests/run_stage69_resource_audit.py",
+      "size_bytes": 9551,
+      "sha256": "fa532c85a112e8f77ecfc0585ca9b60bcbee0e45d91beea059664294e766200a"
+    },
+    {
+      "path": "tests/run_stage69_resource_ui.js",
+      "size_bytes": 5212,
+      "sha256": "7095b02ffa53723d4859df432dcc3f6ea65c5692fbe30c045631e6603532e539"
+    },
+    {
+      "path": "tests/run_stage70_browser_acceptance.py",
+      "size_bytes": 7572,
+      "sha256": "4f6c099bf5b1ff1075f4ce2ec3e16a1d014e1f5fa0514e56f3c06da55c413394"
+    },
+    {
+      "path": "tests/run_stage70_reading_intelligence.js",
+      "size_bytes": 4690,
+      "sha256": "5f04092a228e7ce9825086ed3e327887f7e1ebcbffcead7d807f872fbaed1eca"
+    },
+    {
+      "path": "tests/run_stage70_static_qa.py",
+      "size_bytes": 6284,
+      "sha256": "001948efe769781ab54ee2731c07e0c095ca18404ec36c6269fd37a7e59cfe53"
+    },
+    {
+      "path": "tests/run_stage71_browser_acceptance.py",
+      "size_bytes": 6722,
+      "sha256": "b887ffb29ef1222ca1d467c8913ba412c9166592134b68fc8f8eb023cfc4a3a6"
+    },
+    {
+      "path": "tests/run_stage71_http_smoke.py",
+      "size_bytes": 3639,
+      "sha256": "4c7bd0b07d50105114bda0eea777533c97d2cbc1a4d8832b916889d029d81ae3"
+    },
+    {
+      "path": "tests/run_stage71_listening_intelligence.js",
+      "size_bytes": 6898,
+      "sha256": "442f215d1e72c72b89605c97fee9dee52f8db98f999978d8cc55a817a2102896"
+    },
+    {
+      "path": "tests/run_stage71_static_qa.py",
+      "size_bytes": 9103,
+      "sha256": "c4333d7764c6e6e9a98887c56c751d39145134ceb6297ea58c1187e9571a9a55"
+    },
+    {
+      "path": "tests/run_stage72_http_smoke.py",
+      "size_bytes": 4755,
+      "sha256": "bdd8f06e0083f37fa1365c5ad42dc6581cff9d60439d2754262631b3b03605fa"
+    },
+    {
+      "path": "tests/run_stage72_speaking_intelligence.js",
+      "size_bytes": 8713,
+      "sha256": "1411f63537dafd6f9ecd765601f364474c3408d282cd40ef3827c3aa6b6e08a1"
+    },
+    {
+      "path": "tests/run_stage72_static_qa.py",
+      "size_bytes": 9769,
+      "sha256": "b3fcbc8c8531ca8b6328d98f1a7c9ae9fcfb0e21508b618c046fa86a74d83747"
+    },
+    {
+      "path": "tests/run_stage73_http_smoke.py",
+      "size_bytes": 5567,
+      "sha256": "4727aa17080d120106d18323ead04f2d182f3512e06d6d46ee77498d60dedfc1"
+    },
+    {
+      "path": "tests/run_stage73_release_check_harness.js",
+      "size_bytes": 7747,
+      "sha256": "fc92df1ad270088bbe5730a3d629105fe4b08bc86fd2de45bf1086e0a683be7a"
+    },
+    {
+      "path": "tests/run_stage73_static_qa.py",
+      "size_bytes": 10999,
+      "sha256": "7386a3f6689ee8f9e535cb615d68c41ab5832ed82310e840d31c7ebce91536ea"
+    },
+    {
+      "path": "tests/run_stage73_task1_ultimate.js",
+      "size_bytes": 8677,
+      "sha256": "ede17246fecf14c99f45948df65ba7f122aaf3e393f15601b7ad2bb66f265510"
+    },
+    {
+      "path": "tests/run_stage74_http_smoke.py",
+      "size_bytes": 5051,
+      "sha256": "942f11558ba07d831ef7362a7285451f23efd32d2dd3141a445d14ceb3dfc416"
+    },
+    {
+      "path": "tests/run_stage74_release_check_harness.js",
+      "size_bytes": 7747,
+      "sha256": "b6d5c030a4f025712aed3a0c717a93151b56426db99481e94b5247daa5a85be8"
+    },
+    {
+      "path": "tests/run_stage74_static_qa.py",
+      "size_bytes": 11627,
+      "sha256": "0a39b790c6e4dec315fc9da396f931ab8726f716b19493e5284b2c1adc4429cf"
+    },
+    {
+      "path": "tests/run_stage74_task2_ultimate.js",
+      "size_bytes": 2833,
+      "sha256": "3760c578ec02e613c544d621688465586dfa4d631e6739c4968580079cd2e970"
+    },
+    {
+      "path": "tests/run_stage75_http_smoke.py",
+      "size_bytes": 5331,
+      "sha256": "a469166f6b3f6d9c807f5eb1fd5ef38086a9d0cc606e600ef52d9e6a9db7f24b"
+    },
+    {
+      "path": "tests/run_stage75_release_check_harness.js",
+      "size_bytes": 7747,
+      "sha256": "4f0fb990aff42e69a4c675d9d30f82bcbaeaea8cfa6f3cf42b8d7bb12ec5c363"
+    },
+    {
+      "path": "tests/run_stage75_static_qa.py",
+      "size_bytes": 8720,
+      "sha256": "9021c50b50662e4121107118036e7757408e0455508aa5a64d5accc1d148921d"
+    },
+    {
+      "path": "tests/run_stage75_unified_focus.js",
+      "size_bytes": 12532,
+      "sha256": "5f9226c1551a9d3c680058a722a749929e5305af41551aed83725041e672119b"
+    },
+    {
+      "path": "tests/run_stage76_preflight.py",
+      "size_bytes": 6279,
+      "sha256": "0b1e7af2ad06aaa7f90697a6fd2a3de8ee96302269fc73535e5064afbc79a967"
+    },
+    {
+      "path": "tests/run_stage77_integrity.js",
+      "size_bytes": 1835,
+      "sha256": "90449482ff9f26583174d7eb4fd179219916b246e416da19a338ef84b1b09df6"
+    },
+    {
+      "path": "tests/run_stage78_curriculum.js",
+      "size_bytes": 1538,
+      "sha256": "65e49a9b184468d04e6f0b08d526a0cc68c7648dc67d897ca7a0d8bde2446ef4"
+    },
+    {
+      "path": "tests/run_stage78_preflight.py",
+      "size_bytes": 9269,
+      "sha256": "e0aeaf29fe57725d58fac643a4f23c4598fb0222367147c69ac6a65cb1ff0dfc"
+    },
+    {
+      "path": "tests/run_stage79_reading_source_bridge.js",
+      "size_bytes": 2389,
+      "sha256": "c46c6ff5f40638dda29c69a82d3c33a5827a068da9cd5d34f3f6264173465fd3"
+    },
+    {
+      "path": "tests/run_stage80_http_smoke.py",
+      "size_bytes": 4640,
+      "sha256": "6eede6daa4c35dd37bd0fb70d3c94484ba982c03fe2e11a02d570bb19e877a8c"
+    },
+    {
+      "path": "tests/run_stage80_preflight.py",
+      "size_bytes": 10213,
+      "sha256": "d809f95e3c17565163e42d3eaf270110661d2b7ca7c6e067a8da20214472b7c6"
+    },
+    {
+      "path": "tests/run_stage80_reading_studio.js",
+      "size_bytes": 3022,
+      "sha256": "d5f76d3a85752a335473de7535448fac64cce6aae68a00c108b5fbae6f6843d2"
+    },
+    {
+      "path": "tests/run_stage80_release_check_harness.js",
+      "size_bytes": 7744,
+      "sha256": "2117f4414d964bf97c4c592ca03c1bbc44c043fea854681f9ebb0067c30972ce"
+    },
+    {
+      "path": "tests/run_stage81_listening_source_bridge.js",
+      "size_bytes": 3862,
+      "sha256": "0a49aa27e2fd6e73b690ad955e5f6956d41b59692a60b517edec5c1e820228fd"
+    },
+    {
+      "path": "tests/run_stage82_http_smoke.py",
+      "size_bytes": 4903,
+      "sha256": "177faea158b73133922d6a9b035ed728ac9123898b05a6e73d960e7ea6cd8a1d"
+    },
+    {
+      "path": "tests/run_stage82_listening_studio.js",
+      "size_bytes": 5762,
+      "sha256": "9b04c76f752af502eed9a77c540a133dff7523d34721832504217770332010ca"
+    },
+    {
+      "path": "tests/run_stage82_preflight.py",
+      "size_bytes": 14163,
+      "sha256": "bf98c788f4fa134c4e8c3b0210705ffb271b794cbe5314a052bdfda098b1c9ed"
+    },
+    {
+      "path": "tests/run_stage82_release_check_harness.js",
+      "size_bytes": 8219,
+      "sha256": "b69f06fa8ffe046a2dcd8c4b232b42f107b870e4dea6c0753b83e00d13d302ff"
+    },
+    {
+      "path": "tests/run_stage83_speaking_source_bridge.js",
+      "size_bytes": 4491,
+      "sha256": "d16b7978b1c91c7fd73eefa1a28c93439bd8b8eb8179d0a8faecc42a4496ba3a"
+    },
+    {
+      "path": "tests/run_stage84_http_smoke.py",
+      "size_bytes": 4913,
+      "sha256": "da53cc4cc56fa11a9a88d6dc9c1b1dbae421d2ce75a777ac00961d1254367f21"
+    },
+    {
+      "path": "tests/run_stage84_preflight.py",
+      "size_bytes": 18966,
+      "sha256": "1bc65baacb69d1d8936132dd7c42656fac7c7ffda861cc0b05640aa9302e19a5"
+    },
+    {
+      "path": "tests/run_stage84_release_check_harness.js",
+      "size_bytes": 8241,
+      "sha256": "d505a6e08aae85a0d911abe07d74a85255fb0410fa46321325f603313d6aa287"
+    },
+    {
+      "path": "tests/run_stage84_speaking_studio.js",
+      "size_bytes": 8985,
+      "sha256": "758f65a295a67521dc2c136597673d8e5626e60254fe04298b20d0e0e1519ae8"
+    },
+    {
+      "path": "tests/run_stage85_writing_source_bridge.js",
+      "size_bytes": 5132,
+      "sha256": "7f260930f7caad5fc0ac1f2fd39e642f64da719f295ab581c962d0f27248bdc0"
+    },
+    {
+      "path": "tests/run_stage86_http_smoke.py",
+      "size_bytes": 4448,
+      "sha256": "e2d3f56e63c0b993e68890aa1229ed7508bc450b2c6c82098c03e08bffd05ccb"
+    },
+    {
+      "path": "tests/run_stage86_preflight.py",
+      "size_bytes": 11146,
+      "sha256": "f1eb40534574a78845e3fb66f41f013a1414a6b745798a80e8a4b2d7c14d5b15"
+    },
+    {
+      "path": "tests/run_stage86_release_check_harness.js",
+      "size_bytes": 8692,
+      "sha256": "da747cc9f0e66e84406092c5c67aabf79307ff671b0a6f5bbfca867b2e3e96cb"
+    },
+    {
+      "path": "tests/run_stage86_writing_studio.js",
+      "size_bytes": 11713,
+      "sha256": "d94f53027b306c8af13c50fa2630bd288dbebebd2118c86518e7c58d09759f81"
+    },
+    {
+      "path": "tests/run_stage87_88_http_smoke.py",
+      "size_bytes": 6623,
+      "sha256": "b43ae25ff882449cbae033502f3b26f21b76154ba49ba9cbc09bd76c01db6464"
+    },
+    {
+      "path": "tests/run_stage87_88_preflight.py",
+      "size_bytes": 11621,
+      "sha256": "2150f8509f7814e85144a75279d157df6a0af0ca3b709d9c9af66bea38964eab"
+    },
+    {
+      "path": "tests/run_stage87_88_release_check_harness.js",
+      "size_bytes": 9496,
+      "sha256": "911a23d131645b944d189cab101ae09eaaed3351d727d0d2c0cf31ef0bcc541c"
+    },
+    {
+      "path": "tests/run_stage87_writing_assessment.js",
+      "size_bytes": 7510,
+      "sha256": "66faa7252492d3b4f27fb713fbd7444fe8e8ddfd54789b0cdece035965f51411"
+    },
+    {
+      "path": "tests/run_stage88_vocabulary_master.js",
+      "size_bytes": 6448,
+      "sha256": "0cd1a5c7d707fb439e01386598ac39b5e0d8a09d7732fcd71f1adc10748ee805"
+    },
+    {
+      "path": "tests/run_stage89_90_http_smoke.py",
+      "size_bytes": 8026,
+      "sha256": "5feac64a9ef92a98876e5ff9a1b0fa10b20e67e77383c08e39995de9d2c77960"
+    },
+    {
+      "path": "tests/run_stage89_90_preflight.py",
+      "size_bytes": 15832,
+      "sha256": "5912244ec71211142a4142b4af8681bc2713633d9ed744bddba03dfd98c64a91"
+    },
+    {
+      "path": "tests/run_stage89_90_release_check_harness.js",
+      "size_bytes": 10400,
+      "sha256": "f67009c18ef3cb33ac6d6a1c59d0e0060867e036482c2e5ca75ea130a1af9a18"
+    },
+    {
+      "path": "tests/run_stage89_fsrs_scheduler.js",
+      "size_bytes": 3533,
+      "sha256": "75ebd9898bc79593d3b71e14f7a0761909567f05ad2a6c88ce20a7abc63ff2ff"
+    },
+    {
+      "path": "tests/run_stage90_learning_loop.js",
+      "size_bytes": 3469,
+      "sha256": "93090228fbc0731897fb5639b45e067a4b908e8d0950073072eb1c31a3fa298e"
+    },
+    {
+      "path": "tests/run_stage91_production_hardening.js",
+      "size_bytes": 4593,
+      "sha256": "cc5709d6d0d602da1e6ac38deb084ef37d0af9bb1b760a5d86e421caea3e3336"
+    },
+    {
+      "path": "tests/run_stage92_final_release.js",
+      "size_bytes": 3092,
+      "sha256": "bf0d8fa59112b245bc5242f5451c5c5c02b4313cfb942afc2dea57912c6fe971"
+    },
+    {
+      "path": "tests/run_static_qa.py",
+      "size_bytes": 19719,
+      "sha256": "c14b42f5c3d825a5762692e8b90b06e1f57918bb08d662aa043715fd5a2f0d60"
+    },
+    {
+      "path": "tests/run_static_qa_52.py",
+      "size_bytes": 21450,
+      "sha256": "81b2e8890b09ccf7c029acfaae55374437621c0f8fc3e40064e31d26199b6241"
+    },
+    {
+      "path": "tests/run_static_qa_54.py",
+      "size_bytes": 8393,
+      "sha256": "b69f6b8862e5085afc7b7eea7b1efd3ce773c298df520134f5d01c4f550b307e"
+    },
+    {
+      "path": "tests/run_static_qa_55.py",
+      "size_bytes": 9696,
+      "sha256": "8de4914fad5116d0b0112be02261d3244afb8ae35ac83d249bb8487099651afc"
+    },
+    {
+      "path": "tests/run_static_qa_56.py",
+      "size_bytes": 10878,
+      "sha256": "d5d214fb84b088f0dc3ab2bd890f19608dbe46d2f892304a2b46d571fda3cefd"
+    },
+    {
+      "path": "tests/run_static_qa_57.py",
+      "size_bytes": 13601,
+      "sha256": "d4950ecaf6f4e823527be39942b9b7f13eb78474bf44b983574b87e75fca1f80"
+    },
+    {
+      "path": "tests/run_static_qa_58.py",
+      "size_bytes": 9537,
+      "sha256": "65ea08e82448b50d2d92bdadc17b833968cb817120da2e559b5c947d087fcc99"
+    },
+    {
+      "path": "tests/run_static_qa_59.py",
+      "size_bytes": 6583,
+      "sha256": "654e01476acdabbe42aae5f166a7377c429894cac4cc74fcf42ac8fe01e409bc"
+    },
+    {
+      "path": "tests/run_static_qa_60.py",
+      "size_bytes": 7286,
+      "sha256": "db9744e7efceff6a5fa68190994285470118b4fbba73cd3a1d7f06575559df9a"
+    },
+    {
+      "path": "tools/generate_listening_audio.py",
+      "size_bytes": 7708,
+      "sha256": "0fac61e3b3734f891f08a59dbcb9539b9e6694e0fe8061f694210371768b2664"
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "data/app-data.json",
+      "size_bytes": 5494208,
+      "sha256": "2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3",
+      "reason": "Asosiy 84 kunlik o‘quv ma’lumotlari, 672 ta mavjud vocabulary entry, 61 ta Reading article metadata va core progress kontrakti. O‘zgartirishdan oldin maxsus stage talabi va migration sinovi kerak."
+    },
+    {
+      "path": "data/stage64-curriculum.json",
+      "size_bytes": 401520,
+      "sha256": "5afeaf2c7fcebca3dff06b9262ab49a0287d85c1aca0b9bb5ba11e8dfd9a32db",
+      "reason": "84 kunlik asosiy curriculum va haftalik route."
+    },
+    {
+      "path": "data/stage79-reading-source-bridge.json",
+      "size_bytes": 90476,
+      "sha256": "ed6d8392f696ca5375905639bf2c4ae280aa6ab21fe134a49878ff1092997734",
+      "reason": "61 Articles + 23 National Geographic route, source locator va Reading vocabulary policy."
+    },
+    {
+      "path": "data/stage80-reading-studio.json",
+      "size_bytes": 73457,
+      "sha256": "525d81e2ab4447f80c6469cb38f5d71c7cbbe2f347a65b0091574755812fc693",
+      "reason": "84 kunlik Reading Studio route va source mapping."
+    },
+    {
+      "path": "data/stage88-vocabulary-master.json",
+      "size_bytes": 290406,
+      "sha256": "7abcce5b3cf679cbd8d942464979bffcd37a98c4dcf86f38daa85de2e89a9a5f",
+      "reason": "9K curated ID layer, 84-day sets va 61 ta article word set; article set’lari aynan mavjud holatda saqlanadi."
+    },
+    {
+      "path": "data/vocabulary-index.json",
+      "size_bytes": 9627303,
+      "sha256": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051",
+      "reason": "19,000 yozuvli canonical vocabulary index; yangi AWL/ACL alohida qatlam bo‘ladi, eski indexni jim almashtirish mumkin emas."
+    },
+    {
+      "path": "data/listening-voice-manifest.json",
+      "size_bytes": 113032,
+      "sha256": "5db989fe8a2442ede019161f82e58777527e5b2a064de9d39b1adefa16784525",
+      "reason": "84 ta kundalik synthetic Listening audio va transcript/hash/voice metadata."
+    },
+    {
+      "path": "data/stage81-listening-source-bridge.json",
+      "size_bytes": 166958,
+      "sha256": "6b78f5f21ed7b51b39de358fe3f8853646c464c1b1f8942ad497e2725e9c357d",
+      "reason": "84 kunlik Listening source bridge va existing synthetic-audio policy."
+    },
+    {
+      "path": "data/stage82-listening-studio.json",
+      "size_bytes": 22967,
+      "sha256": "60694a4270f5a87b53e03ec707879dfe9adc436a83b97ff9ee68eb66f289cbd5",
+      "reason": "84 kunlik Listening Studio va mavjud practice workflow."
+    },
+    {
+      "path": "audio/listening-day-01.mp3",
+      "size_bytes": 917788,
+      "sha256": "dcade65bbe8614221e20f39034ffda3d44c3a12e65065a430d7cb35d690c6914",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-02.mp3",
+      "size_bytes": 889314,
+      "sha256": "ee8952e96a41320ff4ed1f8825161010f16804c3b384b528635ce03004b97e91",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-03.mp3",
+      "size_bytes": 882392,
+      "sha256": "c60610bc282ebda35b1e23978fd0ad0b12cc92b29bbd01463610e15c2c60d64a",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-04.mp3",
+      "size_bytes": 908645,
+      "sha256": "0437b225845abbe7fd478aaca9a6c0649dbe01c873ae4db466e86a3b38eb2ea1",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-05.mp3",
+      "size_bytes": 886571,
+      "sha256": "a5388f3b20a473d03087cad302729755d522447955bbd1974c73dc0bc300e2ff",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-06.mp3",
+      "size_bytes": 880955,
+      "sha256": "e83880d6736b76b4441ec42759ba244ab81851f7ae3022d15183266514dd75f3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-07.mp3",
+      "size_bytes": 902506,
+      "sha256": "129dd9cdf73e75ed8e85ced89325822d466a1fe73668a1bf45cd41088855d66f",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-08.mp3",
+      "size_bytes": 886963,
+      "sha256": "6721a55e997bbf2830eee5efb5f7a403c7a9a4fc114512d76ebf8aa3c0aca29b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-09.mp3",
+      "size_bytes": 857184,
+      "sha256": "f81a1cd3e77fe1853d7f1cc1ed719a8c341bc02cf05e81ba912c599144ffbfb8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-10.mp3",
+      "size_bytes": 924841,
+      "sha256": "072610696160a6aa9e1f26b8679db4645f07b641309cd9d27789c2ea41f12dc4",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-11.mp3",
+      "size_bytes": 879257,
+      "sha256": "09d979b4902646272256187dcffd14fe1623734270275baaa4c4574278475f5b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-12.mp3",
+      "size_bytes": 887616,
+      "sha256": "ee1a49837fe9dc12465b3b87e51150c7aeb654a368a3c75ee45cede8519662ad",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-13.mp3",
+      "size_bytes": 395077,
+      "sha256": "53941dfee2ef82fa07ce3896d62b4bc1e67d4fade7bd5ba4a99121979260de9b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-14.mp3",
+      "size_bytes": 321282,
+      "sha256": "adf39bbc708cbb86ea3696d149fca3238ced6514a08154d6e4ed70d2a3bb082f",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-15.mp3",
+      "size_bytes": 396906,
+      "sha256": "c9917026505fa02d845d38ad052da51f25f96d35a063a9002f22f86add9697cd",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-16.mp3",
+      "size_bytes": 298555,
+      "sha256": "b19b46a07648aee3740b9339322ff4444682d169da3712c2e2b4e7e5f2d2f80e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-17.mp3",
+      "size_bytes": 298033,
+      "sha256": "b5d1145425c015a436412ce962e72a5e9871381ae4e30a746a255222f8fda949",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-18.mp3",
+      "size_bytes": 334212,
+      "sha256": "74ef9a58bb5e949ed0190c076fd234586a855cf6b6d27584796a3cfed0013bcf",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-19.mp3",
+      "size_bytes": 310049,
+      "sha256": "f58aadb514694f3027a060d9a9588195995664f552463f6ea7ca426c05a17ff9",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-20.mp3",
+      "size_bytes": 322196,
+      "sha256": "b9675f15a056ff7b2e6fb94a11c13e3b5a23273e96e8a900cdbd7e3b34fa7a3b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-21.mp3",
+      "size_bytes": 312400,
+      "sha256": "616c05fe8b5c873de9917ad287a34a8283247a499aa7b33dec33f2d350631aba",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-22.mp3",
+      "size_bytes": 283665,
+      "sha256": "09c4831b4eef4a66356d7ba9f47131fc76b6384049589c1db22e2cb29c320b1e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-23.mp3",
+      "size_bytes": 228416,
+      "sha256": "8d9e11925ff7bea4d93bafaf8b7d54c86dd342c1da405a38bfd1b62ed07e74cc",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-24.mp3",
+      "size_bytes": 255714,
+      "sha256": "4e479f00558753736855ce5a439280d032a0e73fd90cea7146cc425849120294",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-25.mp3",
+      "size_bytes": 944955,
+      "sha256": "4788eefe360c645f42bb9b1ffad1319bb67084d9050f3170e99051ddc74992a5",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-26.mp3",
+      "size_bytes": 906816,
+      "sha256": "08c5f51c43581936e681af50fb7528d5297244832552ce7da6cd6de88ef04719",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-27.mp3",
+      "size_bytes": 872726,
+      "sha256": "40837d9a89fdcc36a4a4604693ece6afec634bc1bce63335e0c8b8a68b364f08",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-28.mp3",
+      "size_bytes": 888008,
+      "sha256": "4069b527e3fa283cd4ae1e97adfd35711bf9e6ccfc93fba7e72cdb97c5ce77c8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-29.mp3",
+      "size_bytes": 905118,
+      "sha256": "4c34a3c89ad55424a09e24ce5861071f904fd00353d14d47867fc1a508da2378",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-30.mp3",
+      "size_bytes": 883828,
+      "sha256": "73379ade85fc308b8bfde4427ba9b679ece073fa269ce057e50d0b0227af9170",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-31.mp3",
+      "size_bytes": 913216,
+      "sha256": "0a8ffc3b42bc9021413f0a0c7daa384d706003d921b571be23b090c1488183fb",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-32.mp3",
+      "size_bytes": 885657,
+      "sha256": "15945a775d1a7127e54c2295663ebbbdff4cf4128c594f6d4fb7b99cd8f198bb",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-33.mp3",
+      "size_bytes": 898980,
+      "sha256": "fe2dee6d0e7d2bde92db4843545724aaf4844be0ce1c52d47d7635998ab660b7",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-34.mp3",
+      "size_bytes": 907077,
+      "sha256": "35bc6a944be9eb6b6e17776ab36a9fb83b0b08f9370b38e474c0655d767c3ac0",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-35.mp3",
+      "size_bytes": 883828,
+      "sha256": "796bf1ebeb89ec503210ad1da96a44b14a86fb6dfcbb31b523bf11764cd29b46",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-36.mp3",
+      "size_bytes": 888269,
+      "sha256": "d9ab8e92494f69fb6bbc03ce69f12a40756da7e503a53056a129eaa6d34c577a",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-37.mp3",
+      "size_bytes": 925233,
+      "sha256": "688e1d6f3aba57784f4df67f0c39a4f8de49e56e7a73749076d7d63cea66f73c",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-38.mp3",
+      "size_bytes": 924841,
+      "sha256": "010049eed5d13cd01f3a8e76a0403e4223956b04edc7e682ab7767910e005093",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-39.mp3",
+      "size_bytes": 869461,
+      "sha256": "a8bc0724f00e483d39f85d97f1334a5727622bdb7182d05e60e065b44ce1cdee",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-40.mp3",
+      "size_bytes": 905118,
+      "sha256": "c1d736c31bd8dd5bb1888dc86c4dea6e11da9d3d265af95a60856cdb8829aea3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-41.mp3",
+      "size_bytes": 614767,
+      "sha256": "71364c4766a97d8f73f3adffda35195127bb333c8be788bbb6de3d78ff6e5d86",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-42.mp3",
+      "size_bytes": 382147,
+      "sha256": "f6b125f7ea784954208aa626f0947ded46c73fa0a89d385110e13c855d8488a8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-43.mp3",
+      "size_bytes": 339828,
+      "sha256": "ab490d9898e8552c4f3c5722ed58dc1d24658835d57ecd7bc16c20649e50e5e3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-44.mp3",
+      "size_bytes": 317102,
+      "sha256": "1c4ac2ede2e06668cf9d5bd868533d29ae9ea3c78d613a3e65b1ce24819f870e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-45.mp3",
+      "size_bytes": 892710,
+      "sha256": "e62c4193dc55c733a889284511fbceea60b38cc704e02e1cd0e7883049a149e8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-46.mp3",
+      "size_bytes": 899633,
+      "sha256": "68042dbb5e0f585ace045a9cdd8501723691042c711590298a864a12db03ce10",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-47.mp3",
+      "size_bytes": 872726,
+      "sha256": "14916d64994817615a448cfc074bf8b2f7a3e9f777429b538f79d13e9d0aa8b8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-48.mp3",
+      "size_bytes": 877298,
+      "sha256": "a1853452257e77be718143fccc4bef30403ce13c351d44e336f8b221ba5079d8",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-49.mp3",
+      "size_bytes": 901592,
+      "sha256": "b68798f96ce4dfac0476f7cc6fa6b1e51d7372fc0c6003e7187572e1fcf4bc15",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-50.mp3",
+      "size_bytes": 909690,
+      "sha256": "ec2db9b5d5c275d3a4608f0e5a7fce2935c01917ed5c11017f4ef36677075379",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-51.mp3",
+      "size_bytes": 885657,
+      "sha256": "d23f973f9980a866cb76d84b33d386f8cb94fff9cfb93815771e97042c7520ca",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-52.mp3",
+      "size_bytes": 879649,
+      "sha256": "2f2cb25140f7462df1a434dc2f9c7686a86353a19982b084cd9a039c75d83897",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-53.mp3",
+      "size_bytes": 903420,
+      "sha256": "f74e527ccec717b2a68510543f655e33f3ce30955f21627fe4ef1ae3ea34a7e3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-54.mp3",
+      "size_bytes": 877428,
+      "sha256": "f735ba5646dbeab43c30e7a1df1e45357efd99a467668884af8bcf439278d10b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-55.mp3",
+      "size_bytes": 925363,
+      "sha256": "e2236e95deb2d12b0f075024f2869db6a6c288be7a10702e6c3dc399080ab59b",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-56.mp3",
+      "size_bytes": 871812,
+      "sha256": "898559a60bfbd11790021b0101e96da82e3244430cb3fd6c17676fc29d63b5f2",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-57.mp3",
+      "size_bytes": 910865,
+      "sha256": "dc19d511b989712fcc08f02c8d57dc07213974bd90040b15372db57ba060d040",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-58.mp3",
+      "size_bytes": 921575,
+      "sha256": "6ff4cf4fa4f8de8d580a282f82c3b1fb0e16c494da7ba0fb2ffd79fbabed91b6",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-59.mp3",
+      "size_bytes": 938555,
+      "sha256": "d3fb8d61bc92625ca93f231e2e2ee007cb012a624e31a37be9ba43f262c0f8f9",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-60.mp3",
+      "size_bytes": 912955,
+      "sha256": "a578d160667891ec201ad7766b1f2b96fb7f48ee97deae022f4f6cf1b0e8501a",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-61.mp3",
+      "size_bytes": 912171,
+      "sha256": "2405a7613fd0ee9680bbae23409d70158f75c97553d1cc9bb413b8f22a67992f",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-62.mp3",
+      "size_bytes": 931633,
+      "sha256": "259ff383bce7aeca857f392e5c0ef0ac2dae2d01377dc15f55135cfd4cc375bc",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-63.mp3",
+      "size_bytes": 880563,
+      "sha256": "0bd0ceea6df0fa193dfd5a3c55b72937413f3804af4e4a7538f437b4915c2cb5",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-64.mp3",
+      "size_bytes": 968726,
+      "sha256": "8a2d91b66bfc9a62f0215af476533e6f17fe2d39dceba7bd1cbf4b65328ec432",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-65.mp3",
+      "size_bytes": 914261,
+      "sha256": "40585ddfe74e88d59c5a6157cb9c56876071aeab5e488e9906d6e2147efb8c69",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-66.mp3",
+      "size_bytes": 872988,
+      "sha256": "71f0d4217e17e3be69e149b5bcd530dc9cb056ac4ca480be40f53e4ed59a3403",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-67.mp3",
+      "size_bytes": 919355,
+      "sha256": "4c76e9cf5e0083ca78b966b97c18b2c200acbd6c5f93860761690dd890885c19",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-68.mp3",
+      "size_bytes": 891535,
+      "sha256": "d76f4315e94cec7793c3d0096a0435bad1958171eb1967a62af156534b67f37c",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-69.mp3",
+      "size_bytes": 862800,
+      "sha256": "0297a02d8e7a2cc4834bf51492991ee5c53dc69cb6b0d38060d5c456f7974420",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-70.mp3",
+      "size_bytes": 911257,
+      "sha256": "7b5c1d7731efb290e210c42588b2576222845e865e7b6e99386c50381d2adbd9",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-71.mp3",
+      "size_bytes": 907469,
+      "sha256": "a8d3c49c9160d112b068bcdcefb8481fa801bcd17ec60d7233d4fd4cd10d82f3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-72.mp3",
+      "size_bytes": 871812,
+      "sha256": "01712505ba8a815f90ca5aaafffa320be71d0cbe26a64a065746c71d0645957e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-73.mp3",
+      "size_bytes": 924971,
+      "sha256": "bcec17d907378e6d3d5bd98c8fd6a9c44f29bea68e44ee4e3d8e6e9137bc35ea",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-74.mp3",
+      "size_bytes": 942735,
+      "sha256": "e0f092a7ac07ccec22b6deaac1ac4d806d48246e91bd0e9632363421ebc59a3e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-75.mp3",
+      "size_bytes": 916482,
+      "sha256": "d6fbb97bf7b73822a30c391f8bff4cbc9990edc294a0212b46ad192db88722d3",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-76.mp3",
+      "size_bytes": 871159,
+      "sha256": "9363cae2c6f057695902f86675e407da1417237d20a4562b1fc6cf16c0f567f9",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-77.mp3",
+      "size_bytes": 893886,
+      "sha256": "61fac54b45314a9720349c0b7ac856b488d3ef6633fb9ccbedf09ca75150438e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-78.mp3",
+      "size_bytes": 916612,
+      "sha256": "f9ce819499f12909875b73d99fb5a6137b4a263fb8b11d98d91e2ab78ff6b5a2",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-79.mp3",
+      "size_bytes": 931763,
+      "sha256": "1b98bfdc3cb4adf67dd89255dab192a0f2d125b2ea9cbfa267c6c98ce5d9780e",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-80.mp3",
+      "size_bytes": 903812,
+      "sha256": "2de4d0b4163bcb7fbb25bda8553581fc8d5b1db71a6243ec050c5150ffeb17d7",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-81.mp3",
+      "size_bytes": 887094,
+      "sha256": "63f1ef3dfc43a88de86a21581d25e95861650ec02aa7d569f11d638a2116043c",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-82.mp3",
+      "size_bytes": 931110,
+      "sha256": "2edc8537ff8f619c47c35e34e2cf83c95109bdb4929acf15ceb24dafc169a706",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-83.mp3",
+      "size_bytes": 885788,
+      "sha256": "dc9877dbf0ecf80cc10bdedee48e56a2fe228c365fed2e164bb3c6f85848ba65",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    },
+    {
+      "path": "audio/listening-day-84.mp3",
+      "size_bytes": 883698,
+      "sha256": "2500d07b7b70e5bb1aef3349e7e24d7174ebebebfb6465bdd196b923ef6084b1",
+      "reason": "Mavjud 84 ta qisqa synthetic daily-practice MP3; yangi full mock’lar ularni almashtirmaydi."
+    }
+  ],
+  "verified_baseline_facts": {
+    "app_data_words_total": 672,
+    "article_metadata_records": 61,
+    "article_metadata_vocab_item_count_values": [
+      12
+    ],
+    "article_source_word_records_actual": 668,
+    "article_source_word_count_by_article": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12,
+      "5": 12,
+      "6": 12,
+      "7": 12,
+      "8": 12,
+      "9": 9,
+      "10": 10,
+      "11": 11,
+      "12": 11,
+      "13": 6,
+      "14": 9,
+      "15": 12,
+      "16": 10,
+      "17": 11,
+      "18": 10,
+      "19": 11,
+      "20": 12,
+      "21": 11,
+      "22": 12,
+      "23": 12,
+      "24": 12,
+      "25": 11,
+      "26": 11,
+      "27": 11,
+      "28": 9,
+      "29": 11,
+      "30": 11,
+      "31": 12,
+      "32": 12,
+      "33": 9,
+      "34": 12,
+      "35": 11,
+      "36": 11,
+      "37": 12,
+      "38": 11,
+      "39": 12,
+      "40": 11,
+      "41": 8,
+      "42": 11,
+      "43": 11,
+      "44": 10,
+      "45": 11,
+      "46": 12,
+      "47": 11,
+      "48": 11,
+      "49": 12,
+      "50": 11,
+      "51": 9,
+      "52": 11,
+      "53": 10,
+      "54": 11,
+      "55": 12,
+      "56": 12,
+      "57": 11,
+      "58": 11,
+      "59": 10,
+      "60": 9,
+      "61": 12
+    },
+    "article_word_sets": 61,
+    "article_word_set_ids_total": 668,
+    "article_word_set_shortfall_vs_12_each": 64,
+    "article_word_set_expected_if_12_each": 732,
+    "daily_core_vocabulary_entries": 672,
+    "daily_core_sets": 84,
+    "canonical_vocabulary_word_count": 19000,
+    "curated_vocabulary_ids": 9000,
+    "complete_bundled_glossary_records": 677,
+    "academic_word_list_source_families": 570,
+    "academic_word_list_index_matches": 425,
+    "academic_word_list_not_matched": 145,
+    "acl_reference_entries": 2469,
+    "curriculum_days": 84,
+    "reading_source_sessions": 84,
+    "reading_article_source_sessions": 61,
+    "daily_listening_mp3_count": 84,
+    "daily_listening_voice_manifest_days": 84,
+    "publisher_pdf_count_in_public_zip": 0,
+    "sha256_manifest_passed_at_freeze": true
+  },
+  "scope_rules": [
+    "Stage 93 itself performs no change to existing runtime modules, curriculum content, user progress schema, vocabulary records, or MP3 audio.",
+    "The 84 daily MP3 files remain short daily warm-up/dictation assets; full mock audio will be added as separate assets and separate records.",
+    "The actual 668 existing Article vocabulary references/IDs and current article-level counts are frozen; no missing terms are generated to force 12 per article.",
+    "The 84-day curriculum, 61 Article source mappings, 23 National Geographic sessions, and Reading Studio source routes are protected.",
+    "The 19K canonical vocabulary index is kept as a historical searchable source; AWL and ACL enhancements must be isolated additions.",
+    "Stage 93 does not change the Stage 92 release identity or claim a new production deployment."
+  ]
+}

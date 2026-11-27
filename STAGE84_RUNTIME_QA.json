@@ -1,0 +1,93 @@
+{
+  "release": "84.0.0-speaking-studio",
+  "suite": "Speaking Studio schema, assessment validation, local recording consent guard, privacy, 84-day route and core-state persistence",
+  "passed": 21,
+  "failed": 0,
+  "total": 21,
+  "checks": [
+    {
+      "name": "Stage84 Studio initializes after source bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "84-day crosswalk and 7-day routine are complete",
+      "status": "PASS"
+    },
+    {
+      "name": "65-minute study load matches the user plan exactly",
+      "status": "PASS"
+    },
+    {
+      "name": "Six-step workflow and four official criteria are represented",
+      "status": "PASS"
+    },
+    {
+      "name": "Internal score is a four-criterion mean on 0–10 only",
+      "status": "PASS"
+    },
+    {
+      "name": "Out-of-range criterion values are not accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "Pronunciation score requires a saved clip and explicit listening confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "A complete assessment saves only as internal reflection",
+      "status": "PASS"
+    },
+    {
+      "name": "Source bridge supplies exact day and official resource locators",
+      "status": "PASS"
+    },
+    {
+      "name": "The 84-day plan has no fabricated IELTS questions",
+      "status": "PASS"
+    },
+    {
+      "name": "Four Collins Speaking sources have verified page and linked audio packs",
+      "status": "PASS"
+    },
+    {
+      "name": "Audio storage is local-only and excluded from JSON backup",
+      "status": "PASS"
+    },
+    {
+      "name": "Microphone is not requested during module initialization",
+      "status": "PASS"
+    },
+    {
+      "name": "Microphone request is blocked when secure context is unavailable",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit secure-context Record request opens the microphone only on action",
+      "status": "PASS"
+    },
+    {
+      "name": "Recording metadata persists via CORE while audio blob stays in local IndexedDB",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved local recording can be loaded back from IndexedDB",
+      "status": "PASS"
+    },
+    {
+      "name": "Studio render includes source, recorder, transcript and score tabs",
+      "status": "PASS"
+    },
+    {
+      "name": "Selecting Collins Test 1 exposes its exact audio pack ids and Stage112 importer action",
+      "status": "PASS"
+    },
+    {
+      "name": "Official four criteria do not claim AI examiner or band conversion",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing Stage66/72 data namespaces stay independent",
+      "status": "PASS"
+    }
+  ]
+}

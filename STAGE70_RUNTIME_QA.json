@@ -1,0 +1,89 @@
+{
+  "release": "70.0.0-reading-intelligence",
+  "suite": "Stage 70 Reading Intelligence logic and render contract",
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "checks": [
+    {
+      "name": "Module version",
+      "pass": true,
+      "detail": "70.0.0-reading-intelligence"
+    },
+    {
+      "name": "Module initialization",
+      "pass": true,
+      "detail": "{\"ready\":true,\"questionTypes\":11,\"adaptiveMetrics\":6,\"evidenceLedger\":true,\"practiceClockMinutes\":60}"
+    },
+    {
+      "name": "Official task types are 11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All task types have strategy, trap and evidence guidance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "T/F/NG and Y/N/NG are distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Matching headings vs information distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive profile reads Stage65 errors",
+      "pass": true,
+      "detail": "{\"L\":0,\"P\":2,\"T\":1,\"V\":1,\"F\":0,\"X\":0}"
+    },
+    {
+      "name": "Adaptive profile reads confidence/evidence signals",
+      "pass": true,
+      "detail": "{\"evidence\":3,\"wrong\":1,\"unsure\":1,\"ratings\":{\"paraphrase\":2,\"evidence\":2,\"vocabulary\":4,\"pace\":2,\"instructions\":4}}"
+    },
+    {
+      "name": "Adaptive priorities favour active weaknesses",
+      "pass": true,
+      "detail": "P,T,V"
+    },
+    {
+      "name": "Panel renders evidence ledger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Panel renders timer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Panel renders adaptive profile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Question playbook is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Clock format",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage70 ratings map has six dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Copyright boundaries are explicit",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

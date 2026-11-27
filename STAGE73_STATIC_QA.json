@@ -1,0 +1,199 @@
+{
+  "release": "92.0.0-final-goat",
+  "suite": "Stage73 source provenance, 14 PDF locators, 84-day plan, 9/10 gate, workflow, privacy, PWA and regression contracts",
+  "passed": 38,
+  "failed": 0,
+  "total": 38,
+  "checks": [
+    {
+      "name": "Stage 73 data schema and release identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14 uploaded PDF source locators are unique and visually verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Page number pairs remain explicit and positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Three real user-uploaded PDF titles only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every PDF preview uses the matching original filename",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher prompt, chart image or answer key republished",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Missing Collins PDF is disclosed, not invented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official IELTS sources and criteria included",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "IELTS Task1 150-word and 20-minute exam facts shown separately from learning flow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "The 70-minute learning workflow is internally consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day calendar and 12-week rotation complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Monday uses six real line/bar source attempts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Wednesday uses six real table/process/map attempts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "First-attempt tasks are distinct and not mislabeled as unseen later",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weeks 7–8 are adaptive review/retest only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weeks 9–12 rely on student-provided unseen tasks, never generated questions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saturday weakest-paragraph rewrite and Sunday full Writing mock are preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9/10 is an internal readiness gate, not IELTS band prediction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AI feedback helper prohibits fabricated chart details and does not auto-send",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local PDF preview is device-only and filename mismatch is blocked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner-supplied source registry stores only metadata and local state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four criterion descriptor review and 150-word gate retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rewrite and Error Lab remain integrated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 and existing multi-skill Studio entry points remain intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot registers Stage73 after Stage72 and validates source counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contract, architecture registry and service-worker release align with Stage92",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage73 JS/CSS/JSON are linked and cached for GitHub Pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA manifest reflects current Stage92 release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Production release-check preserves Stage73 gates and current Stage92 export filename",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage72 Speaking Cambridge10 Test1 printed page remains accurate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker caches all current Stage69–73 feature assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repository base remains final-goat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher PDF files do not ship in public tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data digest matches Stage92 contract after voice metadata update",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage65 Reading source-only workflows and typed PDF bridge preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy Stage67 bank remains backward-compatible and unchanged in shape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage68 Task2 source bank, map and studio remain present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Touched JavaScript syntax passes",
+      "pass": true,
+      "detail": "assets/js/modules/advanced-studio.js=PASS, assets/js/stages/stage73-writing-task1.js=PASS, assets/js/core/boot.js=PASS, assets/js/core/contract.js=PASS, assets/js/core/module-registry.js=PASS, assets/js/release-check.js=PASS, sw.js=PASS"
+    }
+  ]
+}

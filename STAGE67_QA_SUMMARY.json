@@ -1,0 +1,14 @@
+{
+  "release": "67.0.0-academic-writing-task1-masterclass",
+  "functional_assertions": 776,
+  "functional_assertions_failed": 0,
+  "javascript_syntax_assertions": 49,
+  "total_automated_assertions": 825,
+  "total_failed": 0,
+  "chromium_visual_acceptance": "NOT TESTED — ERR_BLOCKED_BY_ADMINISTRATOR",
+  "physical_mobile_acceptance": "NOT TESTED",
+  "public_github_pages_deployment": "NOT TESTED",
+  "main_source_families_verified": ["pie chart pair", "table pair", "bar chart pair", "process diagram"],
+  "known_source_gaps": ["line graph", "map/plan"],
+  "copyright_policy": "source locators only; no Cambridge PDF, page images, full task prompts, sample answers, or legacy standalone.html"
+}

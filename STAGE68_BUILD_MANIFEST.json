@@ -1,0 +1,51 @@
+{
+  "product": "IELTS Boost Finally",
+  "stage": 68,
+  "release": "68.0.0-academic-writing-task2-masterclass",
+  "build_date": "2026-11-19",
+  "entry_point": "index.html",
+  "deployment_preflight": "release-check.html",
+  "repository_path": "/finally-/",
+  "task2_sources": {
+    "verified_cambridge_ielts_10_prompts": 4,
+    "scheduled_curriculum_days": 60,
+    "unscheduled_days": 24,
+    "uses_per_verified_source": 15,
+    "source_policy": "metadata and page locators only; no question text or page images bundled"
+  },
+  "official_ielts_references": "official URLs are linked in data/stage68-task2-source-bank.json and docs; source content is not republished",
+  "data_integrity": {
+    "app_data_sha256": "17547948a5d410551ce71cd9c06328d7d7702f72e4dac80fc2951d8fdf02aaa9",
+    "curriculum": "data/stage64-curriculum.json",
+    "task2_source_bank": "data/stage68-task2-source-bank.json",
+    "task2_day_map": "data/stage68-task2-day-map.json"
+  },
+  "preserved_modules": [
+    "Stage 59 Scoring",
+    "Stage 60 Listening",
+    "Stage 65 Reading",
+    "Stage 66 Speaking",
+    "Stage 67 Task 1 Masterclass",
+    "Backup/Restore"
+  ],
+  "copyright_and_source_policy": [
+    "Cambridge IELTS PDF is user-supplied and excluded from the public ZIP.",
+    "Full Cambridge prompts, page images, candidate essays and full official descriptor text are not bundled.",
+    "The uploaded university admissions Personal Statement PDF is not treated as IELTS Task 2 prompt material.",
+    "Legacy standalone.html is excluded; use index.html with the complete project folders."
+  ],
+  "automated_qa": {
+    "passed": 845,
+    "total": 845,
+    "failed": 0,
+    "results_file": "docs/STAGE68_TEST_RESULTS.json"
+  },
+  "known_not_tested": [
+    "Chromium visual acceptance blocked by administrator policy",
+    "Physical Android/iOS tests",
+    "Public GitHub Pages deployment",
+    "Real browser PDF rendering",
+    "Microphone and ASR end-to-end"
+  ],
+  "manifest_note": "This manifest does not include the final ZIP hash to avoid a self-referential archive checksum. See the adjacent .sha256 sidecar."
+}

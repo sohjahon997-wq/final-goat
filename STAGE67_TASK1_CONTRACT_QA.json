@@ -1,0 +1,177 @@
+{
+  "release": "78.0.0-curriculum-protected",
+  "suite": "Stage67 Task1 backward-compatibility plus Stage68 Task2 source, curriculum, main-writing integration, rubric, copyright and offline contract",
+  "passed": 42,
+  "failed": 0,
+  "total": 42,
+  "checks": [
+    {
+      "name": "four visually verified Cambridge Task 1 locators",
+      "pass": true
+    },
+    {
+      "name": "Cambridge source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "PDF pages verified in uploaded Cambridge 10",
+      "pass": true
+    },
+    {
+      "name": "printed page numbers kept separate from PDF pages",
+      "pass": true
+    },
+    {
+      "name": "four verified visual families are accurately classified",
+      "pass": true
+    },
+    {
+      "name": "Test 3 visual is bar chart, not line graph",
+      "pass": true
+    },
+    {
+      "name": "line graph source gap is explicitly disclosed",
+      "pass": true
+    },
+    {
+      "name": "map/plan source gap is explicitly disclosed",
+      "pass": true
+    },
+    {
+      "name": "official IELTS Academic Writing format URL exists",
+      "pass": true
+    },
+    {
+      "name": "official IELTS Writing descriptors linked",
+      "pass": true
+    },
+    {
+      "name": "official sample hub does not claim a verified visual family",
+      "pass": true
+    },
+    {
+      "name": "official Task 1 word/time/criteria facts represented",
+      "pass": true
+    },
+    {
+      "name": "84-day source map complete",
+      "pass": true
+    },
+    {
+      "name": "84-day curriculum complete",
+      "pass": true
+    },
+    {
+      "name": "all mapped Task 1 sources resolve or are marked official gap",
+      "pass": true
+    },
+    {
+      "name": "first exposure and subsequent reuse are labelled correctly",
+      "pass": true
+    },
+    {
+      "name": "48 scheduled sessions and no false claim of 84 unique prompts",
+      "pass": true
+    },
+    {
+      "name": "day map and canonical curriculum source references match",
+      "pass": true
+    },
+    {
+      "name": "app-data embedded curriculum is fully synchronised",
+      "pass": true
+    },
+    {
+      "name": "app-data contract SHA-256 matches bytes",
+      "pass": true
+    },
+    {
+      "name": "Task 1 Advanced Studio is source-led",
+      "pass": true
+    },
+    {
+      "name": "local PDF object URL preview remains device-local",
+      "pass": true
+    },
+    {
+      "name": "draft, plan, checklist and assessment save by day/source key",
+      "pass": true
+    },
+    {
+      "name": "internal 10-point checklist is not represented as IELTS band",
+      "pass": true
+    },
+    {
+      "name": "four official writing criteria are reviewed independently",
+      "pass": true
+    },
+    {
+      "name": "review is anchored to Stage 59 Writing Task 1 rubric engine",
+      "pass": true
+    },
+    {
+      "name": "review blocks under-150-word draft",
+      "pass": true
+    },
+    {
+      "name": "official hub visual gap blocks unverified score review",
+      "pass": true
+    },
+    {
+      "name": "rewrite and Error Lab bridge exist",
+      "pass": true
+    },
+    {
+      "name": "20-minute timer optional, not forced",
+      "pass": true
+    },
+    {
+      "name": "synthetic legacy visual datasets are not the primary Task 1 route",
+      "pass": true
+    },
+    {
+      "name": "main Writing screen binds source locator from current day",
+      "pass": true
+    },
+    {
+      "name": "main Writing opens the Task 1 Masterclass directly",
+      "pass": true
+    },
+    {
+      "name": "main Task 1 feedback clipboard uses source reference, not synthetic legacy prompt",
+      "pass": true
+    },
+    {
+      "name": "main Writing source panel recognises new Cambridge source IDs",
+      "pass": true
+    },
+    {
+      "name": "main Writing displays printed and PDF page numbers separately",
+      "pass": true
+    },
+    {
+      "name": "main Writing text audit no longer exact-matches old synthetic prompt terms",
+      "pass": true
+    },
+    {
+      "name": "PWA shell caches Stage67 CSS and source maps",
+      "pass": true
+    },
+    {
+      "name": "Task1 Masterclass remains compatible under Stage78 global release",
+      "pass": true
+    },
+    {
+      "name": "release preflight checks Task1 compatibility and Task2 source map",
+      "pass": true
+    },
+    {
+      "name": "public bundle does not include Cambridge PDF or screenshot audit files",
+      "pass": true
+    },
+    {
+      "name": "verified source registry has metadata only and no copied prompt/image files",
+      "pass": true
+    }
+  ]
+}

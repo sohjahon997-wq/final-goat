@@ -1,0 +1,546 @@
+{
+  "release": "90.0.0-learning-loop",
+  "simulation": "Node VM of release-check.js with HTTPS final-stage origin, actual app-data/vocabulary asset bytes and deterministic platform APIs; not a live public-host check",
+  "passed": 106,
+  "failed": 0,
+  "warn": 0,
+  "notTested": 1,
+  "total": 107,
+  "checks": [
+    {
+      "id": "Repository path",
+      "status": "PASS",
+      "detail": "Detected scope base: /finally-/; expected suffix /finally-/"
+    },
+    {
+      "id": "HTTPS secure context",
+      "status": "PASS",
+      "detail": "protocol=https:; secure=true"
+    },
+    {
+      "id": "Stage 90 FSRS Learning Loop release contract",
+      "status": "PASS",
+      "detail": "contract release=90.0.0-learning-loop"
+    },
+    {
+      "id": "Manifest identity and scope",
+      "status": "PASS",
+      "detail": "id=./; scope=/finally-/; start=/finally-/"
+    },
+    {
+      "id": "Primary entry and release-check page",
+      "status": "PASS",
+      "detail": "index=200; sw=200; release-check=200"
+    },
+    {
+      "id": "Stage 90 release metadata consistency",
+      "status": "PASS",
+      "detail": "contract/index/manifest align to 90.0.0-learning-loop=true"
+    },
+    {
+      "id": "Stage 90 Service Worker cache namespace",
+      "status": "PASS",
+      "detail": "new shell cache and release version present=true"
+    },
+    {
+      "id": "Service Worker complete precache manifest",
+      "status": "PASS",
+      "detail": "109/109 shell resources exist; no missing resources"
+    },
+    {
+      "id": "GitHub Pages Actions deployment workflow",
+      "status": "PASS",
+      "detail": "checkout/configure/upload/deploy, current release preflight, Writing runtime and HTTP smoke are configured=true"
+    },
+    {
+      "id": "Stage 58 adaptive assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage58.css: 200; ./assets/js/stages/stage58-adaptive.js: 200"
+    },
+    {
+      "id": "Stage 59 precision-scoring assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage59-scoring.css: 200; ./assets/js/stages/stage59-scoring-engine.js: 200"
+    },
+    {
+      "id": "Stage 60 Listening Hub assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage60-listening.css: 200; ./assets/js/stages/stage60-listening-hub.js: 200"
+    },
+    {
+      "id": "Stage 65 Reading Studio assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage65-reading.css: 200; ./assets/js/stages/stage65-reading-studio.js: 200; ./data/stage65-national-geographic-vocabulary.json: 200"
+    },
+    {
+      "id": "Stage 66 Speaking Studio assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage66-speaking.css: 200; ./assets/js/stages/stage66-speaking-studio.js: 200; ./data/stage66-speaking-source-registry.json: 200"
+    },
+    {
+      "id": "Stage 67 Task 1 and Stage 68 Task 2 Masterclass assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage67-task1.css: 200; ./assets/js/modules/advanced-studio.js: 200; ./data/stage67-task1-source-bank.json: 200; ./data/stage67-task1-day-map.json: 200; ./assets/css/stage68-task2.css: 200; ./data/stage68-task2-source-bank.json: 200; ./data/stage68-task2-day-map.json: 200"
+    },
+    {
+      "id": "Stage 67 four verified sources + 84-day source map + disclosed gaps",
+      "status": "PASS",
+      "detail": "verifiedCambridge=4; days=84; scheduled=48; line/map gaps disclosed=true"
+    },
+    {
+      "id": "Stage 68 four verified Task2 source locators + 84-day map + reuse guard",
+      "status": "PASS",
+      "detail": "sources=4; days=84; scheduled=60; counts={\"CAM10_T1_TASK2_PDF32\":15,\"CAM10_T2_TASK2_PDF56\":15,\"CAM10_T3_TASK2_PDF79\":15,\"CAM10_T4_TASK2_PDF103\":15}"
+    },
+    {
+      "id": "Stage 68 source-only rights policy",
+      "status": "PASS",
+      "detail": "Public bank contains short descriptions and page locators, not copied Cambridge prompt text."
+    },
+    {
+      "id": "Stage 66 source provenance and phrase bank",
+      "status": "PASS",
+      "detail": "Cambridge locators=4; weeks=12; daily patterns=7; phrases=100; source text embedded=false"
+    },
+    {
+      "id": "Stage 69 Resource Intelligence assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage69-resource-intelligence.css: 200; ./assets/js/stages/stage69-resource-intelligence.js: 200; ./data/stage69-resource-intelligence.json: 200"
+    },
+    {
+      "id": "Stage 69 resource quantities and maps",
+      "status": "PASS",
+      "detail": "resources=13; 84-day=84; 61 Articles=61; 30-day=30; NatGeo=23; Barrons=6; Cambridge18=4"
+    },
+    {
+      "id": "Stage 70 Reading Intelligence assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage70-reading-intelligence.css: 200; ./assets/js/stages/stage70-reading-intelligence.js: 200; ./data/stage70-reading-intelligence.json: 200"
+    },
+    {
+      "id": "Stage 70 official task map and schema",
+      "status": "PASS",
+      "detail": "types=11; unique=11; ratings=6; format=60m/40q/3 sections"
+    },
+    {
+      "id": "Stage 70 boot, UI and offline cache wiring",
+      "status": "PASS",
+      "detail": "Registered module, boot initializer, linked styles and cached JS/data are all required."
+    },
+    {
+      "id": "Stage 70 source copyright boundaries",
+      "status": "PASS",
+      "detail": "Strategy content only; no publisher passage text, question wording or answer key is bundled."
+    },
+    {
+      "id": "Stage 71 Listening Intelligence assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage71-listening-intelligence.css: 200; ./assets/js/stages/stage71-listening-intelligence.js: 200; ./data/stage71-listening-intelligence.json: 200"
+    },
+    {
+      "id": "Stage 71 official Listening framework and 10-task schema",
+      "status": "PASS",
+      "detail": "types=10; parts=4; format=30m/40q"
+    },
+    {
+      "id": "Stage 71 original-audio provenance and 84-day index",
+      "status": "PASS",
+      "detail": "tracks=84; questions=420; synthetic provenance is explicit=true"
+    },
+    {
+      "id": "Stage 71 boot, UI, offline cache and Stage60 launch bridge",
+      "status": "PASS",
+      "detail": "New module boots after Stage60/70; styles/data cached; track map can launch Stage60 one-play mode."
+    },
+    {
+      "id": "Stage 71 synthetic-audio, raw-score and copyright safeguards",
+      "status": "PASS",
+      "detail": "No official-audio, mock-test or IELTS-band claim; no publisher prompts, transcripts or answer keys."
+    },
+    {
+      "id": "Stage 72 Speaking Intelligence assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage72-speaking-intelligence.css: 200; ./assets/js/stages/stage72-speaking-intelligence.js: 200; ./data/stage72-speaking-intelligence.json: 200"
+    },
+    {
+      "id": "Stage 72 PDF page provenance + 84-day Speaking structure + resource integration",
+      "status": "PASS",
+      "detail": "active verified sources=13; weekly tests=12; daily pattern=7; minutes=65; phrase slots=100; contextual synonyms=50; unverified Barron's Test 5 excluded=true"
+    },
+    {
+      "id": "Stage 72 bootstrap, Speaking-page mount and offline wiring",
+      "status": "PASS",
+      "detail": "module=true; core-state persistence=true; local PDF object URL=true; ASR/transcript bridge retained in Stage66=true"
+    },
+    {
+      "id": "Stage 72 functional surface and guardrails",
+      "status": "PASS",
+      "detail": "Source chooser, local PDF viewer, daily workflow, four scores, error lab, contextual synonym finder, copy action and audio-only pronunciation guard are wired."
+    },
+    {
+      "id": "Stage 73 Writing Task 1 assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage73-task1-ultimate.css: 200; ./assets/js/stages/stage73-writing-task1.js: 200; ./data/stage73-task1-ultimate.json: 200"
+    },
+    {
+      "id": "Stage 73 14 visually verified PDF locators",
+      "status": "PASS",
+      "detail": "sources=14; unique=14; source PDFs are user-owned/local only; no publisher prompt, chart or answer key bundled."
+    },
+    {
+      "id": "Stage 73 84-day source rotation, workflow and 9/10 quality gate",
+      "status": "PASS",
+      "detail": "days=84; weeks=12; first-attempt Mon/Wed=6/6; learner-supplied unseen slots=8; workflow=70m; internal gate=9/10 (not IELTS band)."
+    },
+    {
+      "id": "Stage 73 boot, Task 1 Studio, AI brief and exact-PDF guard",
+      "status": "PASS",
+      "detail": "boot=true; styles/data cache=true; AI brief bridge=true; filename guard=true; readiness API=true."
+    },
+    {
+      "id": "Stage 73 copyright and resource-provenance safeguards",
+      "status": "PASS",
+      "detail": "Only metadata/page locators included; Cambridge 10, Cambridge 18 and Barron’s uploaded sources are referenced; Collins is not claimed as available."
+    },
+    {
+      "id": "Stage 74 Writing Task 2 assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage74-task2-ultimate.css: 200; ./assets/js/stages/stage74-writing-task2.js: 200; ./data/stage74-task2-ultimate.json: 200"
+    },
+    {
+      "id": "Stage 74 14 verified/traceable Task 2 PDF locators",
+      "status": "PASS",
+      "detail": "sources=14; unique=14; visually new=10; carried forward=4; no publisher prompts/images/keys embedded."
+    },
+    {
+      "id": "Stage 74 84-day map, 60 practice days, 12 weeks and unseen policy",
+      "status": "PASS",
+      "detail": "days=84; scheduled=60; weeks=12; publisher Friday first-attempt slots=10; learner-supplied unseen slots=2; each learner confirms exposure."
+    },
+    {
+      "id": "Stage 74 five weekly workflows each total 70 study minutes",
+      "status": "PASS",
+      "detail": "[[\"Tuesday\",70],[\"Thursday\",70],[\"Friday\",70],[\"Saturday\",70],[\"Sunday\",70]]"
+    },
+    {
+      "id": "Stage 74 copyright and source exposure safeguards",
+      "status": "PASS",
+      "detail": "Question text, prompt images, candidate essays and answer keys are metadata-only/not bundled; Cambridge 10 is historical review, 10 new pages still require learner unseen confirmation."
+    },
+    {
+      "id": "Stage 74 boot, Task 2 Studio, grammar lab, AI brief and exact PDF guard",
+      "status": "PASS",
+      "detail": "boot=true; cache/assets=true; grammar=true; AI bridge=true; exact file guard=true; 0–9 weighting API=true."
+    },
+    {
+      "id": "Stage 74 separate 9/10 internal readiness gate and IELTS 0–9 scoring scale",
+      "status": "PASS",
+      "detail": "internal=9/10; IELTS scale=0–9 only; weighting=(Task1 + 2 × Task2) / 3; use only comparable 0–9 criterion-derived practice values and label as formative, not official IELTS result."
+    },
+    {
+      "id": "Stage 75 Unified Focus assets",
+      "status": "PASS",
+      "detail": "./assets/css/stage75-unified-focus.css: 200; ./assets/js/stages/stage75-unified-focus.js: 200; ./data/stage75-focus-arena.json: 200"
+    },
+    {
+      "id": "Stage 75 deterministic adaptive policy, 5 skills and safe evidence arena",
+      "status": "PASS",
+      "detail": "views=4; skills=5; storage=core-backup-state; deterministic=true; auto-grade=false; leaderboard=false; timer=false"
+    },
+    {
+      "id": "Stage 75 boot, one-tab Focus Hub, unified read model and PWA cache",
+      "status": "PASS",
+      "detail": "boot=true; cache=true; tab=true; unified=true; quiet CSS=true."
+    },
+    {
+      "id": "Stage 75 quiet UX accessibility and low-distraction safeguards",
+      "status": "PASS",
+      "detail": "Responsive cards, keyboard focus, horizontal compact subnav, reduced motion; no forced timer, streak penalty or leaderboard."
+    },
+    {
+      "id": "Stage 75 low-distraction interaction and accessible tabs",
+      "status": "PASS",
+      "detail": "Keyboard arrows/Home/End, focus visibility, reduced-motion style and one Focus Hub tab."
+    },
+    {
+      "id": "Stage 75 advanced-studio legacy tab migration",
+      "status": "PASS",
+      "detail": "Saved legacy Errors/Adaptive tabs route to the new single Focus Hub."
+    },
+    {
+      "id": "Stage 75 backup-compatible persistence",
+      "status": "PASS",
+      "detail": "Progress writes to main core state, retained by existing device backup."
+    },
+    {
+      "id": "Stage 71 adaptive review persistence and transparent diagnostics",
+      "status": "PASS",
+      "detail": "Review log uses core local state; weakness labels require learner-entered task-level evidence, not invented automatic question-type scoring."
+    },
+    {
+      "id": "Stage 69 source honesty and copyright boundaries",
+      "status": "PASS",
+      "detail": "Collins missing, Barrons uploaded, 61 Articles metadata-only, and no unprovided audio claimed."
+    },
+    {
+      "id": "50 contextual vocabulary concepts",
+      "status": "PASS",
+      "detail": "schema=2; items=50"
+    },
+    {
+      "id": "PWA icon resources",
+      "status": "PASS",
+      "detail": "4 manifest icons checked"
+    },
+    {
+      "id": "Service Worker registration",
+      "status": "PASS",
+      "detail": "scope=https://learner.github.io/finally-/; active=true; waiting=false; installing=false"
+    },
+    {
+      "id": "Service Worker control",
+      "status": "PASS",
+      "detail": "controller=https://learner.github.io/finally-/sw.js"
+    },
+    {
+      "id": "Service Worker scope path",
+      "status": "PASS",
+      "detail": "https://learner.github.io/finally-/"
+    },
+    {
+      "id": "LocalStorage write/read",
+      "status": "PASS",
+      "detail": "write/read/remove succeeded"
+    },
+    {
+      "id": "IndexedDB API",
+      "status": "PASS",
+      "detail": "available=true"
+    },
+    {
+      "id": "Storage estimate",
+      "status": "PASS",
+      "detail": "usage=5000000; quota=200000000"
+    },
+    {
+      "id": "Persistent storage",
+      "status": "PASS",
+      "detail": "persisted=true; no permission prompt was requested"
+    },
+    {
+      "id": "Media and ASR capability",
+      "status": "PASS",
+      "detail": "getUserMedia=true; MediaRecorder=true; SpeechRecognition=true. No microphone permission was requested."
+    },
+    {
+      "id": "App-data SHA-256",
+      "status": "PASS",
+      "detail": "expected=2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3; actual=2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3"
+    },
+    {
+      "id": "Stage 64/68 canonical curriculum sync",
+      "status": "PASS",
+      "detail": "standalone days=84; embedded days=84; full day objects aligned=true"
+    },
+    {
+      "id": "Stage 69 local-only PDF viewer integration",
+      "status": "PASS",
+      "detail": "Resources route delegates to Stage69 hub; local PDF object URLs are not uploaded."
+    },
+    {
+      "id": "Legacy Writing uses Stage 67/68 source locators and launches Masterclasses",
+      "status": "PASS",
+      "detail": "source-bound main Writing + direct Masterclass bridge + no legacy Task1 prompt clipboard=true"
+    },
+    {
+      "id": "Legacy Writing Task2 CTA opens source-led Masterclass",
+      "status": "PASS",
+      "detail": "Task2 CTA and current-day source locator=true"
+    },
+    {
+      "id": "61 source-only article locator records",
+      "status": "PASS",
+      "detail": "articles=61; metadata only; no article text, source vocabulary list, exercise prompts or answer keys bundled=true"
+    },
+    {
+      "id": "61-day source article and page mapping",
+      "status": "PASS",
+      "detail": "mapped=61; PDF and printed page locators present=true"
+    },
+    {
+      "id": "National Geographic 23-session page map and 115 terms",
+      "status": "PASS",
+      "detail": "sessions=23; terms=115; day72-77 refs=74-75, 76-77, 77-81, 82-86, 87-91, 92-97"
+    },
+    {
+      "id": "84-day curriculum data",
+      "status": "PASS",
+      "detail": "plan=84; core=84; dailyWords=672; patterns=864; articles=61"
+    },
+    {
+      "id": "84 bundled daily listening packs",
+      "status": "PASS",
+      "detail": "tracks=84/84; original scripts=84; practice questions=420/420; synthetic voice provenance is labelled in-app"
+    },
+    {
+      "id": "19K vocabulary SHA-256",
+      "status": "PASS",
+      "detail": "expected=93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051; actual=93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "id": "19,000 vocabulary schema/IDs",
+      "status": "PASS",
+      "detail": "count=19000; unique=19000; min=1; max=19000"
+    },
+    {
+      "id": "84 MP3 HTTP endpoints",
+      "status": "PASS",
+      "detail": "84/84 valid; "
+    },
+    {
+      "id": "MP3 Range request",
+      "status": "PASS",
+      "detail": "status=206; content-range=bytes 0-1/8; SW control=true"
+    },
+    {
+      "id": "CacheStorage release caches",
+      "status": "PASS",
+      "detail": "ielts-boost-finally-90-shell-v1, ielts-boost-final-stage-56-vocabulary-v1, ielts-boost-final-stage-audio"
+    },
+    {
+      "id": "Current diagnostic page paint",
+      "status": "PASS",
+      "detail": "FCP=not exposed; LCP=not exposed; diagnostics page only, not app benchmark"
+    },
+    {
+      "id": "Stage 79 Source Bridge + Stage 80 Reading Studio assets",
+      "status": "PASS",
+      "detail": "resources=6/6; source days=84; rubric=5/5; weekly=7/7"
+    },
+    {
+      "id": "Stage 81 Listening Source Bridge + Stage 82 Listening Studio",
+      "status": "PASS",
+      "detail": "assets=6/6; source days=84; checkpoints=12; workflow=6/6; rubric=5/5"
+    },
+    {
+      "id": "Stage 77 read-only integrity guard",
+      "status": "PASS",
+      "detail": "Progress/backup keys and canonical curriculum integrity are checked without data migration."
+    },
+    {
+      "id": "Stage 78 84-day progression overlay",
+      "status": "PASS",
+      "detail": "assets=3/3; days=84; article/NG=61/23"
+    },
+    {
+      "id": "Stage 83 Speaking Source Bridge · verified 84-day source map",
+      "status": "PASS",
+      "detail": "assets=2/2; days=84; active user locators=13; weekly rotation=12; official samples=3; Barron's Test 5 excluded"
+    },
+    {
+      "id": "Stage 84 Speaking Studio · workflow, equal-weight four-criteria rubric and 65-minute design",
+      "status": "PASS",
+      "detail": "assets=3/3; crosswalk=84; weekdays=7; workflow=6/6; rubric=4/4; study load=65 minutes"
+    },
+    {
+      "id": "Stage 84 explicit recording consent and local-only audio privacy",
+      "status": "PASS",
+      "detail": "HTTPS guard, explicit getUserMedia call path, IndexedDB store and no network upload primitives=true"
+    },
+    {
+      "id": "Stage 85 Writing Source Bridge + Stage 86 Writing Studio",
+      "status": "PASS",
+      "detail": "assets=6/6; source locators T1/T2=14/14; days=84; studios=6/6; checklist=10+10; Task2 weight=2x"
+    },
+    {
+      "id": "Writing drafts stay in local core progress; publisher PDF selection is local-only",
+      "status": "PASS",
+      "detail": "Drafts are persisted in the device core state; selected source PDFs are handled using browser object URLs and are not uploaded."
+    },
+    {
+      "id": "Task 1 / Task 2 separate rubric semantics",
+      "status": "PASS",
+      "detail": "Task Achievement is distinct from Task Response; each task has four equal 25% criterion reflections."
+    },
+    {
+      "id": "Internal 9/10 readiness is not an IELTS band",
+      "status": "PASS",
+      "detail": "Internal completion gate and 0–9 formative criterion reflections remain separate."
+    },
+    {
+      "id": "Stage 87 Writing AI Assessment · exact IELTS 60/20/40, 150/250 frame and evidence rules",
+      "status": "PASS",
+      "detail": "assets=3/3; 4 equal criteria per task; Task2 x2; no-auto-upload=true"
+    },
+    {
+      "id": "Stage 88 Vocabulary Master · 9K curated/19K original, 672 daily, 668 article and 677 complete glossary integrity",
+      "status": "PASS",
+      "detail": "assets=3/3; curated=9000; canonical=19000; daily=672; article refs=668; complete=677"
+    },
+    {
+      "id": "Stage 87/88 boot registry has no duplicate module IDs",
+      "status": "PASS",
+      "detail": "registered=31; unique=31; duplicate IDs block boot"
+    },
+    {
+      "id": "Stage 87 evidence quote enforcement, local persistence and manual-only AI bridge",
+      "status": "PASS",
+      "detail": "Every criterion quote must exist in the draft; AI is manual-only; full prompt/essay text is not duplicated in the assessment history."
+    },
+    {
+      "id": "Stage 88 lazy vocabulary index loading and device-local wordbook/SRS",
+      "status": "PASS",
+      "detail": "19K source index is integrity-checked on open; wordbook and spaced review use canonical local state."
+    },
+    {
+      "id": "GitHub Actions runs Stage 87–90 tests before deployment",
+      "status": "PASS",
+      "detail": "Stage87/88 + Stage89/90 preflight, FSRS/learning-loop tests, release harness and HTTP smoke configured=true"
+    },
+    {
+      "id": "Stage 89 FSRS-6 config · 21 weights, trainable decay and 90% retention",
+      "status": "PASS",
+      "detail": "weights=21; decay=0.1542; retention=0.9"
+    },
+    {
+      "id": "Stage 90 Error Lab, transparent Adaptive and evidence-transfer Arena policy",
+      "status": "PASS",
+      "detail": "modules=error-lab,adaptive-route,practice-arena; no leaderboard=true; evidence gate=true"
+    },
+    {
+      "id": "Stage89/90 boot dependency sequence and SW offline shell entries",
+      "status": "PASS",
+      "detail": "boot=true; service-worker=true"
+    },
+    {
+      "id": "Listening 84-track male/female voice manifest and transcript hashes",
+      "status": "PASS",
+      "detail": "tracks=84/84; manifest success=84; profiles alternate=true"
+    },
+    {
+      "id": "Stage60 shows per-day voice profiles and synthetic/non-official provenance",
+      "status": "PASS",
+      "detail": "Daily player reads explicit Host/Guest genders from app-data; synthetic and non-official label retained."
+    },
+    {
+      "id": "Vocabulary Master grade actions write FSRS-6 state and stability model",
+      "status": "PASS",
+      "detail": "Again/Hard/Good/Easy events update FSRS card state; existing vocabulary data remains read-only."
+    },
+    {
+      "id": "Stage90 consumes Stage75 errors and stores Arena transfer evidence locally",
+      "status": "PASS",
+      "detail": "Error Lab aggregates previous modules, new errors persist in core state and confirmed transfer missions are stored locally."
+    },
+    {
+      "id": "Stage89/90 test suites are present",
+      "status": "PASS",
+      "detail": "FSRS formula and Learning Loop integration tests configured in CI."
+    },
+    {
+      "id": "Physical-device acceptance",
+      "status": "NOT TESTED",
+      "detail": "Android Chrome installation, actual persistent IndexedDB audio restore, microphone/ASR and offline cold-start require a physical device after deployment."
+    }
+  ]
+}

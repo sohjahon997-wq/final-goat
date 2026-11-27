@@ -1,0 +1,15 @@
+﻿source_id,source_family,test,topic_label,printed_page,pdf_page,expected_pdf_filename,verification_status,historical_exposure,first_attempt_in_stage74,publisher_prompt_text_included,prompt_image_included,answer_key_included
+CAM10_T1_TASK2_PDF32,Cambridge IELTS 10,1,"Children, early moral learning and discipline",31,32,Cambridge IELTS 10.pdf,prior_verified_registry,previously_used_stage68,False,False,False,False
+CAM10_T2_TASK2_PDF56,Cambridge IELTS 10,2,University subject choice and future usefulness,55,56,Cambridge IELTS 10.pdf,prior_verified_registry,previously_used_stage68,False,False,False,False
+CAM10_T3_TASK2_PDF79,Cambridge IELTS 10,3,Global similarity through access to the same products,78,79,Cambridge IELTS 10.pdf,prior_verified_registry,previously_used_stage68,False,False,False,False
+CAM10_T4_TASK2_PDF103,Cambridge IELTS 10,4,Museum admission charges,102,103,Cambridge IELTS 10.pdf,prior_verified_registry,previously_used_stage68,False,False,False,False
+CAM18_T1_TASK2_PDF32,Cambridge IELTS 18,1,Science and improving human life,30,32,@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf,visually_verified,not_in_stage68_source_bank,True,False,False,False
+CAM18_T2_TASK2_PDF55,Cambridge IELTS 18,2,University students: supplementary subjects versus qualification focus,53,55,@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf,visually_verified,not_in_stage68_source_bank,True,False,False,False
+CAM18_T3_TASK2_PDF78,Cambridge IELTS 18,3,Rural-to-urban migration and shrinking countryside population,76,78,@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf,visually_verified,not_in_stage68_source_bank,True,False,False,False
+CAM18_T4_TASK2_PDF99,Cambridge IELTS 18,4,Benefits and challenges of an ageing population,97,99,@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T1_TASK2_PDF31,Barron’s IELTS 2nd Edition,1,University admission and academic ability,22,31,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T2_TASK2_PDF61,Barron’s IELTS 2nd Edition,2,Children’s time outdoors and its importance,61,61,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T3_TASK2_PDF93,Barron’s IELTS 2nd Edition,3,Learning a foreign language from early school years,100,93,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T4_TASK2_PDF124,Barron’s IELTS 2nd Edition,4,Public transport investment versus lower-emission cars,140,124,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T5_TASK2_PDF154,Barron’s IELTS 2nd Edition,5,Whether life today is better than a century ago,179,154,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False
+BAR2_T6_TASK2_PDF185,Barron’s IELTS 2nd Edition,6,Who should guide young people’s career choices,219,185,uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF,visually_verified,not_in_stage68_source_bank,True,False,False,False

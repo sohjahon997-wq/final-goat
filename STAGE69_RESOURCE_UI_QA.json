@@ -1,0 +1,54 @@
+{
+  "release": "69.0.0-resource-intelligence",
+  "suite": "Stage69 Resource Hub UI/render and local PDF interaction harness",
+  "passed": 11,
+  "failed": 0,
+  "total": 11,
+  "checks": [
+    {
+      "name": "module version exposes Stage69 API",
+      "status": "PASS"
+    },
+    {
+      "name": "registry initializes and validates all required map counts",
+      "status": "PASS"
+    },
+    {
+      "name": "registry fetched once and ready flag set",
+      "status": "PASS"
+    },
+    {
+      "name": "render outputs complete catalogue and all source-map sections",
+      "status": "PASS"
+    },
+    {
+      "name": "render includes 61 + 23 + 30 individual PDF page buttons",
+      "status": "PASS"
+    },
+    {
+      "name": "non-PDF file is rejected without creating an object URL",
+      "status": "PASS"
+    },
+    {
+      "name": "valid PDF is opened as a local browser object URL",
+      "status": "PASS"
+    },
+    {
+      "name": "page locator opens the selected local PDF at the correct page fragment",
+      "status": "PASS"
+    },
+    {
+      "name": "opening an unselected source prompts the matching local file picker",
+      "status": "PASS"
+    },
+    {
+      "name": "local object URL is revoked on page unload",
+      "status": "PASS"
+    },
+    {
+      "name": "no PDF upload request is made by the resource viewer",
+      "status": "PASS"
+    }
+  ],
+  "method": "Node VM with mocked DOM, fetch and URL APIs; checks generated page controls, local-file validation, page fragments and object URL cleanup. It is not a real browser/device acceptance test."
+}

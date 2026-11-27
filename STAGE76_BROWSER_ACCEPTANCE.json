@@ -1,0 +1,12 @@
+{
+  "release": "76.0.0-production-final",
+  "suite": "Stage 76 browser-render and physical-device acceptance",
+  "status": "NOT TESTED",
+  "passed": 0,
+  "failed": 0,
+  "notTested": 1,
+  "total": 1,
+  "detail": "Headless Chromium was present, but local navigation to the test server was blocked by the execution environment with ERR_BLOCKED_BY_ADMINISTRATOR. No app-render conclusion can be drawn.",
+  "physicalDevice": "NOT TESTED",
+  "publicGitHubPagesDeployment": "NOT TESTED"
+}

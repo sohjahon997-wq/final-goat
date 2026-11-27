@@ -1,0 +1,150 @@
+{
+  "release": "69.0.0-resource-intelligence",
+  "stage": 69,
+  "build_date": "2026-11-20",
+  "package_filename": "IELTS_Boost_Finally_Stage69_GITHUB_READY.zip",
+  "target_repository": "finally-",
+  "github_pages_base_path": "/finally-/",
+  "entry_point": "index.html",
+  "production_preflight": "release-check.html",
+  "source_registry": "data/stage69-resource-intelligence.json",
+  "resource_counts": {
+    "catalogue_resources": 13,
+    "reading_curriculum_days": 84,
+    "reading_61_articles": 61,
+    "national_geographic_sessions": 23,
+    "supplementary_reading_challenge_passages": 30,
+    "consolidated_locator_csv_rows": 219,
+    "cambridge_ielts_10_task1_locators": 4,
+    "cambridge_ielts_10_task2_locators": 4,
+    "cambridge_ielts_10_speaking_locators": 4,
+    "cambridge_ielts_18_academic_tests": 4,
+    "barrons_academic_tests": 6,
+    "contextual_synonym_items": 50,
+    "speaking_phrase_items": 100,
+    "bundled_listening_support_tracks": 84,
+    "original_listening_practice_questions": 420
+  },
+  "preserved_contracts": {
+    "app_data_sha256": "17547948a5d410551ce71cd9c06328d7d7702f72e4dac80fc2951d8fdf02aaa9",
+    "curriculum_days": 84,
+    "source_only_publisher_content": true
+  },
+  "automated_test_suites": [
+    {
+      "suite": "Stage 69 resource/source audit",
+      "passed": 42,
+      "total": 42
+    },
+    {
+      "suite": "Stage 69 Resource Hub/local PDF interaction harness",
+      "passed": 11,
+      "total": 11
+    },
+    {
+      "suite": "Stage 59 scoring engine",
+      "passed": 43,
+      "total": 43
+    },
+    {
+      "suite": "Stage 60 Listening engine",
+      "passed": 19,
+      "total": 19
+    },
+    {
+      "suite": "Stage 60 Backup/Restore",
+      "passed": 14,
+      "total": 14
+    },
+    {
+      "suite": "Stage 60 architecture compatibility",
+      "passed": 17,
+      "total": 17
+    },
+    {
+      "suite": "Stage 64 curriculum regression",
+      "passed": 29,
+      "total": 29
+    },
+    {
+      "suite": "Stage 65 curriculum regression",
+      "passed": 25,
+      "total": 25
+    },
+    {
+      "suite": "Stage 65 Reading tests",
+      "passed": 396,
+      "total": 396
+    },
+    {
+      "suite": "Stage 65 runtime integration",
+      "passed": 14,
+      "total": 14
+    },
+    {
+      "suite": "Stage 66 contract compatibility",
+      "passed": 45,
+      "total": 45
+    },
+    {
+      "suite": "Stage 66 Speaking Studio",
+      "passed": 42,
+      "total": 42
+    },
+    {
+      "suite": "Stage 67 Task 1 compatibility",
+      "passed": 42,
+      "total": 42
+    },
+    {
+      "suite": "Stage 67 curriculum compatibility",
+      "passed": 32,
+      "total": 32
+    },
+    {
+      "suite": "Stage 67 release/source compatibility",
+      "passed": 45,
+      "total": 45
+    },
+    {
+      "suite": "Stage 67 Service Worker simulation",
+      "passed": 16,
+      "total": 16
+    },
+    {
+      "suite": "Stage 68 Task 2 compatibility",
+      "passed": 46,
+      "total": 46
+    },
+    {
+      "suite": "Stage 69 local HTTP smoke",
+      "passed": 118,
+      "total": 118
+    }
+  ],
+  "automated_test_total": 996,
+  "javascript_syntax_audit": {
+    "stage65": {
+      "passed": 52,
+      "total": 52
+    },
+    "stage66": {
+      "passed": 52,
+      "total": 52
+    },
+    "stage67": {
+      "passed": 52,
+      "total": 52
+    },
+    "counted_in_total": false
+  },
+  "not_tested": [
+    "Android Chrome visual and touch acceptance on a physical phone",
+    "Public GitHub Pages deployment at /finally-/",
+    "Real PWA installation and offline cold-start after deployment",
+    "PDF viewer behavior across device/browser PDF handlers",
+    "Physical microphone/audio capture and online speech-recognition consent flow"
+  ],
+  "rights_note": "No publisher PDFs, full passage texts, protected test prompts, answer keys, scanned page images, or CD audio are bundled. The learner selects their own PDF locally; the viewer uses a browser object URL.",
+  "build_note": "Stage 64–68 learning modules and app-data.json were preserved. Stage 69 adds the resource catalogue, page maps, local PDF navigator, and QA evidence."
+}

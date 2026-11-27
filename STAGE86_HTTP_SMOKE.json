@@ -1,0 +1,110 @@
+{
+  "release": "86.0.0-writing-studio",
+  "suite": "Stage86 local HTTP smoke at /finally-/",
+  "passed": 20,
+  "failed": 0,
+  "total": 20,
+  "checks": [
+    {
+      "name": "HTTP HEAD /finally-/index.html",
+      "pass": true,
+      "detail": "200 · text/html"
+    },
+    {
+      "name": "HTTP HEAD /finally-/release-check.html",
+      "pass": true,
+      "detail": "200 · text/html"
+    },
+    {
+      "name": "HTTP HEAD /finally-/manifest.webmanifest",
+      "pass": true,
+      "detail": "200 · application/manifest+json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/sw.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/core/boot.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/core/contract.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/release-check.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage85-writing-source-bridge.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage86-writing-studio.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage85-writing-source-bridge.css",
+      "pass": true,
+      "detail": "200 · text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage86-writing-studio.css",
+      "pass": true,
+      "detail": "200 · text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage85-writing-source-bridge.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage86-writing-studio.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "Manifest relative repository scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing source bridge serves all 84 days / 14+14 locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing Studio data serves task workflows and criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker uses Stage86 cache and relative shell paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data and vocabulary fingerprints unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 original Listening audio routes still exist",
+      "pass": true,
+      "detail": "84/84; []"
+    },
+    {
+      "name": "Path traversal blocked",
+      "pass": true,
+      "detail": "Parent traversal did not expose project files"
+    }
+  ],
+  "limitation": "Local HTTP base-path validation only; not a live public GitHub Pages deploy or Android acceptance test."
+}

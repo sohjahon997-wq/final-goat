@@ -1,0 +1,168 @@
+{
+  "suite": "Stage 75 Unified Focus Runtime",
+  "total": 32,
+  "passed": 32,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Module initializes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four focus subviews",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Five skill domains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Core backup persistence selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy and module logs aggregated",
+      "pass": true,
+      "detail": "count=9"
+    },
+    {
+      "name": "Stable ID dedupe applied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive profile covers five skills",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive recommendation transparent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Confidence is calculated per priority skill, not across the whole account",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 1 and Task 2 writing reviews feed separate adaptive domains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Overview is low-distraction and clear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error Lab has skill, status and search filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Focus Hub uses accessible tab and panel semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard arrow moves Focus Hub tab and focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error provenance keeps Stage 73 / Stage 74 source IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error Lab renders old skill errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "New error is written to core Error Log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "New error fields preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Unified log includes new record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Originally-resolved legacy error can be reopened",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing core error can be resolved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing core error can be reopened",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena can be opened from a real error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repair Arena mission saved from evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena mission keeps learner-confirmed provenance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Arena progress persists in core state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Transfer confirmation closes issue as learner-resolved, not mastery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Duplicate transfer attempt is blocked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Skill filter changes retain selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Error search narrows the rendered log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive intensity preference persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No forced countdown or generated IELTS prompt in arena",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

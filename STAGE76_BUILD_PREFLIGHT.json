@@ -1,0 +1,114 @@
+{
+  "release": "92.0.0-final-goat",
+  "suite": "Stage 76 inherited build-time production preflight under Final GOAT Stage92",
+  "passed": 21,
+  "failed": 0,
+  "total": 21,
+  "checks": [
+    {
+      "name": "Root entry exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release diagnostic exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global release contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index title and status are Stage 76",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest project-relative scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release-check branded with active Stage 116 identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker version and cache namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker precache list parses",
+      "pass": true,
+      "detail": "171 paths"
+    },
+    {
+      "name": "Every Service Worker precache resource exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub Pages deploys the exact commit only after successful CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data SHA-256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "19K vocabulary SHA-256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All preserved learning modules exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84 listening tracks present",
+      "pass": true,
+      "detail": "84/84"
+    },
+    {
+      "name": "Listening tracks are non-empty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher PDFs bundled",
+      "pass": true,
+      "detail": "0 PDF files"
+    },
+    {
+      "name": "No page screenshots bundled",
+      "pass": true,
+      "detail": "0 JPEG image files"
+    },
+    {
+      "name": "No temp/log files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All JSON data and reports parse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All JavaScript files pass node --check",
+      "pass": true,
+      "detail": "61 files; "
+    }
+  ]
+}

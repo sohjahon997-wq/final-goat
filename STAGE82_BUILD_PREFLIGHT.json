@@ -1,0 +1,294 @@
+{
+  "release": "82.0.0-listening-masterclass",
+  "suite": "Stage81–82 production preflight",
+  "passed": 57,
+  "failed": 0,
+  "total": 57,
+  "checks": [
+    {
+      "name": "Main HTML entry exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global release contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index Stage82 branding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest Stage82 identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "HTML references Reading and Listening Studio styles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data fingerprint",
+      "pass": true,
+      "detail": "17547948a5d410551ce71cd9c06328d7d7702f72e4dac80fc2951d8fdf02aaa9"
+    },
+    {
+      "name": "19K vocabulary fingerprint",
+      "pass": true,
+      "detail": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "name": "Stage79 source map 84 contiguous days",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage79 61 Articles mapped to Days 1–61",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage79 23 National Geographic sessions Days 62–84",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All article entries preserve 12 source vocabulary references",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NG editorial learner-aid glossary 23×5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NG page ranges fit verified 126-page PDF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "61 article PDF title/page verification recorded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four PDF line-wrap false negatives visually resolved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Supplementary 30-Day Challenge remains separate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage79 map matches Stage64 canonical Reading locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage79 map matches Stage78 84-day overlay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing daily core vocabulary and all original Articles intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 has an 84-day ordered Reading focus map",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 assessment rubric has five defined criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 score is explicitly internal 0–10, not IELTS band",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 raw accuracy is separate and optional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 seven-day Reading rotation preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 5-step workflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage80 adds only isolated learner progress key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage65 version guard aligned with actual exported API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage79 and Stage80 module registration / startup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage65 local PDF helper exposes typed page jump",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker release/cache version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All Service Worker precache paths exist",
+      "pass": true,
+      "detail": "86 paths; missing=[]"
+    },
+    {
+      "name": "Reading and Listening modules/data precached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All Reading / integrity stages and styles exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher PDFs and page scans are not bundled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No temporary/log files included",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 84-day listening source map is contiguous",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 matches Stage71 84-track index",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 preserves 420 short-practice question count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 maps 84 optional companion references",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 has 12 weekly source checkpoints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four supplied book sources mapped with exact Listening page blocks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher recording availability is not fabricated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Copyright policy excludes publisher text/audio/PDF bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official online practice timing is correctly disclosed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage82 84-day Listening map and five-step score model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage82 six-step workflow and seven-day rotation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage82 progress uses isolated existing core backup key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81/82 boot order, versions and APIs registered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81/82 new JS modules pass Node runtime suites",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every shipped JS module passes node --check",
+      "pass": true,
+      "detail": "26 JS files; []"
+    },
+    {
+      "name": "Runtime suite run_stage77_integrity.js",
+      "pass": true,
+      "detail": "STAGE77 10/10 PASS; read-only integrity guard and fail-closed test PASS"
+    },
+    {
+      "name": "Runtime suite run_stage78_curriculum.js",
+      "pass": true,
+      "detail": "STAGE78 84-day route validation and plan-panel injection PASS"
+    },
+    {
+      "name": "Runtime suite run_stage79_reading_source_bridge.js",
+      "pass": true,
+      "detail": "STAGE79 PASS | 84-day order | 61 Articles | 23 NG | 732+115 vocab refs | source page endpoints | 30-day supplementary"
+    },
+    {
+      "name": "Runtime suite run_stage80_reading_studio.js",
+      "pass": true,
+      "detail": "STAGE80 PASS | 84-day Reading route | 7-day rotation | 5×0–2 rubric | 0–10 score | evidence gates | optional raw accuracy"
+    },
+    {
+      "name": "Runtime suite run_stage81_listening_source_bridge.js",
+      "pass": true,
+      "detail": "equence is contiguous\nPASS | 84 bundled tracks are correctly labelled\nPASS | 84 × 5 question practice count\nPASS | 12 weekly checkpoints, week sequence\nPASS | Source locators preserve all actual user materials\nPASS | No phantom publisher audio claims\nPASS | Rights policy excludes publisher media\nPASS | Companion resources are optional external links\nPASS | Official format and sample links are HTTPS\nPASS | Official practice is not falsely labelled timed/live\nPASS | Checkpoint lookup returns correct week\nPASS | Day source lookup returns correct session\nPASS | Schema validator rejects missing day"
+    },
+    {
+      "name": "Runtime suite run_stage82_listening_studio.js",
+      "pass": true,
+      "detail": "ly not IELTS band\nPASS | Studio does not claim synthetic tracks are full mock\nPASS | 84-day interactive map is provided\nPASS | Local PDF selector and no-upload policy present\nPASS | Stage71 adaptive review API is linked\nPASS | Existing Dictation and Shadowing Hub remains linked\nPASS | No data-migration or separate IndexedDB added\nPASS | Weekly rotation exactly seven days\nPASS | Progress key is isolated from previous stores\nPASS | Session save writes to the existing local progress state\nPASS | Adaptive link writes a Stage71 review record\nPASS | Second attempt appends without overwriting history"
+    },
+    {
+      "name": "Every bundled JSON file parses",
+      "pass": true,
+      "detail": "[]"
+    }
+  ]
+}

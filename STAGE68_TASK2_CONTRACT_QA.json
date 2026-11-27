@@ -1,0 +1,193 @@
+{
+  "release": "78.0.0-curriculum-protected",
+  "suite": "Stage68 Task2 source provenance, 84-day mapping, rubric, workflow, storage, copyright and scoring integration",
+  "passed": 46,
+  "failed": 0,
+  "total": 46,
+  "checks": [
+    {
+      "name": "four Cambridge Task 2 sources verified from uploaded Cambridge 10 pages",
+      "pass": true
+    },
+    {
+      "name": "Cambridge Task2 source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "Cambridge PDF page locations exact",
+      "pass": true
+    },
+    {
+      "name": "printed and PDF page numbering separate",
+      "pass": true
+    },
+    {
+      "name": "source task-type classifications correct",
+      "pass": true
+    },
+    {
+      "name": "all source records have short summaries and clear requirements",
+      "pass": true
+    },
+    {
+      "name": "public source bank does not republish Cambridge prompt wording",
+      "pass": true
+    },
+    {
+      "name": "official IELTS format source and 5 key facts present",
+      "pass": true
+    },
+    {
+      "name": "official descriptors source links to current May 2023 public PDF",
+      "pass": true
+    },
+    {
+      "name": "official candidate sample benchmarks are paraphrased and page-referenced",
+      "pass": true
+    },
+    {
+      "name": "admissions Personal Statement file explicitly excluded from IELTS prompt bank",
+      "pass": true
+    },
+    {
+      "name": "official sample hub is extension only, not falsely shown as embedded prompt",
+      "pass": true
+    },
+    {
+      "name": "84-day Task2 source map has 60 scheduled sessions",
+      "pass": true
+    },
+    {
+      "name": "four Cambridge Task2 prompts reused 15 times each",
+      "pass": true
+    },
+    {
+      "name": "every scheduled day maps to a verified source ID",
+      "pass": true
+    },
+    {
+      "name": "no repeated exposure is mislabeled as unseen",
+      "pass": true
+    },
+    {
+      "name": "weekday Task2 types preserve the supplied plan",
+      "pass": true
+    },
+    {
+      "name": "canonical curriculum has 84 days and Stage68 metadata",
+      "pass": true
+    },
+    {
+      "name": "app-data embedded canonical curriculum matches separate file",
+      "pass": true
+    },
+    {
+      "name": "app-data SHA-256 matches release contract",
+      "pass": true
+    },
+    {
+      "name": "Task2 source bank and map included in Advanced Studio loader",
+      "pass": true
+    },
+    {
+      "name": "Task2 tab and renderer route exist",
+      "pass": true
+    },
+    {
+      "name": "main Writing page Task2 CTA launches Task2 Masterclass and syncs day",
+      "pass": true
+    },
+    {
+      "name": "seven-part source deconstruction and argument map exist",
+      "pass": true
+    },
+    {
+      "name": "Tuesday three-source quick-plan lab is present and source-only",
+      "pass": true
+    },
+    {
+      "name": "Tuesday quick-plan save enforces three distinct sourced prompts",
+      "pass": true
+    },
+    {
+      "name": "Thursday two-prompt Introduction/Conclusion lab is present",
+      "pass": true
+    },
+    {
+      "name": "Thursday mini-lab enforces two distinct sourced questions",
+      "pass": true
+    },
+    {
+      "name": "250-word Task2 minimum gate enforced for review and rewrite",
+      "pass": true
+    },
+    {
+      "name": "40-minute timer is optional and resettable",
+      "pass": true
+    },
+    {
+      "name": "10-point checklist expressly not represented as IELTS band",
+      "pass": true
+    },
+    {
+      "name": "four criteria have independent Band 5–9 anchors",
+      "pass": true
+    },
+    {
+      "name": "rubric save requires each descriptor anchor and evidence through Stage59",
+      "pass": true
+    },
+    {
+      "name": "Task2 formative score and 1:2 Writing weighting are transparent",
+      "pass": true
+    },
+    {
+      "name": "FULL REWRITE is a separate saved version",
+      "pass": true
+    },
+    {
+      "name": "Task2 errors connect to shared Error Lab with source/page provenance",
+      "pass": true
+    },
+    {
+      "name": "local Cambridge PDF preview uses object URL without upload",
+      "pass": true
+    },
+    {
+      "name": "official candidate sample calibration references only paraphrased notes",
+      "pass": true
+    },
+    {
+      "name": "Task2 source CSS is attached to HTML and PWA shell",
+      "pass": true
+    },
+    {
+      "name": "PWA release and data contract are Stage68",
+      "pass": true
+    },
+    {
+      "name": "release preflight verifies Task2 map, source bank, main CTA and shell",
+      "pass": true
+    },
+    {
+      "name": "Stage68 stylesheet contains responsive Task2 layout",
+      "pass": true
+    },
+    {
+      "name": "legacy standalone HTML and copyrighted source PDFs are not bundled",
+      "pass": true
+    },
+    {
+      "name": "Stage59 writing2 rubric accepts 250+ word response with four evidence-backed criteria",
+      "pass": true
+    },
+    {
+      "name": "Stage59 writing2 rubric rejects incomplete criterion evidence",
+      "pass": true
+    },
+    {
+      "name": "Stage59 writing weighting applies Task2 at double weight",
+      "pass": true
+    }
+  ]
+}

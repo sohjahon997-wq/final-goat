@@ -1,0 +1,140 @@
+{
+  "release": "84.0.0-speaking-studio",
+  "suite": "Stage84 local HTTP smoke at /finally-/",
+  "passed": 26,
+  "failed": 0,
+  "total": 26,
+  "checks": [
+    {
+      "name": "HTTP HEAD /finally-/index.html",
+      "pass": true,
+      "detail": "status=200; type=text/html"
+    },
+    {
+      "name": "HTTP HEAD /finally-/release-check.html",
+      "pass": true,
+      "detail": "status=200; type=text/html"
+    },
+    {
+      "name": "HTTP HEAD /finally-/manifest.webmanifest",
+      "pass": true,
+      "detail": "status=200; type=application/manifest+json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/sw.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/core/boot.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/release-check.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage79-reading-source-bridge.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage80-reading-studio.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage81-listening-source-bridge.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/js/stages/stage82-listening-studio.js",
+      "pass": true,
+      "detail": "status=200; type=text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage79-reading-source-bridge.css",
+      "pass": true,
+      "detail": "status=200; type=text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage80-reading-studio.css",
+      "pass": true,
+      "detail": "status=200; type=text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage81-listening-source-bridge.css",
+      "pass": true,
+      "detail": "status=200; type=text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/assets/css/stage82-listening-studio.css",
+      "pass": true,
+      "detail": "status=200; type=text/css"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage79-reading-source-bridge.json",
+      "pass": true,
+      "detail": "status=200; type=application/json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage80-reading-studio.json",
+      "pass": true,
+      "detail": "status=200; type=application/json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage81-listening-source-bridge.json",
+      "pass": true,
+      "detail": "status=200; type=application/json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage82-listening-studio.json",
+      "pass": true,
+      "detail": "status=200; type=application/json"
+    },
+    {
+      "name": "HTTP HEAD /finally-/data/stage78-learning-route.json",
+      "pass": true,
+      "detail": "status=200; type=application/json"
+    },
+    {
+      "name": "Manifest start/scope honor repository base path",
+      "pass": true,
+      "detail": "{'id': './', 'name': 'IELTS Boost Finally · Stage 84 Speaking Studio', 'short_name': 'IELTS Boost', 'lang': 'uz', 'start_url': './', 'scope': './', 'display': 'standalone', 'display_override': ['standalone', 'minimal-ui'], 'orientation': 'portrait', 'background_color': '#f3f6fb', 'theme_color': '#f3f6fb', 'description': '84-day IELTS preparation platform with source-verified Reading, Listening and Speaking Studios, local-first progress and evidence-led four-skill learning.', 'icons': [{'src': '."
+    },
+    {
+      "name": "Source map is served and decodes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading Studio data is served and decodes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker uses Stage84 cache and relative shell paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical source data digests remain unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 audio routes remain available",
+      "pass": true,
+      "detail": "84/84; []"
+    },
+    {
+      "name": "Path traversal blocked",
+      "pass": true,
+      "detail": "Traversal request not resolved to project files"
+    }
+  ],
+  "limitation": "Local HTTP path routing only; not a public deployment or HTTPS browser acceptance."
+}

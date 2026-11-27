@@ -1,0 +1,73 @@
+{
+  "release": "67.0.0-academic-writing-task1-masterclass",
+  "suite": "Node VM Service Worker install/activation/cache simulation; not a real browser installation",
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "checks": [
+    {
+      "name": "Stage67 Task1 CSS precached",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage67 Task1 CSS precached",
+      "status": "PASS"
+    },
+    {
+      "name": "Advanced Studio JS precached",
+      "status": "PASS"
+    },
+    {
+      "name": "Source registry precached",
+      "status": "PASS"
+    },
+    {
+      "name": "100 phrase bank precached",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage65 Reading module retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage60 Listening module retained",
+      "status": "PASS"
+    },
+    {
+      "name": "84-day curriculum retained",
+      "status": "PASS"
+    },
+    {
+      "name": "skipWaiting invoked",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage66 shell cache removed",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage67 shell cache retained",
+      "status": "PASS"
+    },
+    {
+      "name": "audio cache retained",
+      "status": "PASS"
+    },
+    {
+      "name": "vocabulary cache retained",
+      "status": "PASS"
+    },
+    {
+      "name": "client claimed",
+      "status": "PASS"
+    },
+    {
+      "name": "fetch listener registered",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 source bank served from shell cache",
+      "status": "PASS"
+    }
+  ]
+}

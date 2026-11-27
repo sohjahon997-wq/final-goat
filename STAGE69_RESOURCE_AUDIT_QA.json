@@ -1,0 +1,219 @@
+{
+  "release": "69.0.0-resource-intelligence",
+  "suite": "Stage 69 source inventory, page locator, copyright policy, curriculum and runtime integrity",
+  "passed": 42,
+  "failed": 0,
+  "total": 42,
+  "checks": [
+    {
+      "name": "Stage 69 schema and release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13 resources catalogued",
+      "pass": true,
+      "detail": "13"
+    },
+    {
+      "name": "84-day Reading map complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Days 1-61 map 61 Articles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Days 62-84 map 23 NatGeo sessions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "61 articles metadata and locators only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "61 Articles 732 vocabulary count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "30-Day Reading Challenge 30 locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "30-Day challenge is supplementary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NatGeo 23 sessions / 115 learner terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NatGeo glossary not misrepresented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 10 Task1 bank remains 4 items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 10 Task2 bank remains 4 items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 10 Speaking locators remain 4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 18 has 4 Academic tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 18 direct PDF refs are selectively verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Barrons 6 Academic tests with page locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Barrons PDF page count metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Collins correctly marked not uploaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Barrons not incorrectly marked missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "50 contextual synonym items preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "100 phrases in 10 categories preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy false 61-text claim corrected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy Barrons missing record corrected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Old unsupported personal statement file removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage64 day data unchanged vs app embedded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "app-data SHA256 preserved",
+      "pass": true,
+      "detail": "17547948a5d410551ce71cd9c06328d7d7702f72e4dac80fc2951d8fdf02aaa9"
+    },
+    {
+      "name": "Stage69 registered and booted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Legacy Resources route delegates to Stage69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local PDF object URL, no server upload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day + 30-day + Cambridge + Barrons map UI present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage69 CSS linked and mobile responsive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Production preflight progress counter matches Stage78 diagnostic ceiling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA shell caches Stage69–71 assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher source PDFs copied into ZIP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day curriculum and source bank shapes preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "219-row consolidated source locator CSV",
+      "pass": true,
+      "detail": "219"
+    },
+    {
+      "name": "Consolidated CSV contains every principal map",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Consolidated CSV includes all 13 catalogue resources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Resource IDs are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All mapped PDF pages remain within uploaded files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day map joins each NatGeo session to the same day/source",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

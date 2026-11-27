@@ -1,0 +1,229 @@
+{
+  "release": "86.0.0-writing-studio",
+  "suite": "Stage85/86 Writing source integration, Academic Task1/Task2 studios, local data, PWA and preservation preflight",
+  "passed": 44,
+  "failed": 0,
+  "total": 44,
+  "checks": [
+    {
+      "name": "Root HTML and release-check pages exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Global contract is Stage86",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index title and Stage86 launcher metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest identity uses relative GitHub Pages paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Architecture registry and SW use Stage86 release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "app-data SHA-256 remains canonical",
+      "pass": true,
+      "detail": "17547948a5d410551ce71cd9c06328d7d7702f72e4dac80fc2951d8fdf02aaa9"
+    },
+    {
+      "name": "19K vocabulary-index SHA-256 remains canonical",
+      "pass": true,
+      "detail": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "name": "Stage85 release and 84-day sequential map",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 1 has 14 locators, all visually verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 2 has 14 traceable locators with prior verification disclosed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1/Task2 schedule counts and first attempts match inherited Stage73/74 maps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official samples have 3 Task1 and 2 Task2 page locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official candidate-response benchmarks remain page locators only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Copyright payload contract excludes prompts/images/essays/keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All scheduled first-attempt publisher pages have an explicit positive locator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Unseen learner-supplied rows are not falsely assigned publisher page numbers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage86 release and 84-day Writing crosswalk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Weekly Writing pattern is Monday through Sunday",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User-approved Writing weekly rotation is preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task1 and Task2 have separate six-step workflows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Each daily Writing learning design totals 70 minutes without forced timers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official exam timing and minimum words are exact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 1 Task Achievement and Task 2 Task Response stay distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Each task uses four separate equally weighted criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Each task has a distinct 10-item readiness checklist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task2 double weight is separate from criterion equal weighting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Internal readiness gate and 0–9 formative scale are not IELTS bands",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No auto examiner or AI marking claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Draft storage is local core state and source PDFs remain local",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage86 Error Lab integration and task-specific criterion keys exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage85/86 modules are registered and booted after their dependencies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index references new CSS assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker references new JS/CSS/JSON assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every Service Worker precache item exists",
+      "pass": true,
+      "detail": "97 items; missing=[]"
+    },
+    {
+      "name": "No publisher PDFs or scans are bundled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub Pages path stays relative and repository-root deploy remains intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage85 and Stage86 runtime tests are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage86 release-check harness and HTTP smoke are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub Actions runs Stage86 preflight, Writing tests and release checks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage85-writing-source-bridge.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage86-writing-studio.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/core/boot.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/release-check.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Both Writing JSON files parse as valid JSON",
+      "pass": true,
+      "detail": "Parsed at preflight load."
+    }
+  ]
+}

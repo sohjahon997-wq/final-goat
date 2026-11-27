@@ -1,0 +1,314 @@
+{
+  "release": "92.0.0-final-goat",
+  "suite": "Stage87 Writing evidence assessment, Stage88 Vocabulary Master, Stage89 FSRS-6, Stage90 Learning Loop, dual-voice 84-track Listening audio and deployment preflight",
+  "passed": 61,
+  "failed": 0,
+  "total": 61,
+  "checks": [
+    {
+      "name": "Stage90 release metadata and PWA identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot module registry has unique IDs including exactly one Stage87 and Stage88",
+      "pass": true,
+      "detail": "modules=48 unique=48"
+    },
+    {
+      "name": "Stage87/88 nested modules load after dependency sequence and assert initialization contracts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker has Stage90 release cache and Stage87/88 files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index links Stage87 and Stage88 styles once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI runs the regression gate and deploy waits for the exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "IELTS Academic Writing exact 60/20/40 exam frame",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "IELTS Academic Writing minimum words 150/250 and Task2 double weighting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All four public criteria equal 25% inside Task1 and Task2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 score scale is 0–9 with half-band increments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 evidence-first validation policy prevents unsupported scores",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 underlength practice is flagged but not blocked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 external AI is manual and no draft auto-upload is permitted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 uses public official sources without embedding full descriptors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9,000 curated IDs are unique and resolve against canonical 19K",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical 19K index still has 19,000 unique indexed forms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Daily 672 core entries are all retained inside the 9K selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "61 Articles source vocabulary preserves exactly 668 references, does not fabricate 64 missing entries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 677 complete glossary records require all four source fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Complete glossary records are truly complete in source data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AWL coverage audit accurately separates 570 families / 425 matches / 145 unmatched without redistributing the list",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Collins source integration is 20-unit page/topic map only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PTE collocation file is not misrepresented as official IELTS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "National Geographic learner aids and Stage58 contextual concepts remain separate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day Vocabulary Master route has eight core IDs per day",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "The 9K curated payload is ID references only and no definitions/examples are synthesized",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage86 Writing Studio exposes assessment tab and context/save bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 prompt validates exact draft quotes and saves in local core",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87 never uploads prompt/draft automatically",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 is demand-loaded from Vocabulary Studio and opened via one button handler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 loads canonical 19K index lazily and checks integrity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 filters daily/article/advanced/complete/saved/review groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 wordbook and scheduler persist to canonical local backup state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 labels estimated CEFR and machine IPA accurately",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage89 FSRS-6 config uses 21 weights, 90% initial retention and unbounded review history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FSRS-6 implementation uses configurable decay and non-destructive append-only review history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage90 Learning Loop has Error Lab, Adaptive and Practice Arena",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage104 policy uses 84 days, initial 90% retention and one FSRS-6 scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage104 preserves retention preferences and old card/review history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage104 boot order is Stage89 → Stage104 → Stage90, no competing scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage89/104/90 resources are registered in Service Worker shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84 Stage98 MP3 renditions match refreshed media hashes, source transcripts and preserved dual Host/Guest profiles",
+      "pass": true,
+      "detail": "tracks=84; success=84; failure=0; engine=eSpeak 1.48.15 offline fallback"
+    },
+    {
+      "name": "All listening MP3s are clearly labelled synthetic, British English and non-official",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Daily Listening player displays verified male/female voice profiles and synthetic label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio generator and voice manifest are included without temporary WAV intermediates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data hash unchanged",
+      "pass": true,
+      "detail": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "name": "Canonical 19K vocabulary hash unchanged",
+      "pass": true,
+      "detail": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "name": "JavaScript syntax: assets/js/core/boot.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage104-fsrs-study-plan.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage60-listening-hub.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage86-writing-studio.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage87-writing-assessment.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage88-vocabulary-master.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage89-fsrs-scheduler.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage104-fsrs-study-plan.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/stages/stage90-learning-loop.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/modules/advanced-studio.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JavaScript syntax: assets/js/release-check.js",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage87–90 tests are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher PDF files bundled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher review renders or extracted full-text audit dumps in deploy tree",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

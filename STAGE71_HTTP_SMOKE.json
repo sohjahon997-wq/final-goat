@@ -1,0 +1,702 @@
+{
+  "release": "76.0.0-production-final",
+  "suite": "Local HTTP smoke test with /finally-/ path shim; not public GitHub Pages deployment",
+  "passed": 99,
+  "failed": 0,
+  "total": 99,
+  "checks": [
+    {
+      "name": "Main entry",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 3400,
+      "content_type": "text/html"
+    },
+    {
+      "name": "Manifest",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 1169,
+      "content_type": "application/manifest+json"
+    },
+    {
+      "name": "Service worker",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 7283,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Release preflight HTML",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 2371,
+      "content_type": "text/html"
+    },
+    {
+      "name": "Release preflight JS",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 46186,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Contract",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 945,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Architecture registry",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 2277,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Boot",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 20588,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Stage71 module",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 31186,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Stage71 stylesheet",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 12456,
+      "content_type": "text/css"
+    },
+    {
+      "name": "Stage71 data schema",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 96355,
+      "content_type": "application/json"
+    },
+    {
+      "name": "Stage72 release notes",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 3477,
+      "content_type": "text/markdown"
+    },
+    {
+      "name": "Stage71 QA report",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 4995,
+      "content_type": "text/markdown"
+    },
+    {
+      "name": "Stage70 Reading module retained",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 20176,
+      "content_type": "text/javascript"
+    },
+    {
+      "name": "Stage69 resource map retained",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 195690,
+      "content_type": "application/json"
+    },
+    {
+      "name": "MP3 day 01",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 725420,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 02",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 679820,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 03",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 639020,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 04",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 705068,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 05",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 661772,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 06",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 645932,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 07",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 726572,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 08",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 688460,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 09",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 649100,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 10",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 684908,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 11",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 680204,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 12",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 672044,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 13",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 646700,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 14",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 730508,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 15",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 719372,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 16",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 685772,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 17",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 660524,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 18",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 663020,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 19",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 687212,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 20",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 636236,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 21",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 698060,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 22",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 719276,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 23",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 685388,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 24",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 665804,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 25",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 722828,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 26",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 682988,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 27",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 640940,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 28",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 697100,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 29",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 712460,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 30",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 669836,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 31",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 679148,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 32",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 688940,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 33",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 657068,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 34",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 663116,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 35",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 703340,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 36",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 707756,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 37",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 702668,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 38",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 675788,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 39",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 672428,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 40",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 677420,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 41",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 659180,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 42",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 717644,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 43",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 681932,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 44",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 673292,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 45",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 657740,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 46",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 700172,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 47",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 658124,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 48",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 626732,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 49",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 681644,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 50",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 734636,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 51",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 687212,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 52",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 664844,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 53",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 715052,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 54",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 660908,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 55",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 672716,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 56",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 702380,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 57",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 719756,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 58",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 681836,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 59",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 695660,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 60",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 702956,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 61",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 682892,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 62",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 686252,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 63",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 689900,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 64",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 769100,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 65",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 690092,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 66",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 652748,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 67",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 712940,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 68",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 654092,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 69",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 628076,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 70",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 729548,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 71",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 718028,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 72",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 664748,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 73",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 667148,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 74",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 732044,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 75",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 686348,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 76",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 638732,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 77",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 718412,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 78",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 710444,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 79",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 705164,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 80",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 668300,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 81",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 686444,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 82",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 702956,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 83",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 629420,
+      "content_type": "audio/mpeg"
+    },
+    {
+      "name": "MP3 day 84",
+      "status": "PASS",
+      "http": 200,
+      "bytes": 711404,
+      "content_type": "audio/mpeg"
+    }
+  ]
+}

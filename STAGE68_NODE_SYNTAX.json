@@ -1,0 +1,349 @@
+{
+  "release": "68.0.0-academic-writing-task2-masterclass",
+  "suite": "Node --check for all project JavaScript sources and test scripts",
+  "passed": 68,
+  "failed": 0,
+  "total": 68,
+  "results": [
+    {
+      "file": "assets/js/compat/legacy-core.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/core/boot.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/core/contract.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/core/module-registry.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/modules/advanced-studio.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/modules/backup-manager.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/release-check.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stage40-50.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage58-adaptive.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage59-scoring-engine.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage60-listening-hub.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage65-reading-studio.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage66-speaking-studio.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage69-resource-intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage70-reading-intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage71-listening-intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage72-speaking-intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage73-writing-task1.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage74-writing-task2.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/js/stages/stage75-unified-focus.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "sw.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/debug_stage75.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_54.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_56.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_57.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_58.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_59.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_architecture_contract_60.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_55.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_56.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_57.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_58.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_59.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_backup_manager_tests_60.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_release_check_harness_57.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_release_check_harness_58.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_release_check_harness_59.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_release_check_harness_60.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_54.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_55.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_56.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_57.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_58.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_59.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_service_worker_sim_60.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage59_scoring_engine.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage60_listening_engine.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage64_service_worker_sim.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage65_reading_tests.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage65_runtime_integration.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage65_service_worker_sim.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage66_contract.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage66_service_worker_sim.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage66_speaking_studio.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage67_release_contract.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage67_service_worker_sim.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage67_task1.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage68_task2_contract.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage69_resource_ui.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage70_reading_intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage71_listening_intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage72_speaking_intelligence.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage73_release_check_harness.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage73_task1_ultimate.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage74_release_check_harness.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage74_task2_ultimate.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage75_release_check_harness.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "tests/run_stage75_unified_focus.js",
+      "status": "PASS",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "release": "73.0.0-writing-task1-ultimate",
+  "suite": "Stage73 data contract, 14 PDF locator audit, schedule, 9/10 gate, adaptive/unseen semantics, module integration and release guards",
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Stage 73 module initializes on matching release",
+      "pass": true
+    },
+    {
+      "name": "14 source records are unique and visually verified",
+      "pass": true
+    },
+    {
+      "name": "PDF and printed page locators are separate positive integers",
+      "pass": true
+    },
+    {
+      "name": "14 page locators use only the three uploaded Task 1 PDF sources",
+      "pass": true
+    },
+    {
+      "name": "Publisher content and answer keys are not redistributed",
+      "pass": true
+    },
+    {
+      "name": "Collins PDF absence is explicitly disclosed",
+      "pass": true
+    },
+    {
+      "name": "84 day and 12 week maps are complete",
+      "pass": true
+    },
+    {
+      "name": "Monday first-attempt sources are line/bar graphs",
+      "pass": true
+    },
+    {
+      "name": "Wednesday first-attempt sources are table/process/map",
+      "pass": true
+    },
+    {
+      "name": "12 first attempts are distinct and mapped to verified source IDs",
+      "pass": true
+    },
+    {
+      "name": "Adaptive weeks are explicitly review/retest, not unseen",
+      "pass": true
+    },
+    {
+      "name": "Weeks 9–12 require learner-supplied unseen source",
+      "pass": true
+    },
+    {
+      "name": "70 minute learning flow adds up without forcing a timer",
+      "pass": true
+    },
+    {
+      "name": "9/10 internal quality gate is not an IELTS band score",
+      "pass": true
+    },
+    {
+      "name": "8/10 fails the readiness gate",
+      "pass": true
+    },
+    {
+      "name": "9/10 passes the readiness gate",
+      "pass": true
+    },
+    {
+      "name": "Duplicate ticks cannot inflate 9/10 readiness",
+      "pass": true
+    },
+    {
+      "name": "Out-of-range values cannot inflate readiness",
+      "pass": true
+    },
+    {
+      "name": "Day and source lookups return defensive copies",
+      "pass": true
+    },
+    {
+      "name": "Invalid day and unknown source return null",
+      "pass": true
+    },
+    {
+      "name": "Invalid payload release and missing verified locator are rejected",
+      "pass": true
+    },
+    {
+      "name": "Stage 73 boot waits for and validates the source index",
+      "pass": true
+    },
+    {
+      "name": "Stage73 current contract, architecture and PWA cache aligned",
+      "pass": true
+    },
+    {
+      "name": "Task1 Studio integrates source bank, local PDF and file-name guard",
+      "pass": true
+    },
+    {
+      "name": "Task1 Studio connects AI feedback brief without auto-upload",
+      "pass": true
+    },
+    {
+      "name": "Task1 Studio keeps local progress and Error Lab bridge",
+      "pass": true
+    },
+    {
+      "name": "Task2 and Speaking/Reading modules remain registered",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "release": "72.0.0-speaking-intelligence",
+  "suite": "Stage71 Listening Intelligence runtime, adaptive review and source-integrity tests",
+  "passed": 25,
+  "failed": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Module version",
+      "pass": true,
+      "detail": "71.0.0-listening-intelligence"
+    },
+    {
+      "name": "Module initialization",
+      "pass": true,
+      "detail": "{\"ready\":true,\"types\":10,\"tracks\":84,\"questions\":420}"
+    },
+    {
+      "name": "Official structure: four parts, forty questions, approximate thirty minutes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official playback and ordering guidance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ten unique official task groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every task group has step-by-step strategy, trap and proof rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cross-cutting listening skill library",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day track map matches lazy day-shard titles and question counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "420 original questions accounted for without duplicating prompts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Bundled tracks are explicitly synthetic, rasmiy IELTS yozuvlari",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher question text, transcript, answer keys, or official audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reads Stage60 quiz attempts and raw marks",
+      "pass": true,
+      "detail": "{\"attempts\":1,\"marks\":\"3/5\",\"accuracy\":60}"
+    },
+    {
+      "name": "Reads Stage60 dictation and calculates WER mean",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Maps Stage60 error categories",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accent labels count as learner metadata, not verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review log validates and persists to local core state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive profile identifies the reviewed weak task type",
+      "pass": true,
+      "detail": "matching"
+    },
+    {
+      "name": "Recommendation engine returns evidence-based repair actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Overview renders official format and synthetic-audio limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task strategies view renders ten official options",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review log view renders validated form and history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Track index view renders all 84 original tracks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Natural audio resource panel discloses label limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage60 day launcher bridges into strict one-play mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid review and day are rejected",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

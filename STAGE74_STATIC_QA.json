@@ -1,0 +1,214 @@
+{
+  "release": "92.0.0-final-goat",
+  "suite": "Stage74 source provenance, PDF page locators, workflow, 9/10 gate, 0–9 scoring, exact local PDF guard, curriculum and compatibility",
+  "passed": 41,
+  "failed": 0,
+  "total": 41,
+  "checks": [
+    {
+      "name": "Stage 74 data schema and release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Fourteen unique Task 2 source records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exactly 4 carried-forward Cambridge 10 records and 10 visually verified new records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All records retain exact filenames and positive book/PDF page locators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cambridge 18 locator pairs confirmed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Barron’s six exact PDF locators confirmed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Historical Cambridge 10 source not mislabeled unseen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "New PDF sources still require learner exposure confirmation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher prompts, prompt images, candidate essays or answer keys embedded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day map has 60 scheduled sessions and 12 rotations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12 Friday first-attempt policy: 10 publisher sources + 2 learner-supplied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Friday first-attempt sources are unique and all present in source bank",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tuesday quick plan and body paragraph workflow preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Thursday grammar transformation and two Intro/Conclusion workflow preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Friday independent full essay and 40-minute exam timer kept distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saturday full rewrite plus weakest Task 1 paragraph repair is functional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sunday writing component is 20+40+10 minutes and references full four-skill mock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Five Task 2 learning workflows total exactly 70 minutes",
+      "pass": true,
+      "detail": "{'Tuesday': 70, 'Thursday': 70, 'Friday': 70, 'Saturday': 70, 'Sunday': 70}"
+    },
+    {
+      "name": "Tuple-based workflow steps render with labels/minutes rather than undefined values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9/10 checklist remains explicitly distinct from the IELTS 0–9 scale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 2 criterion names match official criteria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task 2 weighted writing formula uses 1:2 weighting on 0–9 scale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review enforces 250 words, all 4 descriptor anchors, evidence and 0–9 half-band values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Internal checklist enforces >=9 of 10 without calling it an IELTS band",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Friday exposure choice is enforced for both publisher and learner-supplied prompts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learner-supplied source stores metadata only and remains unverified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local PDF viewer blocks mismatching filename and stays in browser",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10-sentence grammar precision lab is wired and validated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AI feedback prompt is evidence-bound and copy-only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Official IELTS resources and candidate benchmark samples included",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day curriculum app-data contract preserved with Stage90 voice metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "19K vocabulary source unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage 65 Reading Studio retains source-only workflows and typed PDF bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage 73 Task 1 data and module remain byte-identical to Stage 73 release baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot registers Stage 74 after Stage 73 and validates its counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service worker caches Stage 74 module, data and styles under Stage90 release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Index loads Stage 74 stylesheet and has correct release label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contract, architecture registry and PWA manifest align with Stage90 release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release check covers Stage 74 assets, source, workflow, rights and scoring",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher source PDF or screenshot/render is in the deploy tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All touched JavaScript syntax clean",
+      "pass": true,
+      "detail": "assets/js/stages/stage74-writing-task2.js: PASS; assets/js/modules/advanced-studio.js: PASS; assets/js/core/boot.js: PASS; assets/js/core/contract.js: PASS; assets/js/core/module-registry.js: PASS; assets/js/release-check.js: PASS; sw.js: PASS"
+    }
+  ]
+}
