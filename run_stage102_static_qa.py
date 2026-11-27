@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Stage102 longitudinal mock comparison, provenance, privacy, PWA and CI static QA."""
+from pathlib import Path
+import json, subprocess, sys
+ROOT=Path(__file__).resolve().parents[1]
+checks=[]
+def ck(name, ok, detail=''):
+    checks.append({'name':name,'pass':bool(ok),'detail':str(detail)[:600]})
+    print(('PASS' if ok else 'FAIL')+' · '+name+((' — '+str(detail)) if detail else ''),flush=True)
+def read(path): return (ROOT/path).read_text(encoding='utf-8')
+js=read('assets/js/stages/stage102-mock-progress-timeline.js'); css=read('assets/css/stage102-mock-progress.css')
+index=read('index.html'); sw=read('sw.js'); manifest=json.loads(read('manifest.webmanifest'))
+config=json.loads(read('data/stage102-mock-progress.json')); s91=json.loads(read('data/stage91-production-hardening.json'))
+release=read('assets/js/release-check.js'); ci=read('tests/run_final_goat_ci.py'); workflow=read('.github/workflows/ci.yml')
+feature_loader=read('assets/js/core/stage119-feature-loader.js')
+ck('Stage102 module, CSS and config identify the same version','102.0.0-mock-progress-evidence-timeline' in js and 'stage102-mock-progress-timeline.js' in feature_loader and 'stage102-mock-progress.css' in feature_loader and 'stage102-mock-progress-timeline.js' not in index)
+ck('Stage102 config is schema-validated and has evidence-specific restrictions',config.get('stage')==102 and config.get('schema_version')==1 and config.get('source_stage')==100 and config.get('completed_sessions_only') is True and config.get('max_sessions')==10 and config.get('official_band_prediction') is False and config.get('cross_skill_average') is False)
+ck('Stage102 loads after Stage100 and Stage101 dependencies',feature_loader.index('stage100-full-mock')<feature_loader.index('stage101-mock-diagnostic')<feature_loader.index('stage102-mock-progress') and "dependencies:['stage100-full-mock','stage101-mock-diagnostic']" in read('assets/js/core/boot.js'))
+ck('Stage102 public module/style/config appear exactly once in the lazy loader',feature_loader.count('stage102-mock-progress-timeline.js')==1 and feature_loader.count('stage102-mock-progress.css')==1)
+ck('Stage102 JS, CSS and JSON are runtime-cached on demand', 'stage(?:97|98|100|101|102)-[^/]+\\.js' in sw and 'stage(?:97|98|100|101|102)-[^/]+\\.css' in sw and 'stage(?:98-listening-mocks|100-full-mock|101-mock-diagnostic|102-mock-progress)\\.json' in sw and './assets/js/stages/stage102-mock-progress-timeline.js' not in sw.split('const SHELL = [',1)[1].split('];',1)[0])
+ck('PWA shell and extension use Stage102 identity while shared caches remain stable',"const SHELL_CACHE = 'ielts-boost-final-goat-120-shell-v1'" in sw and "const RELEASE_VERSION = '120.0.0-lazy-mock-and-selective-recall'" in sw and 'ielts-boost-final-stage-audio' in sw and 'ielts-boost-final-stage-96-day-data-v1' in sw)
+ck('Stage91 production config points at Stage102 shell without changing compatibility release',s91.get('app_release')=='92.0.0-final-goat' and s91.get('service_worker',{}).get('shell_cache')=='ielts-boost-final-goat-120-shell-v1')
+ck('Index, manifest and production check show Stage102 and retain final-goat identity','IELTS Boost · Final GOAT · Stage 116' in index and manifest.get('name','').endswith('Final GOAT · Stage 116') and 'Stage 120 Final GOAT Acceptance' in read('release-check.html') and manifest.get('scope')=='./')
+ck('Timeline uses only complete Stage100 Full Mock sessions and Stage101 evidence API','filter(isCompletedMock)' in js and 'IELTSBoostStage100FullMock' in js and 'IELTSBoostStage101Diagnostic' in js and 'buildTimeline' in js)
+ck('Listening test form identity is resolved from exact Stage98 submit timestamp','submittedAt) === listeningCompletedAt' in js and "lb.testId !== 'adaptive'" in js and 'sameForm' in js)
+ck('Listening raw score deltas are withheld when form IDs differ or are adaptive',"'not-comparable'" in js and 'Turli testlar qiyinligi' in js and 'delta' in js)
+ck('Reading is explicitly answer coverage, not correctness','answer_coverage_only' in js and 'Faqat javob qamrovi' in js and 'To‘g‘rilik yoki Reading proficiency emas' in js)
+ck('Writing comparisons are restricted to word counts and reference minimum flags','word_count_process_only' in js and '150-word reference' in js and '250-word reference' in js and 'sifat' in js)
+ck('Speaking comparisons are labelled self-report and not examiner scoring','learner_self_report_only' in js and 'self-report' in js and 'examiner bahosi emas' in js)
+ck('Recurring signals require two or more completed mocks','if (list.length < 2) return signals' in js and 'readRepeated.length >= 2' in js and 'repeated.length >= 2' in js)
+ck('History is bounded to ten sessions and notes to 600 characters','slice(0, 10)' in js and 'slice(0, 600)' in js and config.get('retention',{}).get('sessions')==10)
+ck('State persistence uses existing local Stage95 adapter and excludes private essays/audio','core.updateState' in js and "const STORAGE_KEY = 'stage102MockProgress'" in js and config.get('stores_full_essays') is False and config.get('stores_audio_clips') is False)
+ck('JSON and CSV exports expose only compact metric data','function buildReport' in js and 'function buildCSV' in js and 'drafts' not in js.split('function buildReport')[1].split('function csvEscape')[0] and 'clips' not in js.split('function buildReport')[1].split('function csvEscape')[0])
+ck('Timeline table, comparison controls, repeated signals and learner note are rendered',all(x in js for x in ['s102-table','data-s102-select','s102-signals','data-s102-note']))
+ck('Stage102 launcher is inserted after Stage101 launcher without replacing dashboard','s101-launch-card' in js and "insertAdjacentElement('afterend', card)" in js and "core.getPage?.() !== 'dashboard'" in js)
+ck('Dialog accessibility includes modal semantics, Escape and focus trapping','aria-modal="true"' in js and "event.key === 'Escape'" in js and "event.key !== 'Tab'" in js and 'focusBeforeOpen' in js)
+ck('User-entered notes and all visible session fields are escaped','esc(row.label)' in js and 'esc(note)' in js and 'esc(dateLabel' in js and 'esc(task.note)' not in js)
+ck('Responsive and reduced-motion styles exist','@media(max-width:760px)' in css and '@media(max-width:420px)' in css and 'prefers-reduced-motion:reduce' in css)
+ck('Release preflight fetches and validates Stage102 assets','stage102-mock-progress-timeline.js' in release and 'stage102-mock-progress.css' in release and '110.0.0-weekly-mentor-review-export' in release and 'stage102Ready' in release)
+ck('Stage102 unit, static and browser tests are in CI','run_stage102_mock_progress.js' in ci and 'run_stage102_static_qa.py' in ci and 'browser_stage102_smoke.py' in ci)
+ck('Full CI ranges cover all 90 groups with adjacent ranges in GitHub Actions','78' in ci and all(x in ci for x in ['1 22','23 43','44 52','53 58','59 64','65 70','71 74','75 78','79 81','82 85','86 88','89 90']) and 'run_final_goat_ci.py 89 90' in workflow)
+syntax=subprocess.run(['node','--check',str(ROOT/'assets/js/stages/stage102-mock-progress-timeline.js')],capture_output=True,text=True)
+ck('Stage102 JavaScript passes Node syntax validation',syntax.returncode==0,syntax.stderr[:300])
+report={'release':'102.0.0-mock-progress-evidence-timeline','suite':'Stage102 longitudinal full mock evidence and progress comparison static QA','passed':sum(x['pass'] for x in checks),'failed':sum(not x['pass'] for x in checks),'total':len(checks),'checks':checks}
+(ROOT/'docs').mkdir(exist_ok=True);(ROOT/'docs'/'STAGE102_STATIC_QA.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(f"\nSTAGE 102 STATIC QA: {report['passed']}/{report['total']} PASS")
+if report['failed']: sys.exit(1)

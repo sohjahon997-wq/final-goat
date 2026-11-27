@@ -1,0 +1,24 @@
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const source=fs.readFileSync(path.join(root,'assets/js/compat/legacy-core.js'),'utf8');
+const declaration=source.split('\n').find(line=>line.startsWith('function vocabNote('));
+assert.ok(declaration,'canonical vocabNote function is declared');
+const WORDS=[{id:7,word:'sustainable',meaning_en:'able to continue',uzbek:'barqaror',example:'A sustainable plan.',source:'bundled'}];
+const VX_CORE=[{id:8,word:'equity',meaning_en:'fairness',uzbek:'adolat',example:'Equity matters.'}];
+const state={vocabCache:{sustainable:{meaning_en:'learner-reviewed meaning',verifiedByUser:true}}};
+const context={WORDS,VX_CORE,state,vxNormal:value=>String(value||'').normalize('NFKC').toLowerCase().trim()};
+vm.runInNewContext(`${declaration}\nglobalThis.resolveVocabNote=vocabNote;`,context);
+const resolve=context.resolveVocabNote;
+const checks=[];
+function check(name,fn){fn();checks.push(name);}
+check('Base glossary entries resolve from the loaded word collection',()=>assert.equal(resolve('sustainable').id,7));
+check('Learner-local reviewed values override bundled fields without losing metadata',()=>{const row=resolve('SUSTAINABLE');assert.equal(row.meaning_en,'learner-reviewed meaning');assert.equal(row.uzbek,'barqaror');assert.equal(row.id,7);assert.equal(row.verifiedByUser,true);});
+check('Curated daily vocabulary fallback resolves from VX_CORE',()=>assert.equal(resolve('equity').meaning_en,'fairness'));
+check('Unknown words return a safe minimal note instead of throwing',()=>assert.deepEqual(JSON.parse(JSON.stringify(resolve('unlisted'))),{word:'unlisted'}));
+check('Lookup trims surrounding whitespace and ignores letter case',()=>assert.equal(resolve('  SUSTAINABLE  ').word,'sustainable'));
+check('Resolver does not mutate the original bundled record',()=>assert.equal(WORDS[0].meaning_en,'able to continue'));
+console.log(`Stage120 canonical vocabulary-note resolver: ${checks.length}/${checks.length} PASS`);
