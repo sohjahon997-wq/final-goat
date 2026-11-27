@@ -1,0 +1,17 @@
+{
+  "release": "66.0.0-speaking-intelligence-studio",
+  "suite": "Chromium headless UI acceptance on local /finally-/ path; local test deployment only",
+  "passed": 0,
+  "failed": 0,
+  "not_tested": 1,
+  "total": 1,
+  "checks": [
+    {
+      "name": "Chromium visual acceptance",
+      "status": "NOT TESTED",
+      "detail": "Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:46209/finally-/\\nCall log:\\n  - navigating to \"http://127.0.0.1:46209/finally-/\", waiting until \"domcontentloaded\"\\n')"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

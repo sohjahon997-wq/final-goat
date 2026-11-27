@@ -1,0 +1,103 @@
+{
+  "stage": 115,
+  "release": "115.0.0-vocabulary-intelligence",
+  "suite": "Vocabulary Intelligence static integration and source-policy QA",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "AWL source contract preserves the 570-family / ten-sublist structure",
+      "status": "PASS",
+      "detail": "families=570; distribution=[60, 60, 60, 60, 60, 60, 60, 60, 60, 30]"
+    },
+    {
+      "name": "AWL importer accepts only the existing structured formats and keeps the source-authentication limit explicit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Pearson ACL manifest category counts reconcile to 2,469",
+      "status": "PASS",
+      "detail": "categories=8; sum=2469"
+    },
+    {
+      "name": "ACL source parser enforces unique contiguous IDs and exact published category counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Collins integration remains a 20-unit topic/page/skill locator, not a copied textbook",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "No publisher AWL/ACL/Collins payload is configured for bundling",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage115 uses imported AWL rows and excludes ambiguous family-form answers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Recognition and application are separately recorded and use distinct cards on the single FSRS-6 scheduler",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Application diagnostic flags are mechanically bounded and do not claim semantic/grammar scoring",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Failed sentence attempts store gate metadata only, not rejected sentence text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Application sentences and source rows remain device-local; no source or essay upload path is added",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage115 is registered after its dependencies and is required by Final GOAT release gate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage88 Vocabulary Master exposes the Stage115 launch route",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage115 assets remain in the successor Stage116 Service Worker required shell",
+      "status": "PASS",
+      "detail": "shell paths=162; missing=[]"
+    },
+    {
+      "name": "Stage91 production diagnostics point to the successor Stage119 shell without changing storage preservation policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "npm and GitHub Actions run Stage115 unit, static and Chromium interaction tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Responsive modal and mobile layout rules exist",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "claims": {
+    "full_awl_source_bundled": false,
+    "full_pearson_acl_source_bundled": false,
+    "collins_book_text_bundled": false,
+    "semantic_sentence_scoring": false,
+    "android_real_device_verified": false,
+    "offline_real_device_verified": false
+  }
+}

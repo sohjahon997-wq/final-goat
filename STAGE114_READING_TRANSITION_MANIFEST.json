@@ -1,0 +1,959 @@
+{
+  "schema_version": 1,
+  "stage": 114,
+  "from_release": "113.0.0-final-goat-writing-evidence-calibration",
+  "to_release": "114.0.0-final-goat-source-reading-integrity",
+  "policy": "Source-only Reading transition. The historical Stage92 baseline fingerprints are retained separately; current Stage114 integrity is pinned by Stage96 manifest and the current canonical digest.",
+  "historical_stage92_integrity": {
+    "original_app_data_sha256": "2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3",
+    "original_canonical_sha256": "dd8279c060dcd158866d588f6977ffa57fc6957dd913e4528313e3cfde4ef962",
+    "preserved": true
+  },
+  "stage113_to_stage114": {
+    "day_shards_changed": 84,
+    "only_changed_fields_per_day": [
+      "plan.modules.reading",
+      "core.reading"
+    ],
+    "legacy_synthetic_reading_questions_removed_from_active_core_days": true,
+    "app_data_changed_top_level_keys": [
+      "meta",
+      "readingSourcePacks",
+      "stage64Curriculum",
+      "stage96Index"
+    ],
+    "app_data_current_sha256": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24",
+    "stage114_canonical_sha256": "d23f6981687abc995e66611099da37eea0c6633227a7ae0178d92beb9a7294fe",
+    "source_map_files": [
+      "data/stage64-curriculum.json",
+      "data/stage79-reading-source-bridge.json",
+      "data/stage80-reading-studio.json"
+    ],
+    "day_shards": [
+      {
+        "day": 1,
+        "path": "data/days/day-01.json",
+        "previous_stage113_sha256": "59ab3e64b5be81c7b514abbf4747ba22501e7332eb5192ee66914e96c1d765a1",
+        "current_sha256": "eb4c034ae8ec9bb5729b696e3c4df6e797e038b67c19fbabfb14925281c45653",
+        "current_bytes": 37397,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 2,
+        "path": "data/days/day-02.json",
+        "previous_stage113_sha256": "3a5f414b2dd711c7ca5cecb80ed2cfdf029df6d4766d4862428127259d322d96",
+        "current_sha256": "a359256599ac0a18d5fdeb72c4d9efabe5bd37b94ff4ef1de9b022c45c859b88",
+        "current_bytes": 37209,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 3,
+        "path": "data/days/day-03.json",
+        "previous_stage113_sha256": "b56370d5716b66855524d8d79c3fbda1625f3287453f689467a6ebf6b85b1218",
+        "current_sha256": "97c474af3ef63fcddafb07fbd138d355938613a179f697a22f0cc73826f716b5",
+        "current_bytes": 35456,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 4,
+        "path": "data/days/day-04.json",
+        "previous_stage113_sha256": "1017830db0ae6b1a5321dc6c075d5a7c110d924214bfecc8473f9354a8d3fd9b",
+        "current_sha256": "ae754ba83c241eeb2e301bedb7c08a6d81041975cc6653014d727b15975fab95",
+        "current_bytes": 36851,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 5,
+        "path": "data/days/day-05.json",
+        "previous_stage113_sha256": "81c0496ee47340bccaee645a86b229098bb8436ba8de3bd19f376dbf5e853342",
+        "current_sha256": "40d2cc643be179ccc8674d26f8cb1267ea45e8af5edd480d173d644c2b91bc0c",
+        "current_bytes": 36319,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 6,
+        "path": "data/days/day-06.json",
+        "previous_stage113_sha256": "143ee633e6447611e6366b2c959068b62d147d8b9010ef6420ede5618a67fdd6",
+        "current_sha256": "70b4c199c2fe626796440bacc594c79db20e5c814376980cacc36e27ba4ff888",
+        "current_bytes": 37619,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 7,
+        "path": "data/days/day-07.json",
+        "previous_stage113_sha256": "ae364026c3576073c4bf438aefa9ffb5610a8b0339996ace19a6ee75e14fe5b3",
+        "current_sha256": "14c1245bb5e25ce4c92fbc7ae782469474bd5af75424c5a3508d22602a6bc968",
+        "current_bytes": 38798,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 8,
+        "path": "data/days/day-08.json",
+        "previous_stage113_sha256": "039aa9f0d051cf60440bbce3133c81959c0ca35935063be051d1f3a536a34d60",
+        "current_sha256": "72c512bb59156286250ca38dc72906edfead94c4793a46ebc0b6442e4a4a2a47",
+        "current_bytes": 37531,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 9,
+        "path": "data/days/day-09.json",
+        "previous_stage113_sha256": "b9f40e8e3414b78860e9f14abcd4687e6c1882996c18a52536df5e66276f3096",
+        "current_sha256": "639ebf9b899ef72ecebab6a7b3ac10b1315303063014866d2574e5ae5aca2058",
+        "current_bytes": 36554,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 10,
+        "path": "data/days/day-10.json",
+        "previous_stage113_sha256": "123d5138d110e3bc84a021b846c8c06f0fb0daa40e55f9b5478e6e9695c06d87",
+        "current_sha256": "1d58b94bede2216919ba44888306dfb201e346f46bf425cd9c7dde241e534243",
+        "current_bytes": 36523,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 11,
+        "path": "data/days/day-11.json",
+        "previous_stage113_sha256": "ff0e3c08f086f6a190bd8c021d1aad00213bdb6d40adfa28e7a8c9b0de2f4c92",
+        "current_sha256": "4d703aa7ae8523cea5237050451f0dd9eded487a2f89217e4e3853306f19b99c",
+        "current_bytes": 36125,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 12,
+        "path": "data/days/day-12.json",
+        "previous_stage113_sha256": "5269aa31f537756652757f676542bca064060bc2408cec07f5b96af77026ad89",
+        "current_sha256": "1c2c8a152d1c87078716d05a9c8003d1ba3b5d3f6360a8bedda586dd6c36547a",
+        "current_bytes": 36316,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 13,
+        "path": "data/days/day-13.json",
+        "previous_stage113_sha256": "73359a431a4e8062fdcb0eba669bec387efbb3a5a6357e450739b8dbc2329e78",
+        "current_sha256": "8a164a31b85559eadb17e9a1eaa5879a6d4612ce732806a4b20350aa5b82ffba",
+        "current_bytes": 38251,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 14,
+        "path": "data/days/day-14.json",
+        "previous_stage113_sha256": "d5ee16e23c58264903b3265c393cdd928eacef5c8f9cf3c57da79f39334dd7a1",
+        "current_sha256": "1070ff3249c7c8ede7a3b2879070a6adf5cdd8d0d3de282926d3e12311af4314",
+        "current_bytes": 38466,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 15,
+        "path": "data/days/day-15.json",
+        "previous_stage113_sha256": "48f47d0b5a5213729a5cf856b0fea356b67569c5c5390daa97ac9c9d1ea9089d",
+        "current_sha256": "aa13d09d6e1fc11d46ee5872566759977fdc7b9383560cf7849840026f287e45",
+        "current_bytes": 37140,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 16,
+        "path": "data/days/day-16.json",
+        "previous_stage113_sha256": "cb9eee66d4c889ecab4e1d5328aec84817f886cdbd5cd01c4cf007e61f5bcf1a",
+        "current_sha256": "3fd5c2e0fcedd377333074396d43a3a961a96ab78853b30ad5218fb47ea3690f",
+        "current_bytes": 37334,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 17,
+        "path": "data/days/day-17.json",
+        "previous_stage113_sha256": "209bbb8493f4bed81e01e819841835442c4d348555b7c72694e187f2d1df97d3",
+        "current_sha256": "7fb06a1b45af6ac2f7885e64d154efe6025fbecb48b3531c5a462d108a9cef15",
+        "current_bytes": 36440,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 18,
+        "path": "data/days/day-18.json",
+        "previous_stage113_sha256": "92bf645e2b0896786e4c0a5941cef6991abb2ad1f08a9a0157ae22dd215f3bf3",
+        "current_sha256": "ed94a471ad5de54b85db39b2740d2fc1d667443e5e375fcdde17cac39cdce8e6",
+        "current_bytes": 36412,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 19,
+        "path": "data/days/day-19.json",
+        "previous_stage113_sha256": "a02a705a3d271f3ccc84c6a0011fe74e6a85a21312008c22f658a75e09323101",
+        "current_sha256": "2c0503955de666476bd451892f7d17caf1106dfb866be56caae90265daca21fc",
+        "current_bytes": 37254,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 20,
+        "path": "data/days/day-20.json",
+        "previous_stage113_sha256": "e89385d83ac101ad1f787834c42196da0fb5d502d1b120b29087f422a7444306",
+        "current_sha256": "59e525dc2eff2018ca1f1339ef75015f9b1445596086b8af2bc586abb7adaf6a",
+        "current_bytes": 38455,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 21,
+        "path": "data/days/day-21.json",
+        "previous_stage113_sha256": "34217a1a3cb9811932e0541aea332817a64a4e1d2271691347f3ed8d681c481a",
+        "current_sha256": "8ed1426063b29eca921f83744f0884f7f2c68bb33ab6d8b3ac14c32daa6e9931",
+        "current_bytes": 38231,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 22,
+        "path": "data/days/day-22.json",
+        "previous_stage113_sha256": "b62d4424572273ad72d0fca3ff275d33460aec472422731041407d8df48e09d7",
+        "current_sha256": "12e2882ef020ee5122ae5f75abdb9b1219895676a8540fe6530c2e9cc32d63a0",
+        "current_bytes": 37456,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 23,
+        "path": "data/days/day-23.json",
+        "previous_stage113_sha256": "f6720369b467f31b7f3a8402f753cf3cc9b10f4f66c2e58704d59f6dfe4adb88",
+        "current_sha256": "146f8450ad58018929202f495c9a83b5ddeeed95bd3915fccb998ca99271f760",
+        "current_bytes": 36836,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 24,
+        "path": "data/days/day-24.json",
+        "previous_stage113_sha256": "ddccd1dfcf767b5f0262c13a5998ac3af5e76fe066fe3184abb0ce1ba9cb4380",
+        "current_sha256": "1f08730858e900694a2be492094bd3ba225470f04a15c3b45c64d0ff42198cb9",
+        "current_bytes": 35866,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 25,
+        "path": "data/days/day-25.json",
+        "previous_stage113_sha256": "66dda616219a606aa790324837a29af7d4dad4e6848b825397a7e90e3a289565",
+        "current_sha256": "01fdc21a396f986e79e6e11741ac77e4b160ed557d4a4d75dbc2aec7c0b3e0f2",
+        "current_bytes": 37467,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 26,
+        "path": "data/days/day-26.json",
+        "previous_stage113_sha256": "50bf39928d9ea94cbc53a7de8cff0f953272833a501b01597593bf93ea2883a2",
+        "current_sha256": "f50d409de1830135b35b25b0a111f02425e17e1a27fb5e06f00a30b1a3c54a69",
+        "current_bytes": 37041,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 27,
+        "path": "data/days/day-27.json",
+        "previous_stage113_sha256": "67aa574fbd4d27d938d4c3b442e93c2029d892d1913c4c9e29702c319eac728c",
+        "current_sha256": "98e38567798fdf54caec8bff6215ed9517f97362a6d1b4ba2f39a5c50ddce457",
+        "current_bytes": 37635,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 28,
+        "path": "data/days/day-28.json",
+        "previous_stage113_sha256": "bc4f9b609eae44619da66fe84f081fb3f14f2c49750fc70fcf8fa671e82c1b99",
+        "current_sha256": "5f1c050da37af55a941f80ad80eb910dea4d70ca3bbce1017df8f46c954c28d3",
+        "current_bytes": 38755,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 29,
+        "path": "data/days/day-29.json",
+        "previous_stage113_sha256": "3df7cb29dde701ed6e56603d8823abd4c2f4eb7bbe84b1e738fe46dfc141cbe6",
+        "current_sha256": "f254f84476bde56077a81b150c29dbca3b2a07a3122eea966cc78b5e82e1d826",
+        "current_bytes": 36795,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 30,
+        "path": "data/days/day-30.json",
+        "previous_stage113_sha256": "1e2e5c5588667e6ab5fedadc035b159491a4a302e7cc30fd397740e81c162ecb",
+        "current_sha256": "e89b7fc35116fd83ab0d74e360577e9f776fa3c461571fabf61d9e94630c6cf1",
+        "current_bytes": 36643,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 31,
+        "path": "data/days/day-31.json",
+        "previous_stage113_sha256": "a4ae195eb94a55787f32435b28b879fb9212fd7ba75eee64c60562185e5d3248",
+        "current_sha256": "07e1ebcc4dcad77e162218f69a60854c5bc58f67105248513f576db91ace970e",
+        "current_bytes": 36114,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 32,
+        "path": "data/days/day-32.json",
+        "previous_stage113_sha256": "8ee7d8e1fa639cfd70f888e31ebaee2e7114cde3623257a6aecd56f185c52176",
+        "current_sha256": "ea10090ee0841fd98cbf69d3e0038aa01fcb3105c99f87f71bfc11e876439885",
+        "current_bytes": 36900,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 33,
+        "path": "data/days/day-33.json",
+        "previous_stage113_sha256": "09e2efdebf8b5b02b3c95e37037462cb131764e62039a1d54e0666cb588ff5e7",
+        "current_sha256": "6f7384459e3172084c1e18941574e8c2295299576caef1dfec7ea3c338a623cf",
+        "current_bytes": 36470,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 34,
+        "path": "data/days/day-34.json",
+        "previous_stage113_sha256": "d50f15a0deed15d8bb7266966a544dbeb8f874b3e1627075144e06339c99fffb",
+        "current_sha256": "91bdfc45fc4f318ceb4535ae3e6f07a967d958af28be77df29eac61c963aa947",
+        "current_bytes": 38433,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 35,
+        "path": "data/days/day-35.json",
+        "previous_stage113_sha256": "c37fe7431bd5d3282b4088a322c20a09e5d3e76b08437cc3b6776f5adce3a1c2",
+        "current_sha256": "4d834aece0d77a8ce96240c371098bfdb7f8d1e7c3f9902d70369789e8d701bc",
+        "current_bytes": 38337,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 36,
+        "path": "data/days/day-36.json",
+        "previous_stage113_sha256": "6bc12aacd4326839239d2edb0012d9eca37be5e70bf5fe42f35d19c8171745b9",
+        "current_sha256": "6f423b98e3aebf81b39bbd073e474890ee646bab101d393faa903a35acca159b",
+        "current_bytes": 36854,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 37,
+        "path": "data/days/day-37.json",
+        "previous_stage113_sha256": "bd0295178dcae23dac0b3fa850b8e8b821ac448657462c5b2da734a6dfab50e7",
+        "current_sha256": "e51d6050d06cb52e06779aaaa841f6104ebafdbed1679be196c285402469de61",
+        "current_bytes": 37432,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 38,
+        "path": "data/days/day-38.json",
+        "previous_stage113_sha256": "fda5435f6f552b9600a6121c94afa9eb4aab603876442221f1c6ae71e6a62c9f",
+        "current_sha256": "947b2a39c8fa299dec494fe913f5067a1bb31693960421250ae58e8d62c88223",
+        "current_bytes": 37099,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 39,
+        "path": "data/days/day-39.json",
+        "previous_stage113_sha256": "7ceb6ff07371adaa3b5f9b790543cd0942104ca05ec9d9c724820c4154c4ef1a",
+        "current_sha256": "6ab01de0d79fd845f85fdf62ed0dd1aaae97f189fe49546d16a3d11d52df23b0",
+        "current_bytes": 36118,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 40,
+        "path": "data/days/day-40.json",
+        "previous_stage113_sha256": "87420a11ce50c50a4934985ab8131690eed8f9c1a1ba7942540bd01fbba7eae8",
+        "current_sha256": "fb45c6130758325db72d810f6d7677eeb1028f4f77eab081cf8b581772906735",
+        "current_bytes": 37140,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 41,
+        "path": "data/days/day-41.json",
+        "previous_stage113_sha256": "ea5e89cdd7edc6d5aee09786861cb91fb7e910d19d972f36990c3da973dee260",
+        "current_sha256": "66afdec78b2d1b43b314f7de3f5370a73aca3cda98d03c3644f1c621b425a146",
+        "current_bytes": 38038,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 42,
+        "path": "data/days/day-42.json",
+        "previous_stage113_sha256": "f1bf2cc6609838df9d2551ceb05e3f253c9e1c8586aca4b0964f756311178d16",
+        "current_sha256": "e29b855ae2c117171dae9ec85573fe2b29b864547a582a998044d157929919d9",
+        "current_bytes": 38354,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 43,
+        "path": "data/days/day-43.json",
+        "previous_stage113_sha256": "1392624a316004983fca1fd244e413846d70aa06fbc8a948066c38ab79a50d75",
+        "current_sha256": "9cbca693fcc1c762e8301d3f9b26033fec42ec5f4183fc7a88819a8f806c42ff",
+        "current_bytes": 37646,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 44,
+        "path": "data/days/day-44.json",
+        "previous_stage113_sha256": "87612051e36254654d0876b80372291b22d5167ae83eee1cbdadf47b2707ba4e",
+        "current_sha256": "cbfafa82c20db031c2a7f9d55c3af1b15ee52c8f79787217d686b5fc5bf7b97b",
+        "current_bytes": 37317,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 45,
+        "path": "data/days/day-45.json",
+        "previous_stage113_sha256": "eacbd0fb9947824ff997ee7ba5a253cad90ca6f8aa0187edf6712b8af8d550be",
+        "current_sha256": "e2cf23b1c32a925a46f6148384afc937da0d270ea367ad58e467f46b9c8d8587",
+        "current_bytes": 35816,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 46,
+        "path": "data/days/day-46.json",
+        "previous_stage113_sha256": "dad694c7c2309da5f5f4971996ae95e85417507f7fe033ea7e4c0ea6eac613cc",
+        "current_sha256": "725d5bfd55a1d31cd7f213380246aea19a0de17c1c8a4b3b2067359c6b95a685",
+        "current_bytes": 37113,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 47,
+        "path": "data/days/day-47.json",
+        "previous_stage113_sha256": "9b5663664c8380fc73e342ce3f7a630ca07c57aeb642856480bac03d8d74d0a7",
+        "current_sha256": "5e6ddeb43aa37a07b8f8421cb1e044973c16801a01fb76e7384105bcc14c8d42",
+        "current_bytes": 36327,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 48,
+        "path": "data/days/day-48.json",
+        "previous_stage113_sha256": "1275b36744076941562b045e60e28ed175072b06c5728ce972c37432c238c9ad",
+        "current_sha256": "91526c1ee2f663222f3dde7154f50ef3af5306956e5b7de56f7f3d026bcf5bab",
+        "current_bytes": 37505,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 49,
+        "path": "data/days/day-49.json",
+        "previous_stage113_sha256": "65dfba1d5769171012445006b67d0ea4e347be2b355a7367b1bcc4f2ba2c449a",
+        "current_sha256": "31c3d9df1f8e7b1d42ece627cbbc5257ec6d8e76def2420e6e8aab5d93ab8203",
+        "current_bytes": 38890,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 50,
+        "path": "data/days/day-50.json",
+        "previous_stage113_sha256": "2ae5f391c5ee577fb4f5508a01eaa8bd4017dc1265717817cf423045cd8b5448",
+        "current_sha256": "d73bde0aaecce7d882a4c324658f30f4313d20dd8cf5bdf462ceb48a7c95765b",
+        "current_bytes": 37928,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 51,
+        "path": "data/days/day-51.json",
+        "previous_stage113_sha256": "b90cf48ce3c08d3ff3da3b0bdbaad26c80f5d8ddf0abe8f3cd64611f492bc602",
+        "current_sha256": "fb56e1bce11540caa0a75cea8f790c62e82190b803e922754b75f684b36aaffa",
+        "current_bytes": 36759,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 52,
+        "path": "data/days/day-52.json",
+        "previous_stage113_sha256": "5dc75cd73b8bcf6ef51192beee8a280718f584647a0b22caed86c7e965654e5f",
+        "current_sha256": "a963d0b2f979d4d045a31af074bb770b8f973d6bc54a9ca370165498c72d6774",
+        "current_bytes": 35926,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 53,
+        "path": "data/days/day-53.json",
+        "previous_stage113_sha256": "c0d43c1f8863fcb134ed4bb499fe596089a05f18036bb5e5fb3faae57ca64dec",
+        "current_sha256": "0881b15351188e791d866280f2fe360c48b0301baeef13a805ec30a5b7b2bd70",
+        "current_bytes": 36212,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 54,
+        "path": "data/days/day-54.json",
+        "previous_stage113_sha256": "46986978a4b9d42607773879be3aa4f9721cba41bcaaa30956bc5914c15fe21f",
+        "current_sha256": "5f26093ffa724d3e691f9c6e6685058f9c84d49ab0f1d3f1e208d7227051c682",
+        "current_bytes": 36515,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 55,
+        "path": "data/days/day-55.json",
+        "previous_stage113_sha256": "d7deeb105cf8cfc0e5e7fb5beed615a8d6a2e1aa4a85463df8383c36566133b5",
+        "current_sha256": "b7fd7a744a95850db593e0caeb7eeb409099eb399967443d2dc49378bd9475b1",
+        "current_bytes": 38738,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 56,
+        "path": "data/days/day-56.json",
+        "previous_stage113_sha256": "98e88a8d4efa5c20a52df6a81e0f36d3f962ccb215085c8a366ff22e1338ae99",
+        "current_sha256": "5b42cd963624abaa0ed630a63b823c1e6cbeb08b2493dab0cc4df57ef7ec75a2",
+        "current_bytes": 38795,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 57,
+        "path": "data/days/day-57.json",
+        "previous_stage113_sha256": "ab51cd261d12259f83e3c6aa44b78136409e1926e534a25f3e7c775105725f1e",
+        "current_sha256": "a9fc0473d02a25ee4a8b2f46db7cf33a6ff0962bf395fb7260ce69b73e049a90",
+        "current_bytes": 37406,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 58,
+        "path": "data/days/day-58.json",
+        "previous_stage113_sha256": "1ccd3632fb301662a7f57a2f67093b2fb7cf82977b36755a5eb611e9a6c27e28",
+        "current_sha256": "e1bb1fbb09f00da0eebcc2f17ef721a32bb441045c3c1e7207b7edfad410203e",
+        "current_bytes": 37751,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 59,
+        "path": "data/days/day-59.json",
+        "previous_stage113_sha256": "1133157463c4e1598db9425eddb72f2e02a675a456c0fa4b3791f9e71911559f",
+        "current_sha256": "b8100948d490295974481b50dc827048d2217a3863253b844f010b10dfba3782",
+        "current_bytes": 36898,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 60,
+        "path": "data/days/day-60.json",
+        "previous_stage113_sha256": "edaecc5f5a6220f42a24a4eefeb8bf1db20f3a0cab6e4f5e74e10d109b55459c",
+        "current_sha256": "efc14b37beeb090124cd1e83e3badfab074ff046e2fe00287ae96e684e84ccd4",
+        "current_bytes": 36956,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 61,
+        "path": "data/days/day-61.json",
+        "previous_stage113_sha256": "dc2419e197e0c394b0896a4ae3cafa30a96cdd469f51f2b01c98ec4e2e750794",
+        "current_sha256": "025b4e9d9be267f789a90bf7219303dc8e98b62fd32b45cda6d8e14197434be4",
+        "current_bytes": 37471,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 62,
+        "path": "data/days/day-62.json",
+        "previous_stage113_sha256": "30d0b423d53d387262758898602f34b6f0b79d34b3143fb6e01e1c700b3557de",
+        "current_sha256": "0d9b733d4ee4fdf9fc81eb33c4b1bd135e1a0764e9eb4ea90c19fb42f77c5116",
+        "current_bytes": 38186,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 63,
+        "path": "data/days/day-63.json",
+        "previous_stage113_sha256": "467cd7ba42394f111dcdff4a3299e10e5d6eb840f1cc875d9303eb187e4213bb",
+        "current_sha256": "a1d7370a5cd4fd92491931d4d1d20d0aa602f8e9d83e5576abb4bde0a898f22f",
+        "current_bytes": 37722,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 64,
+        "path": "data/days/day-64.json",
+        "previous_stage113_sha256": "4ed68faffa7c82d923e914461a4fcee03bf75d9c11bc7073bcefe835fd2957ee",
+        "current_sha256": "ad1c6d1a14d7d52e34196e3d2cc5eb8f7084706b59ab2bbdbe30b5c45850079e",
+        "current_bytes": 37483,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 65,
+        "path": "data/days/day-65.json",
+        "previous_stage113_sha256": "827cc14a77e69f73370bcda350282c5a70e80fc4d447a67b81eb6a1e1eacc6fa",
+        "current_sha256": "9167ecce127e0c16d0f758b54f5577b8f84443cf843777f9a62b743443aed66c",
+        "current_bytes": 36369,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 66,
+        "path": "data/days/day-66.json",
+        "previous_stage113_sha256": "b88f53ae7cc05a12f2e736b3ebc346156f49685709b30daec5e533525d124bbd",
+        "current_sha256": "d44a335115f16e6a61cb5e599323e10fee6ad800f1658f3b88e67547a0ecf8d7",
+        "current_bytes": 35027,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 67,
+        "path": "data/days/day-67.json",
+        "previous_stage113_sha256": "a4615a55e6e3ee2dd1ea081628428466fa774eee0e49d71916304137886f8c71",
+        "current_sha256": "881724d131f7210d0849d99765e826c8e4c997424c3ac755c5d0c22d433e695b",
+        "current_bytes": 36722,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 68,
+        "path": "data/days/day-68.json",
+        "previous_stage113_sha256": "fe6434fd8baa38553cef944e9a9d9e0fe568135ccb8f2952c5c8d8a6da0af872",
+        "current_sha256": "cc5045bdf1ac47def64f66975350cad0aebd87bab2a403b95ded8ba634338c0d",
+        "current_bytes": 36581,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 69,
+        "path": "data/days/day-69.json",
+        "previous_stage113_sha256": "68023a486879a39b8245f42e299a21d9dc1e024cf9697ac71ae92ada55960835",
+        "current_sha256": "baf43f7a0da200b34a80c5d9c8ef2ec69577c49dc4c971ddfd5f84d2b228b86a",
+        "current_bytes": 37180,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 70,
+        "path": "data/days/day-70.json",
+        "previous_stage113_sha256": "00f6212e7bd6834c7bc3d9d9b930c3cdd710e8b3c484217d9b2da19eccc4e58d",
+        "current_sha256": "7cc65e58a8d71104062f02a05300f03d6bb386c2074f1839273a5d0a8961b19b",
+        "current_bytes": 38295,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 71,
+        "path": "data/days/day-71.json",
+        "previous_stage113_sha256": "4819d0b5d122893f22616af7f245c41bec116534f1672477214bf3291f8d4ef2",
+        "current_sha256": "e77b7074e000264af8aa2117dd2f6c070271999b952edb747024585c77b61e96",
+        "current_bytes": 36373,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 72,
+        "path": "data/days/day-72.json",
+        "previous_stage113_sha256": "0edac9f022874955ee35c0cccf3118947b3f3b7ff79b45fcdddfa0af66b8ad05",
+        "current_sha256": "34af72804379fef1e491307fae0b562cc82fa48ede6694924b41e0efe38b068b",
+        "current_bytes": 36303,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 73,
+        "path": "data/days/day-73.json",
+        "previous_stage113_sha256": "e64422327be9deb82887c839146303d29dd96d045c279b48de2c82cbcdc0a1e6",
+        "current_sha256": "050cdbd74b317a44c42e9d3a592154542aba116ac9ee972a45171a791c10e345",
+        "current_bytes": 35861,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 74,
+        "path": "data/days/day-74.json",
+        "previous_stage113_sha256": "b15232d32138badf6246934d1362d433c4363b455c652a094b4372db875bd9bf",
+        "current_sha256": "137e384c8192dc59d811638684b91d8baa8ed8011209903d5cf091c5dfcd8489",
+        "current_bytes": 36608,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 75,
+        "path": "data/days/day-75.json",
+        "previous_stage113_sha256": "dd61f9dd16c123cd082e3619ff9779173909585997ae890b06619b95feb55579",
+        "current_sha256": "6846990da2b13e4dea537b7a5915a8771eba29836f813cacb6bcefe427e4bb0a",
+        "current_bytes": 35846,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 76,
+        "path": "data/days/day-76.json",
+        "previous_stage113_sha256": "47488816fbad5c1d3e1039a2a7c5e4efbf63b5f416df0caa7fd71b899a354c28",
+        "current_sha256": "a2d7b67526df02dbf57791cb522fdadbe84eb523f718b45c9a0844ddc6404117",
+        "current_bytes": 37595,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 77,
+        "path": "data/days/day-77.json",
+        "previous_stage113_sha256": "67316bb37bb671a0acbcb1ec81339eb4b8242ff0573d7b3cb0822b51d549d886",
+        "current_sha256": "326a243042a122282ec981f5b9d343cb894cf07e236131637a493d3dd708a743",
+        "current_bytes": 37552,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 78,
+        "path": "data/days/day-78.json",
+        "previous_stage113_sha256": "5ea7d1fc16e947ce1d5ad912fa82f7b76be76b39ec0e9fb0239a449e61f1ea98",
+        "current_sha256": "d6c1f9d73275308e87e874fcb45d12afc76941df55920a3b469bf2b8515313d4",
+        "current_bytes": 36651,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 79,
+        "path": "data/days/day-79.json",
+        "previous_stage113_sha256": "74477c3570da56ced281f280c50f88161e7785b35628bd2006652b0a7a34dcd4",
+        "current_sha256": "5f2660fb04bfb857bf25d040f6b11d98263baf9d7eae414de70c652868f1bcd7",
+        "current_bytes": 37187,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 80,
+        "path": "data/days/day-80.json",
+        "previous_stage113_sha256": "47e8df9d2b899b5dfccf62a5bf22f55b46644776a70cde77bdd5075a9d1ba0ff",
+        "current_sha256": "e5eba0f30d76beaaa797c48fd92626c42915f363025714cce479bdcc299e665c",
+        "current_bytes": 37018,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 81,
+        "path": "data/days/day-81.json",
+        "previous_stage113_sha256": "38d57f63e68f913a3db72ead268ac05b2b6a50827b3c33c728bbedaf20331df4",
+        "current_sha256": "3f4f3aca1f5780ccf10fa1e567609fdd076be08569cd48a8a67037be5e895117",
+        "current_bytes": 35769,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 82,
+        "path": "data/days/day-82.json",
+        "previous_stage113_sha256": "df230272fa674d4c6961f45d9760f0cb3a01c8f5ae11eec6c0e43b31c7bda75c",
+        "current_sha256": "a38ed1e9f12ddc44aa44957662971cd4c902b9aabfac14b32c3c6e5a32f9b708",
+        "current_bytes": 36605,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 83,
+        "path": "data/days/day-83.json",
+        "previous_stage113_sha256": "18d75051cd1b19aa548e0403718632780b89ee0269c18568644d5069c60a9c65",
+        "current_sha256": "45da7aea6e14ae300f1873a6d018dfb0286bb49111e6d688a9d2c17a04094861",
+        "current_bytes": 37364,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      },
+      {
+        "day": 84,
+        "path": "data/days/day-84.json",
+        "previous_stage113_sha256": "c4785177382d37363becb17be93ee593b5b7db9042d2d754336935ce9dea557a",
+        "current_sha256": "66789d43e6faef6284a862488f7a0d3519d7fa7bc942e744a4ec53b32bd8b207",
+        "current_bytes": 37902,
+        "changed_fields": [
+          "plan.modules.reading",
+          "core.reading"
+        ]
+      }
+    ]
+  }
+}

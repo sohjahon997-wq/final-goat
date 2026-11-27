@@ -1,0 +1,154 @@
+{
+  "release": "118.0.0-vocabulary-shards",
+  "suite": "Stage118 Foundation Reconstruction static QA",
+  "passed": 28,
+  "failed": 0,
+  "total": 28,
+  "known_carry_forward": [
+    "legacy-core.js remains above 500 KB and is not split in Stage118; Stage119 must perform dependency-led extraction with browser regression coverage.",
+    "The current Vocabulary Lab/Stage88 full-index search still retains all 19,000 records after opening; future query-level paging/indexing is needed to reduce retained heap further.",
+    "Adaptive daily limits and Smart Fix are validated contracts only; FSRS scheduling and the live AI Worker integration are Stage119 work."
+  ],
+  "checks": [
+    {
+      "name": "Original 19K source data remains byte-identical to its pinned contract",
+      "pass": true,
+      "detail": "bytes=9627303; sha256=93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051"
+    },
+    {
+      "name": "Manifest is pinned to the current release and contract digest",
+      "pass": true,
+      "detail": "manifest_sha=2cd32dd69d14a15a7766fbd422821bda67f63faa50122221b2ca827659b92506"
+    },
+    {
+      "name": "Manifest declares exactly 19 bounded shards for 19,000 records",
+      "pass": true,
+      "detail": "wordCount=19000; shardSize=1000; shardCount=19"
+    },
+    {
+      "name": "Every shard passes exact byte-length, SHA-256, schema, count and contiguous-ID checks",
+      "pass": true,
+      "detail": "bad=[]; records=19000"
+    },
+    {
+      "name": "All shard records equal the original 19K lexical source record-for-record",
+      "pass": true,
+      "detail": "compared=19000"
+    },
+    {
+      "name": "Each JSON parse unit is substantially smaller than the old 9.18 MiB monolith",
+      "pass": true,
+      "detail": "max_shard=578053; old_monolith=9627303"
+    },
+    {
+      "name": "Shared loader validates pinned manifest SHA, source fingerprint and every shard SHA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared loader validates contiguous one-based IDs and refuses invalid file paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared loader has bounded concurrency, request deduplication and lazy manifest access",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot registers loader and learning contract in a dependency-safe order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 and Stage96 Vocabulary Lab use the same integrity-checked Stage118 loader without eager full-index loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No production JavaScript requests the legacy monolithic URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage88 config selects the shard manifest instead of the monolith",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker caches manifest and shards on demand, not in shell precache",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker shell includes both boot-critical Stage118 scripts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adaptive vocabulary policy is bounded at 5–20 new words; default is 8 and reviews are not deleted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Higher daily vocabulary load requires explicit opt-in and stable learner evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Smart Fix contract requires Task 1/2 prompt, actual draft and descriptor version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Smart Fix contract verifies exact original spans, four criteria, source allowlist and honest score limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Learning contract explicitly performs no AI calls and writes no learner state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 final release gate requires the two Stage118 foundations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage118 acceptance command is registered and wired into GitHub Actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public Pages build excludes the 9.18 MiB monolith and requires the new manifest/shards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public Pages smoke verifies absence of old file and availability of shard endpoints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final release-check uses Stage118 loader and verifies all 19K shards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage120 extracts the isolated Stage31 Mock Studio while preserving the legacy core entry",
+      "pass": true,
+      "detail": "legacy-core.js=460549 bytes; isolated Stage31 module=88017 bytes"
+    },
+    {
+      "name": "Historical stage files are not deleted without proven orphan status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All changed Stage118 JavaScript files pass Node syntax checks",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

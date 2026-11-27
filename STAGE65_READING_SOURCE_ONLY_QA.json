@@ -1,0 +1,1645 @@
+{
+  "release": "65.2.0-source-sha-verified",
+  "suite": "Stage65 Reading source-only index, 84-day locators, NG vocabulary, local PDF SHA identity, seven-day SRS and error routing audit",
+  "passed": 409,
+  "failed": 0,
+  "total": 409,
+  "checks": [
+    {
+      "name": "84-day curriculum is available",
+      "status": "PASS"
+    },
+    {
+      "name": "same 84-day curriculum is embedded in app-data",
+      "status": "PASS"
+    },
+    {
+      "name": "61 Articles index is present",
+      "status": "PASS"
+    },
+    {
+      "name": "23 National Geographic sessions are present",
+      "status": "PASS"
+    },
+    {
+      "name": "115 page-located National Geographic vocabulary aids exist",
+      "status": "PASS"
+    },
+    {
+      "name": "all 61 article records are explicitly source-only",
+      "status": "PASS"
+    },
+    {
+      "name": "article metadata contains no full copyrighted text, exercise items or answer keys",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading engine declares source-only copyright policy",
+      "status": "PASS"
+    },
+    {
+      "name": "article UI requires the learner-owned PDF and provides local page locator",
+      "status": "PASS"
+    },
+    {
+      "name": "article UI instructs learners to use the original book exercises without reproducing them",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage65 saves source-work notes only; the separate Stage80 rubric is the single internal Reading quality score",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage65 source log requires meaningful learner-created evidence before completion",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage65 saved work is tied to the canonical source identifier",
+      "status": "PASS"
+    },
+    {
+      "name": "seven-day retrieval schedule is driven by curriculum metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading mistakes can enter the shared Error Log",
+      "status": "PASS"
+    },
+    {
+      "name": "local learner work is stored locally, not as embedded source text",
+      "status": "PASS"
+    },
+    {
+      "name": "no invented local answer-key grading is provided for source-only book exercises",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1: seven-day retrieval review points to day 8",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 2: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 2: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 2: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 2: seven-day retrieval review points to day 9",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 3: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 3: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 3: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 3: seven-day retrieval review points to day 10",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 4: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 4: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 4: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 4: seven-day retrieval review points to day 11",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 5: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 5: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 5: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 5: seven-day retrieval review points to day 12",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 6: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 6: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 6: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 6: seven-day retrieval review points to day 13",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 7: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 7: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 7: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 7: seven-day retrieval review points to day 14",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 8: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 8: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 8: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 8: seven-day retrieval review points to day 15",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 9: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 9: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 9: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 9: seven-day retrieval review points to day 16",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 10: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 10: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 10: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 10: seven-day retrieval review points to day 17",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 11: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 11: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 11: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 11: seven-day retrieval review points to day 18",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 12: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 12: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 12: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 12: seven-day retrieval review points to day 19",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 13: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 13: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 13: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 13: seven-day retrieval review points to day 20",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 14: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 14: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 14: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 14: seven-day retrieval review points to day 21",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 15: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 15: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 15: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 15: seven-day retrieval review points to day 22",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 16: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 16: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 16: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 16: seven-day retrieval review points to day 23",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 17: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 17: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 17: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 17: seven-day retrieval review points to day 24",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 18: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 18: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 18: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 18: seven-day retrieval review points to day 25",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 19: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 19: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 19: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 19: seven-day retrieval review points to day 26",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 20: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 20: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 20: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 20: seven-day retrieval review points to day 27",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 21: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 21: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 21: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 21: seven-day retrieval review points to day 28",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 22: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 22: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 22: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 22: seven-day retrieval review points to day 29",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 23: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 23: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 23: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 23: seven-day retrieval review points to day 30",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 24: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 24: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 24: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 24: seven-day retrieval review points to day 31",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 25: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 25: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 25: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 25: seven-day retrieval review points to day 32",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 26: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 26: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 26: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 26: seven-day retrieval review points to day 33",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 27: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 27: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 27: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 27: seven-day retrieval review points to day 34",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 28: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 28: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 28: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 28: seven-day retrieval review points to day 35",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 29: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 29: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 29: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 29: seven-day retrieval review points to day 36",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 30: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 30: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 30: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 30: seven-day retrieval review points to day 37",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 31: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 31: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 31: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 31: seven-day retrieval review points to day 38",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 32: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 32: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 32: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 32: seven-day retrieval review points to day 39",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 33: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 33: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 33: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 33: seven-day retrieval review points to day 40",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 34: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 34: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 34: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 34: seven-day retrieval review points to day 41",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 35: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 35: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 35: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 35: seven-day retrieval review points to day 42",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 36: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 36: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 36: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 36: seven-day retrieval review points to day 43",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 37: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 37: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 37: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 37: seven-day retrieval review points to day 44",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 38: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 38: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 38: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 38: seven-day retrieval review points to day 45",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 39: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 39: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 39: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 39: seven-day retrieval review points to day 46",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 40: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 40: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 40: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 40: seven-day retrieval review points to day 47",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 41: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 41: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 41: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 41: seven-day retrieval review points to day 48",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 42: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 42: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 42: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 42: seven-day retrieval review points to day 49",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 43: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 43: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 43: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 43: seven-day retrieval review points to day 50",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 44: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 44: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 44: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 44: seven-day retrieval review points to day 51",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 45: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 45: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 45: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 45: seven-day retrieval review points to day 52",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 46: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 46: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 46: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 46: seven-day retrieval review points to day 53",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 47: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 47: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 47: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 47: seven-day retrieval review points to day 54",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 48: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 48: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 48: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 48: seven-day retrieval review points to day 55",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 49: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 49: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 49: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 49: seven-day retrieval review points to day 56",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 50: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 50: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 50: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 50: seven-day retrieval review points to day 57",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 51: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 51: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 51: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 51: seven-day retrieval review points to day 58",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 52: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 52: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 52: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 52: seven-day retrieval review points to day 59",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 53: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 53: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 53: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 53: seven-day retrieval review points to day 60",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 54: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 54: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 54: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 54: seven-day retrieval review points to day 61",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 55: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 55: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 55: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 55: seven-day retrieval review points to day 62",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 56: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 56: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 56: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 56: seven-day retrieval review points to day 63",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 57: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 57: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 57: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 57: seven-day retrieval review points to day 64",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 58: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 58: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 58: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 58: seven-day retrieval review points to day 65",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 59: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 59: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 59: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 59: seven-day retrieval review points to day 66",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 60: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 60: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 60: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 60: seven-day retrieval review points to day 67",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 61: mapped to the correct source article",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 61: printed and uploaded PDF page locators are aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 61: vocabulary count and paragraph count preserve source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 61: seven-day retrieval review points to day 68",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 62: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 62: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 62: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 63: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 63: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 63: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 64: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 64: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 64: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 65: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 65: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 65: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 66: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 66: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 66: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 67: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 67: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 67: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 68: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 68: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 68: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 69: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 69: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 69: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 70: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 70: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 70: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 71: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 71: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 71: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 72: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 72: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 72: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 73: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 73: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 73: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 74: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 74: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 74: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 75: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 75: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 75: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 76: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 76: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 76: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 77: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 77: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 77: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 78: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 78: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 78: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 79: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 79: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 79: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 80: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 80: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 80: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 81: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 81: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 81: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 82: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 82: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 82: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 83: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 83: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 83: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 84: National Geographic page reference is mapped",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 84: curriculum and National Geographic PDF pages match",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 84: five vocabulary aids refer to the assigned PDF pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 1 retrieval review appears on day 8",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 55 retrieval review appears during National Geographic sessions",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 61 retrieval review appears on day 68",
+      "status": "PASS"
+    },
+    {
+      "name": "no extra article review appears after the 61-article schedule",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate accepts assigned 61 Articles page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate accepts article continuation page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate accepts A · Word-list page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate accepts B/C exercise page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate accepts article-specific answer-key page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate rejects unrelated page",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 1 local PDF gate rejects wrong source family",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 62 local PDF gate accepts assigned National Geographic page",
+      "status": "PASS"
+    },
+    {
+      "name": "local PDF gate rejects previous-day selection",
+      "status": "PASS"
+    },
+    {
+      "name": "local PDF gate rejects missing personal PDF selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 1: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 2: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 3: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 4: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 5: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 6: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 7: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 8: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 9: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 10: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 11: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 12: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 13: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 14: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 15: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 16: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 17: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 18: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 19: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 20: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 21: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 22: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 23: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 24: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 25: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 26: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 27: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 28: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 29: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 30: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 31: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 32: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 33: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 34: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 35: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 36: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 37: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 38: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 39: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 40: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 41: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 42: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 43: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 44: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 45: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 46: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 47: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 48: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 49: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 50: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 51: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 52: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 53: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 54: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 55: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 56: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 57: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 58: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 59: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 60: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 61: exact day+7 review mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "word normalization handles Unicode hyphen variants",
+      "status": "PASS"
+    },
+    {
+      "name": "manual NG observation can become a common-error record",
+      "status": "PASS"
+    },
+    {
+      "name": "empty or trivial manual observation is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "public source-only API does not expose a fake answer-key scorer",
+      "status": "PASS"
+    }
+  ]
+}

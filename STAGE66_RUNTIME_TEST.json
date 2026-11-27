@@ -1,0 +1,157 @@
+{
+  "release": "66.0.0-speaking-intelligence-studio",
+  "suite": "Stage66 compatibility under Stage72 unified PDF navigator, global 84-day phrase notebook, two independent Part 2 attempts, recording, timers and ASR mock-DOM test",
+  "passed": 37,
+  "failed": 0,
+  "total": 37,
+  "checks": [
+    {
+      "name": "Speaking Studio module initializes",
+      "status": "PASS"
+    },
+    {
+      "name": "all 100 numbered source slots load",
+      "status": "PASS"
+    },
+    {
+      "name": "phrase metadata contains page locators but no copied phrase text",
+      "status": "PASS"
+    },
+    {
+      "name": "four Cambridge IELTS 10 source locators load",
+      "status": "PASS"
+    },
+    {
+      "name": "official IELTS source and descriptor locators are indexed",
+      "status": "PASS"
+    },
+    {
+      "name": "12-week source rotation is available",
+      "status": "PASS"
+    },
+    {
+      "name": "seven-day Speaking schedule is available",
+      "status": "PASS"
+    },
+    {
+      "name": "source registry does not contain Cambridge cue-card text",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy phrase completion migrates to global notebook",
+      "status": "PASS"
+    },
+    {
+      "name": "learner-entered phrase migrates without source text",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy selected phrase migrates",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy single-book navigator is replaced by Stage72 verified multi-PDF navigator",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy duplicate source card is not rendered by Stage66",
+      "status": "PASS"
+    },
+    {
+      "name": "Monday second Part 2 has independent cue-card and transcript fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Monday second Part 2 has an independent audio recording slot",
+      "status": "PASS"
+    },
+    {
+      "name": "optional rehearsal timers remain available alongside Stage72 practice route",
+      "status": "PASS"
+    },
+    {
+      "name": "one-minute preparation and two-minute long-turn timers render",
+      "status": "PASS"
+    },
+    {
+      "name": "phrase explorer covers all categories and personal phrase entry",
+      "status": "PASS"
+    },
+    {
+      "name": "phrase explorer explains source-only use",
+      "status": "PASS"
+    },
+    {
+      "name": "four-criterion Band 5–9 review renders",
+      "status": "PASS"
+    },
+    {
+      "name": "second Part 2 source card is Monday-only",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy daily source schedule is delegated to Stage72; Stage66 keeps optional timers",
+      "status": "PASS"
+    },
+    {
+      "name": "legacy duplicate source map stays hidden on week 2",
+      "status": "PASS"
+    },
+    {
+      "name": "old official source navigator is replaced by Stage72 source registry",
+      "status": "PASS"
+    },
+    {
+      "name": "old Cambridge-only controls are no longer exposed",
+      "status": "PASS"
+    },
+    {
+      "name": "selected phrase reference is stored in the global notebook",
+      "status": "PASS"
+    },
+    {
+      "name": "phrase practice completion is stored globally",
+      "status": "PASS"
+    },
+    {
+      "name": "learner phrase entry persists in the global notebook",
+      "status": "PASS"
+    },
+    {
+      "name": "learner-created example persists globally",
+      "status": "PASS"
+    },
+    {
+      "name": "global phrase progress remains available at the end of the 84-day cycle",
+      "status": "PASS"
+    },
+    {
+      "name": "new phrase progress is not re-created as a per-day duplicate",
+      "status": "PASS"
+    },
+    {
+      "name": "second Part 2 ASR target does not overwrite attempt one",
+      "status": "PASS"
+    },
+    {
+      "name": "ASR stop control invokes the bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "timer preset starts an interval",
+      "status": "PASS"
+    },
+    {
+      "name": "pagehide handler stops active rehearsal timers",
+      "status": "PASS"
+    },
+    {
+      "name": "timer lifecycle state was created and page exit handler executed",
+      "status": "PASS"
+    },
+    {
+      "name": "question content stays in the source registry, not generated in the UI module",
+      "status": "PASS"
+    }
+  ]
+}

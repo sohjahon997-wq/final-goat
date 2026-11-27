@@ -1,0 +1,134 @@
+{
+  "release": "117.0.0-final-acceptance",
+  "suite": "Stage117 local HTTP acceptance for allowlisted GitHub Pages artifact",
+  "passed": 25,
+  "failed": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "HTTP HEAD index.html",
+      "pass": true,
+      "detail": "status=200; bytes=5680"
+    },
+    {
+      "name": "HTTP HEAD manifest.webmanifest",
+      "pass": true,
+      "detail": "status=200; bytes=1183"
+    },
+    {
+      "name": "HTTP HEAD sw.js",
+      "pass": true,
+      "detail": "status=200; bytes=19457"
+    },
+    {
+      "name": "HTTP HEAD release-check.html",
+      "pass": true,
+      "detail": "status=200; bytes=2732"
+    },
+    {
+      "name": "HTTP HEAD favicon.svg",
+      "pass": true,
+      "detail": "status=200; bytes=297"
+    },
+    {
+      "name": "HTTP HEAD .github/workflows/ci.yml",
+      "pass": true,
+      "detail": "status=200; bytes=5457"
+    },
+    {
+      "name": "HTTP HEAD .github/workflows/deploy.yml",
+      "pass": true,
+      "detail": "status=200; bytes=2868"
+    },
+    {
+      "name": "HTTP HEAD assets/js/core/boot.js",
+      "pass": true,
+      "detail": "status=200; bytes=66182"
+    },
+    {
+      "name": "HTTP HEAD assets/js/core/contract.js",
+      "pass": true,
+      "detail": "status=200; bytes=1609"
+    },
+    {
+      "name": "HTTP HEAD assets/js/release-check.js",
+      "pass": true,
+      "detail": "status=200; bytes=95029"
+    },
+    {
+      "name": "HTTP HEAD data/app-data.json",
+      "pass": true,
+      "detail": "status=200; bytes=1458878"
+    },
+    {
+      "name": "HTTP HEAD data/vocabulary/manifest.json",
+      "pass": true,
+      "detail": "status=200; bytes=5190"
+    },
+    {
+      "name": "HTTP HEAD data/vocabulary/shard-01.json",
+      "pass": true,
+      "detail": "status=200; bytes=500417"
+    },
+    {
+      "name": "HTTP HEAD docs/STAGE114_READING_TRANSITION_MANIFEST.json",
+      "pass": true,
+      "detail": "status=200; bytes=35333"
+    },
+    {
+      "name": "HTTP HEAD serverless/cloudflare-worker/worker.mjs",
+      "pass": true,
+      "detail": "status=200; bytes=38074"
+    },
+    {
+      "name": "HTTP HEAD .nojekyll",
+      "pass": true,
+      "detail": "status=200; bytes=0"
+    },
+    {
+      "name": "Legacy 9.2 MiB vocabulary JSON is excluded from the public site",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 19 vocabulary shard endpoints are publicly served",
+      "pass": true,
+      "detail": "19/19; failures=[]"
+    },
+    {
+      "name": "All Service Worker shell URLs are served",
+      "pass": true,
+      "detail": "161/161; errors=[]"
+    },
+    {
+      "name": "All 84 audio files are served",
+      "pass": true,
+      "detail": "84/84; errors=[]"
+    },
+    {
+      "name": "PWA manifest keeps project-relative scope and start URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hidden .nojekyll marker is included",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher PDFs, archives or key files are public",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Only the two release-check workflow sources are public; tests and tools remain excluded",
+      "pass": true,
+      "detail": "['workflows/ci.yml', 'workflows/deploy.yml']"
+    },
+    {
+      "name": "Path traversal outside the Pages site is blocked",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

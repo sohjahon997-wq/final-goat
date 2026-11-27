@@ -1,0 +1,61 @@
+{
+  "stage": 112,
+  "archives": {
+    "ielts-trainer-2": {
+      "filename": "Telegram Archive.zip",
+      "size_bytes": 134611499,
+      "sha256": "44968d674983fb06b17bb934f345d07e72f8f00b41fa35478c6714d223d32d67",
+      "members": 34
+    },
+    "collins-practice-tests-2": {
+      "filename": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+      "size_bytes": 153225698,
+      "sha256": "8035b182d9a6137f1ee8e4ba971ba9284c41858bdea7a05765777c94628975f8",
+      "members": 32
+    },
+    "kaplan-ielts-premier-2016": {
+      "filename": "Audio.rar",
+      "size_bytes": 194075374,
+      "sha256": "6f78729ecc656397511fe292e366bbcdaf4d730c15df8e2b4ac1829c58a0625c",
+      "members": 39
+    }
+  },
+  "listening_packs": 16,
+  "listening_sections": 64,
+  "speaking_prompts": 12,
+  "speaking_model_answers": 4,
+  "acoustic_verification": "not completed",
+  "public_bundle_contains_original_media": false,
+  "collins_speaking_pdf_locators": [
+    {
+      "test": 1,
+      "pdf_page": 53,
+      "printed_page": 52,
+      "prompt_pack": "collins-speaking-test-01-prompts",
+      "model_answer_pack": "collins-speaking-test-01-model-answer"
+    },
+    {
+      "test": 2,
+      "pdf_page": 74,
+      "printed_page": 73,
+      "prompt_pack": "collins-speaking-test-02-prompts",
+      "model_answer_pack": "collins-speaking-test-02-model-answer"
+    },
+    {
+      "test": 3,
+      "pdf_page": 96,
+      "printed_page": 95,
+      "prompt_pack": "collins-speaking-test-03-prompts",
+      "model_answer_pack": "collins-speaking-test-03-model-answer"
+    },
+    {
+      "test": 4,
+      "pdf_page": 115,
+      "printed_page": 114,
+      "prompt_pack": "collins-speaking-test-04-prompts",
+      "model_answer_pack": "collins-speaking-test-04-model-answer"
+    }
+  ],
+  "speaking_audio_integrity": "Archive member filename and byte size matched; no member-level SHA256 registered and no acoustic verification completed.",
+  "weekly_speaking_rotation": "Existing 84-day weekly rotation remains unchanged; four Collins locators are manual options, not newly scheduled."
+}

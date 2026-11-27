@@ -1,0 +1,119 @@
+{
+  "stage": 116,
+  "version": "116.0.0-platform-optimization",
+  "suite": "Platform Optimization static integration, dependency, UX, storage and offline-shell QA",
+  "passed": 20,
+  "failed": 0,
+  "total": 20,
+  "checks": [
+    {
+      "name": "Stage116 package, HTML and manifest release identities agree",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage99 Speaking recorder is registered and marked ready before dependent Stage108/110 modules",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage116 module is registered after Stage115 and initialized before the final release gate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Module dependency graph has no missing edges or cycles",
+      "status": "PASS",
+      "detail": "55 registered modules; missing edges=0; cycle=False"
+    },
+    {
+      "name": "Stage116 runtime policy matches the data manifest and storage safety rules",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Service Worker shell contains all listed assets and no missing local path",
+      "status": "PASS",
+      "detail": "162 shell paths; missing=0"
+    },
+    {
+      "name": "Service Worker has bounded concurrency and Stage120 cache/release IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Audio and 9MB vocabulary index are not in the eager shell",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All 84 listening assets exist and actual byte sizes reconcile with the manifest",
+      "status": "PASS",
+      "detail": "84/84 tracks; 75,563,778 bytes; 72.1 MiB"
+    },
+    {
+      "name": "Student offline guide reports the measured audio size, not the stale 55 MB label",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Main and mobile navigation expose distinct Uzbek labels and current-page semantics",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Hub selector buttons use pressed-state semantics rather than incomplete tab ARIA",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Keyboard focus, reduced motion, touch target, safe-area and mobile overflow rules exist",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Responsive CSS is actually loaded by the app entrypoint and cached offline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Dashboard primary action launches the evidence-based recommended skill directly",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Storage has an explicit memory-only last resort and does not claim durability",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Memory-only storage disables misleading export/restore actions and explains data-loss risk",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "LocalStorage fallback can export its actual records and does not serialize a failed delete as the string null",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "No unsupported feature deletion was performed; cleanup policy protects the compatibility core",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Stage116 QA scripts are wired into npm and GitHub Actions",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "real_device_acceptance": {
+    "android_chrome": "NOT_RUN",
+    "pwa_offline_on_device": "NOT_RUN",
+    "browser_full_app_launch": "BLOCKED_BY_LOCAL_ENVIRONMENT"
+  },
+  "cleanup": {
+    "deleted_files": [],
+    "reason": "No obsolete candidate was proven unused across static and dynamic dependencies; no feature was removed."
+  }
+}

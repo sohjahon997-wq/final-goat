@@ -1,0 +1,19 @@
+{
+  "release": "118.0.0-vocabulary-shards",
+  "suite": "Stage111 real Chromium acceptance - native IndexedDB backup/restore and PWA offline cold start",
+  "method": "Fresh persistent Chromium profile, localhost secure context, native IndexedDB, actual CacheStorage/Service Worker and synthetic audio Blobs; no real device microphone.",
+  "passed": 0,
+  "failed": 1,
+  "total": 1,
+  "checks": [
+    {
+      "name": "Stage111 acceptance process completes without an uncaught exception",
+      "pass": false,
+      "detail": "Traceback (most recent call last):\n  File \"/mnt/data/stage119-work/tests/browser_stage111_acceptance.py\", line 80, in run\n    response = page.goto(url, wait_until='domcontentloaded', timeout=60000)\n  File \"/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py\", line 9050, in goto\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.goto(\n        ^^^^^^^^^^^^^^^^^^^^\n            url=url, timeout=timeout, waitUntil=wait_until, referer=referer\n            ^^^^^^^^^^^^^^^^^^^^"
+    }
+  ],
+  "limitations": [
+    "Not an Android physical-device acceptance.",
+    "Localhost Chromium does not prove live GitHub Pages deployment or Android-specific storage durability."
+  ]
+}

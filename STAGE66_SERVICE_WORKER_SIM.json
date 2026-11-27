@@ -1,0 +1,24 @@
+{
+  "release": "72.0.0-speaking-intelligence",
+  "suite": "Node VM Service Worker install/activation/cache simulation; not a real browser installation",
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "checks": [
+    "Stage66 CSS precached",
+    "Stage66 JS precached",
+    "Source registry precached",
+    "100 phrase bank precached",
+    "Stage65 Reading module retained",
+    "Stage60 Listening module retained",
+    "84-day curriculum retained",
+    "skipWaiting invoked",
+    "Stage65 shell cache removed",
+    "Stage66 shell cache retained",
+    "audio cache retained",
+    "vocabulary cache retained",
+    "client claimed",
+    "fetch listener registered",
+    "source registry served from shell cache"
+  ]
+}

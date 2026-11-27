@@ -1,0 +1,100 @@
+{
+  "release": "66.0.0-speaking-intelligence-studio",
+  "total_assertions": 734,
+  "passed_assertions": 734,
+  "failed_assertions": 0,
+  "suites": [
+    {
+      "name": "Stage 66 Speaking Studio runtime",
+      "passed": 42,
+      "total": 42,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 66 source/provenance/contract QA",
+      "passed": 45,
+      "total": 45,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 66 Service Worker VM simulation",
+      "passed": 15,
+      "total": 15,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage65/66 Service Worker compatibility",
+      "passed": 11,
+      "total": 11,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 65 Reading source-only engine",
+      "passed": 396,
+      "total": 396,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 65 Reading runtime integration",
+      "passed": 14,
+      "total": 14,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 64 curriculum/source regression",
+      "passed": 29,
+      "total": 29,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 59 scoring engine",
+      "passed": 43,
+      "total": 43,
+      "status": "PASS"
+    },
+    {
+      "name": "Stage 60 Listening engine",
+      "passed": 19,
+      "total": 19,
+      "status": "PASS"
+    },
+    {
+      "name": "Backup/Restore regression",
+      "passed": 14,
+      "total": 14,
+      "status": "PASS"
+    },
+    {
+      "name": "Local /finally-/ HTTP smoke",
+      "passed": 106,
+      "total": 106,
+      "status": "PASS"
+    }
+  ],
+  "javascript_syntax": {
+    "passed": 46,
+    "failed": 0,
+    "total": 46,
+    "counts_toward_assertions": false
+  },
+  "chromium_acceptance": {
+    "passed": 0,
+    "failed": 0,
+    "not_tested": 1,
+    "reason": "ERR_BLOCKED_BY_ADMINISTRATOR"
+  },
+  "physical_device_acceptance": "NOT TESTED",
+  "copyright_audit": {
+    "legacy_standalone_html_excluded": true,
+    "app_data_articles": "61 metadata-only source locator records",
+    "publisher_text_or_answer_keys_bundled": false,
+    "50_synonyms_bank": "50-item derived contextual practice bank is included; public redistribution permission must be confirmed before publishing the repo."
+  },
+  "notes": [
+    "Automated assertions combine unit, contract, mocked-runtime, regression, Service Worker VM, curriculum and local HTTP checks.",
+    "Node syntax count is supplemental, not part of functional assertion total.",
+    "Real public GitHub Pages and physical-device acceptance remain outstanding.",
+    "Stage65 legacy-named Service Worker test was updated to validate the active Stage66 shell and compatibility behavior.",
+    "The 50-item contextual vocabulary bank is derived from the uploaded 50 Synonyms guide; confirm redistribution rights before public GitHub release or replace with locator-only slots."
+  ]
+}

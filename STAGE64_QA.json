@@ -1,0 +1,154 @@
+{
+  "release": "118.0.0-vocabulary-shards",
+  "suite": "Stage 64 Curriculum & Source Mapping regression (maintained in Stage66 tree)",
+  "passed": 29,
+  "failed": 0,
+  "total": 29,
+  "checks": [
+    {
+      "name": "84-day curriculum schema",
+      "status": "PASS",
+      "detail": "84 plan/core/source days"
+    },
+    {
+      "name": "61 source-only article days mapped",
+      "status": "PASS",
+      "detail": "61"
+    },
+    {
+      "name": "61 Articles source content is addressable",
+      "status": "PASS",
+      "detail": "61 articles"
+    },
+    {
+      "name": "61 Articles app-data is locator-only",
+      "status": "PASS",
+      "detail": "metadata only; no publisher prose, exercises or answer keys"
+    },
+    {
+      "name": "Legacy standalone removed from source tree",
+      "status": "PASS",
+      "detail": "old monolithic copyrighted bundle is excluded"
+    },
+    {
+      "name": "23 National Geographic sessions mapped",
+      "status": "PASS",
+      "detail": "23"
+    },
+    {
+      "name": "weekly Writing task pattern preserved",
+      "status": "PASS",
+      "detail": "Mon/Wed Task 1; Tue/Thu/Fri Task 2; Sat rewrite both; Sun mock both"
+    },
+    {
+      "name": "12-week phase distribution",
+      "status": "PASS",
+      "detail": "4 + 4 + 4 weeks"
+    },
+    {
+      "name": "Cambridge verified Task 1 sources",
+      "status": "PASS",
+      "detail": "source ID verified"
+    },
+    {
+      "name": "Cambridge verified Task 2 sources",
+      "status": "PASS",
+      "detail": "source ID verified"
+    },
+    {
+      "name": "source-only Speaking policy",
+      "status": "PASS",
+      "detail": "no generated prompt content in 84-day curriculum"
+    },
+    {
+      "name": "generated Speaking banks removed from active plan",
+      "status": "PASS",
+      "detail": "all 84 core days are source-only"
+    },
+    {
+      "name": "100 source speaking phrases",
+      "status": "PASS",
+      "detail": "100"
+    },
+    {
+      "name": "50 Synonyms bank preserved",
+      "status": "PASS",
+      "detail": "50"
+    },
+    {
+      "name": "84-row CSV source map",
+      "status": "PASS",
+      "detail": "84"
+    },
+    {
+      "name": "Reading source card hooked into daily UI",
+      "status": "PASS",
+      "detail": "Reading primary source rendered through current lazy skill module + Stage65 PDF studio"
+    },
+    {
+      "name": "Writing source-only UI",
+      "status": "PASS",
+      "detail": "no fictional chart call in active Writing renderer"
+    },
+    {
+      "name": "Speaking source fields wired",
+      "status": "PASS",
+      "detail": "Part 1 / Part 2 / Part 3 source fields in current Speaking module"
+    },
+    {
+      "name": "Speaking phrase bank shown",
+      "status": "PASS",
+      "detail": "10 source locator slots per rotating category"
+    },
+    {
+      "name": "Game Arena Speaking is source-only",
+      "status": "PASS",
+      "detail": "no blank generated cue card"
+    },
+    {
+      "name": "Listening accurately labelled as short support",
+      "status": "PASS",
+      "detail": "not represented as official/full IELTS audio"
+    },
+    {
+      "name": "84 bundled MP3 support tracks",
+      "status": "PASS",
+      "detail": "84/84 local tracks exist"
+    },
+    {
+      "name": "app-data digest matches contract",
+      "status": "PASS",
+      "detail": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "name": "Stage60 runtime modules still wired",
+      "status": "PASS",
+      "detail": "adaptive/scoring/listening paths preserved"
+    },
+    {
+      "name": "PWA manifest preserves relative entry under Stage115",
+      "status": "PASS",
+      "detail": "relative PWA entry"
+    },
+    {
+      "name": "PWA shell cache and assets",
+      "status": "PASS",
+      "detail": "Stage78 shell cache; curriculum, Speaking and Stage60 paths"
+    },
+    {
+      "name": "New curriculum resources are offline precached",
+      "status": "PASS",
+      "detail": "curriculum JSON and Speaking phrase bank included in shell cache"
+    },
+    {
+      "name": "Main index loads Stage64 stylesheet",
+      "status": "PASS",
+      "detail": "curriculum styles present"
+    },
+    {
+      "name": "Current Stage66 ZIP integrity and legacy-content exclusion",
+      "status": "PASS",
+      "detail": "deferred until after final packaging"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "release": "67.0.0-academic-writing-task1-masterclass",
+  "stage": 67,
+  "project": "IELTS Boost Finally",
+  "repository_target": "finally-",
+  "github_pages_base_path": "/finally-/",
+  "html_entrypoint": "index.html",
+  "pwa_manifest": "manifest.webmanifest",
+  "service_worker": "sw.js",
+  "file_count_before_manifest_and_checksums": 393,
+  "javascript_file_count": 49,
+  "listening_audio_track_count": 84,
+  "uncompressed_bytes_before_manifest_and_checksums": 77160217,
+  "automated_qa_assertions_passed": 825,
+  "automated_qa_assertions_failed": 0,
+  "javascript_syntax_passed": 49,
+  "chromium_visual_acceptance": "NOT TESTED — ERR_BLOCKED_BY_ADMINISTRATOR",
+  "physical_device_acceptance": "NOT TESTED",
+  "public_github_pages_deployment": "NOT TESTED",
+  "task1_source_inventory": [
+    {
+      "test": 1,
+      "visual": "two pie charts",
+      "printed_page": 30,
+      "pdf_page": 31
+    },
+    {
+      "test": 2,
+      "visual": "tables",
+      "printed_page": 54,
+      "pdf_page": 55
+    },
+    {
+      "test": 3,
+      "visual": "two bar charts",
+      "printed_page": 77,
+      "pdf_page": 78
+    },
+    {
+      "test": 4,
+      "visual": "process diagram",
+      "printed_page": 101,
+      "pdf_page": 102
+    }
+  ],
+  "known_source_gaps": [
+    "Line Graph visual not verified in uploaded Cambridge IELTS 10",
+    "Map/Plan visual not verified in uploaded Cambridge IELTS 10"
+  ],
+  "copyright_safeguards": {
+    "legacy_standalone_html_excluded": true,
+    "cambridge_ielts_10": "source locators only; no PDF, chart image, full prompt, sample answer, or page screenshots bundled",
+    "learner_pdf": "local object URL preview; not uploaded; user reselects after reload",
+    "synthetic_legacy_datasets": "retained only for compatibility; not treated as verified IELTS question sources"
+  },
+  "notes": [
+    "84-day Task 1 map has 48 scheduled sessions; repeated source tasks are marked as review/retest/rewrite/mock reuse, not unique prompts.",
+    "The 10-point checklist is internal, not an IELTS band score.",
+    "Use extracted repository contents at GitHub repository root; do not upload only index.html.",
+    "Run release-check.html after deployment and physically test on Android/iOS before treating the release as device-accepted."
+  ]
+}

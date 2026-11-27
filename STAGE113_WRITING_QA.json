@@ -1,0 +1,105 @@
+{
+  "stage": 113,
+  "release": "118.0.0-vocabulary-shards",
+  "passed": 24,
+  "failed": 0,
+  "total": 24,
+  "checks": [
+    {
+      "name": "Simon Task 2 index retains 36 methodology entries",
+      "status": "PASS"
+    },
+    {
+      "name": "Simon Task 2 index retains 60 ideas/topic entries",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 reference collection indexes 22 examples",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 covers six visual families and subtotals reconcile",
+      "status": "PASS"
+    },
+    {
+      "name": "Simon PDF page locators remain within the 101-page file",
+      "status": "PASS"
+    },
+    {
+      "name": "Task 1 PDF page locators remain within content-bearing pp.1–27 and match printed pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Official whole-task samples resolve to four source pages",
+      "status": "PASS"
+    },
+    {
+      "name": "No criterion-level gold labels are claimed",
+      "status": "PASS"
+    },
+    {
+      "name": "Statistical calibration is explicitly withheld",
+      "status": "PASS"
+    },
+    {
+      "name": "No publisher prompts, charts, essays or keys bundled",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage113 module registered with dependencies",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage113 initialized before final release gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Writing Studio renders reference library on Today view",
+      "status": "PASS"
+    },
+    {
+      "name": "CSS is included from main application shell",
+      "status": "PASS"
+    },
+    {
+      "name": "Local file opening checks filename and PDF signature",
+      "status": "PASS"
+    },
+    {
+      "name": "Local PDF opening does not submit file through a network API",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage113 remains included in Stage115 package and test chain",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing 84-day Writing source map stays at 84 days",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing AI scoring config still says reference-only",
+      "status": "PASS"
+    },
+    {
+      "name": "Main CSS provides responsive single-column mobile layout",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage113 CSS, JS and source index are mandatory Service Worker shell assets",
+      "status": "PASS"
+    },
+    {
+      "name": "Stage113 Writing assets remain precached under Stage115 shell",
+      "status": "PASS"
+    },
+    {
+      "name": "Final test chain runs Stage113 and Stage115 suites",
+      "status": "PASS"
+    },
+    {
+      "name": "GitHub Actions explicitly executes Stage113 and Stage115 acceptance",
+      "status": "PASS"
+    }
+  ]
+}

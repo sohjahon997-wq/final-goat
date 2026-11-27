@@ -1,0 +1,66 @@
+{
+  "release": "115.0.0-vocabulary-intelligence",
+  "suite": "Stage 115 Vocabulary Intelligence unit tests",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Stage 115 validates the 570-family AWL, 2,469-entry ACL and single Stage 89 scheduler contracts",
+      "pass": true
+    },
+    {
+      "name": "Source overview reads the existing Stage 107 AWL import and Stage 103 ACL state without replacing either",
+      "pass": true
+    },
+    {
+      "name": "Recognition question is built only from learner-imported AWL family forms",
+      "pass": true
+    },
+    {
+      "name": "Recognition result records correct / incorrect evidence separately from application",
+      "pass": true
+    },
+    {
+      "name": "Unrated recognition result survives closing the modal and can be resumed rather than lost",
+      "pass": true
+    },
+    {
+      "name": "AWL recognition review uses its own AWL-prefixed card in the one existing FSRS-6 scheduler",
+      "pass": true
+    },
+    {
+      "name": "Application gate requires a family form, at least six words and a bounded sentence length",
+      "pass": true
+    },
+    {
+      "name": "Repeated mechanical application failures are recorded without storing failed sentence text",
+      "pass": true
+    },
+    {
+      "name": "Application evidence is learner-authored, self-confirmed and stored locally in a separate progress namespace",
+      "pass": true
+    },
+    {
+      "name": "Application FSRS review uses a separate application card from recognition",
+      "pass": true
+    },
+    {
+      "name": "AWL import delegates to the existing Stage 107 validated importer and preserves provenance ownership",
+      "pass": true
+    },
+    {
+      "name": "PDFs are not falsely claimed as supported; the importer gives the accurate structured-format limitation",
+      "pass": true
+    },
+    {
+      "name": "Stage 115 does not create a second scheduler or send source / sentence data over the network",
+      "pass": true
+    }
+  ],
+  "sourceLimits": {
+    "pdfDirectImport": false,
+    "publisherListsBundled": false,
+    "sourceAuthenticationClaimed": false
+  }
+}

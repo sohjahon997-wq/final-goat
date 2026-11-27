@@ -1,0 +1,28 @@
+{
+  "stage": 114,
+  "release": "114.0.0-final-goat-source-reading-integrity",
+  "algorithm": "SHA-256",
+  "verification": "actual uploaded source file bytes were hashed in the build environment; browser later repeats same digest on the learner-selected local PDF",
+  "sources": [
+    {
+      "source_id": "USER_61_ARTICLES",
+      "file_name": "61_Articles_for_IELTS.pdf",
+      "pages": 255,
+      "bytes": 2488675,
+      "sha256": "67caf4adbc63db49f0581c56028cab24ea6b127f23068df62acae09fc76a43bc",
+      "sha256_matches_curriculum": true,
+      "bundled_in_public_release": false
+    },
+    {
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "file_name": "National Geographic UK_Jan 2026.pdf",
+      "pages": 126,
+      "bytes": 58555214,
+      "sha256": "91ba52e544ea4d20cb6f3b7f1a29c2ffbd11bad5c6b0436384252c8a1fba8972",
+      "sha256_matches_curriculum": true,
+      "bundled_in_public_release": false
+    }
+  ],
+  "secure_context_required": true,
+  "server_upload": false
+}

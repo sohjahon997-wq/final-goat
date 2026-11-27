@@ -1,0 +1,32 @@
+{
+  "release": "66.0.0-speaking-intelligence-studio",
+  "stage": 66,
+  "project": "IELTS Boost Finally",
+  "repository_target": "finally-",
+  "github_pages_base_path": "/finally-/",
+  "html_entrypoint": "index.html",
+  "pwa_manifest": "manifest.webmanifest",
+  "service_worker": "sw.js",
+  "file_count_before_manifest_and_checksums": 371,
+  "javascript_file_count": 46,
+  "listening_audio_track_count": 84,
+  "uncompressed_bytes_before_manifest_and_checksums": 76918277,
+  "automated_qa_assertions_passed": 734,
+  "automated_qa_assertions_failed": 0,
+  "javascript_syntax_passed": 46,
+  "chromium_visual_acceptance": "NOT TESTED — ERR_BLOCKED_BY_ADMINISTRATOR",
+  "physical_device_acceptance": "NOT TESTED",
+  "copyright_safeguards": {
+    "legacy_standalone_html_excluded": true,
+    "article_corpus": "source-only metadata and local PDF locators; no article text, source vocabulary list, exercises or answer keys",
+    "speaking_phrase_guide": "100 source locator slots only; no copied phrase list bundled",
+    "cambridge_ielts_10": "page references only; source PDF not redistributed",
+    "national_geographic": "page references and concise learner vocabulary aids; full magazine not redistributed",
+    "50_synonyms_guide": "The PDF is not bundled, but a 50-item structured derivative practice bank is included; confirm rights before public redistribution or replace with locators."
+  },
+  "notes": [
+    "The old monolithic standalone.html contained protected 61 Articles content and answer keys; it is intentionally excluded.",
+    "Use extracted repository contents at GitHub repository root; do not upload the ZIP as the website.",
+    "Open index.html over localhost or HTTPS; file:// may prevent module, service worker and storage behavior."
+  ]
+}

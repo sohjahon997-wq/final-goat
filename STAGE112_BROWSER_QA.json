@@ -1,0 +1,45 @@
+{
+  "release": "118.0.0-vocabulary-shards",
+  "suite": "Stage112 Chromium local audio importer smoke",
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "checks": [
+    {
+      "name": "Manifest initializes with all Listening and Speaking counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accessible importer dialog opens with local-only and non-redistribution notice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Import is blocked until learner confirms lawful personal-use rights",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exact three-file Speaking pack is handed to existing local Stage60 import API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Imported items preserve source member names, Speaking task labels and local-only metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Duplicate import is blocked and no second storage import occurs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser network requests or console/page errors are generated beyond local manifest mock",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "Uses synthetic File objects matching the Collins Speaking prompt metadata and a mock existing Stage60 storage bridge. It verifies importer interaction and local-only API handoff, not real publisher MP3 content, IndexedDB physical persistence or acoustic equivalence."
+}

@@ -1,0 +1,15 @@
+{
+  "stage": 114,
+  "release": "118.0.0-vocabulary-shards",
+  "suite": "source-reading-integrity",
+  "passed": 61,
+  "failed": 0,
+  "total": 61,
+  "sourceCoverage": {
+    "days": 84,
+    "articles": 61,
+    "nationalGeographicSessions": 23,
+    "nationalGeographicLearnerAidTerms": 115
+  },
+  "publisherPayloadIncluded": false
+}

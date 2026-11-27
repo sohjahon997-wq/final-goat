@@ -1,0 +1,95 @@
+{
+  "release": "118.0.0-vocabulary-shards",
+  "feature_under_test": "112.0.0-source-audio-import",
+  "suite": "Stage112 source-audio integration static QA",
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Stage112 source-audio feature remains in the Stage116 app and PWA identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage120 shell advances cache identity while retaining Stage112 importer and shared caches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage112 JS/CSS/data are in the offline shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Boot requires Stage112 importer and verifies manifest counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage81 offers 84 days, 12 actual source-linked checkpoints and no bundled publisher media",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Twelve weekly listening packs are unique and all four sections are mapped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84-day source checkpoint keys align to their week",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage82 source library reads Stage81 registry and calls Stage112 importer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage60 extension stores mapped audio in existing local DB and keeps source metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage112 manifest maps 16 Listening tests and 8 Collins Speaking packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Speaking individual hashes are not falsely claimed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four Collins 2 Speaking PDF locators and their prompt/model audio packs are linked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public bundle contains no publisher PDFs or archives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All JSON files parse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All JavaScript source passes syntax check",
+      "pass": true,
+      "detail": "67 files; "
+    },
+    {
+      "name": "All precached shell paths exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage112 importer passes Chromium local-only workflow acceptance",
+      "pass": true,
+      "detail": "7"
+    }
+  ]
+}

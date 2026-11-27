@@ -1,0 +1,135 @@
+{
+  "release": "114.0.0-final-goat-source-reading-integrity",
+  "suite": "Stage 65 Curriculum and Source Verification",
+  "passed": 25,
+  "failed": 0,
+  "not_tested": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Canonical curriculum snapshot retained and current app-data release is Stage114",
+      "status": "PASS",
+      "detail": "curriculum source snapshot=68.0.0-academic-writing-task2-masterclass; package=114.0.0"
+    },
+    {
+      "name": "84 sequential unique days",
+      "status": "PASS",
+      "detail": "84"
+    },
+    {
+      "name": "Curriculum mirrored in app-data",
+      "status": "PASS",
+      "detail": "app-data.stage64Curriculum exactly matches separate JSON"
+    },
+    {
+      "name": "Weekly pattern contains Monday–Sunday",
+      "status": "PASS",
+      "detail": "list"
+    },
+    {
+      "name": "Study load policy avoids forced three-hour rule",
+      "status": "PASS",
+      "detail": "{'daily_minutes': 'No fixed 3-hour block. User-provided task sequence is retained; time is allocated by task purpose, not padded.', 'official_exam_timing': {'writing_task1': 'about 20 minutes, at least 150 words', 'writing_task2': 'about 40 minutes, at least 250 words', 'reading': '60 minutes for 3 passages / 40 questions in mock mode', 'speaking': '11–14 minutes for full speaking mock'}, 'assessment': 'Each skill is rated on a separate internal 0–10 quality scale. This is not an IELTS band score.'}"
+    },
+    {
+      "name": "Source-only Speaking policy",
+      "status": "PASS",
+      "detail": "No original fabricated cue-card prompts are declared"
+    },
+    {
+      "name": "Collins/Barron status is transparent",
+      "status": "PASS",
+      "detail": "Collins pending; Barron’s uploaded and catalogued in Stage 69"
+    },
+    {
+      "name": "61 Articles source inventory",
+      "status": "PASS",
+      "detail": "61"
+    },
+    {
+      "name": "Days 1–61 link to original source locators and 12-word metadata",
+      "status": "PASS",
+      "detail": "61 × source reference; complete article, vocabulary exercises and keys remain in user PDF"
+    },
+    {
+      "name": "National Geographic session inventory",
+      "status": "PASS",
+      "detail": "23"
+    },
+    {
+      "name": "National Geographic vocabulary total",
+      "status": "PASS",
+      "detail": "115"
+    },
+    {
+      "name": "NG issue PDF indexing disclosed",
+      "status": "PASS",
+      "detail": "1-indexed PDF pages in the uploaded 126-page file; not printed magazine page numbers."
+    },
+    {
+      "name": "NG glossary is labelled editorial, not publisher-provided",
+      "status": "PASS",
+      "detail": "The English explanations and Uzbek glosses are editorial learner aids based on the assigned source context. They are not a publisher-provided glossary. Every headword was checked for occurrence in its assigned PDF page range."
+    },
+    {
+      "name": "All 115 NG terms verified against exact assigned PDF ranges",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "name": "Corrected NG split at elephant/hiking transition",
+      "status": "PASS",
+      "detail": "{72: [74, 75], 73: [76, 77], 74: [77, 81], 75: [82, 86], 76: [87, 91], 77: [92, 97]}"
+    },
+    {
+      "name": "84-row Reading source map CSV",
+      "status": "PASS",
+      "detail": "84"
+    },
+    {
+      "name": "CSV days unique and sequential",
+      "status": "PASS",
+      "detail": "84 numbered days"
+    },
+    {
+      "name": "Stage 65 Reading module exists and boot registered",
+      "status": "PASS",
+      "detail": "35991"
+    },
+    {
+      "name": "Stage 65 stylesheet linked in app shell",
+      "status": "PASS",
+      "detail": "6503"
+    },
+    {
+      "name": "Stage 65 assets included in offline shell",
+      "status": "PASS",
+      "detail": "Service Worker precache includes reading assets and vocabulary bank"
+    },
+    {
+      "name": "Stage 114 PWA release preserves Reading assets",
+      "status": "PASS",
+      "detail": "IELTS Boost · Final GOAT · Stage 114"
+    },
+    {
+      "name": "Stage 60 listening preserved",
+      "status": "PASS",
+      "detail": "84 existing MP3 tracks and Listening Hub retained"
+    },
+    {
+      "name": "Stage 59 scoring preserved",
+      "status": "PASS",
+      "detail": "existing scoring module retained"
+    },
+    {
+      "name": "Backup manager preserved",
+      "status": "PASS",
+      "detail": "existing backup/restore module retained"
+    },
+    {
+      "name": "App-data SHA-256 matches Stage 65 contract",
+      "status": "PASS",
+      "detail": "actual=33522a8016ff1c33f7fc603aff7a0257da75d698e97fe3c60a2489878bf09da2; contract=33522a8016ff1c33f7fc603aff7a0257da75d698e97fe3c60a2489878bf09da2"
+    }
+  ]
+}

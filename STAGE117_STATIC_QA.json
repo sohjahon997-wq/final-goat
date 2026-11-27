@@ -1,0 +1,189 @@
+{
+  "release": "117.0.0-final-acceptance",
+  "suite": "Stage117 CI/CD, release integrity and Pages security acceptance",
+  "passed": 36,
+  "failed": 0,
+  "total": 36,
+  "checks": [
+    {
+      "name": "Both GitHub Actions workflow files parse as YAML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI runs on main/master pushes, pull requests and manual dispatch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI has read-only repository permissions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI pins the current Node 26 Active LTS release",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI installs Playwright from exact requirements and matching Chromium",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI verifies npm dependency versions and FSRS v6 conformance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI executes all 90 historical command groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI executes stages 103 and 111–120 acceptance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CI verifies source checksums both before and after tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy waits for the named CI workflow to complete on main/master",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy rejects failed, pull-request, fork and non-main workflow runs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy checks out the exact successful CI commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy refuses to publish a stale commit after a newer push",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy has only the minimal Pages and OIDC permissions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages actions use verified current Node 24-compatible release tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages upload includes the hidden .nojekyll marker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy builds an allowlisted site and verifies it before upload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deploy performs a public post-deployment asset verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No untrusted artifact is downloaded from the workflow_run event",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Project enforces Node >=24 and pins ts-fsrs plus srs-kit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage117–Stage120 release tests are registered in package scripts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pinned Python requirements cover browser and workflow YAML parsing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages builder uses a strict runtime allowlist and rejects nested symlinks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages builder validates every required Service Worker shell file",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages builder explicitly requires Stage119/120 runtime modules and compact vocabulary index",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages builder publishes only the two workflows required by release-check and excludes test/tool internals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages artifact makes both release-check workflow fetch paths available",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local Pages smoke checks all 84 audio routes and every shell path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live Pages verification checks both public workflows, the SW shell and all 84 audio tracks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live Pages verifier requires HTTPS and the /final-goat/ repository path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "SHA256SUMS covers every stable source/config/document file with no stale entries",
+      "pass": true,
+      "detail": "files=1158; generated_reports_excluded=['docs/STAGE117_PAGES_SMOKE.json', 'docs/STAGE117_STATIC_QA.json']; missing=[]; stale=[]; mismatched=[]"
+    },
+    {
+      "name": "Only the two self-generated Stage117 QA reports are excluded from stable checksums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final GOAT application slug and canonical Stage92 release contract are preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA project-relative scope and all four icons exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84 listening audio files and source manifest are retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher PDFs, archives, key files or environment secrets are in the repository",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

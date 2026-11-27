@@ -1,0 +1,67 @@
+{
+  "stage": 63,
+  "status": "PASS_WITH_DOCUMENTED_HANDOFFS",
+  "checks": {
+    "app_data_84_days": true,
+    "app_data_article_library_61": true,
+    "article_vocabulary_items_732": true,
+    "resources_day_rows_84": true,
+    "source_map_reading_rows_84": true,
+    "national_geographic_sessions_23": true,
+    "speaking_phrase_count_100": true,
+    "synonyms_source_file_present": true,
+    "synonyms_count_50": true,
+    "collins_or_barrons_missing_documented": true,
+    "official_ielts_writing_sources_mapped": true,
+    "copyright_policy_documented": true
+  },
+  "runtime_changed": false,
+  "handoff": [
+    "Stage64 curriculum reconstruction",
+    "Stage65 Reading UI + NatGeo vocabulary extraction",
+    "Stage66 source-only Speaking prompt bank",
+    "Stage67 official/licensed Task 1 prompt bank",
+    "Stage68 official/licensed Task 2 prompt bank",
+    "Stage69 Listening source and full-mock integration"
+  ],
+  "test_runs": {
+    "stage60_architecture_contract": {
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "command": "node tests/run_architecture_contract_60.js"
+    },
+    "stage60_backup_manager": {
+      "passed": 14,
+      "failed": 0,
+      "total": 14,
+      "command": "node tests/run_backup_manager_tests_60.js"
+    },
+    "json_parse_sweep": {
+      "passed": 84,
+      "failed": 0,
+      "total": 84,
+      "scope": "All JSON files in the extracted Stage 60 repository plus Stage 63 additions"
+    },
+    "new_resource_map_integrity": {
+      "passed": 12,
+      "failed": 0,
+      "total": 12,
+      "checks": [
+        "84 reading-day rows",
+        "61 Article mappings",
+        "23 National Geographic sessions",
+        "100 Speaking phrases",
+        "50 imported Synonyms items",
+        "84 source-map CSV rows",
+        "valid JSON and CSV structure",
+        "source availability notes",
+        "fictional prompt provenance flags",
+        "missing Collins/Barron’s notice",
+        "official IELTS links",
+        "copyright policy"
+      ]
+    }
+  },
+  "test_summary": "Stage 63 data-only changes. Stage 60 runtime contract and backup suites remain passing; no runtime JS/CSS/HTML behaviour was changed."
+}

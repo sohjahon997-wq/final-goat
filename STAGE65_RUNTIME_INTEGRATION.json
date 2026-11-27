@@ -1,0 +1,65 @@
+{
+  "release": "65.2.0-source-sha-verified",
+  "suite": "Stage65 SHA-verified source-only National Geographic day 62, cross-period SRS and common Error Log mock-DOM integration",
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "checks": [
+    {
+      "name": "source-only Reading API initialized",
+      "status": "PASS"
+    },
+    {
+      "name": "Article 55 metadata resolves for day 55",
+      "status": "PASS"
+    },
+    {
+      "name": "day 62 includes Article 55 seven-day retrieval review",
+      "status": "PASS"
+    },
+    {
+      "name": "day 62 National Geographic session exposes five page-located terms",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading page observer is initialized",
+      "status": "PASS"
+    },
+    {
+      "name": "Day 62 NG Reading panel renders",
+      "status": "PASS"
+    },
+    {
+      "name": "cross-period review card is rendered in NG week",
+      "status": "PASS"
+    },
+    {
+      "name": "NG source PDF page locator is displayed",
+      "status": "PASS"
+    },
+    {
+      "name": "manual evidence/error observation input is displayed",
+      "status": "PASS"
+    },
+    {
+      "name": "copyrighted article text and book answer keys are not rendered",
+      "status": "PASS"
+    },
+    {
+      "name": "NG manual error enters the shared Error Log",
+      "status": "PASS"
+    },
+    {
+      "name": "Error Log record preserves skill and active day",
+      "status": "PASS"
+    },
+    {
+      "name": "Error Log preserves source provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading session keeps a local duplicate in its own error history",
+      "status": "PASS"
+    }
+  ]
+}

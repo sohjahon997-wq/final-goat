@@ -1,0 +1,189 @@
+{
+  "release": "73.0.0-writing-task1-ultimate",
+  "suite": "Stage66 contract, source provenance, curriculum, copyright and offline asset audit",
+  "passed": 45,
+  "failed": 0,
+  "total": 45,
+  "checks": [
+    {
+      "name": "contract release metadata",
+      "pass": true
+    },
+    {
+      "name": "architecture registry release",
+      "pass": true
+    },
+    {
+      "name": "boot registers Stage66 after Stage65",
+      "pass": true
+    },
+    {
+      "name": "legacy core injects Stage66 top and bottom panels",
+      "pass": true
+    },
+    {
+      "name": "second Part 2 transcript enters evidence gate",
+      "pass": true
+    },
+    {
+      "name": "second Part 2 transcript enters combined coach",
+      "pass": true
+    },
+    {
+      "name": "separate attempt report segment exists",
+      "pass": true
+    },
+    {
+      "name": "ASR bridge exposed to Stage66",
+      "pass": true
+    },
+    {
+      "name": "84-day curriculum unchanged",
+      "pass": true
+    },
+    {
+      "name": "seven weekday Speaking pattern",
+      "pass": true
+    },
+    {
+      "name": "12-week source rotation",
+      "pass": true
+    },
+    {
+      "name": "four Cambridge 10 source locators",
+      "pass": true
+    },
+    {
+      "name": "Cambridge PDF/printed pages remain distinct",
+      "pass": true
+    },
+    {
+      "name": "official sample Part 1 locator page 3",
+      "pass": true
+    },
+    {
+      "name": "official sample Part 2 locator page 5",
+      "pass": true
+    },
+    {
+      "name": "official sample Part 3 locator page 6",
+      "pass": true
+    },
+    {
+      "name": "copyright-safe registry excludes test prompt text",
+      "pass": true
+    },
+    {
+      "name": "100 phrase source locator slots exact count",
+      "pass": true
+    },
+    {
+      "name": "phrase source text is not republished in public package",
+      "pass": true
+    },
+    {
+      "name": "app-data duplicate phrase bank is also locator-only",
+      "pass": true
+    },
+    {
+      "name": "legacy fallback does not render copied source expressions",
+      "pass": true
+    },
+    {
+      "name": "phrase notebook is learner-owned, globally persisted and migrates legacy entries",
+      "pass": true
+    },
+    {
+      "name": "phrase bank has 10 categories",
+      "pass": true
+    },
+    {
+      "name": "10 phrase PDF page locators",
+      "pass": true
+    },
+    {
+      "name": "phrase categories map one-to-one to PDF pages",
+      "pass": true
+    },
+    {
+      "name": "criterion anchor matrix contains four criteria",
+      "pass": true
+    },
+    {
+      "name": "each criterion contains Band 5–9 anchors",
+      "pass": true
+    },
+    {
+      "name": "pronunciation audio evidence limitation stated",
+      "pass": true
+    },
+    {
+      "name": "ASR and offline privacy limitations stated",
+      "pass": true
+    },
+    {
+      "name": "Stage66 module file exists and versioned",
+      "pass": true
+    },
+    {
+      "name": "Stage66 adds source-only UI and no generated prompt banks",
+      "pass": true
+    },
+    {
+      "name": "Stage66 renderer does not duplicate the Monday second Part 2 section",
+      "pass": true
+    },
+    {
+      "name": "Stage66 has two-card Monday workflow with independent audio",
+      "pass": true
+    },
+    {
+      "name": "second Part 2 audio is included in evidence and transcript count",
+      "pass": true
+    },
+    {
+      "name": "Stage66 has independent source-driven ASR target",
+      "pass": true
+    },
+    {
+      "name": "local Cambridge PDF is previewed from a device object URL only",
+      "pass": true
+    },
+    {
+      "name": "Stage66 includes rehearsal timers",
+      "pass": true
+    },
+    {
+      "name": "Stage66 warns about microphone and online ASR privacy",
+      "pass": true
+    },
+    {
+      "name": "production preflight understands source-only 61 Articles metadata",
+      "pass": true
+    },
+    {
+      "name": "production preflight targets the Stage66 Service Worker shell",
+      "pass": true
+    },
+    {
+      "name": "Stage66 CSS attached to HTML shell",
+      "pass": true
+    },
+    {
+      "name": "Stage66 JS/source JSON are in offline shell cache",
+      "pass": true
+    },
+    {
+      "name": "production preflight expects current Stage86 release",
+      "pass": true
+    },
+    {
+      "name": "legacy monolithic HTML and extracted inspection dumps are excluded",
+      "pass": true
+    },
+    {
+      "name": "61 Articles app-data records contain only source locator metadata",
+      "pass": true
+    }
+  ]
+}

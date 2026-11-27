@@ -1,0 +1,890 @@
+{
+  "release": "64.0.0-curriculum-reconstruction",
+  "base_path": "/finally-/",
+  "passed": 110,
+  "failed": 0,
+  "total": 110,
+  "checks": [
+    {
+      "path": "",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 3400,
+      "pass": true
+    },
+    {
+      "path": "index.html",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 3400,
+      "pass": true
+    },
+    {
+      "path": "manifest.webmanifest",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/manifest+json",
+      "bytes": 1169,
+      "pass": true
+    },
+    {
+      "path": "sw.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 7283,
+      "pass": true
+    },
+    {
+      "path": "favicon.svg",
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 297,
+      "pass": true
+    },
+    {
+      "path": "assets/css/app-core.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 87921,
+      "pass": true
+    },
+    {
+      "path": "assets/css/stage58.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 12105,
+      "pass": true
+    },
+    {
+      "path": "assets/css/stage59-scoring.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 3498,
+      "pass": true
+    },
+    {
+      "path": "assets/css/stage60-listening.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 13685,
+      "pass": true
+    },
+    {
+      "path": "assets/css/stage64-curriculum.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 1412,
+      "pass": true
+    },
+    {
+      "path": "assets/js/core/contract.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 945,
+      "pass": true
+    },
+    {
+      "path": "assets/js/core/module-registry.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 2277,
+      "pass": true
+    },
+    {
+      "path": "assets/js/core/boot.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 20588,
+      "pass": true
+    },
+    {
+      "path": "assets/js/compat/legacy-core.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 675528,
+      "pass": true
+    },
+    {
+      "path": "assets/js/modules/backup-manager.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 20095,
+      "pass": true
+    },
+    {
+      "path": "assets/js/stages/stage58-adaptive.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 63472,
+      "pass": true
+    },
+    {
+      "path": "assets/js/stages/stage59-scoring-engine.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 14114,
+      "pass": true
+    },
+    {
+      "path": "assets/js/stages/stage60-listening-hub.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 71760,
+      "pass": true
+    },
+    {
+      "path": "data/app-data.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 5465817,
+      "pass": true
+    },
+    {
+      "path": "data/stage64-curriculum.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 401520,
+      "pass": true
+    },
+    {
+      "path": "data/stage63-resource-map.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 98498,
+      "pass": true
+    },
+    {
+      "path": "data/stage63-speaking-phrase-bank.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 23893,
+      "pass": true
+    },
+    {
+      "path": "data/stage58-vocabulary.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 47562,
+      "pass": true
+    },
+    {
+      "path": "data/vocabulary-index.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 9627303,
+      "pass": true
+    },
+    {
+      "path": "docs/STAGE64_MASTER_REPORT_UZ.md",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/markdown",
+      "bytes": 4851,
+      "pass": true
+    },
+    {
+      "path": "docs/STAGE64_CURRICULUM_SOURCE_MAP_UZ.csv",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/csv",
+      "bytes": 47637,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-01.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-02.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-03.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-04.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-05.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-06.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-07.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-08.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-09.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-10.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-11.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-12.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-13.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-14.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-15.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-16.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-17.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-18.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-19.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-20.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-21.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-22.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-23.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-24.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-25.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-26.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-27.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-28.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-29.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-30.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-31.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-32.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-33.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-34.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-35.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-36.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-37.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-38.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-39.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-40.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-41.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-42.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-43.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-44.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-45.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-46.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-47.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-48.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-49.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-50.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-51.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-52.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-53.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-54.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-55.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-56.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-57.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-58.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-59.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-60.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-61.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-62.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-63.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-64.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-65.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-66.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-67.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-68.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-69.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-70.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-71.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-72.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-73.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-74.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-75.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-76.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-77.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-78.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-79.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-80.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-81.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-82.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-83.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "path": "audio/listening-day-84.mp3",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "bytes": 0,
+      "pass": true
+    }
+  ],
+  "note": "Local static HTTP subpath simulation only; not a public GitHub Pages deployment or real-device browser acceptance test."
+}

@@ -1,0 +1,7 @@
+{
+  "release": "67.0.0-academic-writing-task1-masterclass",
+  "appDataSha256": "73bde95e487f7a878af267a6b970931f51ae14388dbdb7ce6fee21919b1a067a",
+  "curriculumDays": 84,
+  "curriculumEmbeddedAndExternalAligned": true,
+  "note": "The legacy main Writing page and Task 1 Masterclass now read aligned Stage67 source locators; Task1 feedback clipboard no longer copies the legacy fictional prompt."
+}

@@ -1,0 +1,41 @@
+{
+  "release": "65.2.0-source-sha-verified",
+  "suite": "Stage65 local source PDF cryptographic identity gate",
+  "passed": 8,
+  "failed": 0,
+  "total": 8,
+  "checks": [
+    {
+      "name": "Exact bytes pass registered SHA-256 and byte-size check",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong byte size is rejected before reading file bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Same-size but modified PDF bytes fail SHA-256 check",
+      "status": "PASS"
+    },
+    {
+      "name": "Unregistered source ID is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Only identity-verified source with allowed page qualifies for source log",
+      "status": "PASS"
+    },
+    {
+      "name": "Unverified PDF cannot qualify for source completion",
+      "status": "PASS"
+    },
+    {
+      "name": "Identity-verified PDF still cannot open an unrelated page for this day",
+      "status": "PASS"
+    },
+    {
+      "name": "Non-secure file origin cannot claim an exact source identity verification",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "release": "120.0.0-lazy-mock-and-selective-recall",
+  "repository": "final-goat",
+  "suite": "Stage115 static release gate (includes Stage111 backup/offline harness)",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "checks": [
+    {
+      "name": "NPM package has final-goat Stage120 extension identity",
+      "pass": true,
+      "detail": "ielts-boost-final-goat@120.0.0; node=>=24.0.0"
+    },
+    {
+      "name": "HTML entrypoint identifies Stage115 release",
+      "pass": true,
+      "detail": "index.html is the repository-root entrypoint"
+    },
+    {
+      "name": "PWA manifest uses relative GitHub Pages scope and Final GOAT identity",
+      "pass": true,
+      "detail": "start_url=./; scope=./"
+    },
+    {
+      "name": "Service Worker release, shell namespace and final-goat assets are aligned",
+      "pass": true,
+      "detail": "Stage115 cache retains the Stage113 Writing and Stage112 audio modules"
+    },
+    {
+      "name": "Boot contract accepts Backup Manager schema 3",
+      "pass": true,
+      "detail": "prevents schema-3 backup manager from being rejected during app boot"
+    },
+    {
+      "name": "Backup/restore covers all four IndexedDB audio stores and progress namespaces",
+      "pass": true,
+      "detail": "schema 3, validation-before-write, backup export and rollback paths are present"
+    },
+    {
+      "name": "Stage111 acceptance harness exercises backup, restore and offline cold-start on active Stage115 release",
+      "pass": true,
+      "detail": "native IndexedDB and CacheStorage/Service Worker are tested using synthetic data"
+    },
+    {
+      "name": "CI workflow runs checksum, full regressions and Stage112 browser acceptance",
+      "pass": true,
+      "detail": "the workflow gates the full release before merge"
+    },
+    {
+      "name": "CI installs an isolated Playwright Chromium runtime",
+      "pass": true,
+      "detail": "browser tests no longer depend on a preinstalled system Chromium"
+    },
+    {
+      "name": "Deploy workflow waits for successful CI and deploys the exact verified commit",
+      "pass": true,
+      "detail": "GitHub Pages is deployed only after CI succeeds on the same commit"
+    },
+    {
+      "name": "Stage92 compatibility contract and final-goat repository slug remain intact",
+      "pass": true,
+      "detail": "compatibility contract deliberately remains Stage92"
+    },
+    {
+      "name": "Pinned CI browser dependency is declared",
+      "pass": true,
+      "detail": "# Browser acceptance dependency; the exact version pins the matching Playwright browser build.\nplaywright==1.65.2\nPyYAML==6.0.3"
+    },
+    {
+      "name": "Stage111 and complete Final GOAT run scripts are included in package scripts",
+      "pass": true,
+      "detail": "test:stage111, test:final-goat"
+    }
+  ]
+}
