@@ -1,0 +1,475 @@
+{
+  "stage": 120,
+  "method": "Conservative literal-reference scan across runtime HTML/JS/CSS/JSON, Service Worker, workflows and project config; tests and docs/QA evidence excluded.",
+  "deletion_policy": "No files are deleted from literal scan results alone. Candidates require dynamic import, route, storage migration, Service Worker and browser-runtime proof.",
+  "stage_script_count": 47,
+  "directly_referenced_count": 47,
+  "candidate_unreferenced_count": 0,
+  "items": [
+    {
+      "path": "assets/js/stages/stage100-full-mock.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "assets/js/release-check.js",
+        "assets/js/core/stage119-feature-loader.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage101-mock-diagnostic.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "assets/js/release-check.js",
+        "assets/js/core/stage119-feature-loader.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage102-mock-progress-timeline.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "assets/js/release-check.js",
+        "assets/js/core/stage119-feature-loader.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage103-acl-collocation.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "sw.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage104-fsrs-study-plan.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage105-writing-guardrails.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage106-ai-writing-scoring.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage107-writing-revision.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage108-speaking-exam-mode.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage109-speaking-intelligence.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage110-weekly-mentor-review.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage112-source-audio-import.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "data/stage82-listening-studio.json",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage113-writing-calibration.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "sw.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage115-vocabulary-intelligence.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "sw.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage116-platform-optimization.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "sw.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage58-adaptive.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage59-scoring-engine.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage60-listening-hub.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage65-reading-studio.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage66-speaking-studio.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage69-resource-intelligence.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage70-reading-intelligence.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage71-listening-intelligence.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage72-speaking-intelligence.js",
+      "status": "referenced",
+      "reference_count": 5,
+      "references": [
+        "sw.js",
+        "data/stage83-speaking-source-bridge.json",
+        "data/stage66-speaking-source-registry.json",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage73-writing-task1.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage74-writing-task2.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage75-unified-focus.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage77-integrity-guard.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage78-curriculum-route.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage79-reading-source-bridge.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage80-reading-studio.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage81-listening-source-bridge.js",
+      "status": "referenced",
+      "reference_count": 4,
+      "references": [
+        "sw.js",
+        "data/stage82-listening-studio.json",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage82-listening-studio.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage83-speaking-source-bridge.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage84-speaking-studio.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage85-writing-source-bridge.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage86-writing-studio.js",
+      "status": "referenced",
+      "reference_count": 4,
+      "references": [
+        "sw.js",
+        "data/stage87-writing-assessment.json",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage87-writing-assessment.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage88-vocabulary-master.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage89-fsrs-scheduler.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage90-learning-loop.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage91-production-hardening.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage92-final-release.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage95-storage.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage97-computer-mode.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "assets/js/release-check.js",
+        "assets/js/core/stage119-feature-loader.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage98-listening-mock-voice.js",
+      "status": "referenced",
+      "reference_count": 2,
+      "references": [
+        "assets/js/release-check.js",
+        "assets/js/core/stage119-feature-loader.js"
+      ]
+    },
+    {
+      "path": "assets/js/stages/stage99-speaking-mock.js",
+      "status": "referenced",
+      "reference_count": 3,
+      "references": [
+        "sw.js",
+        "assets/js/release-check.js",
+        "assets/js/core/boot.js"
+      ]
+    }
+  ]
+}

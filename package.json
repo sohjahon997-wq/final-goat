@@ -1,0 +1,35 @@
+{
+  "name": "ielts-boost-final-goat",
+  "version": "120.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "ts-fsrs": "6.0.1"
+  },
+  "overrides": {
+    "@open-spaced-repetition/srs-kit": "1.0.1"
+  },
+  "scripts": {
+    "test:stage106": "node tests/run_stage106_worker.mjs && node tests/run_stage106_client.js && python3 tests/run_stage106_static_qa.py && python3 tests/browser_stage106_smoke.py",
+    "test:stage107": "node tests/run_stage107_revision.js && python3 tests/run_stage107_static_qa.py && python3 tests/browser_stage107_smoke.py",
+    "test:stage106-final": "node tests/run_stage106_worker.mjs && node tests/run_stage106_client.js && python3 tests/run_stage106_static_qa.py && python3 tests/browser_stage106_smoke.py",
+    "test:stage109": "node tests/run_stage109_speaking_intelligence.js && node tests/run_stage109_speech_worker.mjs && python3 tests/run_stage109_static_qa.py && python3 tests/browser_stage109_smoke.py",
+    "test:stage110": "node tests/run_stage110_mentor_review.js && python3 tests/run_stage110_static_qa.py && python3 tests/browser_stage110_smoke.py",
+    "test:stage111": "python3 tests/run_stage111_static_qa.py && python3 tests/browser_stage111_acceptance.py && npm run test:stage113 && npm run test:stage114 && npm run test:stage115 && npm run test:stage116",
+    "test:final-goat": "npm run test:stage103 && node tests/run_stage104_ts_fsrs_v6.mjs && python3 tests/run_stage111_static_qa.py && python3 tests/run_final_goat_ci.py 1 22 && python3 tests/run_final_goat_ci.py 23 43 && python3 tests/run_final_goat_ci.py 44 52 && python3 tests/run_final_goat_ci.py 53 58 && python3 tests/run_final_goat_ci.py 59 64 && python3 tests/merge_final_goat_ci_44_64.py && python3 tests/run_final_goat_ci.py 65 70 && python3 tests/run_final_goat_ci.py 71 74 && python3 tests/run_final_goat_ci.py 75 78 && python3 tests/run_final_goat_ci.py 79 81 && python3 tests/run_final_goat_ci.py 82 85 && python3 tests/run_final_goat_ci.py 86 88 && python3 tests/run_final_goat_ci.py 89 90 && python3 tests/merge_final_goat_ci_reports.py && python3 tests/browser_stage111_acceptance.py && npm run test:stage113 && npm run test:stage114 && npm run test:stage115 && npm run test:stage116",
+    "test": "npm run test:final-goat && npm run test:stage117 && npm run test:stage118 && npm run test:stage119 && npm run test:stage120 && npm run test:stage121",
+    "test:stage103": "node tests/run_stage103_acl.js && python3 tests/run_stage103_static_qa.py && python3 tests/browser_stage103_smoke.py",
+    "test:stage112": "python3 tests/run_stage112_static_qa.py && node tests/run_stage112_source_audio.js",
+    "test:stage113": "node tests/run_stage113_writing_calibration.js && python3 tests/run_stage113_static_qa.py && python3 tests/browser_stage113_smoke.py",
+    "test:stage114": "python3 tests/run_stage114_source_reading.py && node tests/run_stage65_pdf_identity.js && node tests/run_stage65_reading_tests.js && node tests/run_stage65_runtime_integration.js && node tests/run_stage114_reading_analytics.js && node tests/run_stage70_reading_intelligence.js && node tests/run_stage79_reading_source_bridge.js && node tests/run_stage80_reading_studio.js && python3 tests/run_stage64_curriculum.py && python3 tests/run_stage93_baseline.py",
+    "test:stage115": "node tests/run_stage115_vocabulary_intelligence.js && python3 tests/run_stage115_static_qa.py && python3 tests/browser_stage115_smoke.py",
+    "test:stage116": "node tests/run_stage116_storage_fallback.js && node tests/run_stage116_service_worker.js && python3 tests/run_stage116_static_qa.py && python3 tests/browser_stage116_smoke.py",
+    "test:stage117": "python3 tests/run_stage117_acceptance.py && node tests/run_final_goat_release_check.js && python3 tests/run_final_goat_preflight.py",
+    "test:stage118": "node tests/run_stage118_vocabulary_shards.mjs && node tests/run_stage118_learning_contract.js && node tests/run_stage88_vocabulary_master.js && python3 tests/run_stage118_static_qa.py && node tests/run_final_goat_release_check.js && python3 tests/run_final_goat_preflight.py",
+    "test:stage119": "node tests/run_stage119_vocabulary_selective.mjs && node tests/run_stage119_vocabulary_compat.js && node tests/run_stage119_pwa_tools.js && node tests/run_stage119_registry.js && node tests/run_stage119_feature_loader.js && node tests/run_stage119_adaptive_policy.js && node tests/run_stage119_smart_fix_worker.mjs && node tests/run_stage88_vocabulary_master.js && node tests/run_stage118_vocabulary_shards.mjs && node tests/run_stage118_learning_contract.js && python3 tests/run_stage118_static_qa.py && python3 tests/run_stage97_static_qa.py && python3 tests/run_stage98_static_qa.py && python3 tests/run_stage100_static_qa.py && python3 tests/run_stage101_static_qa.py && python3 tests/run_stage102_static_qa.py && python3 tests/run_stage116_static_qa.py && python3 tests/run_stage119_static_qa.py && node tests/run_final_goat_release_check.js && python3 tests/run_final_goat_preflight.py",
+    "test:stage120": "python3 tests/browser_stage100_smoke.py && python3 tests/browser_stage101_smoke.py && python3 tests/browser_stage102_smoke.py && node tests/run_stage120_mock_lazy_module.js && node tests/run_stage120_vocab_note.js && node tests/run_stage120_vocabulary_recall.mjs && node tests/run_stage120_learning_integration.js && python3 tests/run_stage120_dead_code_audit.py && python3 tests/run_stage120_static_qa.py && node tests/run_final_goat_release_check.js && python3 tests/run_final_goat_preflight.py",
+    "test:stage121": "python3 tests/run_stage121_release_gate.py"
+  }
+}

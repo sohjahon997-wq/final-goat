@@ -1,0 +1,44 @@
+IELTS Boost — Final GOAT repository root layout
+Release: 112.0.0-final-goat-stage112-source-audio
+Compatibility contract: 92.0.0-final-goat
+Target repository slug: final-goat
+GitHub Pages base path: /final-goat/
+
+The contents of the distribution ZIP must be placed directly in the GitHub repository root.
+Do not create an additional enclosing folder such as project/ or final-goat/ inside the repository.
+
+Required root entries:
+  index.html
+  manifest.webmanifest
+  sw.js
+  release-check.html
+  favicon.svg
+  .nojekyll
+  assets/
+  data/
+  audio/
+  icons/
+  tests/
+  tools/
+  docs/
+  .github/workflows/ci.yml
+  .github/workflows/deploy.yml
+  README.md
+  README_UZ.md
+  GITHUB_UPLOAD_GUIDE_UZ.md
+  INSTALL_FINAL_STAGE_UZ.md
+  QA_REPORT_UZ.md
+  SHA256SUMS.txt
+  STAGE112_RELEASE_NOTES_UZ.md
+  STAGE112_QA_REPORT_UZ.md
+  FINAL_GOAT_GITHUB_ACTIONS_CODE_UZ.md
+  FINAL_GOAT_PRODUCTION_CHECKLIST_UZ.md
+  tests/run_stage112_source_audio.js
+  tests/run_stage112_static_qa.py
+  tests/browser_stage112_smoke.py
+
+GitHub Pages source must be set to GitHub Actions.
+The CI workflow validates the full project; the deploy workflow starts only after CI succeeds and checks out the exact verified commit before uploading the root as a Pages artifact.
+
+The distribution does not bundle publisher PDFs, article scans, RAR/ZIP audio archives, MP3 files or complete copyrighted source texts.
+User-owned PDFs are opened locally through the browser file picker.
