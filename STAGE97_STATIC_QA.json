@@ -1,0 +1,124 @@
+{
+  "release": "100.1.0-full-mock-timed-sequence",
+  "suite": "Stage97 IELTS on Computer static integration, accessibility, data-protection and PWA QA",
+  "passed": 23,
+  "failed": 0,
+  "total": 23,
+  "checks": [
+    {
+      "name": "Stage97 app identity and Stage120 release-check metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 compatibility contract stays pinned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 script and styles are demand-loaded exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 CSS and JavaScript are runtime-cached on demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA shell does not bundle personal publisher papers or daily MP3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Launcher only attaches to existing Mock Exam route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading is a three-passage split-screen interface",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading question bank exposes exactly forty answer slots",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading navigator tracks answered, unanswered and flagged states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading highlight categories and passage notes are persistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reading exam timer is 60 minutes with 20-minute progress reminders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing Task1/Task2 minimum counters and timers are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Writing editor disables browser spelling and autocorrection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native clipboard and undo shortcuts are not intercepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard ambience is opt-in and default OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Progress uses Stage95 core storage adapter and flushes on visibility/pagehide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Modal provides dialog semantics, Escape close and keyboard focus trap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User-supplied text is escaped before HTML rendering",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive split pane, mobile pane switch and reduced-motion support",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release diagnostics explicitly checks Stage97 Computer Mode assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher materials are not copied into deploy tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Protected original curriculum and vocabulary data remain contract-matched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 JavaScript syntax passes Node check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

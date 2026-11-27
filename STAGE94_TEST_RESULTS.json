@@ -1,0 +1,104 @@
+{
+  "stage": 94,
+  "suite": "Resource Registry & Audio Transcript Crosswalk contract",
+  "passed": 19,
+  "failed": 0,
+  "total": 19,
+  "checks": [
+    {
+      "name": "Stage 94 registry and crosswalk are valid JSON with versioned schemas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exactly three named source books are registered without importing their copyrighted files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Each source PDF and archive has a 64-character SHA-256 identity and a positive byte size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "The source set contains 16 Academic Listening/Reading test candidates (6 + 4 + 6)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Candidate IDs are unique and every candidate is marked Academic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every Listening candidate is structurally 4 sections × 10 questions = 40",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every Reading candidate is structurally 3 passages with continuous question coverage 1–40",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Crosswalk maps 64 unique mock-section audio assets (24 Kaplan + 16 Collins + 24 Trainer 2)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every mapped audio file has unique archive identity, SHA-256, duration, codec and stream metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 64 mapped audio assets are linked once and only once to the 16 candidate tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Per-test aggregate raw audio durations reconcile with the 4 mapped source tracks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "The audio registry does not falsely claim transcript/acoustic verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Publisher PDFs and audio are explicitly excluded from the public application bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All three audio-source inventories preserve the unassigned/training/Speaking tracks as non-mock material",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Crosswalk defines mandatory anti-mismatch and timestamp QA gates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 105 source archive MP3 members are classified across the three archives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Non-mock audio is not silently mixed into the Listening Mock crosswalk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage 93 protected-scope manifest remains present and unmodified in this release tree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher PDF/RAR source material is embedded in the distributable repository",
+      "pass": true,
+      "detail": "found=0"
+    }
+  ]
+}

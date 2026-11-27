@@ -1,0 +1,96 @@
+{
+  "release": "96.0.0-lazy-data",
+  "stage96_status": "COMPLETED_LAZY_DATA_AND_ROUTE_SKILL_MODULES",
+  "original_app_data_bytes": 5494208,
+  "bootstrap_app_data_bytes": 1157149,
+  "bootstrap_reduction_percent": 78.94,
+  "day_shards": 84,
+  "day_shards_total_bytes": 3693353,
+  "patterns_count": 864,
+  "patterns_bytes": 786542,
+  "legacy_core_pre_modularization_bytes": 676869,
+  "legacy_core_final_bytes": 539322,
+  "legacy_core_reduction_bytes": 137547,
+  "legacy_core_reduction_percent": 20.32,
+  "skill_modules_total_bytes": 155869,
+  "skill_modules": {
+    "reading": 8719,
+    "listening": 41430,
+    "writing": 12616,
+    "speaking": 84563,
+    "vocabulary": 8541
+  },
+  "route_payload_estimates": {
+    "dashboard": {
+      "modules": [],
+      "raw_bytes": 539322,
+      "gzip_estimate_bytes": 161963
+    },
+    "reading": {
+      "modules": [
+        "reading"
+      ],
+      "raw_bytes": 548041,
+      "gzip_estimate_bytes": 165489
+    },
+    "writing": {
+      "modules": [
+        "reading",
+        "writing"
+      ],
+      "raw_bytes": 560657,
+      "gzip_estimate_bytes": 170534
+    },
+    "listening": {
+      "modules": [
+        "listening"
+      ],
+      "raw_bytes": 580752,
+      "gzip_estimate_bytes": 174259
+    },
+    "speaking": {
+      "modules": [
+        "reading",
+        "speaking"
+      ],
+      "raw_bytes": 632604,
+      "gzip_estimate_bytes": 192559
+    },
+    "vocabulary": {
+      "modules": [
+        "speaking",
+        "vocabulary"
+      ],
+      "raw_bytes": 632426,
+      "gzip_estimate_bytes": 192231
+    },
+    "games": {
+      "modules": [],
+      "raw_bytes": 539322,
+      "gzip_estimate_bytes": 161963
+    }
+  },
+  "protected_daily_mp3_count": 84,
+  "protected_vocabulary_index_entries": 19000,
+  "protected_reading_article_count": 61,
+  "protected_article_vocab_count": 668,
+  "article_vocab_shortfall_not_filled": 64,
+  "ci_command_groups_passed": 47,
+  "ci_command_groups_total": 47,
+  "service_worker_sim_passed": 13,
+  "service_worker_sim_total": 13,
+  "module_qa_passed": 12,
+  "module_qa_total": 12,
+  "lazy_data_qa_passed": 18,
+  "lazy_data_qa_total": 18,
+  "loader_integration_passed": 9,
+  "loader_integration_total": 9,
+  "production_preflight_passed": 32,
+  "production_preflight_total": 32,
+  "final_http_smoke_passed": 138,
+  "final_http_smoke_total": 138,
+  "stage72_http_smoke_passed": 110,
+  "stage72_http_smoke_total": 110,
+  "repository_javascript_syntax_files": 119,
+  "repository_javascript_syntax_passed": 119
+}

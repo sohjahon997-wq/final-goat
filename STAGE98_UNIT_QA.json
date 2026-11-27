@@ -1,0 +1,53 @@
+{
+  "release": "98.0.0-listening-mock-voice",
+  "suite": "Stage98 Listening Mock and dual voice engine unit tests",
+  "passed": 11,
+  "failed": 0,
+  "total": 11,
+  "tests": [
+    {
+      "name": "fresh state has safe voice preferences and no active attempt",
+      "pass": true
+    },
+    {
+      "name": "state normalisation rejects malformed attempts and duplicate day lists",
+      "pass": true
+    },
+    {
+      "name": "state normalisation constrains answers, flags, section indexes and scores",
+      "pass": true
+    },
+    {
+      "name": "English voice filter ignores non-English voices and sorts British before other English",
+      "pass": true
+    },
+    {
+      "name": "native engine requires two distinct selected English voices",
+      "pass": true
+    },
+    {
+      "name": "same voice cannot be assigned to both roles",
+      "pass": true
+    },
+    {
+      "name": "missing browser-native voices gracefully select bundled MP3 fallback",
+      "pass": true
+    },
+    {
+      "name": "Host and Guest labels map to separate selected gender roles",
+      "pass": true
+    },
+    {
+      "name": "speaker parser safely defaults unknown roles to male without losing text",
+      "pass": true
+    },
+    {
+      "name": "40-answer scoring returns section-level raw scores",
+      "pass": true
+    },
+    {
+      "name": "partial score counts unanswered answers and reports raw score only",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "stage": 96,
+  "status": "completed",
+  "release": "96.0.0-lazy-data",
+  "compatibility_release": "92.0.0-final-goat",
+  "legacy_core": {
+    "path": "assets/js/compat/legacy-core.js",
+    "bytes": 539322,
+    "sha256": "f99be9a0fb7c33a04bfafc4bc7207c3babdecd4650c2955491baec2e38cbdace",
+    "pre_modularization_bytes": 676869,
+    "reduction_bytes": 137547,
+    "reduction_percent": 20.32
+  },
+  "context_bridge": {
+    "getters": "S96_GETTERS",
+    "setters": "S96_SETTERS",
+    "dynamic_import": true,
+    "eval_used": false,
+    "new_Function_used": false
+  },
+  "route_dependencies": {
+    "dashboard": [],
+    "reading": [
+      "reading"
+    ],
+    "writing": [
+      "reading",
+      "writing"
+    ],
+    "listening": [
+      "listening"
+    ],
+    "speaking": [
+      "reading",
+      "speaking"
+    ],
+    "vocabulary": [
+      "speaking",
+      "vocabulary"
+    ],
+    "games": []
+  },
+  "route_payload_estimates": {
+    "dashboard": {
+      "modules": [],
+      "raw_bytes": 539322,
+      "gzip_estimate_bytes": 161963
+    },
+    "reading": {
+      "modules": [
+        "reading"
+      ],
+      "raw_bytes": 548041,
+      "gzip_estimate_bytes": 165489
+    },
+    "writing": {
+      "modules": [
+        "reading",
+        "writing"
+      ],
+      "raw_bytes": 560657,
+      "gzip_estimate_bytes": 170534
+    },
+    "listening": {
+      "modules": [
+        "listening"
+      ],
+      "raw_bytes": 580752,
+      "gzip_estimate_bytes": 174259
+    },
+    "speaking": {
+      "modules": [
+        "reading",
+        "speaking"
+      ],
+      "raw_bytes": 632604,
+      "gzip_estimate_bytes": 192559
+    },
+    "vocabulary": {
+      "modules": [
+        "speaking",
+        "vocabulary"
+      ],
+      "raw_bytes": 632426,
+      "gzip_estimate_bytes": 192231
+    },
+    "games": {
+      "modules": [],
+      "raw_bytes": 539322,
+      "gzip_estimate_bytes": 161963
+    }
+  },
+  "modules": [
+    {
+      "id": "reading",
+      "path": "assets/js/modules/skill-reading.js",
+      "bytes": 8719,
+      "gzip_bytes": 3526,
+      "sha256": "451ff338d047dc34f4ade149c988a5121b2a3c19eeaeb23e024a40ffd8e202c3",
+      "version": "96.2.0-reading-module"
+    },
+    {
+      "id": "listening",
+      "path": "assets/js/modules/skill-listening.js",
+      "bytes": 41430,
+      "gzip_bytes": 12296,
+      "sha256": "f498c0a8387783ea1337a34aa0e9a749dc8fc1171732d8d9db7f582d18d02695",
+      "version": "96.2.0-listening-module"
+    },
+    {
+      "id": "writing",
+      "path": "assets/js/modules/skill-writing.js",
+      "bytes": 12616,
+      "gzip_bytes": 5045,
+      "sha256": "e08d390cc8f02cac2341a201e79a350f5d08a780465b70339cb5fced66807940",
+      "version": "96.2.0-writing-module"
+    },
+    {
+      "id": "speaking",
+      "path": "assets/js/modules/skill-speaking.js",
+      "bytes": 84563,
+      "gzip_bytes": 27070,
+      "sha256": "89341b18958eb20aea43c39efac4351271325e8524c1ce10058cd98245f4f7c4",
+      "version": "96.2.0-speaking-module"
+    },
+    {
+      "id": "vocabulary",
+      "path": "assets/js/modules/skill-vocabulary.js",
+      "bytes": 8541,
+      "gzip_bytes": 3198,
+      "sha256": "dcd1ed5169c0b496ba3fdc31ffbbbd70362d82516b775ecdf63de574081dc629",
+      "version": "96.2.0-vocabulary-module"
+    }
+  ],
+  "service_worker": {
+    "precache_modules": false,
+    "module_cache": "ielts-boost-final-stage-96-skill-modules-v1",
+    "cache_on": "first successful route request",
+    "offline_after_first_visit": true,
+    "evicts_legacy_shell_preloads_on_activate": true
+  },
+  "known_limitations": [
+    "A skill module never visited online on a device is not guaranteed on first offline visit.",
+    "The shared compatibility runtime remains and owns global app state and long-standing cross-stage closures.",
+    "No physical Android-device or live GitHub Pages deployment test was run in this environment."
+  ]
+}

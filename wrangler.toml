@@ -1,0 +1,17 @@
+name = "ielts-boost-stage109-speech-token"
+main = "worker.mjs"
+compatibility_date = "2026-11-25"
+
+[vars]
+# Safe default: cloud speech token issuance remains disabled.
+ENABLE_AZURE_SPEECH = "false"
+# Set exact production origin(s), never use '*'.
+ALLOWED_ORIGINS = "https://YOUR_GITHUB_USERNAME.github.io"
+TURNSTILE_HOSTNAMES = "YOUR_GITHUB_USERNAME.github.io"
+
+[[ratelimits]]
+name = "SPEECH_RATE_LIMITER"
+namespace_id = "1091001"
+[ratelimits.simple]
+limit = 5
+period = 60

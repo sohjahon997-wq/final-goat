@@ -1,0 +1,144 @@
+{
+  "release": "99.0.0-speaking-mock-engine",
+  "suite": "Stage99 Speaking Mock Engine static integration, prompt bank, privacy, accessibility and PWA QA",
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Stage99 stylesheet and script are linked exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage99 assets and bank are included in required offline shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release, shell cache, manifest and app identity align at Stage99",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Protected compatibility contract remains Stage92",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 production diagnostics config follows Stage99 shell without changing storage policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage99 prompt bank schema and release are valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Eight mocks each contain 8 Part1, one cue card and 6 Part3 questions",
+      "pass": true,
+      "detail": "[True, True, True, True, True, True, True, True]"
+    },
+    {
+      "name": "The 120 authored prompt titles/questions are unique",
+      "pass": true,
+      "detail": "120 prompts / 120 unique"
+    },
+    {
+      "name": "Stage108 exact one-minute preparation and two-minute speaking cap are implemented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part sequencing, per-part recording metadata and local IndexedDB storage exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part2 separates cue-card preparation notes from manual transcript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review view includes a working audio player for saved evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "History review can return to library without requiring an active attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Microphone starts only from explicit control and gracefully supports text-only mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio export/download and delete actions are available",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No cloud audio upload or auto-band/ASR claims are made",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Examiner voice selection reuses the Stage98 Female/Male device voice preferences",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four IELTS criteria have descriptive evidence prompts and learner-only ratings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Progress state is isolated in Stage95 adapter namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Modal supports dialog semantics, Escape close and focus trap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "User-provided text is escaped before HTML rendering",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive layout and reduced-motion settings are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage98 Listening and Stage97 Computer Mode remain integrated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Release diagnostics validates Stage99 Speaking Mock assets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage99 unit, static and browser suites are part of full CI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage99 JavaScript syntax passes Node check",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing Listening MP3 count and Stage98 core remain intact",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

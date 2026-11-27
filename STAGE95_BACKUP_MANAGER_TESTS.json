@@ -1,0 +1,78 @@
+{
+  "stage": 95,
+  "component": "Four-store IndexedDB full-device backup/restore with Stage99 backwards compatibility",
+  "total": 17,
+  "passed": 17,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Full snapshot includes all three localStorage namespaces",
+      "status": "PASS"
+    },
+    {
+      "name": "Live in-memory Main state wins over stale storage value",
+      "status": "PASS"
+    },
+    {
+      "name": "Snapshot includes all four IndexedDB audio stores and base64 payloads",
+      "status": "PASS"
+    },
+    {
+      "name": "Envelope validates and decoded audio sizes match bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed backup rejected before any storage writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Full restore overwrites progress and all four audio databases",
+      "status": "PASS"
+    },
+    {
+      "name": "Schema v1 backup import preserves current-device Stage84 and Stage99 recordings",
+      "status": "PASS"
+    },
+    {
+      "name": "Schema v2 import restores Stage84 audio and preserves current-device Stage99 recordings",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognized legacy Main JSON imports without deleting unrelated studio progress/audio",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore cancellation leaves current progress and audio unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognized legacy Advanced Studio JSON imports without deleting Main progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid schema, duplicate audio key and oversized file are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore refuses volatile memory-only storage before modifying progress or audio",
+      "status": "PASS"
+    },
+    {
+      "name": "Cross-database failure triggers best-effort rollback of earlier database writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset cancellation preserves all keys and all audio stores",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset failure restores all progress namespaces and all four audio stores",
+      "status": "PASS"
+    },
+    {
+      "name": "Unified reset clears progress namespaces and all four audio stores",
+      "status": "PASS"
+    }
+  ],
+  "method": "Node VM with deterministic localStorage and IndexedDB test doubles; includes all four audio stores, binary blobs, schema v1/v2 preservation, cancellation and simulated rollback."
+}

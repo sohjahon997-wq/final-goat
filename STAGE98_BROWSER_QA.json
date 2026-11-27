@@ -1,0 +1,90 @@
+{
+  "release": "98.0.0-listening-mock-voice",
+  "suite": "Stage98 Chromium browser smoke with synthetic device voice adapter",
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "checks": [
+    {
+      "name": "Listening Mock Lab launcher mounts on Mock Exam route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10 curated mock cards and dual voice studio load",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Female/Male voice preview buttons invoke two different voice IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mock 01 loads exactly 40 question navigator slots and four sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "30-minute Listening timer is initialized",
+      "pass": true,
+      "detail": "30:00"
+    },
+    {
+      "name": "Selected native voice names are visible in exam",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native playback alternates both selected voices through Host/Guest dialogue",
+      "pass": true,
+      "detail": "voices used=['test-female-en-gb', 'test-male-en-gb']; utterances=38"
+    },
+    {
+      "name": "One-play section is marked complete and cannot be replayed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Answers for all forty source questions are saved to Stage95 core state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Flagged question is reflected in the question navigator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Submission produces section scores and exact raw 40/40 score",
+      "pass": true,
+      "detail": "40/40"
+    },
+    {
+      "name": "History persists a submitted attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saved attempt can be reopened from recent history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile layout collapses mock list to a single column",
+      "pass": true,
+      "detail": "328px"
+    },
+    {
+      "name": "Escape closes the modal and returns focus to its launcher",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser console and page error logs stay clean",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "SpeechSynthesis is mocked to validate voice routing/role switching; this smoke does not judge the naturalness or availability of physical device voices."
+}

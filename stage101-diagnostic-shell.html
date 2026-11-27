@@ -1,0 +1,17 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stage101 Browser Fixture</title></head><body>
+<div id="app"><section class="hero">Existing dashboard content</section><section id="s100-launch-card" class="s100-launch-card">Stage100 launcher slot</section><section class="section-title">Dashboard</section></div><div id="toast" role="status"></div>
+<script>
+(function(){
+ const completed={id:'s100-complete-fixture',title:'IELTS Academic Full Mock',status:'completed',startedAt:1700000000000,completedAt:1700009600000,timerMode:'timed',sections:{
+  listening:{status:'completed',result:{score:31,total:40,sectionScores:[8,6,9,8],testTitle:'Listening Mock A'}},
+  reading:{status:'completed',result:{answered:37,unanswered:3,passageCount:3}},
+  writing:{status:'completed',result:{task1Words:132,task2Words:278,task1ReferenceMinimumMet:false,task2ReferenceMinimumMet:true}},
+  speaking:{status:'completed',result:{audioParts:3,selfRatings:{fluency:6,lexical:5,grammar:7,pronunciation:6},ratedCriteria:4}}
+ }};
+ const partial={...JSON.parse(JSON.stringify(completed)),id:'s100-partial-fixture',status:'partial'};
+ window.__testRoot={stage100FullMock:{schemaVersion:2,activeSession:null,history:[partial,completed]}};
+ window.__testPlans={};
+ window.__IELTS_BOOST_CORE__={getStateSnapshot:()=>window.__testRoot,updateState(fn){fn(window.__testRoot)},getPage:()=> 'dashboard'};
+ window.IELTSBoostStage100FullMock={getState:()=>window.__testRoot.stage100FullMock};
+})();
+</script></body></html>

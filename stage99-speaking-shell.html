@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../../assets/css/stage99-speaking-mock.css">
+<style>body{font:16px system-ui;margin:0;padding:24px;background:#f3f6fb;color:#182330}#app{max-width:1120px;margin:auto}.card{padding:16px;border:1px solid #d9e0e8;border-radius:14px}.btn{padding:8px 12px}</style>
+</head>
+<body>
+<main id="app"><section id="s97-launch-card" class="card">Stage 97 placeholder</section><section id="s98-launch-card" class="card">Stage 98 placeholder</section><div class="grid two"></div></main>
+<script>
+window.__testState = {};
+window.__IELTS_BOOST_CORE__ = {
+  contractVersion: '1.0.0', getPage: () => 'mock',
+  getStateSnapshot: () => JSON.parse(JSON.stringify(window.__testState)),
+  updateState: (mutator) => { mutator(window.__testState); return JSON.parse(JSON.stringify(window.__testState)); }
+};
+window.IELTSBoostStage98Listening = { getState: () => ({ preferences: { femaleVoiceURI: 'stage98-female-voice', maleVoiceURI: 'stage98-male-voice' } }) };
+window.__speechLog = [];
+const testVoices = [
+  {name:'English Female Device Voice',lang:'en-GB',voiceURI:'stage98-female-voice',localService:true},
+  {name:'English Male Device Voice',lang:'en-GB',voiceURI:'stage98-male-voice',localService:true},
+  {name:'English US Device Voice',lang:'en-US',voiceURI:'other-en-us-voice',localService:true}
+];
+Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices:()=>testVoices,cancel:()=>{},addEventListener:()=>{},speak:(utterance)=>{window.__speechLog.push({text:utterance.text,voice:utterance.voice?.voiceURI||''});}}});
+window.SpeechSynthesisUtterance=function(text){this.text=text;this.voice=null;this.lang='en-GB';this.rate=1;this.pitch=1;this.volume=1;};
+window.__clock = Date.now();
+Date.now = () => window.__clock;
+window.__s99Interval = null;
+window.setInterval = (fn) => { window.__s99Interval = fn; return 77; };
+window.clearInterval = () => { window.__s99Interval = null; };
+Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:async()=>({getTracks:()=>[{stop:()=>{}}]})}});
+window.MediaRecorder = class FakeMediaRecorder {
+  static isTypeSupported(){return true;}
+  constructor(stream,options={}){this.mimeType=options.mimeType||'audio/webm';this.state='inactive';this.ondataavailable=null;this.onstop=null;}
+  start(){this.state='recording';this.ondataavailable?.({data:new Blob(['synthetic local audio bytes'],{type:this.mimeType})});}
+  stop(){this.state='inactive';window.setTimeout(()=>this.onstop?.(),15);}
+};
+window.confirm=()=>true;
+</script>
+</body>
+</html>

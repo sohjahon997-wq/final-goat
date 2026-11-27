@@ -1,0 +1,99 @@
+{
+  "stage": 96,
+  "suite": "Lazy day data, patterns bank, PWA demand caching and Stage92 content reconstruction",
+  "passed": 18,
+  "failed": 0,
+  "total": 18,
+  "checks": [
+    {
+      "name": "Bootstrap app-data stays below 1.5 MB",
+      "pass": true,
+      "detail": "1458878 bytes"
+    },
+    {
+      "name": "Manifest contains exactly 84 sequential day shards",
+      "pass": true,
+      "detail": "84 shard entries"
+    },
+    {
+      "name": "All 84 day-shard byte lengths and SHA-256 checks pass",
+      "pass": true,
+      "detail": "84/84 shards valid; 3118632 bytes total"
+    },
+    {
+      "name": "864 patterns are split into a verified on-demand bank",
+      "pass": true,
+      "detail": "patterns=864"
+    },
+    {
+      "name": "Reconstructed dataset matches the Stage 115 canonical fingerprint while preserving Stage 92 provenance",
+      "pass": true,
+      "detail": "current=d23f6981687abc995e66611099da37eea0c6633227a7ae0178d92beb9a7294fe; Stage92 historical canonical=dd8279c060dcd158866d588f6977ffa57fc6957dd913e4528313e3cfde4ef962; baseline raw sha=2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3"
+    },
+    {
+      "name": "Daily 84-day plan and four skill modules remain present",
+      "pass": true,
+      "detail": "84 plan rows"
+    },
+    {
+      "name": "84 core day packs retire generated Reading quizzes while preserving 420 Listening questions",
+      "pass": true,
+      "detail": "source-only Reading; 420 Listening questions preserved"
+    },
+    {
+      "name": "Patterns are absent from bootstrap and indexed lazily",
+      "pass": true,
+      "detail": "bootstrap has only pattern count; content is separate"
+    },
+    {
+      "name": "Reading article vocabulary and daily 84×8 word sets stay protected",
+      "pass": true,
+      "detail": "668 current Article entries unchanged; core daily sets unchanged"
+    },
+    {
+      "name": "Canonical 19K vocabulary index remains unchanged",
+      "pass": true,
+      "detail": "19,000 unique canonical forms"
+    },
+    {
+      "name": "All 84 daily Listening MP3 files remain present",
+      "pass": true,
+      "detail": "84/84"
+    },
+    {
+      "name": "Boot order is Stage95 storage → Stage96 loader → legacy runtime",
+      "pass": true,
+      "detail": "loader is ready before legacy core access"
+    },
+    {
+      "name": "Loader has concurrency dedupe, SHA verification and one-day idle prefetch",
+      "pass": true,
+      "detail": "manifest-verified per-day loader"
+    },
+    {
+      "name": "Stage60 Daily Listening uses day summaries and hydrates on open",
+      "pass": true,
+      "detail": "list view is summary-only; opened day pulls full payload"
+    },
+    {
+      "name": "Stage35 aggregate audit no longer walks all 84 full day objects",
+      "pass": true,
+      "detail": "full-curriculum totals are verified precomputed metadata"
+    },
+    {
+      "name": "PWA install shell excludes all day JSON shards and MP3 tracks",
+      "pass": true,
+      "detail": "171 static shell entries; shard/audio data are demand cached"
+    },
+    {
+      "name": "Service Worker uses a separate demand cache for day shards and patterns",
+      "pass": true,
+      "detail": "day/pattern fetch cache is isolated from shell install"
+    },
+    {
+      "name": "Protected source hash exception is limited to app-data and canonical reconstruction is enforced",
+      "pass": true,
+      "detail": "all remaining protected files stay byte-identical"
+    }
+  ]
+}

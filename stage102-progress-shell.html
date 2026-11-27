@@ -1,0 +1,25 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stage102 browser fixture</title></head><body>
+<div id="app"><section class="s100-launch-card" id="s100-launch-card"></section><section class="s101-launch-card" id="s101-launch-card"><button data-s101-action="open">Stage101</button></section></div><div id="toast" role="status"></div>
+<script>
+window.__fixtureState={stage102MockProgress:{schemaVersion:1,baselineSessionId:'',targetSessionId:'',notes:{}}};
+window.__IELTS_BOOST_CORE__={getPage:()=> 'dashboard',getStateSnapshot:()=>window.__fixtureState,updateState(fn){fn(window.__fixtureState);}};
+function makeMock(id,at,opts){const o=opts||{},doneAt=at+900000;return {id,status:'completed',startedAt:at,completedAt:doneAt,timerMode:'timed',_testId:o.testId||'form-A',sections:{
+ listening:{status:'completed',completedAt:at+100000,result:{score:o.score??30,total:40,sectionScores:o.parts||[7,6,8,9],testTitle:'Practice Test'}},
+ reading:{status:'completed',result:{answered:o.answered??35,unanswered:40-(o.answered??35),passageCount:3}},
+ writing:{status:'completed',result:{task1Words:o.t1??145,task2Words:o.t2??250,task1ReferenceMinimumMet:(o.t1??145)>=150,task2ReferenceMinimumMet:(o.t2??250)>=250}},
+ speaking:{status:'completed',result:{selfRatings:o.ratings||{fluency:6,lexical:5,grammar:6,pronunciation:6},ratedCriteria:4}}
+ },evidence:true};}
+const old=makeMock('mock-one',100000,{testId:'form-B',score:27,answered:32,t1:130,t2:240,ratings:{fluency:5,lexical:4,grammar:6,pronunciation:5},parts:[6,5,7,8]});
+const prev=makeMock('mock-two',200000,{testId:'form-A',score:29,answered:34,t1:145,t2:245,ratings:{fluency:6,lexical:5,grammar:6,pronunciation:6},parts:[7,6,8,9]});
+const latest=makeMock('mock-three',300000,{testId:'form-A',score:32,answered:37,t1:155,t2:265,ratings:{fluency:7,lexical:6,grammar:7,pronunciation:7},parts:[8,7,9,10]});
+const partial=makeMock('mock-four',400000,{});partial.status='partial';
+window.__history=[old,prev,latest,partial];
+window.__IELTS_BOOST_CORE__.getStateSnapshot=()=>window.__fixtureState;
+window.IELTSBoostStage100FullMock={getState:()=>({history:window.__history})};
+window.IELTSBoostStage101Diagnostic={isCompletedMock:s=>s.status==='completed'&&['listening','reading','writing','speaking'].every(k=>s.sections[k].status==='completed'),extractEvidence:s=>({sessionId:s.id,startedAt:s.startedAt,completedAt:s.completedAt,timerMode:s.timerMode,
+ listening:{score:s.sections.listening.result.score,testTitle:s.sections.listening.result.testTitle,sectionScores:s.sections.listening.result.sectionScores},
+ reading:{answered:s.sections.reading.result.answered,unanswered:s.sections.reading.result.unanswered},
+ writing:{task1Words:s.sections.writing.result.task1Words,task2Words:s.sections.writing.result.task2Words,task1MinimumMet:s.sections.writing.result.task1ReferenceMinimumMet,task2MinimumMet:s.sections.writing.result.task2ReferenceMinimumMet},
+ speaking:{ratings:s.sections.speaking.result.selfRatings,ratedCriteria:4}})};
+window.__fixtureState.stage98Listening={history:window.__history.filter(x=>x.status==='completed').map(x=>({submittedAt:x.sections.listening.completedAt,testId:x._testId,title:x.sections.listening.result.testTitle}))};
+</script></body></html>

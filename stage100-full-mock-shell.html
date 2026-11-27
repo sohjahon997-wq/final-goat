@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stage100 shell fixture</title></head><body>
+<div class="app"><header id="topbar"></header><nav id="nav"></nav><main id="app"><section class="hero"><h1>Dashboard fixture</h1></section><div class="section-title"><h2>Existing dashboard content</h2></div></main></div><nav id="mobileBottom"></nav><div id="toast"></div>
+<script>
+window.__testState = {
+  stage97Computer: { reading: { passages: ['', '', ''], questions: Array.from({length:40},()=>({prompt:'',answer:''})), submittedAt:null, timer:{status:'idle'} }, writing: { prompts:{task1:'',task2:''}, drafts:{task1:'',task2:''}, submittedAt:null, timer:{status:'idle'} } },
+  stage98Listening: { history:[], activeAttempt:null },
+  stage99SpeakingMock: { history:[], activeAttempt:null }
+};
+window.__IELTS_BOOST_CORE__ = {
+  getPage: () => 'dashboard',
+  getStateSnapshot: () => JSON.parse(JSON.stringify(window.__testState)),
+  updateState: updater => updater(window.__testState)
+};
+window.__openedModules = [];
+window.IELTSBoostStage97ComputerMode = { open: mode => window.__openedModules.push('stage97:'+mode) };
+window.IELTSBoostStage98Listening = { open: async () => window.__openedModules.push('stage98:listening') };
+window.IELTSBoostStage99SpeakingMock = { open: async () => window.__openedModules.push('stage99:speaking') };
+window.confirm = () => true;
+</script></body></html>

@@ -1,0 +1,144 @@
+{
+  "release": "98.0.0-listening-mock-voice",
+  "suite": "Stage98 dual voice, Listening mock, audio integrity and PWA static QA",
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Stage98 app identity and Stage120 worker/release-check identities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 compatibility release remains unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 and Stage98 scripts/styles are demand-loaded on Mock route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage98 files and manifest use on-demand runtime caching",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing lazy data and audio caches remain stable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage98 manifest schema/release contains 10 tests and 84 day catalogue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ten curated mock sets have unique day tracks, 4×10 structure and 400 questions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All four remaining days are present in adaptive pool and no catalog day is lost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice policy clearly distinguishes native device voices from synthetic MP3 fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice role previews and manual user assignment are available",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Host/Guest transcript parser maps gender profiles paragraph by paragraph",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native voice path requires two distinct English voices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Bundled MP3 fallback remains available when native voice is unavailable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 day transcripts/audio and 420 source questions remain preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "84 MP3 files match Stage98 media manifest and source transcript hash with dual speaker roles",
+      "pass": true,
+      "detail": "84/84 exact matches; bad days=[]"
+    },
+    {
+      "name": "Stage98 day catalogue durations and hashes are sourced from the refreshed voice manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repaired audio has no truncated short tracks",
+      "pass": true,
+      "detail": "min=171.34s; max=193.65s"
+    },
+    {
+      "name": "Every curated mock duration is recomputed from actual source tracks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mock timer, one-play audio, resume/restore and automatic submit are implemented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Question navigator, answer persistence, flags and raw score review exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Progress is stored via Stage95 adapter and keeps an independent namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog accessibility includes dialog semantics, Escape and focus trap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile responsive and reduced-motion accessibility styles are present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No publisher or official IELTS content claims are made",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice notes transparently explain eSpeak quality limits and local device voices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage96 day shards and manifest checksums remain aligned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage98 JavaScript syntax passes Node check",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "release": "99.0.0-speaking-mock-engine",
+  "suite": "Stage99 Chromium browser smoke with synthetic TTS and MediaRecorder adapters",
+  "passed": 18,
+  "failed": 0,
+  "total": 18,
+  "checks": [
+    {
+      "name": "Speaking Mock launcher mounts after Stage98 Listening launcher",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Eight original mock cards and examiner voice settings load",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Female/Male profiles reuse two distinct Stage98 device voice IDs",
+      "pass": true,
+      "detail": "stage98-female-voice / stage98-male-voice"
+    },
+    {
+      "name": "Part 1 starts at question 1 with accessible prompt and correct count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Examiner can read the current Part 1 question using selected voice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part 1 microphone recording is retained in local storage fallback for the opaque test origin",
+      "pass": true,
+      "detail": "{'id': 's99-clip-s99-1795691724083-jzl3c-part1', 'part': 'part1', 'mimeType': 'audio/webm;codecs=opus', 'bytes': 27, 'durationMs': 0, 'createdAt': '2026-11-26T11:15:24.919Z', 'storage': 'memory'}"
+    },
+    {
+      "name": "Part 1 completes after 8 questions and advances to Part 2 cue card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part 2 starts a one-minute preparation clock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part 2 timer unlocks recording exactly after preparation completes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part 2 completes and Part 3 discussion opens in sequence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Part 3 contains six discussion questions and reaches self-review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four criterion self-reflection saves a completed history attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saved recording can be played back locally from review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio file export is triggered with a local filename",
+      "pass": true,
+      "detail": "ielts-boost-s99-clip-s99-1795691724083-jzl3c-part1.webm"
+    },
+    {
+      "name": "Completed attempt reopens from history in read-only review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile layout collapses mock list into one column",
+      "pass": true,
+      "detail": "366px"
+    },
+    {
+      "name": "Escape closes modal and restores focus to launcher",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser console and page errors stay clean",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "scope_note": "TTS and MediaRecorder are simulated. Browser navigation is blocked by policy, so the test uses an opaque about:blank origin and validates the in-memory fallback; production HTTPS/localhost uses IndexedDB. This does not measure real microphone fidelity or device voice naturalness."
+}

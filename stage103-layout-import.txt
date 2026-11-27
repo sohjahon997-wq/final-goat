@@ -1,0 +1,5 @@
+     1            independent      adj      example           n
+     2 (before)    measure          v        progress          n
+     3            increasingly     adv      useful           adj
+     4            carefully        adv      selected         vpp       (for)
+     5            policy           n        design           n
