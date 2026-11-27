@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "stage": 82,
+  "release": "82.0.0-listening-studio",
+  "title": "Listening Studio · Evidence-led practice and repair",
+  "purpose": "Stage 60 player va Stage 71 Listening Intelligence ustiga qo‘shilgan review/studio qatlami. Existing audio player, one-play mode, transcript controls va backup tizimini almashtirmaydi. Stage112 fixes the source registry lookup and aligns the 12 weekly checkpoints with the three audio-matched user resources.",
+  "weekly_pattern": [
+    {
+      "weekday": "Dushanba",
+      "focus": "Gist va speaker purpose",
+      "method": "Audio boshida vaziyat, suhbat maqsadi va asosiy g‘oyani aniqlash; keyin 1–2 gap bilan xulosa."
+    },
+    {
+      "weekday": "Seshanba",
+      "focus": "Specific detail va paraphrase",
+      "method": "Kalit iboralarni oldindan bashorat qil; aynan so‘zni emas, ma'no almashinuvini tingla."
+    },
+    {
+      "weekday": "Chorshanba",
+      "focus": "Numbers, spelling, names va form completion",
+      "method": "Raqam, sana, ism, harfma-harf spelling, birlik va word limitni qayta tekshir."
+    },
+    {
+      "weekday": "Payshanba",
+      "focus": "Distractor, correction va speaker attitude",
+      "method": "But/actually/rather/instead kabi correction signallarini va yakuniy qarorni ajrat."
+    },
+    {
+      "weekday": "Juma",
+      "focus": "One-play mini practice",
+      "method": "Bir marta tingla; javobni transcriptga qaramasdan yoz; faqat keyin tekshirishga o‘t."
+    },
+    {
+      "weekday": "Shanba",
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "method": "Qisqa segmentni tingla, transcript bilan solishtir, so‘ng talaffuz/ritmni takrorla; optional natural audio companion."
+    },
+    {
+      "weekday": "Yakshanba",
+      "focus": "Haftalik review va source checkpoint",
+      "method": "Eng ko‘p takrorlangan xatoni tuzat; qonuniy audio va answer key mavjud bo‘lsa to‘liq mock. 84 ta qisqa MP3 full mock emas."
+    }
+  ],
+  "workflow": [
+    {
+      "step": 1,
+      "name": "Prepare",
+      "uzbek": "Tayyorgarlik",
+      "action": "Savol talabini o‘qi; javob turi, word limit va variantlar farqini oldindan ko‘r."
+    },
+    {
+      "step": 2,
+      "name": "Predict",
+      "uzbek": "Taxmin qil",
+      "action": "Bo‘sh joyga qanday ma’lumot kerakligini va ehtimoliy paraphrase signallarini yoz."
+    },
+    {
+      "step": 3,
+      "name": "Listen",
+      "uzbek": "Tingla",
+      "action": "Imtihon simulyatsiyasida audio bir marta. Oddiy practice’da takrorlash mumkin; rejimni aniq belgilab qo‘y."
+    },
+    {
+      "step": 4,
+      "name": "Answer",
+      "uzbek": "Javob ber",
+      "action": "Javoblarni audio ketma-ketligida yoz; imlo, birlik va ko‘rsatma limitini tekshir."
+    },
+    {
+      "step": 5,
+      "name": "Verify",
+      "uzbek": "Dalil bilan tekshir",
+      "action": "Faqat mavjud transcript yoki answer key bilan solishtir; manba yo‘q bo‘lsa raw accuracy kiritma."
+    },
+    {
+      "step": 6,
+      "name": "Repair",
+      "uzbek": "Xatoni tuzat",
+      "action": "Xato turini Stage71 review’ga yoz; Stage60 dictation/shadowing yoki keyingi track bilan qayta mashq qil."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "preparation",
+      "label": "Tinglashga tayyorgarlik",
+      "description": "Savol turi, javob shakli va ehtimoliy kalit so‘zlar oldindan aniqlandi."
+    },
+    {
+      "id": "attention",
+      "label": "Audio e’tibori",
+      "description": "Birinchi tinglashda asosiy ma’no, speaker va muhim detallar kuzatildi."
+    },
+    {
+      "id": "evidence",
+      "label": "Dalil bilan tekshirish",
+      "description": "Javob transcript, tekshirilgan answer key yoki aniq audio dalili bilan tekshirildi."
+    },
+    {
+      "id": "diagnosis",
+      "label": "Xato sababini aniqlash",
+      "description": "Paraphrase, distractor, spelling, number, instruction yoki attention xatosi ajratildi."
+    },
+    {
+      "id": "repair",
+      "label": "Tuzatish va transfer",
+      "description": "Xato qayta mashq qilindi va keyingi urinish uchun aniq qoida yozildi."
+    }
+  ],
+  "score_policy": {
+    "scale": "0-10-internal",
+    "max_score": 10,
+    "items": 5,
+    "points_each": 2,
+    "not_ielts_band_score": true,
+    "raw_accuracy_separate": true,
+    "raw_accuracy_requires_checked_key": true,
+    "rating_descriptors": {
+      "0": "Hali dalil yo‘q yoki bajarilmadi",
+      "1": "Qisman bajarildi; dalil to‘liq emas",
+      "2": "Aniq dalil, qayd va tuzatish bilan bajarildi"
+    }
+  },
+  "phase_model": [
+    {
+      "weeks": [
+        1,
+        4
+      ],
+      "title": "Poydevor va aniqlik",
+      "target": "Gist, speaker purpose, asosiy ma'lumotlar, spelling/number/date, ko‘rsatmalar va javob formati."
+    },
+    {
+      "weeks": [
+        5,
+        8
+      ],
+      "title": "Tezlik va murakkablik",
+      "target": "Paraphrase, distractor, speaker attitude, signposting, map/plan va bir nechta axborot oqimini kuzatish."
+    },
+    {
+      "weeks": [
+        9,
+        12
+      ],
+      "title": "Imtihon rejimi va barqarorlik",
+      "target": "Bir martalik tinglash, xato sababini ajratish, yangi va qayta ishlatilgan materialni farqlash, mock shartlarini to‘g‘ri belgilash."
+    }
+  ],
+  "session_requirements": {
+    "predicted": true,
+    "listened": true,
+    "reviewed": true,
+    "repaired": true,
+    "material_status": [
+      "unseen",
+      "familiar",
+      "retake"
+    ],
+    "evidence_note_min_chars": 20,
+    "allow_raw_accuracy_only_if_answer_key_checked": true
+  },
+  "day_crosswalk": [
+    {
+      "day": 1,
+      "week": 1,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-01.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-02.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-03.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-04.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-05.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-06.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-07.mp3",
+      "source_checkpoint": "trainer2-test1"
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-08.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-09.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-10.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-11.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-12.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-13.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-14.mp3",
+      "source_checkpoint": "collins-test1"
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-15.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-16.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-17.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-18.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-19.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-20.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-21.mp3",
+      "source_checkpoint": "kaplan-test1"
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-22.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-23.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-24.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-25.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-26.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-27.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-28.mp3",
+      "source_checkpoint": "trainer2-test2"
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-29.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-30.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-31.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-32.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-33.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-34.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-35.mp3",
+      "source_checkpoint": "collins-test2"
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-36.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-37.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-38.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-39.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-40.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-41.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-42.mp3",
+      "source_checkpoint": "kaplan-test2"
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-43.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-44.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-45.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-46.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-47.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-48.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-49.mp3",
+      "source_checkpoint": "trainer2-test3"
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-50.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-51.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-52.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-53.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-54.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-55.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-56.mp3",
+      "source_checkpoint": "collins-test3"
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-57.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-58.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-59.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-60.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-61.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-62.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-63.mp3",
+      "source_checkpoint": "kaplan-test3"
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-64.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-65.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-66.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-67.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-68.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-69.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-70.mp3",
+      "source_checkpoint": "trainer2-test4"
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-71.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-72.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-73.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-74.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-75.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-76.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-77.mp3",
+      "source_checkpoint": "collins-test4"
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "focus": "Gist va speaker purpose",
+      "track_asset": "./audio/listening-day-78.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "focus": "Specific detail va paraphrase",
+      "track_asset": "./audio/listening-day-79.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "focus": "Numbers, spelling, names va form completion",
+      "track_asset": "./audio/listening-day-80.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "focus": "Distractor, correction va speaker attitude",
+      "track_asset": "./audio/listening-day-81.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "focus": "One-play mini practice",
+      "track_asset": "./audio/listening-day-82.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "focus": "Dictation, shadowing va tabiiy audio",
+      "track_asset": "./audio/listening-day-83.mp3",
+      "source_checkpoint": "kaplan-test4"
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "focus": "Haftalik review va source checkpoint",
+      "track_asset": "./audio/listening-day-84.mp3",
+      "source_checkpoint": "kaplan-test4"
+    }
+  ],
+  "integrations": {
+    "source_bridge": "stage81-listening-source-bridge.json",
+    "existing_daily_player": "IELTSBoostStage60.openDay(day, options)",
+    "strategy_and_error_log": "IELTSBoostStage71Listening.recordReview(...)",
+    "local_progress_key": "stage82Listening",
+    "progress_storage": "existing core state + backup-manager; no new database",
+    "source_audio_importer": "stage112-source-audio-import.js; local-only IndexedDB via Stage60"
+  },
+  "policy": [
+    "Daily 5-question synthetic track is supplementary practice, not official IELTS audio or a complete mock.",
+    "Optional natural audio sources remain external-link-only; level labels are editorial estimates, not official CEFR labels.",
+    "Transcript and answer key are revealed only when supplied by the lawful source; no guessed answer key.",
+    "A review/retake is not counted as unseen material.",
+    "The 0–10 score measures learning-process quality, not IELTS band score.",
+    "Weekly source checkpoints refer to 12 distinct Academic tests from the supplied Trainer2, Collins Practice Tests 2 and Kaplan Premier archives; bundled 84 MP3 files remain separate synthetic practice."
+  ]
+}

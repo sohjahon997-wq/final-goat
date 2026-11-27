@@ -1,0 +1,38 @@
+{
+  "stage": 108,
+  "release": "108.0.0-speaking-exam-recording-mode",
+  "source_stage": 99,
+  "mode": "timed_speaking_exam_rehearsal",
+  "timings_seconds": {
+    "part1_per_question": 30,
+    "part1_question_count": 8,
+    "part3_per_question": 45,
+    "part3_question_count": 6,
+    "part2_preparation": 60,
+    "part2_speaking_max": 120
+  },
+  "question_timer_policy": {
+    "auto_advance": false,
+    "can_restart_current_question_timer": true,
+    "elapsed_time_persisted": true,
+    "wall_clock_deadline_resumes_after_reopen": true
+  },
+  "audio_policy": {
+    "recording_permission": "explicit_user_click_only",
+    "storage": "existing_stage99_indexeddb_clips_store",
+    "upload": false,
+    "max_clip_bytes": 20971520,
+    "part2_recording_stops_at_turn_end": true,
+    "playback_download_delete": true,
+    "backup_manager_compatibility": "stage95_schema_v3_existing_stage99_database",
+    "database": "ielts-boost-stage99-speaking-mock-audio-v1",
+    "store": "clips",
+    "audio_recording_max_seconds_per_part": 120
+  },
+  "assessment_policy": {
+    "official_ielts_band_prediction": false,
+    "automatic_transcription": false,
+    "ai_examiner": false,
+    "timers_are_practice_pacing_targets": true
+  }
+}

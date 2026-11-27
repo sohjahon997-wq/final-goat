@@ -1,0 +1,767 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 94,
+  "description": "Full MP3 member inventory for the three uploaded audio archives. Only 64 Listening mock members are used in the crosswalk; remaining tracks are classified as Training, Speaking, model answers or unclassified.",
+  "archive_summaries": {
+    "kaplan_premier_2016": {
+      "member_count": 39,
+      "mock_listening_sections": 24,
+      "other_categories": {
+        "preparatory_or_training": 15
+      }
+    },
+    "collins_practice_tests_2": {
+      "member_count": 32,
+      "mock_listening_sections": 16,
+      "other_categories": {
+        "speaking_model_answer": 4,
+        "speaking_prompt": 12
+      }
+    },
+    "ielts_trainer_2_academic": {
+      "member_count": 34,
+      "mock_listening_sections": 24,
+      "other_categories": {
+        "unclassified": 1,
+        "training_recording": 9
+      }
+    }
+  },
+  "members": [
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 1.mp3",
+      "size_bytes": 2714842,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 10.mp3",
+      "size_bytes": 6224132,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 11.mp3",
+      "size_bytes": 6699561,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 12.mp3",
+      "size_bytes": 4881438,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 13.mp3",
+      "size_bytes": 5536589,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 14.mp3",
+      "size_bytes": 6073667,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 15.mp3",
+      "size_bytes": 6498940,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 16.mp3",
+      "size_bytes": 5827594,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 1, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 17.mp3",
+      "size_bytes": 5473896,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 1, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 18.mp3",
+      "size_bytes": 4285847,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 1, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 19.mp3",
+      "size_bytes": 8879740,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 1, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 2.mp3",
+      "size_bytes": 3146385,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 20.mp3",
+      "size_bytes": 6413781,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 2, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 21.mp3",
+      "size_bytes": 6603953,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 2, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 22.mp3",
+      "size_bytes": 6289438,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 2, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 23.mp3",
+      "size_bytes": 5258647,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 2, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 24.mp3",
+      "size_bytes": 7729308,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 3, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 25.mp3",
+      "size_bytes": 8454467,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 3, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 26.mp3",
+      "size_bytes": 7898581,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 3, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 27.mp3",
+      "size_bytes": 9215675,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 3, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 28.mp3",
+      "size_bytes": 7449798,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 4, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 29.mp3",
+      "size_bytes": 7576230,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 4, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 3.mp3",
+      "size_bytes": 2411300,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 30.mp3",
+      "size_bytes": 6572606,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 4, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 31.mp3",
+      "size_bytes": 8464916,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 4, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 32.mp3",
+      "size_bytes": 7576230,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 5, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 33.mp3",
+      "size_bytes": 8975349,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 5, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 34.mp3",
+      "size_bytes": 8228769,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 5, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 35.mp3",
+      "size_bytes": 8459169,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 5, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 36.mp3",
+      "size_bytes": 6476475,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 6, Section 1"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 37.mp3",
+      "size_bytes": 8900638,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 6, Section 2"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 38.mp3",
+      "size_bytes": 9601172,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 6, Section 3"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 39.mp3",
+      "size_bytes": 8983185,
+      "classification": "mock_listening_section",
+      "mapped_context": "Kaplan Academic Practice Test 6, Section 4"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 4.mp3",
+      "size_bytes": 4134336,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 5.mp3",
+      "size_bytes": 2213814,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 6.mp3",
+      "size_bytes": 2395104,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 7.mp3",
+      "size_bytes": 5081536,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 8.mp3",
+      "size_bytes": 5982238,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "archive_member": "Audio/Track 9.mp3",
+      "size_bytes": 4870989,
+      "classification": "preparatory_or_training",
+      "mapped_context": "Not assigned to the six full practice-test section sets"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "032 Test 4 Speaking Model answers.mp3",
+      "size_bytes": 7017755,
+      "classification": "speaking_model_answer",
+      "mapped_context": "Speaking model-answer audio, Test 4"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "001 Introduction to Test 1 and Test 1, Listening Section 1.mp3",
+      "size_bytes": 8372779,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 1, Listening Section 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "002 Test 1 Listening Section 2.mp3",
+      "size_bytes": 8211865,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 1, Listening Section 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "003 Test 1 Listening Section 3.mp3",
+      "size_bytes": 6247874,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 1, Listening Section 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "004 Test 1 Listening Section 4.mp3",
+      "size_bytes": 7486705,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 1, Listening Section 4"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "005 Test 1 Speaking Part 1.mp3",
+      "size_bytes": 814823,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 1, Speaking Part 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "006 Test 1 Speaking Part 2.mp3",
+      "size_bytes": 444093,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 1, Speaking Part 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "007 Test 1 Speaking Part 3.mp3",
+      "size_bytes": 1020877,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 1, Speaking Part 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "008 Introduction to Test 2 and Test 2, Listening Section 1.mp3",
+      "size_bytes": 7655561,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 2, Listening Section 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "009 Test 2 Listening Section 2.mp3",
+      "size_bytes": 7663084,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 2, Listening Section 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "010 Test 2 Listening Section 3.mp3",
+      "size_bytes": 6500740,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 2, Listening Section 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "011 Test 2 Listening Section 4.mp3",
+      "size_bytes": 6939179,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 2, Listening Section 4"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "012 Test 2 Speaking Part 1.mp3",
+      "size_bytes": 830705,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 2, Speaking Part 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "013 Test 2 Speaking Part 2.mp3",
+      "size_bytes": 421105,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 2, Speaking Part 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "014 Test 2 Speaking Part 3.mp3",
+      "size_bytes": 1032998,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 2, Speaking Part 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "015 Introduction to Test 3 and Test 3, Listening Section 1.mp3",
+      "size_bytes": 7246797,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 3, Listening Section 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "016 Test 3 Listening Section 2.mp3",
+      "size_bytes": 6998529,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 3, Listening Section 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "017 Test 3 Listening Section 3.mp3",
+      "size_bytes": 7270203,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 3, Listening Section 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "018 Test 3 Listening Section 4.mp3",
+      "size_bytes": 7418160,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 3, Listening Section 4"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "019 Test 3 Speaking Part 1.mp3",
+      "size_bytes": 811897,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 3, Speaking Part 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "020 Test 3 Speaking Part 2.mp3",
+      "size_bytes": 426539,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 3, Speaking Part 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "021 Test 3 Speaking Part 3.mp3",
+      "size_bytes": 967796,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 3, Speaking Part 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "022 Introduction to Test 4 and Test 4, Listening Section 1.mp3",
+      "size_bytes": 6981393,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 4, Listening Section 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "023 Test 4 Listening Section 2.mp3",
+      "size_bytes": 6236589,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 4, Listening Section 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "024 Test 4 Listening Section 3.mp3",
+      "size_bytes": 7174072,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 4, Listening Section 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "025 Test 4 Listening Section 4.mp3",
+      "size_bytes": 7076687,
+      "classification": "mock_listening_section",
+      "mapped_context": "Collins Academic Test 4, Listening Section 4"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "026 Test 4 Speaking Part 1.mp3",
+      "size_bytes": 897161,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 4, Speaking Part 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "027 Test 4 Speaking Part 2.mp3",
+      "size_bytes": 421105,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 4, Speaking Part 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "028 Test 4 Speaking Part 3.mp3",
+      "size_bytes": 1101125,
+      "classification": "speaking_prompt",
+      "mapped_context": "Collins Academic Test 4, Speaking Part 3"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "029 Test 1 Speaking Model answers.mp3",
+      "size_bytes": 7967358,
+      "classification": "speaking_model_answer",
+      "mapped_context": "Speaking model-answer audio, Test 1"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "030 Test 2 Speaking Model answers.mp3",
+      "size_bytes": 7053700,
+      "classification": "speaking_model_answer",
+      "mapped_context": "Speaking model-answer audio, Test 2"
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "archive_member": "031 Test 3 Speaking Model answers.mp3",
+      "size_bytes": 7887528,
+      "classification": "speaking_model_answer",
+      "mapped_context": "Speaking model-answer audio, Test 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 00.mp3",
+      "size_bytes": 150986,
+      "classification": "unclassified",
+      "mapped_context": "Track 00; purpose not confirmed from source evidence"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 01.mp3",
+      "size_bytes": 1312748,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 02.mp3",
+      "size_bytes": 1821488,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 03.mp3",
+      "size_bytes": 1567535,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 04.mp3",
+      "size_bytes": 1261874,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 05.mp3",
+      "size_bytes": 8046881,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 1, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 06.mp3",
+      "size_bytes": 1863188,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 07.mp3",
+      "size_bytes": 7613618,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 1, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 08.mp3",
+      "size_bytes": 2418215,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 09.mp3",
+      "size_bytes": 8584811,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 1, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 10.mp3",
+      "size_bytes": 7448486,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 1, Listening Part 4"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 11.mp3",
+      "size_bytes": 2315216,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 12.mp3",
+      "size_bytes": 7589015,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 2, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 13.mp3",
+      "size_bytes": 1217255,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 14.mp3",
+      "size_bytes": 7086113,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 2, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 15.mp3",
+      "size_bytes": 1365290,
+      "classification": "training_recording",
+      "mapped_context": "Training track; not a full Exam Practice mock section"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 16.mp3",
+      "size_bytes": 8342534,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 2, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 17.mp3",
+      "size_bytes": 6957260,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 2, Listening Part 4"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 18.mp3",
+      "size_bytes": 7797515,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 3, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 19.mp3",
+      "size_bytes": 6907637,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 3, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 20.mp3",
+      "size_bytes": 7271678,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 3, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 21.mp3",
+      "size_bytes": 6550685,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 3, Listening Part 4"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 22.mp3",
+      "size_bytes": 6623243,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 4, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 23.mp3",
+      "size_bytes": 6587798,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 4, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 24.mp3",
+      "size_bytes": 7429721,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 4, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 25.mp3",
+      "size_bytes": 8305004,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 4, Listening Part 4"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 26.mp3",
+      "size_bytes": 6682040,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 5, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 27.mp3",
+      "size_bytes": 5742122,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 5, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 28.mp3",
+      "size_bytes": 8041043,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 5, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 29.mp3",
+      "size_bytes": 7164926,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 5, Listening Part 4"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 30.mp3",
+      "size_bytes": 7018559,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 6, Listening Part 1"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 31.mp3",
+      "size_bytes": 6929321,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 6, Listening Part 2"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 32.mp3",
+      "size_bytes": 7218302,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 6, Listening Part 3"
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "archive_member": "TRACK 33.mp3",
+      "size_bytes": 7142408,
+      "classification": "mock_listening_section",
+      "mapped_context": "IELTS Trainer 2 Exam Practice Test 6, Listening Part 4"
+    }
+  ]
+}

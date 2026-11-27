@@ -1,0 +1,2261 @@
+{
+  "schema_version": 1,
+  "stage": 83,
+  "release": "83.0.0-speaking-source-bridge",
+  "title": "Speaking Source Bridge · 84-day verified route",
+  "policy": {
+    "source_policy": "USER_UPLOADED_AND_OFFICIAL_SOURCES_ONLY",
+    "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+    "copyright": "Only bibliographic metadata, visually verified page locators, source IDs and links are bundled. Publisher prompts, sample answers, transcripts and copyrighted phrase-bank text are not republished.",
+    "local_pdf": "Learner selects their own matching PDF in the browser. It is opened from a temporary object URL; it is not uploaded to any server or bundled in the ZIP.",
+    "audio": "Collins Practice Tests 2 Speaking prompt and model-answer audio are available through Stage112 local import. Archive member name/size metadata is matched; acoustic content has not been independently verified. No media is bundled or uploaded.",
+    "unverified": "Barron's Test 5 remains unavailable because its Speaking locator could not be visually confirmed. No guessed page is supplied."
+  },
+  "source_counts": {
+    "user_sources_total": 18,
+    "user_sources_active": 17,
+    "weekly_rotation": 12,
+    "unique_weekly_source_ids": 12,
+    "official_sample_parts": 3
+  },
+  "user_sources": [
+    {
+      "id": "cam10_test1",
+      "title": "Cambridge IELTS 10 · Academic Test 1",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "test": 1,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam10_test2",
+      "title": "Cambridge IELTS 10 · Academic Test 2",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "test": 2,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam10_test3",
+      "title": "Cambridge IELTS 10 · Academic Test 3",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "test": 3,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam10_test4",
+      "title": "Cambridge IELTS 10 · Academic Test 4",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "test": 4,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam18_test1",
+      "title": "Cambridge IELTS 18 · Academic Test 1",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "test": 1,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam18_test2",
+      "title": "Cambridge IELTS 18 · Academic Test 2",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "test": 2,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam18_test3",
+      "title": "Cambridge IELTS 18 · Academic Test 3",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "test": 3,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "cam18_test4",
+      "title": "Cambridge IELTS 18 · Academic Test 4",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 100,
+      "printed_page": 98,
+      "test": 4,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test1",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "test": 1,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test2",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "test": 2,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test3",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "test": 3,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test4",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "test": 4,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test6",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "test": 6,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi.",
+      "source_status": "verified-locator"
+    },
+    {
+      "id": "barrons_test5",
+      "title": "Barron’s IELTS 2nd Edition · Academic Practice Test 5",
+      "book": "Barron’s IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": null,
+      "printed_page": null,
+      "test": 5,
+      "parts": [],
+      "available": false,
+      "verified_visually": false,
+      "note": "Test 5 uchun ushbu yuklangan nusxada to‘liq Speaking prompt sahifasi aniqlanmadi; taxminiy sahifa kiritilmadi.",
+      "source_status": "not-verified"
+    },
+    {
+      "id": "collins2_test1",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 1",
+      "book": "Collins Practice Tests for IELTS 2",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 53,
+      "printed_page": 52,
+      "test": 1,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "source_status": "verified-locator",
+      "note": "PDF sahifasi tekshirildi; Part 1, Part 2, Part 3 va Part 2 cue card mavjud. Prompt matni ZIP ichiga ko‘chirilmagan.",
+      "audio": {
+        "archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "prompt_pack_id": "collins-speaking-test-01-prompts",
+        "model_answer_pack_id": "collins-speaking-test-01-model-answer",
+        "prompt_track_files": [
+          "005 Test 1 Speaking Part 1.mp3",
+          "006 Test 1 Speaking Part 2.mp3",
+          "007 Test 1 Speaking Part 3.mp3"
+        ],
+        "model_answer_track_file": "029 Test 1 Speaking Model answers.mp3",
+        "integrity": "archive-member-name-and-size-matched; not acoustically verified"
+      }
+    },
+    {
+      "id": "collins2_test2",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 2",
+      "book": "Collins Practice Tests for IELTS 2",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 74,
+      "printed_page": 73,
+      "test": 2,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "source_status": "verified-locator",
+      "note": "PDF sahifasi tekshirildi; Part 1, Part 2, Part 3 va Part 2 cue card mavjud. Prompt matni ZIP ichiga ko‘chirilmagan.",
+      "audio": {
+        "archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "prompt_pack_id": "collins-speaking-test-02-prompts",
+        "model_answer_pack_id": "collins-speaking-test-02-model-answer",
+        "prompt_track_files": [
+          "012 Test 2 Speaking Part 1.mp3",
+          "013 Test 2 Speaking Part 2.mp3",
+          "014 Test 2 Speaking Part 3.mp3"
+        ],
+        "model_answer_track_file": "030 Test 2 Speaking Model answers.mp3",
+        "integrity": "archive-member-name-and-size-matched; not acoustically verified"
+      }
+    },
+    {
+      "id": "collins2_test3",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 3",
+      "book": "Collins Practice Tests for IELTS 2",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 96,
+      "printed_page": 95,
+      "test": 3,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "source_status": "verified-locator",
+      "note": "PDF sahifasi tekshirildi; Part 1, Part 2, Part 3 va Part 2 cue card mavjud. Prompt matni ZIP ichiga ko‘chirilmagan.",
+      "audio": {
+        "archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "prompt_pack_id": "collins-speaking-test-03-prompts",
+        "model_answer_pack_id": "collins-speaking-test-03-model-answer",
+        "prompt_track_files": [
+          "019 Test 3 Speaking Part 1.mp3",
+          "020 Test 3 Speaking Part 2.mp3",
+          "021 Test 3 Speaking Part 3.mp3"
+        ],
+        "model_answer_track_file": "031 Test 3 Speaking Model answers.mp3",
+        "integrity": "archive-member-name-and-size-matched; not acoustically verified"
+      }
+    },
+    {
+      "id": "collins2_test4",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 4",
+      "book": "Collins Practice Tests for IELTS 2",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 115,
+      "printed_page": 114,
+      "test": 4,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "verified_visually": true,
+      "source_status": "verified-locator",
+      "note": "PDF sahifasi tekshirildi; Part 1, Part 2, Part 3 va Part 2 cue card mavjud. Prompt matni ZIP ichiga ko‘chirilmagan.",
+      "audio": {
+        "archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "prompt_pack_id": "collins-speaking-test-04-prompts",
+        "model_answer_pack_id": "collins-speaking-test-04-model-answer",
+        "prompt_track_files": [
+          "026 Test 4 Speaking Part 1.mp3",
+          "027 Test 4 Speaking Part 2.mp3",
+          "028 Test 4 Speaking Part 3.mp3"
+        ],
+        "model_answer_track_file": "032 Test 4 Speaking Model answers.mp3",
+        "integrity": "archive-member-name-and-size-matched; not acoustically verified"
+      }
+    }
+  ],
+  "official_sources": [
+    {
+      "id": "ielts-official-part1",
+      "title": "IELTS.org · Speaking Sample Task · Part 1",
+      "source_file": "ielts-speaking-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 3,
+      "printed_page": 3,
+      "parts": [
+        "part1"
+      ],
+      "verified_scope": "The official 2023 sample PDF section heading and Part 1 examiner-frame page were checked visually.",
+      "content_included": false
+    },
+    {
+      "id": "ielts-official-part2",
+      "title": "IELTS.org · Speaking Sample Task · Part 2",
+      "source_file": "ielts-speaking-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "parts": [
+        "part2"
+      ],
+      "verified_scope": "The official 2023 sample PDF section heading and Part 2 candidate task-card page were checked visually.",
+      "content_included": false
+    },
+    {
+      "id": "ielts-official-part3",
+      "title": "IELTS.org · Speaking Sample Task · Part 3",
+      "source_file": "ielts-speaking-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "parts": [
+        "part3"
+      ],
+      "verified_scope": "The official 2023 sample PDF section heading and Part 3 examiner-frame page were checked visually.",
+      "content_included": false
+    },
+    {
+      "id": "ielts-speaking-descriptors",
+      "title": "IELTS.org · Speaking Band Descriptors",
+      "source_file": null,
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "pdf_page": 1,
+      "printed_page": 1,
+      "parts": [
+        "assessment"
+      ],
+      "verified_scope": "Official IELTS descriptor download link retained from Stage 66/72 registry; four criteria are described in the official current IELTS format page.",
+      "content_included": false
+    },
+    {
+      "id": "ielts-speaking-format",
+      "title": "IELTS.org · Academic Speaking test format",
+      "source_file": null,
+      "url": "https://www.ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "pdf_page": null,
+      "printed_page": null,
+      "parts": [
+        "format"
+      ],
+      "verified_scope": "Official IELTS format page checked online on 22 November 2026.",
+      "content_included": false
+    }
+  ],
+  "weekly_rotation": [
+    {
+      "week": 1,
+      "source_id": "cam10_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "verified": true
+    },
+    {
+      "week": 2,
+      "source_id": "cam10_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "verified": true
+    },
+    {
+      "week": 3,
+      "source_id": "cam10_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "verified": true
+    },
+    {
+      "week": 4,
+      "source_id": "cam10_test4",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "verified": true
+    },
+    {
+      "week": 5,
+      "source_id": "barrons_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "verified": true
+    },
+    {
+      "week": 6,
+      "source_id": "barrons_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "verified": true
+    },
+    {
+      "week": 7,
+      "source_id": "barrons_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "verified": true
+    },
+    {
+      "week": 8,
+      "source_id": "barrons_test4",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "verified": true
+    },
+    {
+      "week": 9,
+      "source_id": "barrons_test6",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "verified": true
+    },
+    {
+      "week": 10,
+      "source_id": "cam18_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "verified": true
+    },
+    {
+      "week": 11,
+      "source_id": "cam18_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "verified": true
+    },
+    {
+      "week": 12,
+      "source_id": "cam18_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "verified": true
+    }
+  ],
+  "daily_pattern": [
+    {
+      "weekday": "Dushanba",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "weekday": "Seshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "weekday": "Chorshanba",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "weekday": "Payshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "weekday": "Juma",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "weekday": "Shanba",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "weekday": "Yakshanba",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    }
+  ],
+  "growth_phases": [
+    {
+      "weeks": "1–4",
+      "title": "Poydevor va aniqlik",
+      "focus": [
+        "oddiy zamon, artikl va subject-verb agreement xatolarini kamaytirish",
+        "Part 2 long turn’ni 1–2 daqiqada mazmunan izchil ushlab turish",
+        "qisqa va murakkab gaplar muvozanati"
+      ]
+    },
+    {
+      "weeks": "5–8",
+      "title": "Tezlik va murakkablik",
+      "focus": [
+        "relative clauses, concession va conditionalsni tabiiy ishlatish",
+        "Part 3 javobini fikr–sabab–misol–cheklov bilan rivojlantirish",
+        "paraphrase va collocation’larni kontekstga mos tanlash"
+      ]
+    },
+    {
+      "weeks": "9–12",
+      "title": "Imtihon rejimi va barqarorlik",
+      "focus": [
+        "haftalik source rotation’dagi yangi, ishlatilmagan testni birinchi urinishda bajarish",
+        "coaching’siz uch qismli mock va keyin dalilga asoslangan review",
+        "ketma-ket 3 ta mock natijasini ustoz bilan kalibrlash"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekday": "Juma",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "weekday": "Shanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "weekday": "Juma",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "weekday": "Shanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 2",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "weekday": "Juma",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "weekday": "Shanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 3",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "weekday": "Juma",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "weekday": "Shanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 10 · Academic Test 4",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "phase": "Poydevor va aniqlik"
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "weekday": "Juma",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "weekday": "Shanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "weekday": "Juma",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "weekday": "Shanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "weekday": "Juma",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "weekday": "Shanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "weekday": "Juma",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "weekday": "Shanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test4",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "phase": "Tezlik va murakkablik"
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "weekday": "Juma",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "weekday": "Shanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test6",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "weekday": "Juma",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "weekday": "Shanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test1",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 1",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "weekday": "Juma",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "weekday": "Shanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test2",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 2",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "weekday": "Juma",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "weekday": "Shanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test3",
+      "source_mode": "first_attempt_unseen_source_set",
+      "source_title": "Cambridge IELTS 18 · Academic Test 3",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true,
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence.",
+      "weekly_focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "phase": "Imtihon rejimi va barqarorlik"
+    }
+  ],
+  "supporting_resources": {
+    "phrase_bank": {
+      "file": "100-Essential-Words-and-Phrases-for-Band-7-9-Success-2.pdf",
+      "count": 100,
+      "category_pages": [
+        {
+          "category": "Sophisticated opinion expressions",
+          "pdf_page": 4
+        },
+        {
+          "category": "Natural thinking time and hesitation",
+          "pdf_page": 5
+        },
+        {
+          "category": "Advanced linking and cohesion",
+          "pdf_page": 6
+        },
+        {
+          "category": "Expressing degrees and nuance",
+          "pdf_page": 7
+        },
+        {
+          "category": "Sophisticated descriptive language",
+          "pdf_page": 8
+        },
+        {
+          "category": "Explaining and clarifying",
+          "pdf_page": 9
+        },
+        {
+          "category": "Comparing and contrasting",
+          "pdf_page": 10
+        },
+        {
+          "category": "Topic-specific vocabulary",
+          "pdf_page": 11
+        },
+        {
+          "category": "Giving examples and evidence",
+          "pdf_page": 12
+        },
+        {
+          "category": "Concluding and summarising",
+          "pdf_page": 13
+        }
+      ],
+      "integration": "Stage 66 notebook keeps 100 numbered slots and learner-entered expressions. Stage72 links to this existing notebook and does not republish the PDF phrase text."
+    },
+    "synonyms": {
+      "file": "50-Synonyms-That-Actually-Boost-Your-Score-2.pdf",
+      "count": 50,
+      "data_file": "data/stage58-vocabulary.json",
+      "integration": "Search 50 contextual vocabulary entries and save learner-authored spoken examples. Alternatives are not interchangeable; check nuance and collocation before use."
+    },
+    "legacy_registry": "data/stage66-speaking-source-registry.json",
+    "intelligence_registry": "data/stage72-speaking-intelligence.json"
+  },
+  "source_exclusions": [
+    {
+      "id": "barrons_test5",
+      "reason": "Speaking prompt page not verified in the uploaded copy; unavailable and not scheduled."
+    }
+  ],
+  "verification": {
+    "official_sample_pdf_pages": [
+      3,
+      5,
+      6
+    ],
+    "official_sample_pdf_pages_visually_reviewed": true,
+    "source_page_locators_from_stage72": 13,
+    "rotation_matches_stage72": true,
+    "day_crosswalk": 84,
+    "no_prompt_text_embedded": true,
+    "additional_stage112_collins_locators": 4,
+    "total_active_user_source_locators": 17,
+    "collins_speaking_pdf_pages_visually_reviewed": [
+      53,
+      74,
+      96,
+      115
+    ],
+    "collins_speaking_printed_pages": [
+      52,
+      73,
+      95,
+      114
+    ],
+    "collins_speaking_audio_packs": 8,
+    "collins_speaking_prompt_audio_tracks": 12,
+    "collins_speaking_model_answer_tracks": 4
+  }
+}

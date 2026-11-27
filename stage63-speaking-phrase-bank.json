@@ -1,0 +1,763 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 63,
+  "title": "100 Essential Phrases · source reference index",
+  "source_file": "100-Essential-Words-and-Phrases-for-Band-7-9-Success-2.pdf",
+  "source_claim": "The user-uploaded guide contains 100 phrases arranged in 10 categories. This application stores only numbered locators and category/page metadata; learners enter the actual expression from their own PDF copy.",
+  "count": 100,
+  "groups": [
+    {
+      "category": "Sophisticated opinion expressions",
+      "items": [
+        {
+          "id": 1,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 2,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 3,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 4,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 5,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 6,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 7,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 8,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 9,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        },
+        {
+          "id": 10,
+          "category": "Sophisticated opinion expressions",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 4,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Natural thinking time and hesitation",
+      "items": [
+        {
+          "id": 11,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 12,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 13,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 14,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 15,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 16,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 17,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 18,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 19,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        },
+        {
+          "id": 20,
+          "category": "Natural thinking time and hesitation",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 5,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Advanced linking and cohesion",
+      "items": [
+        {
+          "id": 21,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 22,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 23,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 24,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 25,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 26,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 27,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 28,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 29,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        },
+        {
+          "id": 30,
+          "category": "Advanced linking and cohesion",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 6,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Expressing degrees and nuance",
+      "items": [
+        {
+          "id": 31,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 32,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 33,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 34,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 35,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 36,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 37,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 38,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 39,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        },
+        {
+          "id": 40,
+          "category": "Expressing degrees and nuance",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 7,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Sophisticated descriptive language",
+      "items": [
+        {
+          "id": 41,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 42,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 43,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 44,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 45,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 46,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 47,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 48,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 49,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        },
+        {
+          "id": 50,
+          "category": "Sophisticated descriptive language",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 8,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Explaining and clarifying",
+      "items": [
+        {
+          "id": 51,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 52,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 53,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 54,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 55,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 56,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 57,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 58,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 59,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        },
+        {
+          "id": 60,
+          "category": "Explaining and clarifying",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 9,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Comparing and contrasting",
+      "items": [
+        {
+          "id": 61,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 62,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 63,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 64,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 65,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 66,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 67,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 68,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 69,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        },
+        {
+          "id": 70,
+          "category": "Comparing and contrasting",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 10,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Topic-specific vocabulary",
+      "items": [
+        {
+          "id": 71,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 72,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 73,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 74,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 75,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 76,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 77,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 78,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 79,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        },
+        {
+          "id": 80,
+          "category": "Topic-specific vocabulary",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 11,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Giving examples and evidence",
+      "items": [
+        {
+          "id": 81,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 82,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 83,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 84,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 85,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 86,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 87,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 88,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 89,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        },
+        {
+          "id": 90,
+          "category": "Giving examples and evidence",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 12,
+          "learner_entry_required": true
+        }
+      ]
+    },
+    {
+      "category": "Concluding and summarising",
+      "items": [
+        {
+          "id": 91,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 92,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 93,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 94,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 95,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 96,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 97,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 98,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 99,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        },
+        {
+          "id": 100,
+          "category": "Concluding and summarising",
+          "source_id": "USER_SPEAKING_100_PHRASES",
+          "source_pdf_page": 13,
+          "learner_entry_required": true
+        }
+      ]
+    }
+  ],
+  "usage_policy": "Use expressions only when they fit the intended meaning. Do not memorise fixed answers or force formal linkers into natural speech. Learners write their own examples.",
+  "content_note": "No phrase text from the source guide is embedded in this public-ready package. Enter expressions from your own legally obtained PDF into your local phrase notebook.",
+  "entry_mode": "learner_transcribes_from_own_source"
+}

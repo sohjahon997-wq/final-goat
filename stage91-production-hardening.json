@@ -1,0 +1,49 @@
+{
+  "stage": 91,
+  "version": "91.0.0-production-hardening",
+  "app_release": "92.0.0-final-goat",
+  "repository_slug": "final-goat",
+  "service_worker": {
+    "shell_cache": "ielts-boost-final-goat-120-shell-v1",
+    "audio_cache": "ielts-boost-final-stage-audio",
+    "vocabulary_cache": "ielts-boost-final-stage-120-vocabulary-v1",
+    "update_via_cache": "none",
+    "install_strategy": "required-core-all-settled-plus-optional-best-effort",
+    "audio_strategy": "cache-per-track-on-first-successful-online-access",
+    "vocabulary_strategy": "lazy-load-and-cache-manifest-and-19-sha256-verified-shards-on-vocabulary-lab-open",
+    "day_data_cache": "ielts-boost-final-stage-96-day-data-v1",
+    "day_data_strategy": "cache-per-day-shard-on-first-request; no eager day or MP3 precache",
+    "patterns_strategy": "lazy-cache-on-patterns-lab-open",
+    "module_cache": "ielts-boost-final-stage-120-demand-modules-v1",
+    "mock_studio_strategy": "lazy-load-and-runtime-cache-only-on-mock-route-open"
+  },
+  "base_path": {
+    "github_pages_suffix": "/final-goat/",
+    "local_root_allowed": true,
+    "manifest_paths_relative": true
+  },
+  "storage_policy": {
+    "canonical_progress_store": "ielts-boost-rebuilt-1.0",
+    "backup_format": "IELTSBoost.FullDeviceBackup",
+    "preserve_existing_progress": true,
+    "no_storage_reset_on_upgrade": true,
+    "audio_recordings_local_only": true,
+    "never_cache_personal_recordings": true
+  },
+  "runtime_capabilities": [
+    "serviceWorker",
+    "indexedDB",
+    "cacheStorage",
+    "webCrypto",
+    "mediaRecorder"
+  ],
+  "release_checks": [
+    "contract-version",
+    "manifest-scope",
+    "repository-base-path",
+    "service-worker-registration",
+    "cache-namespaces",
+    "core-storage-availability"
+  ],
+  "infrastructure_extension": "120.0.0-final-acceptance"
+}

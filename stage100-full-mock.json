@@ -1,0 +1,61 @@
+{
+  "stage": 100,
+  "schema_version": 2,
+  "release": "100.1.0-full-mock-timed-sequence",
+  "title": "IELTS Academic Full Mock Conductor",
+  "order": [
+    "listening",
+    "reading",
+    "writing",
+    "speaking"
+  ],
+  "sections": {
+    "listening": {
+      "label": "Listening",
+      "duration_minutes": 30,
+      "module_stage": 98,
+      "launch_mode": "library",
+      "evidence": "A newly submitted Stage 98 Listening attempt",
+      "result_type": "raw_score_40"
+    },
+    "reading": {
+      "label": "Reading",
+      "duration_minutes": 60,
+      "module_stage": 97,
+      "launch_mode": "computer_reading",
+      "evidence": "A new Stage 97 Reading Finish timestamp",
+      "result_type": "answer_coverage_only"
+    },
+    "writing": {
+      "label": "Writing",
+      "duration_minutes": 60,
+      "module_stage": 97,
+      "launch_mode": "computer_writing",
+      "evidence": "A new Stage 97 Writing Finish timestamp",
+      "result_type": "draft_word_counts"
+    },
+    "speaking": {
+      "label": "Speaking",
+      "duration_minutes": 14,
+      "duration_note": "Target range 11–14 minutes",
+      "module_stage": 99,
+      "launch_mode": "speaking_library",
+      "evidence": "A newly completed Stage 99 Speaking attempt",
+      "result_type": "learner_reflection_only"
+    }
+  },
+  "rules": {
+    "all_sections_required_for_complete": true,
+    "section_completion_requires_native_finish_or_submit": true,
+    "composite_band_estimate": false,
+    "official_ielts_claim": false,
+    "reading_accuracy_without_answer_key": false,
+    "speaking_ratings_are_self_reflection": true,
+    "local_first": true,
+    "ordered_sections_required": true,
+    "timed_mode_enabled": true,
+    "auto_pause_when_tab_hidden": true,
+    "timer_expiry_keeps_native_skill_work_local": true
+  },
+  "total_duration_minutes": 164
+}

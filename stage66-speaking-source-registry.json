@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 66,
+  "release": "66.0.0-speaking-intelligence-studio",
+  "title": "Speaking source registry and 84-day practice map",
+  "policy": {
+    "question_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+    "copyright": "This registry stores bibliographic locators and links only. It does not reproduce Cambridge IELTS 10, IELTS.org sample task or publisher question text.",
+    "learner_action": "Open the referenced copy/page and enter the exact prompt into the corresponding source field before recording.",
+    "missing_sources": [
+      "Collins IELTS Speaking resource has not been uploaded in this conversation. Barron's IELTS Practice Exams is now uploaded and its six Academic Speaking page locators are catalogued in Stage 69; integration into the active rotation is reserved for Stage 72."
+    ],
+    "no_unique_question_claim": "Stage 66 active rotation still uses four verified Cambridge IELTS 10 Speaking pages and official IELTS sample tasks. Stage 69 additionally catalogs six Barron's IELTS Academic Speaking page locators for later integration; no new questions are invented or copied. Reuse must be marked revision, not unseen."
+  },
+  "official_sources": [
+    {
+      "id": "ielts_sample_p1",
+      "title": "IELTS.org · Speaking Sample Task · Part 1",
+      "source": "IELTS Speaking Sample Tasks (2023)",
+      "document_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 3,
+      "printed_page": 3,
+      "parts": [
+        "part1"
+      ],
+      "content_included": false,
+      "locator": "Part 1 sample questions and recording/transcript references."
+    },
+    {
+      "id": "ielts_sample_p2",
+      "title": "IELTS.org · Speaking Sample Task · Part 2",
+      "source": "IELTS Speaking Sample Tasks (2023)",
+      "document_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "parts": [
+        "part2"
+      ],
+      "content_included": false,
+      "locator": "Candidate task card, one-minute preparation instruction, one-to-two-minute long turn."
+    },
+    {
+      "id": "ielts_sample_p3",
+      "title": "IELTS.org · Speaking Sample Task · Part 3",
+      "source": "IELTS Speaking Sample Tasks (2023)",
+      "document_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "parts": [
+        "part3"
+      ],
+      "content_included": false,
+      "locator": "Two-way discussion sample questions."
+    },
+    {
+      "id": "ielts_descriptors",
+      "title": "IELTS.org · Speaking Band Descriptors",
+      "source": "Official IELTS public descriptors",
+      "document_url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "pdf_page": 1,
+      "printed_page": 1,
+      "parts": [
+        "assessment"
+      ],
+      "content_included": false,
+      "locator": "Four equal assessment criteria: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation."
+    },
+    {
+      "id": "ielts_format",
+      "title": "IELTS.org · Academic Speaking test format",
+      "source": "Official IELTS test format",
+      "document_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "pdf_page": null,
+      "printed_page": null,
+      "parts": [
+        "format"
+      ],
+      "content_included": false,
+      "locator": "Three-part interview format and official test duration."
+    }
+  ],
+  "user_uploaded_sources": [
+    {
+      "id": "cam10_test1",
+      "title": "Cambridge IELTS 10 · Test 1 · Speaking",
+      "source_file": "Cambridge IELTS 10.pdf",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "content_included": false,
+      "locator": "Uploaded PDF page 33; printed book page 32. Verified visually in the user-uploaded scan."
+    },
+    {
+      "id": "cam10_test2",
+      "title": "Cambridge IELTS 10 · Test 2 · Speaking",
+      "source_file": "Cambridge IELTS 10.pdf",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "content_included": false,
+      "locator": "Uploaded PDF page 57; printed book page 56. Verified visually in the user-uploaded scan."
+    },
+    {
+      "id": "cam10_test3",
+      "title": "Cambridge IELTS 10 · Test 3 · Speaking",
+      "source_file": "Cambridge IELTS 10.pdf",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "content_included": false,
+      "locator": "Uploaded PDF page 80; printed book page 79. Verified visually in the user-uploaded scan."
+    },
+    {
+      "id": "cam10_test4",
+      "title": "Cambridge IELTS 10 · Test 4 · Speaking",
+      "source_file": "Cambridge IELTS 10.pdf",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "content_included": false,
+      "locator": "Uploaded PDF page 104; printed book page 103. Verified visually in the user-uploaded scan."
+    }
+  ],
+  "weekly_source_rotation": [
+    {
+      "week": 1,
+      "source_id": "cam10_test1",
+      "mode": "first attempt",
+      "focus": "Use the Test 1 Speaking page for Part 1, Part 2 and Part 3; select the exact prompt from your own PDF."
+    },
+    {
+      "week": 2,
+      "source_id": "cam10_test2",
+      "mode": "first attempt",
+      "focus": "Use the Test 2 Speaking page for Part 1, Part 2 and Part 3."
+    },
+    {
+      "week": 3,
+      "source_id": "cam10_test3",
+      "mode": "first attempt",
+      "focus": "Use the Test 3 Speaking page for Part 1, Part 2 and Part 3."
+    },
+    {
+      "week": 4,
+      "source_id": "cam10_test4",
+      "mode": "first attempt",
+      "focus": "Use the Test 4 Speaking page for Part 1, Part 2 and Part 3."
+    },
+    {
+      "week": 5,
+      "source_id": "cam10_test1",
+      "mode": "revision",
+      "focus": "Revisit Test 1 with a different criterion focus; this is revision, not a new question set."
+    },
+    {
+      "week": 6,
+      "source_id": "cam10_test2",
+      "mode": "revision",
+      "focus": "Revisit Test 2 and compare the new recording with the first attempt."
+    },
+    {
+      "week": 7,
+      "source_id": "cam10_test3",
+      "mode": "revision",
+      "focus": "Revisit Test 3 and target the weakest criterion."
+    },
+    {
+      "week": 8,
+      "source_id": "cam10_test4",
+      "mode": "revision",
+      "focus": "Revisit Test 4 and target the weakest criterion."
+    },
+    {
+      "week": 9,
+      "source_id": "ielts_sample_p1",
+      "mode": "official sample transfer",
+      "focus": "Use IELTS.org sample tasks by part; combine the official Part 1, Part 2 and Part 3 pages as needed."
+    },
+    {
+      "week": 10,
+      "source_id": "cam10_test1",
+      "mode": "timed re-test",
+      "focus": "Timed retest of Test 1; compare evidence and review notes."
+    },
+    {
+      "week": 11,
+      "source_id": "cam10_test2",
+      "mode": "timed re-test",
+      "focus": "Timed retest of Test 2; compare evidence and review notes."
+    },
+    {
+      "week": 12,
+      "source_id": "cam10_test3",
+      "mode": "final calibration",
+      "focus": "Final Cambridge retest plus official sample-task calibration. Do not claim unseen questions."
+    }
+  ],
+  "daily_pattern": [
+    {
+      "weekday": "Dushanba",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "weekday": "Seshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "weekday": "Chorshanba",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "weekday": "Payshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "weekday": "Juma",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "weekday": "Shanba",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "weekday": "Yakshanba",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    }
+  ],
+  "official_timing": {
+    "total_minutes": "11–14",
+    "part1_minutes": "4–5",
+    "part2_preparation_minutes": 1,
+    "part2_long_turn_minutes": "1–2",
+    "part3_minutes": "4–5",
+    "note": "The in-app 12-minute practice timer is a rehearsal aid, not an examiner-controlled test."
+  },
+  "phrase_source": {
+    "file": "100-Essential-Words-and-Phrases-for-Band-7-9-Success-2.pdf",
+    "count": 100,
+    "category_pages": [
+      {
+        "category": "Sophisticated opinion expressions",
+        "pdf_page": 4
+      },
+      {
+        "category": "Natural thinking time and hesitation",
+        "pdf_page": 5
+      },
+      {
+        "category": "Advanced linking and cohesion",
+        "pdf_page": 6
+      },
+      {
+        "category": "Expressing degrees and nuance",
+        "pdf_page": 7
+      },
+      {
+        "category": "Sophisticated descriptive language",
+        "pdf_page": 8
+      },
+      {
+        "category": "Explaining and clarifying",
+        "pdf_page": 9
+      },
+      {
+        "category": "Comparing and contrasting",
+        "pdf_page": 10
+      },
+      {
+        "category": "Topic-specific vocabulary",
+        "pdf_page": 11
+      },
+      {
+        "category": "Giving examples and evidence",
+        "pdf_page": 12
+      },
+      {
+        "category": "Concluding and summarising",
+        "pdf_page": 13
+      }
+    ],
+    "practice_policy": "Use expressions only when they fit the intended meaning. Do not memorise fixed answers or force formal linkers into natural speech. Learners write their own examples; the application does not invent model answers.",
+    "content_policy": "Only category names, PDF page locators and 100 numbered reference slots are included. Exact phrase text remains in the learner’s own source PDF and is entered into local progress by the learner.",
+    "category_pages_note": "PDF page number is the uploaded guide PDF page, not a printed page number."
+  },
+  "assessment": {
+    "criteria": [
+      "Fluency and Coherence",
+      "Lexical Resource",
+      "Grammatical Range and Accuracy",
+      "Pronunciation"
+    ],
+    "weighting": "Equal criteria in IELTS Speaking assessment.",
+    "internal_scale": "0–10 practice reflection per criterion; not an IELTS Band Score and not converted to IELTS band.",
+    "pronunciation_guard": "Pronunciation must be reviewed from audio by the learner or a qualified human reviewer. Transcript text alone cannot measure pronunciation, stress, intonation, rhythm or intelligibility.",
+    "anchor_summaries": {
+      "band5": "Simple speech may flow, but complex communication can cause disfluency; vocabulary flexibility and paraphrase are limited; complex grammar is often inaccurate; pronunciation has mixed control.",
+      "band6": "Can generally keep speaking and make meaning clear; some repetition or hesitation may disrupt coherence; vocabulary is sufficient for topic discussion; a mix of simple and complex grammar is used; speech is generally understandable.",
+      "band7": "Can sustain longer turns without losing coherence; uses vocabulary flexibly with some less common items and effective paraphrase; uses a range of structures with frequent error-free sentences; pronunciation supports clear communication, though it may not show every higher-band feature.",
+      "band8": "Speaks fluently with mostly content-related hesitation; uses a wide vocabulary flexibly and paraphrases effectively; most sentences are error-free; controls a wide range of pronunciation features and is easy to understand."
+    },
+    "criterion_anchors": {
+      "Fluency and Coherence": {
+        "5": "Nutqni davom ettirishga urinadi, biroq sekin gapirish, takror va o‘zini tuzatishga ko‘p tayanadi; so‘z yoki grammatikani izlash pauzalari muloqotni sekinlashtiradi; bog‘lovchi vositalar ortiqcha ishlatilishi mumkin.",
+        "6": "Uzoqroq javob bera oladi, ammo ikkilanish, takror va o‘zini tuzatish ba’zan izchillikni buzadi; discourse marker va cohesive vositalar ishlatiladi, lekin har doim ham o‘rinli emas.",
+        "7": "Uzoq javoblarni sezilarli qiyinchiliksiz davom ettiradi; ayrim pauza, takror yoki o‘zini tuzatish nutq izchilligini buzmaydi; bog‘lovchi vositalarni moslashuvchan qo‘llaydi.",
+        "8": "Nutqi ravon va izchil; juda kam takror yoki o‘zini tuzatish kuzatiladi; pauzalar ko‘pincha keyingi fikrni tayyorlashga xizmat qiladi; javob mavzuga mos va yaxshi rivojlantirilgan.",
+        "9": "Deyarli doimiy ravonlik; juda kam takror yoki tuzatish; pauzalar so‘z/grammatika qidirish uchun emas, keyingi fikrni tayyorlash uchun; nutq to‘liq izchil va mos ravishda kengaytirilgan."
+      },
+      "Lexical Resource": {
+        "5": "Tanish va notanish mavzularni yoritish uchun bazaviy resurs yetarli, lekin moslashuvchanlik cheklangan; paraphrase urinishlari doim muvaffaqiyatli emas.",
+        "6": "Mavzuni ancha davomli muhokama qilish uchun yetarli lug‘at; ayrim noo‘rin tanlovlar bo‘lsa ham ma’no aniq; odatda muvaffaqiyatli paraphrase qila oladi.",
+        "7": "Turli mavzularda lug‘atni moslashuvchan ishlatadi; ayrim kamroq uchraydigan/idiomatik birliklar, uslub va collocation haqida xabardorlik ko‘rinadi; paraphrase samarali.",
+        "8": "Keng leksik zaxirani turli mavzularda moslashuvchan va aniq ma’no yetkazish uchun ishlatadi; kamroq uchraydigan va idiomatik birliklar samarali, paraphrase ishonchli.",
+        "9": "Barcha kontekstlarda juda aniq va mos so‘z tanlaydi; idiomatik tilni barqaror va to‘g‘ri qo‘llaydi."
+      },
+      "Grammatical Range and Accuracy": {
+        "5": "Oddiy gap shakllari nisbatan boshqariladi; murakkab tuzilmalar kam va cheklangan, deyarli har doim xatolar bilan keladi va qayta tuzishga majbur qilishi mumkin.",
+        "6": "Qisqa va murakkab gaplar aralash ishlatiladi, ammo tuzilma moslashuvchanligi cheklangan; murakkab gaplarda xato tez-tez uchraydi, lekin odatda muloqotga to‘sqinlik qilmaydi.",
+        "7": "Turli tuzilmalarni moslashuvchan qo‘llaydi; xatosiz gaplar tez-tez uchraydi; oddiy va murakkab gaplar samarali, ayrim xatolar saqlanib qolishi mumkin.",
+        "8": "Keng grammatik diapazonni moslashuvchan ishlatadi; gaplarning ko‘pchiligi xatosiz; ayrim noo‘rin yoki tizimli bo‘lmagan xatolar uchrashi mumkin.",
+        "9": "Tuzilmalar deyarli doim aniq va to‘g‘ri; faqat tabiiy nutqda uchrashi mumkin bo‘lgan mayda “xatolar” istisno."
+      },
+      "Pronunciation": {
+        "5": "Rasmiy deskriptorda Band 4 ning barcha ijobiy xususiyatlari va Band 6 ning ayrim, ammo hammasi bo‘lmagan ijobiy xususiyatlari ko‘rsatiladi; audio bilan ehtiyotkorlik bilan tekshirish kerak.",
+        "6": "Fonologik xususiyatlar diapazoni bor, ammo nazorat o‘zgaruvchan; chunking odatda mos, lekin ritm stress-timing yoki tezlik sabab buzilishi mumkin; ayrim tovushlar ba’zan aniqlikni pasaytiradi.",
+        "7": "Band 6 ning barcha ijobiy xususiyatlari va Band 8 ning ayrim, ammo barchasi bo‘lmagan ijobiy xususiyatlari ko‘rinadi; audio orqali aniqlik, urg‘u va ohangni tekshirish lozim.",
+        "8": "Keng fonologik vositalardan ma’no nozikliklarini yetkazishda foydalanadi; ritm, urg‘u va intonatsiyani uzoq nutqda moslashuvchan boshqaradi; nutq oson tushuniladi.",
+        "9": "Fonologik xususiyatlarning to‘liq diapazonini nozik ma’no uchun ishlatadi; bog‘langan nutq xususiyatlarini barqaror boshqaradi; tinglovchi nutqni ortiqcha kuch sarflamasdan tushunadi."
+      }
+    },
+    "criterion_anchor_source": "IELTS Speaking Band Descriptors, official PDF, pp. 1–3; summaries are Uzbek paraphrases, not quoted descriptors."
+  },
+  "privacy_and_limits": [
+    "Microphone recording requires browser support and permission; HTTPS or localhost is normally needed.",
+    "Browser SpeechRecognition availability varies. Some browsers send speech to an online recognition service; use manual transcript if unavailable or unsuitable.",
+    "Audio is stored in local browser IndexedDB and is not included in the JSON progress export. Download important recordings separately.",
+    "No automatic pronunciation score is generated.",
+    "ASR output may misrecognise words; check it against the recording before treating it as an exact transcript."
+  ],
+  "missing_sources": [
+    "Collins Speaking resource has not been uploaded. Barron's IELTS Practice Exams is catalogued with only the Stage 72 visually verified Speaking pages; Test 5 remains excluded because its prompt page could not be confirmed in this PDF copy."
+  ],
+  "no_unique_question_claim": "Stage 72 uses visually checked Cambridge IELTS 10, Cambridge IELTS 18 and Barron’s Academic Speaking source pages plus official IELTS sample tasks. It does not reproduce or generate publisher questions. Barron’s Test 5 is not active because its prompt page is not verified. Retests must be labelled revision, not unseen.",
+  "weekly_source_rotation_note": "Stage 72 supersedes the legacy Stage 66 12-week rotation using a distinct 12-test plan. Refer to data/stage72-speaking-intelligence.json."
+}

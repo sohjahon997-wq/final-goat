@@ -1,0 +1,60 @@
+{
+  "stage": 109,
+  "release": "109.0.0-speaking-performance-intelligence",
+  "source_stage": 108,
+  "speech_sdk": {
+    "package": "microsoft-cognitiveservices-speech-sdk",
+    "version": "1.53.0",
+    "browser_bundle": "https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.53.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js",
+    "lazy_loaded_only_after_cloud_consent": true
+  },
+  "cloud": {
+    "enabled": false,
+    "worker_url": "",
+    "turnstile_site_key": "",
+    "default_locale": "en-GB",
+    "allowed_locales": [
+      "en-GB",
+      "en-US"
+    ],
+    "guardian_approval_required": true,
+    "explicit_clip_upload_consent_required": true,
+    "api_key_in_browser": false,
+    "audio_passes": [
+      "speech-to-text",
+      "unscripted-pronunciation-assessment"
+    ],
+    "long_audio_continuous_threshold_seconds": 30,
+    "continuous_mode_used_for_long_audio": true,
+    "azure_prosody_locale": "en-US",
+    "azure_prosody_for_en_gb": false,
+    "guardian_approval_code_required": true
+  },
+  "local_analysis": {
+    "enabled": true,
+    "frame_ms": 20,
+    "pause_threshold_ms": 650,
+    "long_pause_threshold_ms": 1200,
+    "waveform_pause_estimate": true,
+    "local_audio_upload": false
+  },
+  "vocabulary": {
+    "acl_source": "Stage 103 learner-imported personal ACL source",
+    "awl_source": "Stage 107 learner-imported AWL source",
+    "automatic_source_creation": false,
+    "misuse_claims_from_frequency": false
+  },
+  "storage": {
+    "database": "ielts-boost-stage99-speaking-mock-audio-v1",
+    "audio_store": "clips",
+    "analysis_state_key": "stage109SpeakingIntelligence",
+    "persist_audio_copy": false,
+    "persist_analysis_locally": true
+  },
+  "assessment_policy": {
+    "ielts_band_score": false,
+    "official_examiner_claim": false,
+    "azure_output_is_assistive_only": true,
+    "accent_penalty": false
+  }
+}

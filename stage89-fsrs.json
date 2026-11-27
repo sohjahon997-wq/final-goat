@@ -1,0 +1,65 @@
+{
+  "stage": 89,
+  "release": "89.0.0-fsrs6",
+  "algorithm": "FSRS-6",
+  "weights": [
+    0.212,
+    1.2931,
+    2.3065,
+    8.2956,
+    6.4133,
+    0.8334,
+    3.0194,
+    0.001,
+    1.8722,
+    0.1666,
+    0.796,
+    1.4835,
+    0.0614,
+    0.2629,
+    1.6483,
+    0.6014,
+    1.8729,
+    0.5425,
+    0.0912,
+    0.0658,
+    0.1542
+  ],
+  "defaultDesiredRetention": 0.9,
+  "minDesiredRetention": 0.8,
+  "maxDesiredRetention": 0.97,
+  "maxIntervalDays": 365,
+  "learningStepsMinutes": {
+    "again": 10,
+    "hard": 360,
+    "good": 1440,
+    "easy": 4320
+  },
+  "ratingMap": {
+    "again": 1,
+    "hard": 2,
+    "good": 3,
+    "easy": 4
+  },
+  "storage": "canonical-core-local-backup",
+  "policy": {
+    "noStreakPenalty": true,
+    "noLeaderboard": true,
+    "completionIsNotMastery": true,
+    "userMayAdjustRetention": true,
+    "cardSources": [
+      "Vocabulary Master",
+      "learner-created review cards",
+      "verified error-repair cards"
+    ],
+    "reviewHistoryRetention": "append-only-unbounded",
+    "historyMigration": "non-destructive-schema-upgrade"
+  },
+  "algorithm_reference": "https://open-spaced-repetition.github.io/ts-fsrs/guide/model/fsrs-6",
+  "formula_notes": [
+    "21 trainable weights; w20 controls the forgetting-curve decay.",
+    "R(t,S) = (1 + F·t/S)^(-w20), F = 0.9^(-1/w20) − 1.",
+    "Difficulty and stability updates use the pre-review difficulty; same-day reviews use the short-term stability term.",
+    "Intervals round to whole days with a 1-day minimum; the client adds 10-minute/6-hour/1-day/3-day learning steps."
+  ]
+}

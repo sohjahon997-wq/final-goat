@@ -1,0 +1,1341 @@
+{
+  "schema_version": 1,
+  "stage": 84,
+  "release": "84.0.0-speaking-studio",
+  "title": "Speaking Studio · Record, review, repair and re-speak",
+  "policy": {
+    "score_type": "learner-practice-reflection-only",
+    "scale": "0-10-internal",
+    "no_ielts_band_conversion": true,
+    "no_automated_examiner_claim": true,
+    "pronunciation_requires_audio": true,
+    "transcript_metrics_are_not_score": true,
+    "recording_storage": "IndexedDB local-only; blobs excluded from JSON backup and never uploaded by this module. Download clips separately to back them up.",
+    "transcript_mode": "Manual transcript entry; existing Stage 66 ASR bridge remains optional and may use browser/vendor recognition services. This module does not silently activate ASR.",
+    "consent": "Microphone permission requested only after the user presses Record. A clear notice is shown before recording. User can stop/delete/download their own clips."
+  },
+  "official_timing": {
+    "total_minutes": "11–14",
+    "part1_minutes": "4–5",
+    "part2_total_minutes": "3–4 including preparation",
+    "part2_preparation_minutes": 1,
+    "part2_talk_minutes": "up to 2",
+    "part3_minutes": "4–5",
+    "practice_timer": "Optional rehearsal aid only; not examiner-controlled."
+  },
+  "study_minutes": 65,
+  "study_blocks": [
+    {
+      "minutes": 5,
+      "title": "Recall & pronunciation warm-up",
+      "detail": "Oldingi haftadagi 3 xato va 5 ta phrase’ni esla; qisqa audio namunangdan urg‘u va chunkingni qayta tingla."
+    },
+    {
+      "minutes": 10,
+      "title": "Source vocabulary & phrase transfer",
+      "detail": "100 Phrases PDF’dan 2–3 mos iborani tanla, 50 Synonyms PDF’dan 2–3 contextual alternative farqini tekshir; har biri uchun o‘z gapingni tuz."
+    },
+    {
+      "minutes": 20,
+      "title": "Core source speaking task",
+      "detail": "Bugungi haftalik manbadan aniq Part 1/2/3 promptlarini bajar. Part 2 uchun 1 daqiqa tayyorgarlik va 1–2 daqiqa long turn."
+    },
+    {
+      "minutes": 15,
+      "title": "Recording, transcript & evidence",
+      "detail": "Audio yozuvni tingla va raw transcript qil. Pauza, takror, lexical choice va grammatical errorsni dalil bilan belgila."
+    },
+    {
+      "minutes": 10,
+      "title": "Error repair & re-speaking",
+      "detail": "Eng muhim 3 xatoni tuzat; 10 ta o‘z gapingda mashq qil yoki zaif javobni qayta yozib ol."
+    },
+    {
+      "minutes": 5,
+      "title": "Self-check & next target",
+      "detail": "To‘rtta mezon bo‘yicha 0–10 practice self-check, ishonch va keyingi bitta nishonni yoz."
+    }
+  ],
+  "weekly_pattern": [
+    {
+      "weekday": "Dushanba",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "2 ta manbadan olingan Part 2 cue card. Har biri uchun 1 daqiqa reja, 1–2 daqiqa nutq, recording/transcript va qayta gapirish."
+    },
+    {
+      "weekday": "Seshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Manbadan 6–8 ta aniq Part 3 savoli. Fikr → sabab → misol → qarshi nuqtai nazar/cheklov bilan rivojlantir."
+    },
+    {
+      "weekday": "Chorshanba",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Manbadan 10 ta Part 1 savoli, so‘ng bitta Part 2 cue card. Birinchi urinish raw audio sifatida saqlanadi."
+    },
+    {
+      "weekday": "Payshanba",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Source-based Part 3 va grammar accuracy lab. Murakkab tuzilmani faqat ma’noga mos bo‘lsa ishlat."
+    },
+    {
+      "weekday": "Juma",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Bitta to‘liq manba testidan uch qismli mini-mock. Avval coaching’siz gapir, keyin evidence review."
+    },
+    {
+      "weekday": "Shanba",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Manba mavzusi bo‘yicha live debate, top-3 xatoni tuzatish va eng zaif Part 2 javobini qayta yozish."
+    },
+    {
+      "weekday": "Yakshanba",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "To‘liq Speaking mock va to‘rtta rasmiy mezon bo‘yicha self-calibration; ustoz feedbacki bilan davriy tekshir."
+    }
+  ],
+  "workflow": [
+    {
+      "id": "source",
+      "title": "Source first",
+      "detail": "Bugungi aniq source set va Part’ni tanla; original promptni faqat o‘z PDF yoki IELTS.org sample’dan ol."
+    },
+    {
+      "id": "plan",
+      "title": "Plan with purpose",
+      "detail": "Part 2 bo‘lsa 1 daqiqada kalit so‘zlar; Part 1/3 bo‘lsa fikr yo‘nalishi va javob dalilini rejalashtir."
+    },
+    {
+      "id": "record",
+      "title": "Record the first attempt",
+      "detail": "Mikrofon ruxsati faqat tugma bosilganda so‘raladi. Yozuv brauzerda/local IndexedDB’da saqlanadi; serverga yuborilmaydi."
+    },
+    {
+      "id": "transcript",
+      "title": "Transcribe what you actually said",
+      "detail": "Avval raw transcript. Tuzatishlarni alohida qayd et; transcript talaffuzni o‘lchamaydi."
+    },
+    {
+      "id": "diagnose",
+      "title": "Review four criteria",
+      "detail": "Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation. Pronunciation uchun audioni tingla."
+    },
+    {
+      "id": "repair",
+      "title": "Repair and re-speak",
+      "detail": "Top-3 muammoni tuzat, bir xil manba promptiga qayta javob ber va attempt’larni ajratib saqla."
+    }
+  ],
+  "rubric": [
+    {
+      "id": "fluency",
+      "label": "Fluency & Coherence",
+      "weight_percent": 25,
+      "requires": "audio_or_transcript",
+      "evidence": "Nutqni davom ettirish, pause/repetition va fikrlarning mantiqiy bog‘lanishi."
+    },
+    {
+      "id": "lexical",
+      "label": "Lexical Resource",
+      "weight_percent": 25,
+      "requires": "transcript_and_context",
+      "evidence": "So‘z tanlovi, collocation, paraphrase va ma’no aniqligi."
+    },
+    {
+      "id": "grammar",
+      "label": "Grammatical Range & Accuracy",
+      "weight_percent": 25,
+      "requires": "transcript",
+      "evidence": "Gap tuzilmasi xilma-xilligi, zamon/kelishuv va xatosiz gaplar."
+    },
+    {
+      "id": "pronunciation",
+      "label": "Pronunciation",
+      "weight_percent": 25,
+      "requires": "audio_review_required",
+      "evidence": "Tushunarlilik, tovushlar, word/sentence stress, rhythm, chunking va intonation."
+    }
+  ],
+  "repair_categories": [
+    {
+      "id": "fluency",
+      "label": "Pauza, takror va filler"
+    },
+    {
+      "id": "coherence",
+      "label": "Fikrlar izchilligi / mavzudan chetga chiqish"
+    },
+    {
+      "id": "lexical",
+      "label": "Leksik tanlov / collocation / paraphrase"
+    },
+    {
+      "id": "grammar",
+      "label": "Grammatika / aniqlik"
+    },
+    {
+      "id": "pronunciation",
+      "label": "Talaffuz / word stress / intonation"
+    }
+  ],
+  "day_crosswalk": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekday": "Juma",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "weekday": "Shanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "weekday": "Juma",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "weekday": "Shanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "weekday": "Juma",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "weekday": "Shanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "weekday": "Seshanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "weekday": "Chorshanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "weekday": "Payshanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "weekday": "Juma",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "weekday": "Shanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "weekday": "Yakshanba",
+      "source_id": "cam10_test4",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "weekday": "Juma",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "weekday": "Shanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "weekday": "Juma",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "weekday": "Shanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "weekday": "Juma",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "weekday": "Shanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "weekday": "Juma",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "weekday": "Shanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test4",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "weekday": "Dushanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "weekday": "Seshanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "weekday": "Chorshanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "weekday": "Payshanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "weekday": "Juma",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "weekday": "Shanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "weekday": "Yakshanba",
+      "source_id": "barrons_test6",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "weekday": "Juma",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "weekday": "Shanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test1",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "weekday": "Juma",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "weekday": "Shanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test2",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "weekday": "Dushanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "daily_task": "Two source Part 2 cue cards. For each, take one minute to plan and speak for one to two minutes. The main Part 2 recording can contain both attempts; keep two separate transcripts and reflection notes."
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "weekday": "Seshanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Use 6–8 exact Part 3 questions from the selected source page(s). Develop each answer with claim, reason, example and a fair qualification/counterpoint."
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "daily_task": "Use 10 exact Part 1 questions from selected source page(s), then one source Part 2 cue card. No generated questions."
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "weekday": "Payshanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part3"
+      ],
+      "daily_task": "Source-based Part 3 plus grammar accuracy review. Use relative clauses, concession and conditionals only where the intended meaning fits."
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "weekday": "Juma",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full three-part mini-mock using one complete source test where possible. Record the first attempt before coaching."
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "weekday": "Shanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Live debate/discussion on a source topic, repair the three most frequent errors and replay the weakest source Part 2 card."
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "weekday": "Yakshanba",
+      "source_id": "cam18_test3",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "daily_task": "Full Speaking mock using one complete source test; calibrate against official descriptors and save evidence."
+    }
+  ],
+  "growth_phases": [
+    {
+      "weeks": "1–4",
+      "title": "Poydevor va aniqlik",
+      "focus": [
+        "oddiy zamon, artikl va subject-verb agreement xatolarini kamaytirish",
+        "Part 2 long turn’ni 1–2 daqiqada mazmunan izchil ushlab turish",
+        "qisqa va murakkab gaplar muvozanati"
+      ]
+    },
+    {
+      "weeks": "5–8",
+      "title": "Tezlik va murakkablik",
+      "focus": [
+        "relative clauses, concession va conditionalsni tabiiy ishlatish",
+        "Part 3 javobini fikr–sabab–misol–cheklov bilan rivojlantirish",
+        "paraphrase va collocation’larni kontekstga mos tanlash"
+      ]
+    },
+    {
+      "weeks": "9–12",
+      "title": "Imtihon rejimi va barqarorlik",
+      "focus": [
+        "haftalik source rotation’dagi yangi, ishlatilmagan testni birinchi urinishda bajarish",
+        "coaching’siz uch qismli mock va keyin dalilga asoslangan review",
+        "ketma-ket 3 ta mock natijasini ustoz bilan kalibrlash"
+      ]
+    }
+  ],
+  "source_options": [
+    {
+      "id": "cam10_test1",
+      "title": "Cambridge IELTS 10 · Academic Test 1",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "available": true
+    },
+    {
+      "id": "cam10_test2",
+      "title": "Cambridge IELTS 10 · Academic Test 2",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "available": true
+    },
+    {
+      "id": "cam10_test3",
+      "title": "Cambridge IELTS 10 · Academic Test 3",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "available": true
+    },
+    {
+      "id": "cam10_test4",
+      "title": "Cambridge IELTS 10 · Academic Test 4",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "available": true
+    },
+    {
+      "id": "cam18_test1",
+      "title": "Cambridge IELTS 18 · Academic Test 1",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "available": true
+    },
+    {
+      "id": "cam18_test2",
+      "title": "Cambridge IELTS 18 · Academic Test 2",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "available": true
+    },
+    {
+      "id": "cam18_test3",
+      "title": "Cambridge IELTS 18 · Academic Test 3",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "available": true
+    },
+    {
+      "id": "cam18_test4",
+      "title": "Cambridge IELTS 18 · Academic Test 4",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 100,
+      "printed_page": 98,
+      "available": true
+    },
+    {
+      "id": "barrons_test1",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "available": true
+    },
+    {
+      "id": "barrons_test2",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "available": true
+    },
+    {
+      "id": "barrons_test3",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "available": true
+    },
+    {
+      "id": "barrons_test4",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "available": true
+    },
+    {
+      "id": "barrons_test6",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "available": true
+    },
+    {
+      "id": "collins2_test1",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 1",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 53,
+      "printed_page": 52,
+      "available": true,
+      "audio_pack_id": "collins-speaking-test-01-prompts",
+      "model_answer_pack_id": "collins-speaking-test-01-model-answer",
+      "audio_archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+      "audio_integrity": "member-name-and-size-matched; not acoustically verified"
+    },
+    {
+      "id": "collins2_test2",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 2",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 74,
+      "printed_page": 73,
+      "available": true,
+      "audio_pack_id": "collins-speaking-test-02-prompts",
+      "model_answer_pack_id": "collins-speaking-test-02-model-answer",
+      "audio_archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+      "audio_integrity": "member-name-and-size-matched; not acoustically verified"
+    },
+    {
+      "id": "collins2_test3",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 3",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 96,
+      "printed_page": 95,
+      "available": true,
+      "audio_pack_id": "collins-speaking-test-03-prompts",
+      "model_answer_pack_id": "collins-speaking-test-03-model-answer",
+      "audio_archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+      "audio_integrity": "member-name-and-size-matched; not acoustically verified"
+    },
+    {
+      "id": "collins2_test4",
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 4",
+      "file_name": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_page": 115,
+      "printed_page": 114,
+      "available": true,
+      "audio_pack_id": "collins-speaking-test-04-prompts",
+      "model_answer_pack_id": "collins-speaking-test-04-model-answer",
+      "audio_archive": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+      "audio_integrity": "member-name-and-size-matched; not acoustically verified"
+    },
+    {
+      "id": "official",
+      "title": "IELTS.org · Official Speaking Sample Tasks",
+      "file_name": null,
+      "pdf_page": null,
+      "printed_page": null,
+      "available": true
+    }
+  ],
+  "state_policy": {
+    "core_state_key": "stage84Speaking",
+    "day_scope": "1–84",
+    "backup": "metadata, transcript, ratings and repair notes use existing CORE backup state. Audio blobs remain in local IndexedDB and must be downloaded separately."
+  },
+  "criterion_weighting": "The four official IELTS Speaking criteria are equally weighted (25% each); the displayed 0–10 score remains an internal learner reflection and is not an IELTS band.",
+  "source_rights": "No Cambridge/Barron’s/official IELTS prompt, sample answer or descriptor text is republished. Bibliographic locators and links only.",
+  "source_library": {
+    "user_pdf_source_count": 17,
+    "official_sample_option_count": 1,
+    "manual_selector_option_count": 18,
+    "weekly_rotation_unchanged": true,
+    "additional_manual_sources": "Four Collins Practice Tests for IELTS 2 Speaking locators; not inserted into the pre-existing 84-day rotation.",
+    "collins_pdf_pages": [
+      53,
+      74,
+      96,
+      115
+    ],
+    "collins_audio_prompt_packs": 4,
+    "collins_model_answer_packs": 4,
+    "audio_verification": "Archive filename/size matching only; not acoustically verified."
+  }
+}

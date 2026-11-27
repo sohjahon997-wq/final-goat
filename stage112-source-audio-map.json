@@ -1,0 +1,1679 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 112,
+  "release": "112.0.0-source-audio-manifest",
+  "title": "Stage 112 · Local Source Audio Manifest",
+  "purpose": "Metadata-only source map for learner-owned IELTS practice resources. Exact archive member filenames, byte sizes, source references, test/section metadata and integrity hashes are used for local selection/import; publisher media and test content are never bundled.",
+  "policy": {
+    "publisher_pdfs_in_public_zip": false,
+    "publisher_audio_in_public_zip": false,
+    "publisher_questions_transcripts_answer_keys_in_public_zip": false,
+    "local_audio_import_only": true,
+    "file_upload_to_server": false,
+    "github_redistribution_of_publisher_media": false,
+    "acoustic_verification_claimed": false,
+    "listening_sha256_available": true,
+    "speaking_sha256_available": false
+  },
+  "archives": [
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "pdf_sha256": "994cf92a38ceede1ea2c29987b549041ab67362988bbfc53f5569a13f01443e5",
+      "pdf_size_bytes": 15272900,
+      "audio_archive": {
+        "filename": "Telegram Archive.zip",
+        "size_bytes": 134611499,
+        "sha256": "44968d674983fb06b17bb934f345d07e72f8f00b41fa35478c6714d223d32d67",
+        "format": "ZIP",
+        "member_count": 34,
+        "mock_audio_members_registered": 24
+      }
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "title": "Collins Practice Tests for IELTS 2",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "pdf_sha256": "d33412f5cd44b6a09113eeb2ad7f165c66994bf3aefdb85fc64d19a0a4628478",
+      "pdf_size_bytes": 27543802,
+      "audio_archive": {
+        "filename": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "size_bytes": 153225698,
+        "sha256": "8035b182d9a6137f1ee8e4ba971ba9284c41858bdea7a05765777c94628975f8",
+        "format": "RAR4",
+        "member_count": 32,
+        "mock_audio_members_registered": 16
+      }
+    },
+    {
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "pdf_sha256": "4b28f061261da848ff0fde655df29d31eeaf5a1b588651d07cbd5c670e894042",
+      "pdf_size_bytes": 49194388,
+      "audio_archive": {
+        "filename": "Audio.rar",
+        "size_bytes": 194075374,
+        "sha256": "6f78729ecc656397511fe292e366bbcdaf4d730c15df8e2b4ac1829c58a0625c",
+        "format": "RAR4",
+        "member_count": 39,
+        "mock_audio_members_registered": 24
+      }
+    }
+  ],
+  "listening_test_pack_count": 16,
+  "listening_section_count": 64,
+  "speaking_pack_count": 8,
+  "speaking_prompt_count": 12,
+  "speaking_model_answer_count": 4,
+  "packs": [
+    {
+      "pack_id": "ielts_trainer_2_academic-test-01",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 1,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 1 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "2–5",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        110,
+        114
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_01_section_1",
+          "archive_member": "TRACK 05.mp3",
+          "file_name": "TRACK 05.mp3",
+          "file_size_bytes": 8046881,
+          "sha256": "df6f097cca5e5ef35134767f05a54c44692583f2f85b1bfafb5577e1dd4b5bf0",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 502.928,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_01_section_2",
+          "archive_member": "TRACK 07.mp3",
+          "file_name": "TRACK 07.mp3",
+          "file_size_bytes": 7613618,
+          "sha256": "3261ad039cc582be34ac69a36a9d38d437ce54814ea1ed52e12ef5ce422af4a7",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 475.849,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_01_section_3",
+          "archive_member": "TRACK 09.mp3",
+          "file_name": "TRACK 09.mp3",
+          "file_size_bytes": 8584811,
+          "sha256": "b1c1d61c9530a0504ef5feb2f79766a9d469b3209b8d616807473c1711a48dd6",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 536.549,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_01_section_4",
+          "archive_member": "TRACK 10.mp3",
+          "file_name": "TRACK 10.mp3",
+          "file_size_bytes": 7448486,
+          "sha256": "66a48a784286d11c54ab385dc3ab178b6d5458ba362efaea2a4a9cadaa099fae",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 465.528,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "ielts_trainer_2_academic-test-02",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 2,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 2 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "6–9",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        115,
+        118
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_02_section_1",
+          "archive_member": "TRACK 12.mp3",
+          "file_name": "TRACK 12.mp3",
+          "file_size_bytes": 7589015,
+          "sha256": "21c617ad0b169a650b676db41f9628ea17459e56fd6f8a3693c4f6d32ccf05ab",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 474.311,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_02_section_2",
+          "archive_member": "TRACK 14.mp3",
+          "file_name": "TRACK 14.mp3",
+          "file_size_bytes": 7086113,
+          "sha256": "d5262ec0e5de974337c86dc5245cfdb87e9c5a2d5ee1b3712a89fc94704bb5c3",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 442.88,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_02_section_3",
+          "archive_member": "TRACK 16.mp3",
+          "file_name": "TRACK 16.mp3",
+          "file_size_bytes": 8342534,
+          "sha256": "ce2ad77b9355a60948d094eab5cdb39b5b941ee8654d63ed394545dcbaffe9d9",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 521.406,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_02_section_4",
+          "archive_member": "TRACK 17.mp3",
+          "file_name": "TRACK 17.mp3",
+          "file_size_bytes": 6957260,
+          "sha256": "7723b0ea0660f37f88feb38a7444c39d582852b51876f91f53ad46d07eee13ce",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 434.827,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "ielts_trainer_2_academic-test-03",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 3,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 3 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "10–13",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        119,
+        121
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_03_section_1",
+          "archive_member": "TRACK 18.mp3",
+          "file_name": "TRACK 18.mp3",
+          "file_size_bytes": 7797515,
+          "sha256": "baeec88dd533b7a3b1288b0c125b8e328a366a0f7d577bdc3490eaa596468c10",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 487.343,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_03_section_2",
+          "archive_member": "TRACK 19.mp3",
+          "file_name": "TRACK 19.mp3",
+          "file_size_bytes": 6907637,
+          "sha256": "a298d5fd3c00bda86d8f6d62f8f211f6405cee3acf4f55ad8120eea5a17c8e42",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 431.725,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_03_section_3",
+          "archive_member": "TRACK 20.mp3",
+          "file_name": "TRACK 20.mp3",
+          "file_size_bytes": 7271678,
+          "sha256": "f6d4758428bd37b58ec88dc0840bb8b636acfad6d02db612f96b293472915d39",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 454.478,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_03_section_4",
+          "archive_member": "TRACK 21.mp3",
+          "file_name": "TRACK 21.mp3",
+          "file_size_bytes": 6550685,
+          "sha256": "7c8a57eb142bc5fe196e5819a7e0397fcc6e57fe006de63804fdd8b644cc93c8",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 409.416,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "ielts_trainer_2_academic-test-04",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 4,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 4 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "14–17",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        122,
+        124
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_04_section_1",
+          "archive_member": "TRACK 22.mp3",
+          "file_name": "TRACK 22.mp3",
+          "file_size_bytes": 6623243,
+          "sha256": "93568a6d30b87a244c9b3ab45ae3df9037eb23aede5c7a839da4ea496022300e",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 413.951,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_04_section_2",
+          "archive_member": "TRACK 23.mp3",
+          "file_name": "TRACK 23.mp3",
+          "file_size_bytes": 6587798,
+          "sha256": "297e1a19288d2c218a35b7eb70139892d5bda7aa5210106a13b70dc2ae5d318c",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 411.735,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_04_section_3",
+          "archive_member": "TRACK 24.mp3",
+          "file_name": "TRACK 24.mp3",
+          "file_size_bytes": 7429721,
+          "sha256": "8508aaa8c0b568a2a09e8b62128e5f4b8245d4f0be6b10cec4e226d3c44b028a",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 464.356,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_04_section_4",
+          "archive_member": "TRACK 25.mp3",
+          "file_name": "TRACK 25.mp3",
+          "file_size_bytes": 8305004,
+          "sha256": "fcb62ae4a8c9ca92d188c46a4f23103b46410237c6480034827a823e28d84f9b",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 519.061,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "ielts_trainer_2_academic-test-05",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 5,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 5 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "18–21",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        125,
+        127
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_05_section_1",
+          "archive_member": "TRACK 26.mp3",
+          "file_name": "TRACK 26.mp3",
+          "file_size_bytes": 6682040,
+          "sha256": "61b616f2e37c51a03eaaf191e98c20edffb120fda00419df8b6cd7118aaec427",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 417.625,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_05_section_2",
+          "archive_member": "TRACK 27.mp3",
+          "file_name": "TRACK 27.mp3",
+          "file_size_bytes": 5742122,
+          "sha256": "8fdffdaafcf0d9d468898eada912e17ed5e19a79d512a833d1fd823207a84533",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 358.881,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_05_section_3",
+          "archive_member": "TRACK 28.mp3",
+          "file_name": "TRACK 28.mp3",
+          "file_size_bytes": 8041043,
+          "sha256": "67c0ed8117b38d2e1988ab9f5382ab34c1c2f1fccfc16df077e359d73c0e0079",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 502.563,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_05_section_4",
+          "archive_member": "TRACK 29.mp3",
+          "file_name": "TRACK 29.mp3",
+          "file_size_bytes": 7164926,
+          "sha256": "163488ef1154de6cf872ea03a1bda9ead2e028c3887d808fa42e9bc36bc835ea",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 447.806,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "ielts_trainer_2_academic-test-06",
+      "kind": "listening-test",
+      "source_id": "ielts_trainer_2_academic",
+      "resource_id": "ielts-trainer-2",
+      "source_title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts",
+      "test_number": 6,
+      "title": "IELTS Trainer 2 Academic — Six Practice Tests with Answers and Audioscripts · Academic Test 6 · Listening",
+      "pdf_filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+      "question_pdf_pages": "22–25",
+      "answer_key_pdf_pages": "62–109",
+      "audio_script_pdf_pages": [
+        128,
+        130
+      ],
+      "assets": [
+        {
+          "audio_id": "ielts_trainer_2_academic_test_06_section_1",
+          "archive_member": "TRACK 30.mp3",
+          "file_name": "TRACK 30.mp3",
+          "file_size_bytes": 7018559,
+          "sha256": "d6fb01005a4465513078c7fd765e27be241e8289754c6b4927b94ce8e3a87d08",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 438.658,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_06_section_2",
+          "archive_member": "TRACK 31.mp3",
+          "file_name": "TRACK 31.mp3",
+          "file_size_bytes": 6929321,
+          "sha256": "90b765d2f4f8dad1ceb41c4cd2bf5a4742ffc5cb59596447df34d310fcdfdad0",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 433.081,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_06_section_3",
+          "archive_member": "TRACK 32.mp3",
+          "file_name": "TRACK 32.mp3",
+          "file_size_bytes": 7218302,
+          "sha256": "58c6f776414d8229b457f27668477e04f5d7c1110bb142c4154a5991edb33ad5",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 451.142,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "ielts_trainer_2_academic_test_06_section_4",
+          "archive_member": "TRACK 33.mp3",
+          "file_name": "TRACK 33.mp3",
+          "file_size_bytes": 7142408,
+          "sha256": "2b924ed16f3d23500ea221573e87a2f8e53ee833b7488e22ea2bf1e453923f11",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 446.399,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins_practice_tests_2-test-01",
+      "kind": "listening-test",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 1,
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 1 · Listening",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": "32–39",
+      "answer_key_pdf_pages": "176–178",
+      "audio_script_pdf_pages": [
+        157,
+        190
+      ],
+      "assets": [
+        {
+          "audio_id": "collins_practice_tests_2_test_01_section_1",
+          "archive_member": "001 Introduction to Test 1 and Test 1, Listening Section 1.mp3",
+          "file_name": "001 Introduction to Test 1 and Test 1, Listening Section 1.mp3",
+          "file_size_bytes": 8372779,
+          "sha256": "ea26ab1b9ebe1f88b4a1966e6d337b9d8f4adfa44e7fc31b3da577ab53a93256",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 523.293,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_01_section_2",
+          "archive_member": "002 Test 1 Listening Section 2.mp3",
+          "file_name": "002 Test 1 Listening Section 2.mp3",
+          "file_size_bytes": 8211865,
+          "sha256": "6afd5a143f112890722c0a0cc9cf4cb48b541620c14d2cb6231cd522a65470c3",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 513.236,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_01_section_3",
+          "archive_member": "003 Test 1 Listening Section 3.mp3",
+          "file_name": "003 Test 1 Listening Section 3.mp3",
+          "file_size_bytes": 6247874,
+          "sha256": "254f787e9e33e2340600f361d948265a8ae1734f27786c154e9ad110a837dd41",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 390.486,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_01_section_4",
+          "archive_member": "004 Test 1 Listening Section 4.mp3",
+          "file_name": "004 Test 1 Listening Section 4.mp3",
+          "file_size_bytes": 7486705,
+          "sha256": "31b13f5c52ead207f1ae71a510c821c3bc305630c96cc0b3f82e04e602ae4b6b",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 467.913,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins_practice_tests_2-test-02",
+      "kind": "listening-test",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 2,
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 2 · Listening",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": "54–60",
+      "answer_key_pdf_pages": "176–178",
+      "audio_script_pdf_pages": [
+        157,
+        190
+      ],
+      "assets": [
+        {
+          "audio_id": "collins_practice_tests_2_test_02_section_1",
+          "archive_member": "008 Introduction to Test 2 and Test 2, Listening Section 1.mp3",
+          "file_name": "008 Introduction to Test 2 and Test 2, Listening Section 1.mp3",
+          "file_size_bytes": 7655561,
+          "sha256": "d5a62ee768df2e451ff5660f532022ad080ededc07199d03d3634f000b77fb45",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 478.467,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_02_section_2",
+          "archive_member": "009 Test 2 Listening Section 2.mp3",
+          "file_name": "009 Test 2 Listening Section 2.mp3",
+          "file_size_bytes": 7663084,
+          "sha256": "73dd4afe4551ed34276e81e947fc087dd9ab4e98afd7ee590a04269ab242c02d",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 478.937,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_02_section_3",
+          "archive_member": "010 Test 2 Listening Section 3.mp3",
+          "file_name": "010 Test 2 Listening Section 3.mp3",
+          "file_size_bytes": 6500740,
+          "sha256": "953966d5a66a7126896087521b4a180b4f9190114b99f221db43d18ef0eb1123",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 406.291,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_02_section_4",
+          "archive_member": "011 Test 2 Listening Section 4.mp3",
+          "file_name": "011 Test 2 Listening Section 4.mp3",
+          "file_size_bytes": 6939179,
+          "sha256": "fbdeadaa107bceef6bc3bd6ae51e5f23d25a3df06b4f2caa39b546ea4206c896",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 433.693,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins_practice_tests_2-test-03",
+      "kind": "listening-test",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 3,
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 3 · Listening",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": "74–82",
+      "answer_key_pdf_pages": "176–178",
+      "audio_script_pdf_pages": [
+        157,
+        190
+      ],
+      "assets": [
+        {
+          "audio_id": "collins_practice_tests_2_test_03_section_1",
+          "archive_member": "015 Introduction to Test 3 and Test 3, Listening Section 1.mp3",
+          "file_name": "015 Introduction to Test 3 and Test 3, Listening Section 1.mp3",
+          "file_size_bytes": 7246797,
+          "sha256": "372fee1180207cf80e6b6ff282bce17ff6c2a6eedfed0123c654c194d979486e",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 452.919,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_03_section_2",
+          "archive_member": "016 Test 3 Listening Section 2.mp3",
+          "file_name": "016 Test 3 Listening Section 2.mp3",
+          "file_size_bytes": 6998529,
+          "sha256": "16385fe63cfbd712cf83821e30996a43b23f100b319ca6ee2477ff531bfdd65b",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 437.402,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_03_section_3",
+          "archive_member": "017 Test 3 Listening Section 3.mp3",
+          "file_name": "017 Test 3 Listening Section 3.mp3",
+          "file_size_bytes": 7270203,
+          "sha256": "ae993950e26c2b5eb21851396b03f08ae47786a935078c8b1de0d4541bcbec7d",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 454.382,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_03_section_4",
+          "archive_member": "018 Test 3 Listening Section 4.mp3",
+          "file_name": "018 Test 3 Listening Section 4.mp3",
+          "file_size_bytes": 7418160,
+          "sha256": "26168fe26e45b331bf722941f4d35e0649db7255a7630f5dccc8fa8fbd521dd9",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 463.629,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins_practice_tests_2-test-04",
+      "kind": "listening-test",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 4,
+      "title": "Collins Practice Tests for IELTS 2 · Academic Test 4 · Listening",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": "96–100",
+      "answer_key_pdf_pages": "176–178",
+      "audio_script_pdf_pages": [
+        157,
+        190
+      ],
+      "assets": [
+        {
+          "audio_id": "collins_practice_tests_2_test_04_section_1",
+          "archive_member": "022 Introduction to Test 4 and Test 4, Listening Section 1.mp3",
+          "file_name": "022 Introduction to Test 4 and Test 4, Listening Section 1.mp3",
+          "file_size_bytes": 6981393,
+          "sha256": "c1bdecb957d7a868400c08829c9611fc391140f3b53fcd6224d238856e222f46",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 436.331,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_04_section_2",
+          "archive_member": "023 Test 4 Listening Section 2.mp3",
+          "file_name": "023 Test 4 Listening Section 2.mp3",
+          "file_size_bytes": 6236589,
+          "sha256": "955a2a43f2c466b9227a66807100d90d8e95cf26f779cc5c71be76e71ee87327",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 389.781,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_04_section_3",
+          "archive_member": "024 Test 4 Listening Section 3.mp3",
+          "file_name": "024 Test 4 Listening Section 3.mp3",
+          "file_size_bytes": 7174072,
+          "sha256": "f05d21ba0609a6c55aecd9e9d03665df71aed29e23955ddf3aaf7868ffd07fc2",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 448.374,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "collins_practice_tests_2_test_04_section_4",
+          "archive_member": "025 Test 4 Listening Section 4.mp3",
+          "file_name": "025 Test 4 Listening Section 4.mp3",
+          "file_size_bytes": 7076687,
+          "sha256": "5fd5e297037605b01065b59846c7a869c9739f8b60d48cffc27defbd3a795cff",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 442.287,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-01",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 1,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 1 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "250–256",
+      "answer_key_pdf_pages": "460–463",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_01_section_1",
+          "archive_member": "Audio/Track 16.mp3",
+          "file_name": "Track 16.mp3",
+          "file_size_bytes": 5827594,
+          "sha256": "f8dc7a59e039027316b1d2e823517102f5e1311b14ee8d07e3c4af97f74081dd",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 291.344,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_01_section_2",
+          "archive_member": "Audio/Track 17.mp3",
+          "file_name": "Track 17.mp3",
+          "file_size_bytes": 5473896,
+          "sha256": "e90a898420c1025afd34a9f9b4f6323b5c6be6b2b471a4e8c0d50e13f7b0ceb3",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 273.659,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_01_section_3",
+          "archive_member": "Audio/Track 18.mp3",
+          "file_name": "Track 18.mp3",
+          "file_size_bytes": 4285847,
+          "sha256": "552c32616049472b65e9fac2893bea9390f382489f958fc111f447f82bdd3664",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 214.256,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_01_section_4",
+          "archive_member": "Audio/Track 19.mp3",
+          "file_name": "Track 19.mp3",
+          "file_size_bytes": 8879740,
+          "sha256": "c413743fc05e6f647049d6116a688d19667108031b577620df16d530ad75e6ba",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 443.951,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-02",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 2,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 2 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "284–291",
+      "answer_key_pdf_pages": "471–474",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_02_section_1",
+          "archive_member": "Audio/Track 20.mp3",
+          "file_name": "Track 20.mp3",
+          "file_size_bytes": 6413781,
+          "sha256": "fca4b62608266ab6bb71be41d921fc10bb456c5b7b72bfaac049b02162b51c58",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 320.653,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_02_section_2",
+          "archive_member": "Audio/Track 21.mp3",
+          "file_name": "Track 21.mp3",
+          "file_size_bytes": 6603953,
+          "sha256": "679867bb64e300f725ce4007ac16b7017044a8a81bfa5fd66123f4d386627645",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 330.162,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_02_section_3",
+          "archive_member": "Audio/Track 22.mp3",
+          "file_name": "Track 22.mp3",
+          "file_size_bytes": 6289438,
+          "sha256": "3fe34b9d182b6178bc2b704b1f992309a3eb8d0960d0c695ce62f276c544b6fe",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 314.436,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_02_section_4",
+          "archive_member": "Audio/Track 23.mp3",
+          "file_name": "Track 23.mp3",
+          "file_size_bytes": 5258647,
+          "sha256": "6455b3b0c5281ba4f1fd946aa0eff2ec3aca15cda20a38158e5d49cbab5fd1ae",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 262.896,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-03",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 3,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 3 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "316–321",
+      "answer_key_pdf_pages": "481–486",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_03_section_1",
+          "archive_member": "Audio/Track 24.mp3",
+          "file_name": "Track 24.mp3",
+          "file_size_bytes": 7729308,
+          "sha256": "9d6b835a5ebb2a88366c6a0dc87b4e4652236b335dfaff36303810c563d53c91",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 386.429,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_03_section_2",
+          "archive_member": "Audio/Track 25.mp3",
+          "file_name": "Track 25.mp3",
+          "file_size_bytes": 8454467,
+          "sha256": "3dab90468da4e097023275398d192b19d161cb3245856285132496856c7ae724",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 422.687,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_03_section_3",
+          "archive_member": "Audio/Track 26.mp3",
+          "file_name": "Track 26.mp3",
+          "file_size_bytes": 7898581,
+          "sha256": "e348972fa3739619fd5fbb0f97405bbb690fe22530f2aebe357a8868d677e800",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 394.893,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_03_section_4",
+          "archive_member": "Audio/Track 27.mp3",
+          "file_name": "Track 27.mp3",
+          "file_size_bytes": 9215675,
+          "sha256": "616ca43140c46c8cce66604bb64a46bd174ecd559b075aee03b7f114c1e91044",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 460.748,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-04",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 4,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 4 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "336–341",
+      "answer_key_pdf_pages": "488–493",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_04_section_1",
+          "archive_member": "Audio/Track 28.mp3",
+          "file_name": "Track 28.mp3",
+          "file_size_bytes": 7449798,
+          "sha256": "c1d28e821769c656122247a2a6d496cd4e6de4a25a077d8560ffddaa021b9e1c",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 372.454,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_04_section_2",
+          "archive_member": "Audio/Track 29.mp3",
+          "file_name": "Track 29.mp3",
+          "file_size_bytes": 7576230,
+          "sha256": "e00a31fedab6b11d547d2b7262e4612e8f4f56c21aeccd1dcabe4fb4a3d49712",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 378.776,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_04_section_3",
+          "archive_member": "Audio/Track 30.mp3",
+          "file_name": "Track 30.mp3",
+          "file_size_bytes": 6572606,
+          "sha256": "b89a355be7f6e4feb72017362db935dd0524e9e68fa039c22f254eeeba1e6f1a",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 328.594,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_04_section_4",
+          "archive_member": "Audio/Track 31.mp3",
+          "file_name": "Track 31.mp3",
+          "file_size_bytes": 8464916,
+          "sha256": "145be53825eea21e6e7de3c1f947f863fad0f94dd32c7f072bdaaee3757bf4ea",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 423.21,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-05",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 5,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 5 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "354–358",
+      "answer_key_pdf_pages": "495–500",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_05_section_1",
+          "archive_member": "Audio/Track 32.mp3",
+          "file_name": "Track 32.mp3",
+          "file_size_bytes": 7576230,
+          "sha256": "e358dcc94f0a9eb8c59303b314527e43ebfcbb521e921ed06809cb5ac99f589c",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 378.776,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_05_section_2",
+          "archive_member": "Audio/Track 33.mp3",
+          "file_name": "Track 33.mp3",
+          "file_size_bytes": 8975349,
+          "sha256": "8203159968af6870f29726f2acf5574c21702cf2bf4f5f818d8658ce1d2ad51d",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 448.731,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_05_section_3",
+          "archive_member": "Audio/Track 34.mp3",
+          "file_name": "Track 34.mp3",
+          "file_size_bytes": 8228769,
+          "sha256": "a705c5a0628c7af1e97565d8cd58d14dbeb99067917145ffb4546f56c1f6d47f",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 411.402,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_05_section_4",
+          "archive_member": "Audio/Track 35.mp3",
+          "file_name": "Track 35.mp3",
+          "file_size_bytes": 8459169,
+          "sha256": "cd1dcbc7e05302719f638ece3d0d44ac90e00d983e8a58aed919c0d851940100",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 422.922,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "kaplan_premier_2016-test-06",
+      "kind": "listening-test",
+      "source_id": "kaplan_premier_2016",
+      "resource_id": "kaplan-ielts-premier-2016",
+      "source_title": "IELTS Premier with 8 Practice Tests — Third Edition",
+      "test_number": 6,
+      "title": "IELTS Premier with 8 Practice Tests — Third Edition · Academic Test 6 · Listening",
+      "pdf_filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+      "question_pdf_pages": "374–378",
+      "answer_key_pdf_pages": "502–505",
+      "audio_script_pdf_pages": [
+        412,
+        457
+      ],
+      "assets": [
+        {
+          "audio_id": "kaplan_premier_2016_test_06_section_1",
+          "archive_member": "Audio/Track 36.mp3",
+          "file_name": "Track 36.mp3",
+          "file_size_bytes": 6476475,
+          "sha256": "d3fae41238cc0b5c4e1c7cdf060bcbe3dcecc883985accbfa1e80a00d4cbbffe",
+          "section_number": 1,
+          "question_range": "1–10",
+          "duration_seconds": 323.788,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_06_section_2",
+          "archive_member": "Audio/Track 37.mp3",
+          "file_name": "Track 37.mp3",
+          "file_size_bytes": 8900638,
+          "sha256": "8455d24301311039b1b9467f7bb9ed4a9647dd1cf9dea26c0e8d7dc2450c435f",
+          "section_number": 2,
+          "question_range": "11–20",
+          "duration_seconds": 444.996,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_06_section_3",
+          "archive_member": "Audio/Track 38.mp3",
+          "file_name": "Track 38.mp3",
+          "file_size_bytes": 9601172,
+          "sha256": "cf90043aab44ef44906f2c7b4429c6343cfb89029fff3cddd214b0224152b5f8",
+          "section_number": 3,
+          "question_range": "21–30",
+          "duration_seconds": 480.026,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        },
+        {
+          "audio_id": "kaplan_premier_2016_test_06_section_4",
+          "archive_member": "Audio/Track 39.mp3",
+          "file_name": "Track 39.mp3",
+          "file_size_bytes": 8983185,
+          "sha256": "f5f9d24f08f531a77145a4b269edb2a1e2b9bcd38ae7f849f5ee11f70b3d6a6e",
+          "section_number": 4,
+          "question_range": "31–40",
+          "duration_seconds": 449.123,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "mapping_status": "track_reference_matched",
+          "audio_content_verification": "not_acoustically_verified"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-01-prompts",
+      "kind": "speaking-prompt-set",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 1,
+      "title": "Collins Practice Tests 2 · Test 1 · Speaking prompts",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_01_part_1",
+          "archive_member": "005 Test 1 Speaking Part 1.mp3",
+          "file_name": "005 Test 1 Speaking Part 1.mp3",
+          "file_size_bytes": 814823,
+          "sha256": null,
+          "part": 1,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 1 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_01_part_2",
+          "archive_member": "006 Test 1 Speaking Part 2.mp3",
+          "file_name": "006 Test 1 Speaking Part 2.mp3",
+          "file_size_bytes": 444093,
+          "sha256": null,
+          "part": 2,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 2 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_01_part_3",
+          "archive_member": "007 Test 1 Speaking Part 3.mp3",
+          "file_name": "007 Test 1 Speaking Part 3.mp3",
+          "file_size_bytes": 1020877,
+          "sha256": null,
+          "part": 3,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 3 prompt"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-01-model-answer",
+      "kind": "speaking-model-answer",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 1,
+      "title": "Collins Practice Tests 2 · Test 1 · Speaking model answer",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_01_model_answer",
+          "archive_member": "029 Test 1 Speaking Model answers.mp3",
+          "file_name": "029 Test 1 Speaking Model answers.mp3",
+          "file_size_bytes": 7967358,
+          "sha256": null,
+          "part": 0,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking model answer · audio reference"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-02-prompts",
+      "kind": "speaking-prompt-set",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 2,
+      "title": "Collins Practice Tests 2 · Test 2 · Speaking prompts",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_02_part_1",
+          "archive_member": "012 Test 2 Speaking Part 1.mp3",
+          "file_name": "012 Test 2 Speaking Part 1.mp3",
+          "file_size_bytes": 830705,
+          "sha256": null,
+          "part": 1,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 1 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_02_part_2",
+          "archive_member": "013 Test 2 Speaking Part 2.mp3",
+          "file_name": "013 Test 2 Speaking Part 2.mp3",
+          "file_size_bytes": 421105,
+          "sha256": null,
+          "part": 2,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 2 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_02_part_3",
+          "archive_member": "014 Test 2 Speaking Part 3.mp3",
+          "file_name": "014 Test 2 Speaking Part 3.mp3",
+          "file_size_bytes": 1032998,
+          "sha256": null,
+          "part": 3,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 3 prompt"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-02-model-answer",
+      "kind": "speaking-model-answer",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 2,
+      "title": "Collins Practice Tests 2 · Test 2 · Speaking model answer",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_02_model_answer",
+          "archive_member": "030 Test 2 Speaking Model answers.mp3",
+          "file_name": "030 Test 2 Speaking Model answers.mp3",
+          "file_size_bytes": 7053700,
+          "sha256": null,
+          "part": 0,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking model answer · audio reference"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-03-prompts",
+      "kind": "speaking-prompt-set",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 3,
+      "title": "Collins Practice Tests 2 · Test 3 · Speaking prompts",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_03_part_1",
+          "archive_member": "019 Test 3 Speaking Part 1.mp3",
+          "file_name": "019 Test 3 Speaking Part 1.mp3",
+          "file_size_bytes": 811897,
+          "sha256": null,
+          "part": 1,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 1 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_03_part_2",
+          "archive_member": "020 Test 3 Speaking Part 2.mp3",
+          "file_name": "020 Test 3 Speaking Part 2.mp3",
+          "file_size_bytes": 426539,
+          "sha256": null,
+          "part": 2,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 2 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_03_part_3",
+          "archive_member": "021 Test 3 Speaking Part 3.mp3",
+          "file_name": "021 Test 3 Speaking Part 3.mp3",
+          "file_size_bytes": 967796,
+          "sha256": null,
+          "part": 3,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 3 prompt"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-03-model-answer",
+      "kind": "speaking-model-answer",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 3,
+      "title": "Collins Practice Tests 2 · Test 3 · Speaking model answer",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_03_model_answer",
+          "archive_member": "031 Test 3 Speaking Model answers.mp3",
+          "file_name": "031 Test 3 Speaking Model answers.mp3",
+          "file_size_bytes": 7887528,
+          "sha256": null,
+          "part": 0,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking model answer · audio reference"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-04-prompts",
+      "kind": "speaking-prompt-set",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 4,
+      "title": "Collins Practice Tests 2 · Test 4 · Speaking prompts",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_04_part_1",
+          "archive_member": "026 Test 4 Speaking Part 1.mp3",
+          "file_name": "026 Test 4 Speaking Part 1.mp3",
+          "file_size_bytes": 897161,
+          "sha256": null,
+          "part": 1,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 1 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_04_part_2",
+          "archive_member": "027 Test 4 Speaking Part 2.mp3",
+          "file_name": "027 Test 4 Speaking Part 2.mp3",
+          "file_size_bytes": 421105,
+          "sha256": null,
+          "part": 2,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 2 prompt"
+        },
+        {
+          "audio_id": "collins_speaking_test_04_part_3",
+          "archive_member": "028 Test 4 Speaking Part 3.mp3",
+          "file_name": "028 Test 4 Speaking Part 3.mp3",
+          "file_size_bytes": 1101125,
+          "sha256": null,
+          "part": 3,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking Part 3 prompt"
+        }
+      ]
+    },
+    {
+      "pack_id": "collins-speaking-test-04-model-answer",
+      "kind": "speaking-model-answer",
+      "source_id": "collins_practice_tests_2",
+      "resource_id": "collins-practice-tests-2",
+      "source_title": "Collins Practice Tests for IELTS 2",
+      "test_number": 4,
+      "title": "Collins Practice Tests 2 · Test 4 · Speaking model answer",
+      "pdf_filename": "Collins ielts PTs2@EnglishReserve.pdf",
+      "question_pdf_pages": null,
+      "audio_script_pdf_pages": null,
+      "assets": [
+        {
+          "audio_id": "collins_speaking_test_04_model_answer",
+          "archive_member": "032 Test 4 Speaking Model answers.mp3",
+          "file_name": "032 Test 4 Speaking Model answers.mp3",
+          "file_size_bytes": 7017755,
+          "sha256": null,
+          "part": 0,
+          "mapping_status": "archive_member_name_and_size_matched",
+          "audio_content_verification": "not_acoustically_verified",
+          "task_type": "Speaking model answer · audio reference"
+        }
+      ]
+    }
+  ],
+  "weekly_rotation": [
+    {
+      "week": 1,
+      "checkpoint_id": "trainer2-test1",
+      "pack_id": "ielts_trainer_2_academic-test-01"
+    },
+    {
+      "week": 2,
+      "checkpoint_id": "collins-test1",
+      "pack_id": "collins_practice_tests_2-test-01"
+    },
+    {
+      "week": 3,
+      "checkpoint_id": "kaplan-test1",
+      "pack_id": "kaplan_premier_2016-test-01"
+    },
+    {
+      "week": 4,
+      "checkpoint_id": "trainer2-test2",
+      "pack_id": "ielts_trainer_2_academic-test-02"
+    },
+    {
+      "week": 5,
+      "checkpoint_id": "collins-test2",
+      "pack_id": "collins_practice_tests_2-test-02"
+    },
+    {
+      "week": 6,
+      "checkpoint_id": "kaplan-test2",
+      "pack_id": "kaplan_premier_2016-test-02"
+    },
+    {
+      "week": 7,
+      "checkpoint_id": "trainer2-test3",
+      "pack_id": "ielts_trainer_2_academic-test-03"
+    },
+    {
+      "week": 8,
+      "checkpoint_id": "collins-test3",
+      "pack_id": "collins_practice_tests_2-test-03"
+    },
+    {
+      "week": 9,
+      "checkpoint_id": "kaplan-test3",
+      "pack_id": "kaplan_premier_2016-test-03"
+    },
+    {
+      "week": 10,
+      "checkpoint_id": "trainer2-test4",
+      "pack_id": "ielts_trainer_2_academic-test-04"
+    },
+    {
+      "week": 11,
+      "checkpoint_id": "collins-test4",
+      "pack_id": "collins_practice_tests_2-test-04"
+    },
+    {
+      "week": 12,
+      "checkpoint_id": "kaplan-test4",
+      "pack_id": "kaplan_premier_2016-test-04"
+    }
+  ],
+  "limitations": [
+    "Hash/member identity verification does not prove the MP3 content is acoustically complete or matches every transcript word-for-word.",
+    "Speaking audio is indexed by archive filename and byte size only; individual SHA-256 values are not registered in the Stage94 crosswalk.",
+    "A user must extract RAR/ZIP files on their own device before selecting MP3 files in the app.",
+    "The app imports one selected test pack at a time into the existing local Stage60 IndexedDB library; available storage limits still apply."
+  ]
+}

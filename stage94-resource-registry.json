@@ -1,0 +1,957 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 94,
+  "stage_name": "Resource Registry & Audio Transcript Crosswalk",
+  "parent_release": "92.0.0-final-goat",
+  "baseline_stage": 93,
+  "created_date": "2026-11-23",
+  "purpose": "Register external IELTS practice-test sources and build a traceable transcript-to-audio map without importing or redistributing publisher source files.",
+  "protected_scope_inherited_from_stage93": [
+    "84-day curriculum and its existing source bridges",
+    "all existing Reading article vocabulary records and ordering",
+    "all 84 daily Listening MP3 assets and their manifest",
+    "19,000-entry canonical vocabulary index",
+    "existing Studios, progress, PWA, backup and deployment behavior"
+  ],
+  "source_files_policy": {
+    "source_materials_are_external": true,
+    "publisher_pdfs_and_audio_included_in_app_bundle": false,
+    "source_hashes_are_for_identity_and_integrity_only": true,
+    "mock_question_content_reproduction": "Not copied into this stage package. Stage 94 stores only source IDs, page locators, question ranges, archive-member references and technical metadata.",
+    "user_local_materials": "The user retains the original locally supplied source files; later import tooling must reference local/user-authorized materials rather than embed them into a public GitHub ZIP."
+  },
+  "resources": [
+    {
+      "source_id": "kaplan_premier_2016",
+      "display_name": "IELTS Premier with 8 Practice Tests — Third Edition (2016)",
+      "unused_audio_members": "Tracks 1–15 are preparatory/practice material, not the 6 full practice-test track sets.",
+      "notes": "The book includes six full Academic Listening/Reading tests. Practice Tests 1 and 2 also include separate General Training Reading/Writing material; only their Academic Reading modules are registered here.",
+      "pdf": {
+        "filename": "IELTS Premier with 8 Practice Tests - 2016.pdf",
+        "size_bytes": 49194388,
+        "sha256": "4b28f061261da848ff0fde655df29d31eeaf5a1b588651d07cbd5c670e894042",
+        "physical_pages": 508,
+        "registered_page_refs": {
+          "academic_tests": "250–389",
+          "answer_key": "460–506"
+        }
+      },
+      "audio_archive": {
+        "filename": "Audio.rar",
+        "size_bytes": 194075374,
+        "sha256": "6f78729ecc656397511fe292e366bbcdaf4d730c15df8e2b4ac1829c58a0625c",
+        "format": "RAR4",
+        "member_count": 39,
+        "mock_audio_members_registered": 24
+      },
+      "redistribution_policy": "Source PDFs/audio are external user-provided reference materials; not included in the public app bundle."
+    },
+    {
+      "source_id": "collins_practice_tests_2",
+      "display_name": "Collins Practice Tests for IELTS 2 (2015)",
+      "unused_audio_members": "Speaking Part 1–3 question tracks and four Speaking model-answer tracks are not Listening mock sections.",
+      "notes": "The PDF contents identify four complete Academic tests, plus separate General Training Reading/Writing tests. This registry uses the four Academic tests only. Collins PDF physical page count confirmed as 194; audio archive filename updated to the current user upload, SHA-256 unchanged from the previously registered archive.",
+      "pdf": {
+        "filename": "Collins ielts PTs2@EnglishReserve.pdf",
+        "size_bytes": 27543802,
+        "sha256": "d33412f5cd44b6a09113eeb2ad7f165c66994bf3aefdb85fc64d19a0a4628478",
+        "physical_pages": 194,
+        "registered_page_refs": {
+          "academic_tests": "32–114",
+          "answer_key": "176–178"
+        }
+      },
+      "audio_archive": {
+        "filename": "Collins Practice Tests for IELTS 2 @ieltsbank(2).rar",
+        "size_bytes": 153225698,
+        "sha256": "8035b182d9a6137f1ee8e4ba971ba9284c41858bdea7a05765777c94628975f8",
+        "format": "RAR4",
+        "member_count": 32,
+        "mock_audio_members_registered": 16
+      },
+      "redistribution_policy": "Source PDFs/audio are external user-provided reference materials; not included in the public app bundle."
+    },
+    {
+      "source_id": "ielts_trainer_2_academic",
+      "display_name": "IELTS Trainer 2 Academic — Six Practice Tests (Cambridge University Press & UCLES, 2019)",
+      "unused_audio_members": "TRACK 00, 01–04, 06, 08, 11, 13 and 15 are not the six full Exam Practice tests. TRACK 00 purpose remains unconfirmed.",
+      "notes": "The book clearly separates Training recordings from Exam Practice recordings. Mock crosswalk uses Exam Practice track numbers named in the audioscripts, not sequential file assumptions.",
+      "pdf": {
+        "filename": "IELTS_Trainer_2_Listning_and_Reading_Practice_Tests_Mergedc.pdf",
+        "size_bytes": 15272900,
+        "sha256": "994cf92a38ceede1ea2c29987b549041ab67362988bbfc53f5569a13f01443e5",
+        "physical_pages": 130,
+        "registered_page_refs": {
+          "listening_tests": "2–25",
+          "academic_reading_tests": "26–61",
+          "answer_key_and_explanations": "62–109",
+          "audio_scripts": "110–130"
+        }
+      },
+      "audio_archive": {
+        "filename": "Telegram Archive.zip",
+        "size_bytes": 134611499,
+        "sha256": "44968d674983fb06b17bb934f345d07e72f8f00b41fa35478c6714d223d32d67",
+        "format": "ZIP",
+        "member_count": 34,
+        "mock_audio_members_registered": 24
+      },
+      "redistribution_policy": "Source PDFs/audio are external user-provided reference materials; not included in the public app bundle."
+    }
+  ],
+  "academic_mock_candidates": [
+    {
+      "candidate_id": "kaplan_academic_test_01",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 1,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "250–256",
+        "audio_ids": [
+          "kaplan_premier_2016_test_01_section_1",
+          "kaplan_premier_2016_test_01_section_2",
+          "kaplan_premier_2016_test_01_section_3",
+          "kaplan_premier_2016_test_01_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1223.21,
+        "answer_key_pages": "460–463",
+        "duration_review_note": "Source audio totals 20.4 minutes across four tracks. This is shorter than the other registered test sets; it is a manual completeness/runtime review flag, not proof of missing audio. Do not label this source as a 30-minute native recording without review."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "257–266",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–14"
+          },
+          {
+            "passage": 2,
+            "questions": "15–27"
+          },
+          {
+            "passage": 3,
+            "questions": "28–40"
+          }
+        ],
+        "answer_key_pages": "460–463"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "kaplan_academic_test_02",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 2,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "284–291",
+        "audio_ids": [
+          "kaplan_premier_2016_test_02_section_1",
+          "kaplan_premier_2016_test_02_section_2",
+          "kaplan_premier_2016_test_02_section_3",
+          "kaplan_premier_2016_test_02_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1228.147,
+        "answer_key_pages": "471–474",
+        "duration_review_note": "Source audio totals 20.5 minutes across four tracks. This is shorter than the other registered test sets; it is a manual completeness/runtime review flag, not proof of missing audio. Do not label this source as a 30-minute native recording without review."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "292–301",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "471–474"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "kaplan_academic_test_03",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 3,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "316–321",
+        "audio_ids": [
+          "kaplan_premier_2016_test_03_section_1",
+          "kaplan_premier_2016_test_03_section_2",
+          "kaplan_premier_2016_test_03_section_3",
+          "kaplan_premier_2016_test_03_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1664.757,
+        "answer_key_pages": "481–486",
+        "duration_review_note": "Source audio totals 27.7 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "322–335",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–14"
+          },
+          {
+            "passage": 2,
+            "questions": "15–28"
+          },
+          {
+            "passage": 3,
+            "questions": "29–40"
+          }
+        ],
+        "answer_key_pages": "481–486"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "kaplan_academic_test_04",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 4,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "336–341",
+        "audio_ids": [
+          "kaplan_premier_2016_test_04_section_1",
+          "kaplan_premier_2016_test_04_section_2",
+          "kaplan_premier_2016_test_04_section_3",
+          "kaplan_premier_2016_test_04_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1503.034,
+        "answer_key_pages": "488–493",
+        "duration_review_note": "Source audio totals 25.1 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "342–350",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–27"
+          },
+          {
+            "passage": 3,
+            "questions": "28–40"
+          }
+        ],
+        "answer_key_pages": "488–493"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "kaplan_academic_test_05",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 5,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "354–358",
+        "audio_ids": [
+          "kaplan_premier_2016_test_05_section_1",
+          "kaplan_premier_2016_test_05_section_2",
+          "kaplan_premier_2016_test_05_section_3",
+          "kaplan_premier_2016_test_05_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1661.831,
+        "answer_key_pages": "495–500",
+        "duration_review_note": "Source audio totals 27.7 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "359–369",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–28"
+          },
+          {
+            "passage": 3,
+            "questions": "29–40"
+          }
+        ],
+        "answer_key_pages": "495–500"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "kaplan_academic_test_06",
+      "source_id": "kaplan_premier_2016",
+      "test_number": 6,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "374–378",
+        "audio_ids": [
+          "kaplan_premier_2016_test_06_section_1",
+          "kaplan_premier_2016_test_06_section_2",
+          "kaplan_premier_2016_test_06_section_3",
+          "kaplan_premier_2016_test_06_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1697.933,
+        "answer_key_pages": "502–505",
+        "duration_review_note": "Source audio totals 28.3 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "379–389",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "502–505"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "collins_academic_test_01",
+      "source_id": "collins_practice_tests_2",
+      "test_number": 1,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "32–39",
+        "audio_ids": [
+          "collins_practice_tests_2_test_01_section_1",
+          "collins_practice_tests_2_test_01_section_2",
+          "collins_practice_tests_2_test_01_section_3",
+          "collins_practice_tests_2_test_01_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1894.928,
+        "answer_key_pages": "176–178",
+        "duration_review_note": "Source audio totals 31.6 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "40–50",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–14"
+          },
+          {
+            "passage": 2,
+            "questions": "15–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "176–178"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "collins_academic_test_02",
+      "source_id": "collins_practice_tests_2",
+      "test_number": 2,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "54–60",
+        "audio_ids": [
+          "collins_practice_tests_2_test_02_section_1",
+          "collins_practice_tests_2_test_02_section_2",
+          "collins_practice_tests_2_test_02_section_3",
+          "collins_practice_tests_2_test_02_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1797.388,
+        "answer_key_pages": "176–178",
+        "duration_review_note": "Source audio totals 30.0 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "62–72",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "176–178"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "collins_academic_test_03",
+      "source_id": "collins_practice_tests_2",
+      "test_number": 3,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "74–82",
+        "audio_ids": [
+          "collins_practice_tests_2_test_03_section_1",
+          "collins_practice_tests_2_test_03_section_2",
+          "collins_practice_tests_2_test_03_section_3",
+          "collins_practice_tests_2_test_03_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1808.332,
+        "answer_key_pages": "176–178",
+        "duration_review_note": "Source audio totals 30.1 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "83–94",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–12"
+          },
+          {
+            "passage": 2,
+            "questions": "13–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "176–178"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "collins_academic_test_04",
+      "source_id": "collins_practice_tests_2",
+      "test_number": 4,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "96–100",
+        "audio_ids": [
+          "collins_practice_tests_2_test_04_section_1",
+          "collins_practice_tests_2_test_04_section_2",
+          "collins_practice_tests_2_test_04_section_3",
+          "collins_practice_tests_2_test_04_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1716.773,
+        "answer_key_pages": "176–178",
+        "duration_review_note": "Source audio totals 28.6 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "102–114",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "176–178"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_01",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 1,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "2–5",
+        "audio_script_pages": "110–114",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_01_section_1",
+          "ielts_trainer_2_academic_test_01_section_2",
+          "ielts_trainer_2_academic_test_01_section_3",
+          "ielts_trainer_2_academic_test_01_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1980.854,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 33.0 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "26–31",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_02",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 2,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "6–9",
+        "audio_script_pages": "115–118",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_02_section_1",
+          "ielts_trainer_2_academic_test_02_section_2",
+          "ielts_trainer_2_academic_test_02_section_3",
+          "ielts_trainer_2_academic_test_02_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1873.424,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 31.2 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "32–37",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_03",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 3,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "10–13",
+        "audio_script_pages": "119–120",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_03_section_1",
+          "ielts_trainer_2_academic_test_03_section_2",
+          "ielts_trainer_2_academic_test_03_section_3",
+          "ielts_trainer_2_academic_test_03_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1782.962,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 29.7 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "38–43",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_04",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 4,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "14–17",
+        "audio_script_pages": "121–122",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_04_section_1",
+          "ielts_trainer_2_academic_test_04_section_2",
+          "ielts_trainer_2_academic_test_04_section_3",
+          "ielts_trainer_2_academic_test_04_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1809.103,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 30.2 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "44–49",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_05",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 5,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "18–21",
+        "audio_script_pages": "123–126",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_05_section_1",
+          "ielts_trainer_2_academic_test_05_section_2",
+          "ielts_trainer_2_academic_test_05_section_3",
+          "ielts_trainer_2_academic_test_05_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1726.875,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 28.8 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "50–55",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    },
+    {
+      "candidate_id": "trainer2_academic_test_06",
+      "source_id": "ielts_trainer_2_academic",
+      "test_number": 6,
+      "test_type": "Academic",
+      "listening": {
+        "question_count": 40,
+        "section_question_ranges": [
+          "1–10",
+          "11–20",
+          "21–30",
+          "31–40"
+        ],
+        "pdf_pages": "22–25",
+        "audio_script_pages": "127–130",
+        "audio_ids": [
+          "ielts_trainer_2_academic_test_06_section_1",
+          "ielts_trainer_2_academic_test_06_section_2",
+          "ielts_trainer_2_academic_test_06_section_3",
+          "ielts_trainer_2_academic_test_06_section_4"
+        ],
+        "raw_audio_runtime_seconds": 1769.28,
+        "answer_key_pages": "62–109",
+        "duration_review_note": "Source audio totals 29.5 minutes across four tracks. This is raw media duration only; platform pauses/instructions are not included and no timing claim is inferred."
+      },
+      "reading": {
+        "question_count": 40,
+        "passage_count": 3,
+        "pdf_pages": "56–61",
+        "passages": [
+          {
+            "passage": 1,
+            "questions": "1–13"
+          },
+          {
+            "passage": 2,
+            "questions": "14–26"
+          },
+          {
+            "passage": 3,
+            "questions": "27–40"
+          }
+        ],
+        "answer_key_pages": "62–109"
+      },
+      "status": "candidate_verified_from_source_structure",
+      "open_checks": [
+        "Audio-to-transcript acoustic listening check",
+        "Final question/answer-key import validation"
+      ]
+    }
+  ],
+  "summary": {
+    "source_books": 3,
+    "academic_listening_candidates": 16,
+    "academic_reading_candidates": 16,
+    "listening_sections_mapped": 64,
+    "audio_assets_technically_probed": 64,
+    "selected_mock_track_counts": {
+      "kaplan_premier_2016": 24,
+      "collins_practice_tests_2": 16,
+      "ielts_trainer_2_academic": 24
+    },
+    "question_integrity_contract": {
+      "listening_total": 40,
+      "listening_sections": 4,
+      "questions_per_section": 10,
+      "reading_total": 40,
+      "reading_passages": 3
+    },
+    "not_yet_claimed": "No source audio has been declared acoustically verified; the file hashes and duration metadata confirm file integrity, not that every spoken word matches its script.",
+    "audio_duration_review": {
+      "kaplan_test_1_minutes": 20.4,
+      "kaplan_test_2_minutes": 20.5,
+      "flagged_for_manual_completeness_review": [
+        "kaplan_academic_test_01",
+        "kaplan_academic_test_02"
+      ],
+      "interpretation": "A duration difference is a review trigger only. It is not proof of truncation or evidence that a source test is invalid."
+    },
+    "full_audio_archive_member_count": 105,
+    "archive_member_classification": {
+      "kaplan_premier_2016": {
+        "mock_listening_sections": 24,
+        "preparatory_or_training": 15
+      },
+      "collins_practice_tests_2": {
+        "mock_listening_sections": 16,
+        "speaking_prompt": 12,
+        "speaking_model_answer": 4
+      },
+      "ielts_trainer_2_academic": {
+        "mock_listening_sections": 24,
+        "training_recording": 9,
+        "unclassified": 1
+      }
+    }
+  },
+  "audio_archive_inventory_ref": "data/stage94-audio-archive-inventory.json"
+}

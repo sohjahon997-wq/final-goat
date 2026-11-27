@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "68",
+  "title": "Academic IELTS Writing Task 2 — Source-led Masterclass",
+  "rights_policy": "Public package stores source metadata, concise paraphrased topic labels, page locators and original learning workflows only. It does not republish Cambridge prompts, candidate essays, full examiner comments or descriptor text. Learners open their own lawful PDF copy.",
+  "official_sources": {
+    "format": {
+      "title": "IELTS Academic Writing test format",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "verified_facts": [
+        "Task 2: respond to a point of view, argument or problem",
+        "At least 250 words",
+        "About 40 minutes recommended",
+        "Write connected prose, not notes or bullet points",
+        "Four assessment criteria: Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy",
+        "Task 2 contributes twice as much as Task 1 to the Writing score"
+      ]
+    },
+    "preparation": {
+      "title": "IELTS Writing test preparation resources",
+      "url": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+      "scope": "Official explanation of Task 2 task response and four marking criteria."
+    },
+    "band_descriptors": {
+      "title": "IELTS Writing Band Descriptors — Task 2",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "updated": "May 2023; check IELTS.org for updates",
+      "scope": "Public descriptor PDF; concise paraphrased anchors are included in the app. The original PDF is linked, not bundled."
+    },
+    "key_criteria": {
+      "title": "IELTS key assessment criteria",
+      "url": "https://ielts.org/cdn/Guides/ielts-key-assessment-criteria.pdf",
+      "scope": "Public criteria explanation; Task Response covers answering the prompt, developing ideas and supporting them."
+    },
+    "candidate_samples": {
+      "title": "IELTS Academic Writing — Sample candidate responses with band scores and examiner comments",
+      "url": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "scope": "Official examiner-calibration examples; the app stores only band labels, page locators and paraphrased learning observations, not candidate essays."
+    },
+    "sample_tasks": {
+      "title": "IELTS Academic sample test questions",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "scope": "Official sample-task hub; choose Academic Writing Task 2. This build does not claim to have embedded the interactive sample prompt."
+    }
+  },
+  "publisher_sources": [
+    {
+      "id": "CAM10_T1_TASK2_PDF32",
+      "source": "Cambridge IELTS 10",
+      "test": 1,
+      "printed_page": 31,
+      "pdf_page": 32,
+      "task_type": "two_part_opinion",
+      "label": "Children, early moral learning and discipline",
+      "short_summary": "A two-part prompt about the role and acceptable forms of punishment in teaching children right and wrong.",
+      "requirements": [
+        "Take a clear position on the statement about punishment and early learning.",
+        "Answer the separate question about what forms of discipline parents and teachers should be allowed to use."
+      ],
+      "status": "verified_in_user_pdf_image",
+      "first_seen_day": 2,
+      "reuse_policy": "First source exposure on Day 2; later sessions are review/retest/rewrite/mock, never described as unseen."
+    },
+    {
+      "id": "CAM10_T2_TASK2_PDF56",
+      "source": "Cambridge IELTS 10",
+      "test": 2,
+      "printed_page": 55,
+      "pdf_page": 56,
+      "task_type": "discussion",
+      "label": "University subject choice and future usefulness",
+      "short_summary": "A discussion prompt contrasting student freedom in subject choice with limiting study to subjects seen as useful for future work; an own opinion is also required.",
+      "requirements": [
+        "Explain both stated views fairly.",
+        "Give and maintain your own opinion."
+      ],
+      "status": "verified_in_user_pdf_image",
+      "first_seen_day": 4,
+      "reuse_policy": "First source exposure on Day 4; later sessions are review/retest/rewrite/mock, never described as unseen."
+    },
+    {
+      "id": "CAM10_T3_TASK2_PDF79",
+      "source": "Cambridge IELTS 10",
+      "test": 3,
+      "printed_page": 78,
+      "pdf_page": 79,
+      "task_type": "positive_negative_development",
+      "label": "Global similarity through access to the same products",
+      "short_summary": "An evaluation prompt about countries becoming more similar as consumers can buy the same products worldwide.",
+      "requirements": [
+        "Evaluate whether the development is positive or negative.",
+        "Make the overall judgement clear and support it with relevant reasons and examples."
+      ],
+      "status": "verified_in_user_pdf_image",
+      "first_seen_day": 5,
+      "reuse_policy": "First source exposure on Day 5; later sessions are review/retest/rewrite/mock, never described as unseen."
+    },
+    {
+      "id": "CAM10_T4_TASK2_PDF103",
+      "source": "Cambridge IELTS 10",
+      "test": 4,
+      "printed_page": 102,
+      "pdf_page": 103,
+      "task_type": "advantages_disadvantages",
+      "label": "Museum admission charges",
+      "short_summary": "An evaluation prompt about the advantages and disadvantages of charging visitors to enter museums, requiring an overall judgement.",
+      "requirements": [
+        "Consider advantages and disadvantages of charging admission.",
+        "Decide whether the advantages outweigh the disadvantages and justify that judgement."
+      ],
+      "status": "verified_in_user_pdf_image",
+      "first_seen_day": 12,
+      "reuse_policy": "First source exposure on Day 12; later sessions are review/retest/rewrite/mock, never described as unseen."
+    }
+  ],
+  "official_candidate_benchmarks": [
+    {
+      "id": "IELTS_OFFICIAL_TASK2_BAND55",
+      "band": "5.5",
+      "pdf_page": 4,
+      "task": "Task 2 candidate response 1",
+      "paraphrased_examiner_observations": [
+        "A clear position is given and relevant ideas are present.",
+        "Ideas need fuller development; the response is below the 250-word minimum.",
+        "Organisation generally progresses but paragraphing is not always logical.",
+        "Vocabulary attempts range but precision, spelling and word formation need work.",
+        "Sentence forms vary, but grammar error frequency limits the performance."
+      ],
+      "learning_use": "Identify why a clear position alone is insufficient when ideas are underdeveloped and the response is short."
+    },
+    {
+      "id": "IELTS_OFFICIAL_TASK2_BAND75",
+      "band": "7.5",
+      "pdf_page": 5,
+      "task": "Task 2 candidate response 2",
+      "paraphrased_examiner_observations": [
+        "A clear position is stated early and supported by developed ideas.",
+        "An alternative position is considered and rejected.",
+        "Ideas progress logically, though sequencers are overused in places.",
+        "Paragraphing works overall but some sections could be split more effectively.",
+        "Vocabulary range and softer qualification are strengths; spelling and word-form errors are rare.",
+        "Complex structures appear with frequent error-free sentences, though some errors and overly short sentences remain."
+      ],
+      "learning_use": "Find the strengths and remaining limitations in a strong response; Band 7.5 is not a universal template."
+    }
+  ],
+  "known_source_gaps": [
+    "Only four Cambridge IELTS 10 Task 2 prompts were verified in the uploaded PDF. Other essay categories are not invented or silently filled.",
+    "The uploaded Top Universitetlar Insho Tayyorgarligi PDF is about university admissions personal statements, not IELTS Academic Task 2 prompt material; it is not used as an IELTS question bank.",
+    "The official sample-task hub is linked as an extension, but its interactive prompt text is not copied into this package."
+  ]
+}

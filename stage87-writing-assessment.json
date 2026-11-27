@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "stage": 87,
+  "release": "87.0.0-writing-ai-assessment-bridge",
+  "title": "Writing AI Assessment · Examiner-style evidence bridge",
+  "exam_format": {
+    "test_type": "IELTS Academic Writing",
+    "total_minutes": 60,
+    "task1_minutes": 20,
+    "task1_min_words": 150,
+    "task2_minutes": 40,
+    "task2_min_words": 250,
+    "task2_weight": 2,
+    "criteria_per_task_weight_percent": 25,
+    "criterion_band_scale": "0–9 in 0.5 steps",
+    "source_checked": "2026-11-22"
+  },
+  "criteria": {
+    "task1": [
+      {
+        "id": "task_achievement",
+        "label": "Task Achievement",
+        "weight": 25,
+        "focus": "Visual ma’lumotni to‘liq, aniq va tegishli yoritish; overview va asosiy xususiyatlar; uydirma izoh kiritmaslik."
+      },
+      {
+        "id": "coherence_cohesion",
+        "label": "Coherence & Cohesion",
+        "weight": 25,
+        "focus": "Mantiqiy tartib, paragraf vazifasi, bog‘lanishning tabiiyligi va referens aniqligi."
+      },
+      {
+        "id": "lexical_resource",
+        "label": "Lexical Resource",
+        "weight": 25,
+        "focus": "Mos leksik diapazon, aniq so‘z tanlash, collocation va word formation."
+      },
+      {
+        "id": "grammatical_range_accuracy",
+        "label": "Grammatical Range & Accuracy",
+        "weight": 25,
+        "focus": "Gap tuzilmalari diapazoni va aniqlik; xatolarning o‘qishga ta’siri."
+      }
+    ],
+    "task2": [
+      {
+        "id": "task_response",
+        "label": "Task Response",
+        "weight": 25,
+        "focus": "Savolning barcha qismlariga javob, aniq pozitsiya, rivojlantirilgan va tegishli dalilli fikrlar."
+      },
+      {
+        "id": "coherence_cohesion",
+        "label": "Coherence & Cohesion",
+        "weight": 25,
+        "focus": "Mantiqiy argument yo‘li, paragraf tuzilishi va tabiiy bog‘lanish."
+      },
+      {
+        "id": "lexical_resource",
+        "label": "Lexical Resource",
+        "weight": 25,
+        "focus": "Aniq, mos va takrorlanishi nazorat qilingan leksika; collocation va word formation."
+      },
+      {
+        "id": "grammatical_range_accuracy",
+        "label": "Grammatical Range & Accuracy",
+        "weight": 25,
+        "focus": "Turli gap tuzilmalari va grammatik aniqlik."
+      }
+    ]
+  },
+  "assessment_workflow": [
+    "Confirm task type and exact prompt/visual brief.",
+    "Paste the current complete draft from Writing Studio.",
+    "Build a source-grounded assessment prompt and copy it to an AI tool chosen by the learner.",
+    "Paste the AI response as JSON; validate all four criterion scores.",
+    "Require criterion-level quotes that occur verbatim in the draft.",
+    "Calculate a transparent four-criterion mean and (when both tasks exist) 1:2 Task 1/Task 2 weighted practice projection.",
+    "Save the result locally and rewrite the three highest-priority issues."
+  ],
+  "validation": {
+    "criterion_score_min": 0,
+    "criterion_score_max": 9,
+    "step": 0.5,
+    "evidence_quote_required": true,
+    "quote_must_appear_in_draft": true,
+    "reason_min_chars": 18,
+    "next_step_min_chars": 12,
+    "confidence_values": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "overall_from_ai_ignored": true,
+    "ai_overall_score_accepted": false
+  },
+  "guardrails": {
+    "not_official_examiner_score": true,
+    "no_guaranteed_band": true,
+    "no_auto_network_upload": true,
+    "learner_copies_prompt_manually": true,
+    "personal_information_warning": true,
+    "underlength_is_flagged_not_blocking_practice": true,
+    "task_prompt_required_for_task_response_review": true,
+    "visual_brief_required_for_task1_review": true,
+    "do_not_rewrite_candidate_essay": true
+  },
+  "official_sources": [
+    {
+      "title": "IELTS Academic Writing test format",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "role": "60 min; Task 1 150/20; Task 2 250/40; Task 2 double weight; criteria."
+    },
+    {
+      "title": "IELTS Writing Band Descriptors (public version)",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "role": "Public criterion descriptors; short paraphrase only in app."
+    },
+    {
+      "title": "IELTS Writing Key Assessment Criteria",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-key-assessment-criteria.pdf",
+      "role": "Criterion framework."
+    },
+    {
+      "title": "IELTS Writing test preparation resources",
+      "url": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources/",
+      "role": "Official preparation guidance."
+    }
+  ],
+  "prompt_contract": {
+    "format": "JSON",
+    "required_root": [
+      "task",
+      "confidence",
+      "criteria",
+      "summary",
+      "priorities"
+    ],
+    "criterion_fields": [
+      "band",
+      "evidence_quote",
+      "reason",
+      "next_step"
+    ],
+    "note": "Use public band descriptors by paraphrase; no descriptor passage or sample answer should be reproduced."
+  },
+  "data_link": "./data/stage86-writing-studio.json"
+}

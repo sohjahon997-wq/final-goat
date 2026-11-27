@@ -1,0 +1,52 @@
+{
+  "stage": 115,
+  "schema_version": 1,
+  "release": "115.0.0-vocabulary-intelligence",
+  "title": "Vocabulary Intelligence",
+  "source_policy": {
+    "use_existing_learner_sources": true,
+    "bundle_full_awl_source": false,
+    "bundle_full_pearson_acl_source": false,
+    "bundle_collins_book_content": false,
+    "definitions_or_examples_generated_from_missing_source_data": false,
+    "local_import_only": true
+  },
+  "awl": {
+    "expectedFamilies": 570,
+    "sublistDistribution": [60, 60, 60, 60, 60, 60, 60, 60, 60, 30],
+    "acceptedImportFormats": ["csv", "txt", "json"],
+    "maxImportBytes": 2097152,
+    "sourceAuthentication": "not-performed-by-shape-validation"
+  },
+  "acl": {
+    "expectedEntries": 2469,
+    "categories": [
+      { "id": "adj-n", "count": 1773 },
+      { "id": "v-n", "count": 310 },
+      { "id": "adv-adj", "count": 124 },
+      { "id": "adv-vpp", "count": 124 },
+      { "id": "n-n", "count": 62 },
+      { "id": "v-adj", "count": 30 },
+      { "id": "v-adv", "count": 29 },
+      { "id": "adv-v", "count": 17 }
+    ],
+    "acceptedImportFormats": ["layout-text", "csv", "json"],
+    "recognitionAndApplicationSeparate": true,
+    "officialIeltsList": false
+  },
+  "collins": {
+    "unitLocatorCount": 20,
+    "publisherContentBundled": false
+  },
+  "scheduler": {
+    "runtime": "stage89-fsrs6",
+    "recognitionCardPrefix": "awl:",
+    "applicationCardSuffix": ":application",
+    "createSecondScheduler": false
+  },
+  "privacy": {
+    "automaticUpload": false,
+    "essayOrSentenceUpload": false,
+    "learnerSourceRowsRemainLocal": true
+  }
+}

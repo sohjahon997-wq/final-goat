@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "stage": 70,
+  "release": "70.0.0-reading-intelligence",
+  "title": "Reading Intelligence 2.0",
+  "test_format": {
+    "test": "IELTS Academic Reading",
+    "minutes": 60,
+    "questions": 40,
+    "sections": 3,
+    "note": "Official format facts. The 60-minute timer in the app is a practice aid, not an official test interface or a band-score predictor."
+  },
+  "question_types": [
+    {
+      "id": "multiple_choice",
+      "number": 1,
+      "name": "Multiple choice",
+      "uzbek": "Ko‘p variantli savol",
+      "skill": "main idea and detail",
+      "steps": ["Savol nimani so‘rayotganini bir jumlada aniqlang.", "Savoldagi asosiy tushunchalarni matndagi ma’nodosh ifodalar bilan bog‘lang.", "Relevant joyni topgach, faqat bitta gapni emas, oldingi-keyingi kontekstni o‘qing.", "Har bir variantni dalil bilan tekshiring; matnda tilga olingan, ammo savolga javob bermaydigan variantni rad eting."],
+      "trap": "Matnda aynan uchragan so‘z borligi variantni avtomatik to‘g‘ri qilmaydi.",
+      "proof": "Tanlangan variantni qo‘llab-quvvatlaydigan aniq gap yoki gaplar bo‘lishi kerak.",
+      "official_note": "Savollar ko‘pincha matndagi axborot tartibiga mos keladi; bir nechta javob talab qilingan bo‘lsa, ko‘rsatmani tekshiring."
+    },
+    {
+      "id": "true_false_not_given",
+      "number": 2,
+      "name": "Identifying information: True / False / Not Given",
+      "uzbek": "Fakt bo‘yicha T / F / NG",
+      "skill": "specific information and contradiction",
+      "steps": ["Statement ichidagi subject, claim, quantity, time va comparison qismlarini ajrating.", "Har bir qismni matndan qidiring; sinonim va parafrazlarni ham hisobga oling.", "Matn statement bilan mos bo‘lsa TRUE, zid bo‘lsa FALSE deb belgilang.", "Na tasdiq, na inkor uchun yetarli dalil bo‘lsa NOT GIVEN tanlang."],
+      "trap": "Umumiy bilim, mantiqiy taxmin yoki mavzuga oid tashqi fakt matndagi dalil o‘rnini bosa olmaydi.",
+      "proof": "TRUE uchun mos dalil; FALSE uchun bevosita zid dalil; NOT GIVEN uchun kerakli claim matnda aniqlanmagan bo‘lishi kerak.",
+      "official_note": "False — contradiction; Not Given — neither agrees nor contradicts."
+    },
+    {
+      "id": "yes_no_not_given",
+      "number": 3,
+      "name": "Identifying writer’s views: Yes / No / Not Given",
+      "uzbek": "Muallif pozitsiyasi bo‘yicha Y / N / NG",
+      "skill": "writer opinion, claim and stance",
+      "steps": ["Statement faktni so‘rayaptimi yoki muallifning qarashini — farqlang.", "Muallifning o‘z pozitsiyasini bildirgan joyni toping; boshqa olim yoki shaxs fikrini muallif fikri bilan aralashtirmang.", "Muallif qarashi statement bilan mos bo‘lsa YES, zid bo‘lsa NO deb belgilang.", "Muallif pozitsiyasi haqida matn yetarli ma’lumot bermasa NOT GIVEN tanlang."],
+      "trap": "Matnda keltirilgan qarama-qarshi fikr muallifning o‘z fikri bo‘lishi shart emas.",
+      "proof": "Muallifning pozitsiyasini ko‘rsatuvchi signal yoki aniq parafrazni yozing.",
+      "official_note": "Bu tur writer’s views/claims ni tekshiradi; T/F/NG bilan bir xil referent emas."
+    },
+    {
+      "id": "matching_information",
+      "number": 4,
+      "name": "Matching information",
+      "uzbek": "Ma’lumotni paragraf bilan moslashtirish",
+      "skill": "targeted scanning and locating details",
+      "steps": ["Har bir itemdan noyob signalni ajrating: sabab, misol, taqqoslash, izoh, natija.", "Paragraflarni tez ko‘zdan kechirib, mos mavzu yoki signal bor joyni belgilang.", "Mos joyni topgach, dalilning butun mazmunini o‘qing.", "Ko‘rsatmada qayta ishlatishga ruxsat bor-yo‘qligini tekshiring."],
+      "trap": "Paragraf mavzusi bilan item so‘rayotgan aniq ma’lumot bir xil bo‘lmasligi mumkin.",
+      "proof": "Har bir moslik uchun paragraf harfi va aynan qaysi mazmun mosligini qayd eting.",
+      "official_note": "Bu Matching Headings emas: bunda asosiy g‘oyadan ko‘ra maxsus ma’lumot topiladi."
+    },
+    {
+      "id": "matching_headings",
+      "number": 5,
+      "name": "Matching headings",
+      "uzbek": "Paragrafning asosiy g‘oyasini topish",
+      "skill": "paragraph gist and main idea",
+      "steps": ["Har paragrafning vazifasini bir necha so‘z bilan yozing.", "Birinchi va oxirgi gap bilan cheklanmay, paragrafning butun mantiqiy yo‘nalishini tekshiring.", "Heading bilan misol yoki bitta detalni emas, umumiy markaziy fikrni solishtiring.", "Mos headingni qo‘llang va chalg‘ituvchi ortiqcha headinglarni chiqarib tashlang."],
+      "trap": "Paragrafda ko‘p ko‘ringan bir so‘z ko‘pincha faqat supporting detail bo‘ladi.",
+      "proof": "Heading paragrafdagi asosiy fikrni qamrab olishi, faqat bitta jumlaga yopishib qolmasligi kerak.",
+      "official_note": "IELTS rasmiy formatida headinglar soni paragraflardan ko‘proq bo‘ladi va heading qayta ishlatilmaydi."
+    },
+    {
+      "id": "matching_features",
+      "number": 6,
+      "name": "Matching features",
+      "uzbek": "Shaxs, nazariya yoki xususiyatlarni moslashtirish",
+      "skill": "relationships and attribution",
+      "steps": ["Options ro‘yxatidagi shaxslar, davrlar yoki guruhlarni ajrating.", "Har itemda kim/nima va qanday claim bog‘langanini aniqlang.", "Matndan attribution va munosabatni tekshiring; yonma-yon kelgan ismga qarab taxmin qilmang.", "Option qayta ishlatilishi mumkinligi haqidagi ko‘rsatmani o‘qing."],
+      "trap": "Bir paragrafda bir nechta shaxs tilga olinishi mumkin; fikr egasini chalkashtirmang.",
+      "proof": "Ism yoki option + unga bog‘langan aniq harakat/fikrni dalil bilan yozing.",
+      "official_note": "Ba’zi variantlar ishlatilmasligi, ayrimlari esa ko‘rsatmaga qarab takror ishlatilishi mumkin."
+    },
+    {
+      "id": "matching_sentence_endings",
+      "number": 7,
+      "name": "Matching sentence endings",
+      "uzbek": "Gap boshini mos yakun bilan tugatish",
+      "skill": "logical relation and sentence meaning",
+      "steps": ["Gap boshi nimani kutayotganini aniqlang: sabab, natija, maqsad, qarama-qarshilik yoki tavsif.", "Matndagi asosiy fikrni toping va uni o‘z so‘zingiz bilan qisqa ayting.", "Yakunlarni faqat grammatik jihatdan emas, ma’no va mantiq bo‘yicha ham solishtiring.", "Ortiqcha variantlarni dalil bilan chiqarib tashlang."],
+      "trap": "Grammatik jihatdan to‘g‘ri ko‘ringan yakun mazmunan noto‘g‘ri bo‘lishi mumkin.",
+      "proof": "To‘liq gapning ma’nosi matndagi claimga teng bo‘lishi kerak.",
+      "official_note": "Gap boshlari matndagi axborot tartibiga mos keladi; yakunlar ro‘yxatida ortiqcha variantlar bor."
+    },
+    {
+      "id": "sentence_completion",
+      "number": 8,
+      "name": "Sentence completion",
+      "uzbek": "Gapdagi bo‘sh joyni to‘ldirish",
+      "skill": "specific detail, grammar and word-limit control",
+      "steps": ["Ko‘rsatmadagi maksimal so‘z yoki raqam sonini belgilang.", "Bo‘sh joyga qanday so‘z turkumi va grammatik shakl kerakligini oldindan taxmin qiling.", "Savoldagi parafraz orqali kerakli joyni toping.", "Javobni matndan oling va word limitga mosligini qayta sanang."],
+      "trap": "Ma’nodosh so‘z yozish yoki qo‘shimcha izoh qo‘shish talab qilinmagan bo‘lsa, javob matndagi shaklga mos kelmasligi mumkin.",
+      "proof": "Javob manbadagi so‘z(lar) va gap grammatikasiga mos bo‘lishi kerak.",
+      "official_note": "Savollar odatda matndagi axborot tartibida keladi; word limit qat’iy."
+    },
+    {
+      "id": "summary_note_table_flow",
+      "number": 9,
+      "name": "Summary / note / table / flow-chart completion",
+      "uzbek": "Xulosa, qayd, jadval yoki jarayon sxemasini to‘ldirish",
+      "skill": "local passage understanding and word class",
+      "steps": ["Topshiriq butun matnmi yoki ma’lum bo‘limmi — aniqlang.", "Bo‘sh joyning grammatik vazifasini taxmin qiling: noun, verb, adjective, number va hokazo.", "Bir bo‘limga tegishli javoblarni shu joy atrofidan izlang; javob tartibi savol tartibiga mos keladi deb o‘ylamang.", "Variantlardan tanlash yoki matndan so‘z olish talabini va word limitni tekshiring."],
+      "trap": "Javoblar ko‘pincha bitta lokal bo‘limdan keladi, lekin savollar tartibi matn tartibiga mos bo‘lishi shart emas.",
+      "proof": "Har bir javob bo‘sh joyning ma’nosi, grammatikasi va ko‘rsatmasiga mos bo‘lishi kerak.",
+      "official_note": "Summary, notes, table va flow chart bitta rasmiy guruh sifatida yoritiladi."
+    },
+    {
+      "id": "diagram_label_completion",
+      "number": 10,
+      "name": "Diagram label completion",
+      "uzbek": "Diagramma qismlarini nomlash",
+      "skill": "spatial relation and detailed description",
+      "steps": ["Diagrammadagi yo‘nalish, qismlar va bo‘sh joylarni ko‘zdan kechiring.", "Matnda shu obyekt yoki jarayon ta’riflangan bo‘limni toping.", "Joylashuv, ketma-ketlik va funksiyani matn bilan diagrammada bog‘lang.", "Word limit va aynan label uchun talab qilingan so‘z turini tekshiring."],
+      "trap": "Diagrammadagi vizual yaqinlik matndagi ketma-ketlik yoki sabab munosabatini anglatmasligi mumkin.",
+      "proof": "Javob diagrammadagi joyga mos va matndagi ta’rif bilan asoslangan bo‘lishi kerak.",
+      "official_note": "Javoblar matn tartibida kelmasligi mumkin; ko‘pincha bir bo‘limdan olinadi."
+    },
+    {
+      "id": "short_answer",
+      "number": 11,
+      "name": "Short-answer questions",
+      "uzbek": "Qisqa javobli savollar",
+      "skill": "factual detail and precise extraction",
+      "steps": ["What / who / when / where / how many kabi so‘roq markazini ajrating.", "Kalit tushunchaning parafrazini aniqlab, matndagi aniq detalga boring.", "Javobni matndagi so‘z yoki raqamdan tuzing.", "Ortiqcha so‘z qo‘shmasdan word limitni tekshiring."],
+      "trap": "Keng izoh yozish aniq javob va word limit talabini buzishi mumkin.",
+      "proof": "Javob matndagi faktni bevosita ifodalashi va limitga sig‘ishi kerak.",
+      "official_note": "Rasmiy yo‘riqnomada javoblar matndan olinishi va word limitga rioya qilinishi aytiladi."
+    }
+  ],
+  "skill_ratings": [
+    {"id":"gist","label":"Main idea / gist", "uzbek":"Paragraf asosiy g‘oyasi", "maps_to":"P"},
+    {"id":"paraphrase","label":"Paraphrase recognition", "uzbek":"Parafrazni tanish", "maps_to":"P"},
+    {"id":"evidence","label":"Evidence discipline", "uzbek":"Dalilga tayanish", "maps_to":"T"},
+    {"id":"vocabulary","label":"Vocabulary in context", "uzbek":"Kontekstdagi lug‘at", "maps_to":"L"},
+    {"id":"pace","label":"Reading pace", "uzbek":"O‘qish tezligi va vaqt", "maps_to":"V"},
+    {"id":"instructions","label":"Instructions / word limits", "uzbek":"Ko‘rsatma va word limit", "maps_to":"X"}
+  ],
+  "error_repair": [
+    {"code":"L", "name":"Vocabulary / lexical meaning", "priority":"Read around the word, identify its grammatical role, then record a collocation and your own example."},
+    {"code":"P", "name":"Paraphrase recognition", "priority":"Build a three-column chain: question idea → text expression → exact evidence location."},
+    {"code":"T", "name":"Distractor / evidence trap", "priority":"Separate supported, contradicted and unstated claims; reject options that merely repeat a familiar word."},
+    {"code":"V", "name":"Time / pacing", "priority":"Use a quick gist pass, targeted scanning, then close reading only where the task needs evidence."},
+    {"code":"F", "name":"Question format", "priority":"Name the task type first and follow its rules: order, reuse, option count and answer form."},
+    {"code":"X", "name":"Instructions / word limit", "priority":"Mark the word limit before solving and count the final answer before submitting."}
+  ],
+  "study_cycle": [
+    {"step":1, "title":"Preview", "minutes":"1–2", "action":"Title, section layout, paragraph count and task instructionsni ko‘zdan kechir; matnni hali chuqur o‘qima."},
+    {"step":2, "title":"Locate", "minutes":"3–5", "action":"Savol markazidagi g‘oyani parafrazga aylantir va ehtimoliy paragraf yoki lokal bo‘limni top."},
+    {"step":3, "title":"Prove", "minutes":"As needed", "action":"Javobni qo‘llaydigan yoki unga zid bo‘lgan aniq matn dalilini top; tashqi bilim bilan to‘ldirma."},
+    {"step":4, "title":"Review", "minutes":"2–4", "action":"Xatoni L/P/T/V/F/X bo‘yicha tasnifla, sababini yoz va keyingi sessiya uchun bitta aniq tuzatish tanla."}
+  ],
+  "source_basis": [
+    {"title":"IELTS Academic: Reading test format", "url":"https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading/", "accessed":"2026-11-21", "note":"Official test duration, question count, section count and task-type definitions."},
+    {"title":"IELTS Academic sample test questions", "url":"https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test", "accessed":"2026-11-21", "note":"Official sample task types and preparation material."}
+  ],
+  "rights_and_limits": {
+    "copyrighted_questions_included": false,
+    "publisher_answer_keys_included": false,
+    "source_text_reproduced": false,
+    "notes": "Original strategy coaching and learner-entered evidence only. Published passages, question wording and answer keys remain in the learner's lawful copy."
+  }
+}

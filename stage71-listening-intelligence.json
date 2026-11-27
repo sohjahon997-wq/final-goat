@@ -1,0 +1,2888 @@
+{
+  "schema_version": 1,
+  "stage": 71,
+  "release": "71.0.0-listening-intelligence",
+  "title": "Listening Authentic Intelligence 2.0",
+  "purpose": "Stage 60 ustiga qo‘shiladigan adaptive diagnostic, official question-type playbook, review logging and 84-day audio index. Existing tracks are original synthetic-voice study material, not official IELTS recordings or a complete mock test.",
+  "official_test_format": {
+    "approximate_minutes": 30,
+    "parts": [
+      {
+        "part": 1,
+        "context": "Everyday social context",
+        "speakers": "Two speakers",
+        "focus": "Conversation; practical arrangements and factual details"
+      },
+      {
+        "part": 2,
+        "context": "Everyday social context",
+        "speakers": "One main speaker",
+        "focus": "A talk about local facilities, services or events"
+      },
+      {
+        "part": 3,
+        "context": "Education or training context",
+        "speakers": "Two main speakers (sometimes guided by a tutor)",
+        "focus": "Discussion about study, research or training"
+      },
+      {
+        "part": 4,
+        "context": "Academic context",
+        "speakers": "One main speaker",
+        "focus": "An extended academic talk or lecture"
+      }
+    ],
+    "questions": 40,
+    "marks_per_question": 1,
+    "recordings_played_once": true,
+    "question_order_follows_recording": true,
+    "accents": [
+      "British",
+      "Australian",
+      "New Zealand",
+      "North American"
+    ],
+    "note": "Official test structure is shared by Academic and General Training Listening. Current test-day review/transfer instructions depend on delivery mode and should be read from the candidate's own test instructions."
+  },
+  "question_types": [
+    {
+      "id": "multiple_choice",
+      "name": "Multiple choice",
+      "official_label": "Multiple choice",
+      "group": "Selection",
+      "steps": [
+        "Savolning asosiy talabini va nechta javob belgilash kerakligini tekshir.",
+        "Variantlardagi farqni 1–3 kalit tushunchaga qisqartir; javobni oldindan taxmin qil.",
+        "Audio davomida variantdagi aynan bir xil so‘z emas, ma’no/parafrazni kuzat.",
+        "Correction cue (but, actually, rather, instead) eshitilsa yakuniy fikrni kut.",
+        "Tanlangan variant savolning barcha shartlariga mosligini tekshir."
+      ],
+      "trap": "Birinchi aytilgan raqam yoki variantni javob deb qabul qilish; speaker keyin fikrini tuzatishi mumkin.",
+      "proof": "To‘g‘ri variantni qo‘llaydigan aniq audio g‘oya yoki gapni qayd et; chalg‘ituvchi variant nima uchun mos emasligini tushuntir."
+    },
+    {
+      "id": "matching",
+      "name": "Matching",
+      "official_label": "Matching",
+      "group": "Selection",
+      "steps": [
+        "Variantlar ro‘yxatini audio boshlanishidan oldin ko‘zdan kechir.",
+        "Har bir variant uchun farqlovchi belgi yoki sinonim yoz.",
+        "Speaker, joy, vaqt yoki sabablar kimga tegishli ekanini kuzat.",
+        "Bitta javobga shoshilma; keyingi gapda moslik aniqlashishi mumkin.",
+        "Instruksiyaga ko‘ra variant qayta ishlatilishi mumkinmi, tekshir."
+      ],
+      "trap": "Variant harfi va mazmunini chalkashtirish yoki qayta ishlatish qoidasi bor deb taxmin qilish.",
+      "proof": "Har bir juftlik uchun audio dalili va boshqa variantlardan farqini yoz."
+    },
+    {
+      "id": "map_plan_diagram",
+      "name": "Plan / map / diagram labelling",
+      "official_label": "Plan, map and diagram labelling",
+      "group": "Spatial",
+      "steps": [
+        "Xaritadagi boshlang‘ich nuqta, north arrow va asosiy belgilarga qarab ol.",
+        "Chap/o‘ng, qarama-qarshi, yonida, kesishma va yo‘nalish iboralarini oldindan esla.",
+        "Audio yo‘nalishini xarita ustida kuzat; nuqtadan nuqtaga o‘t.",
+        "Landmark nomlari o‘zgarsa yoki speaker o‘zini tuzatsa, yangi yo‘nalishga moslash.",
+        "Javob joyi va yozuv shaklini savoldagi label bilan moslashtir."
+      ],
+      "trap": "Xaritani aylantirib yuborish yoki ‘left/right’ni speaker nuqtayi nazaridan emas, o‘quvchi nuqtayi nazaridan olish.",
+      "proof": "Boshlang‘ich landmark va keyingi yo‘nalish ketma-ketligini qayd et."
+    },
+    {
+      "id": "form_completion",
+      "name": "Form completion",
+      "official_label": "Form completion",
+      "group": "Completion",
+      "steps": [
+        "Bo‘sh joyga ism, sana, manzil, telefon, narx yoki boshqa ma’lumot kerakligini bashorat qil.",
+        "Ism va joy nomlari uchun harfma-harf spelling signallarini tingla.",
+        "Raqamlar, sana formati, birliklar va singular/plural’ga e’tibor ber.",
+        "Javobni audio aytgan shaklda yoz; word limitni buzma.",
+        "Oxirida imlo, raqam va javob sonini tekshir."
+      ],
+      "trap": "O‘xshash harf/raqamlarni adashtirish yoki kerakli birlikni tashlab ketish.",
+      "proof": "Javob turi, spelling va audio dalili mosligini tekshir."
+    },
+    {
+      "id": "note_completion",
+      "name": "Note completion",
+      "official_label": "Note completion",
+      "group": "Completion",
+      "steps": [
+        "Sarlavha va bullet tuzilmasidan mavzu hamda mantiqiy ketma-ketlikni aniqlab ol.",
+        "Har bo‘sh joyning grammatik vazifasini taxmin qil.",
+        "Audio signposting (first, in contrast, as a result) orqali bo‘limlar almashishini kuzat.",
+        "Savol matnidagi g‘oya audio’da parafraz bilan kelishini kut.",
+        "Faqat yetarli va grammatik jihatdan mos so‘zlarni yoz."
+      ],
+      "trap": "Eshitilgan uzun gapni ko‘chirib, word limitdan oshib ketish.",
+      "proof": "Javobning mazmuni va gapdagi grammatik vazifasi mosligini tekshir."
+    },
+    {
+      "id": "table_completion",
+      "name": "Table completion",
+      "official_label": "Table completion",
+      "group": "Completion",
+      "steps": [
+        "Ustun nomlari va qatorlarni o‘qib, ma’lumot qanday taqqoslanishini tushun.",
+        "Har katak uchun kerakli qiymat turini (vaqt, miqdor, joy, sabab) oldindan taxmin qil.",
+        "Audio’dagi o‘zgarish va qarama-qarshiliklarni kuzat.",
+        "Bir xil birlik va formatdan foydalan; decimal, sana va birliklarni tekshir.",
+        "Javob to‘g‘ri qator va ustunga tushganini tekshir."
+      ],
+      "trap": "To‘g‘ri ma’lumotni qo‘shni qator yoki ustunga yozib qo‘yish.",
+      "proof": "Qator sarlavhasi + ustun sarlavhasi + audio dalilini birgalikda tekshir."
+    },
+    {
+      "id": "flow_chart_completion",
+      "name": "Flow-chart completion",
+      "official_label": "Flow-chart completion",
+      "group": "Sequence",
+      "steps": [
+        "Bosqichlar va strelkalar yo‘nalishini ko‘zdan kechir.",
+        "Process marker’larni tingla: initially, next, after that, finally.",
+        "Har bosqichdagi amal, sabab yoki natijani farqlab ol.",
+        "Audio’da qayta tartib yoki istisno bo‘lsa, diagramma ketma-ketligini moslashtir.",
+        "Javob grammatik jihatdan bosqich matniga mosligini tekshir."
+      ],
+      "trap": "Bosqichlar ketma-ketligini audio tartibidan oldin taxmin qilib qo‘yish.",
+      "proof": "Har bir javob oldingi va keyingi bosqich bilan mantiqan bog‘lanishini ko‘rsat."
+    },
+    {
+      "id": "summary_completion",
+      "name": "Summary completion",
+      "official_label": "Summary completion",
+      "group": "Completion",
+      "steps": [
+        "Summary’ni tez o‘qib asosiy mavzu va bo‘limlarni tushun.",
+        "Bo‘sh joyga qaysi so‘z turkumi yoki ma’no kerakligini aniqlab ol.",
+        "Parafraz signallarini tingla; bir xil so‘z aynan takrorlanmasligi mumkin.",
+        "Javobni audio’dan aniq ol va ko‘rsatmadagi word limitga amal qil.",
+        "Summary butun matn mazmuniga mos tushishini qayta o‘qi."
+      ],
+      "trap": "Faqat bitta kalit so‘zga yopishib, gapning umumiy ma’nosini yo‘qotish.",
+      "proof": "Javob bilan summary’dagi to‘liq gap grammatik va mazmunan mosligini tekshir."
+    },
+    {
+      "id": "sentence_completion",
+      "name": "Sentence completion",
+      "official_label": "Sentence completion",
+      "group": "Completion",
+      "steps": [
+        "Gapni oldindan o‘qib bo‘sh joyning grammatik vazifasini taxmin qil.",
+        "Gapning mantiqiy yo‘nalishi va ehtimoliy javob turini aniqlab ol.",
+        "Audio’dan mos ma’noni tingla; savoldagi parafrazni tanib ol.",
+        "Keraksiz so‘z qo‘shma; ko‘rsatmada so‘ralgan shaklni saqla.",
+        "Javobni to‘liq gap ichida o‘qib, grammatik mosligini tekshir."
+      ],
+      "trap": "Audio’dagi to‘g‘ri faktni topib, gapga grammatik mos kelmaydigan shaklda yozish.",
+      "proof": "To‘ldirilgan gap mustaqil grammatik va mazmuniy jihatdan to‘g‘ri ekanini tekshir."
+    },
+    {
+      "id": "short_answer",
+      "name": "Short answer",
+      "official_label": "Short-answer questions",
+      "group": "Direct response",
+      "steps": [
+        "Savolga aniq nima so‘ralganini belgila: kim, qachon, qayerda, nima uchun yoki qancha.",
+        "Kutiladigan javob uzunligini va word limitni tekshir.",
+        "Audio davomida bevosita javob bilan chalg‘ituvchi tafsilotni farqla.",
+        "Javobni aniq va qisqa yoz; audio’dagi zarur so‘zlarni saqla.",
+        "Imlo, birlik va so‘z sonini tekshir."
+      ],
+      "trap": "Savol so‘ragan fakt o‘rniga mavzuga oid boshqa ma’lumotni yozish.",
+      "proof": "Yozilgan javob savoldagi wh-question’ga to‘g‘ridan-to‘g‘ri javob berishini tekshir."
+    }
+  ],
+  "cross_cutting_skills": [
+    {
+      "id": "paraphrase",
+      "label": "Paraphrase recognition",
+      "look_for": "Meaning is restated using synonyms, a different word class or a changed sentence structure."
+    },
+    {
+      "id": "distractor",
+      "label": "Distractor and correction signals",
+      "look_for": "Initial suggestion, correction, contrast or changed plan; wait for the speaker's final intended information."
+    },
+    {
+      "id": "numbers_spelling",
+      "label": "Numbers, names and spelling",
+      "look_for": "Letters, dates, units, plural endings, prices and number distinctions."
+    },
+    {
+      "id": "signposting",
+      "label": "Signposting and discourse",
+      "look_for": "First, however, in contrast, as a result, finally and other organisational signals."
+    },
+    {
+      "id": "speaker_purpose",
+      "label": "Speaker purpose and attitude",
+      "look_for": "Reason for speaking, stance, agreement, hesitation and emphasis."
+    },
+    {
+      "id": "working_memory",
+      "label": "Attention and note-taking",
+      "look_for": "Hold short details while tracking the next question; write brief cues rather than whole sentences."
+    },
+    {
+      "id": "accent_connected_speech",
+      "label": "Accent and connected speech",
+      "look_for": "Recognise word boundaries, weak forms, linking and pronunciation differences; practise with verified natural recordings."
+    }
+  ],
+  "error_categories": [
+    {
+      "id": "paraphrase",
+      "label": "Paraphrase missed",
+      "repair": "Question meaning → audio wording → equivalent meaning; write one paraphrase pair."
+    },
+    {
+      "id": "distractor",
+      "label": "Distractor / correction",
+      "repair": "Record the first claim, correction marker and final confirmed information."
+    },
+    {
+      "id": "number_name",
+      "label": "Numbers / names / spelling",
+      "repair": "Repeat with number contrasts, letter groups, dates and unit checks."
+    },
+    {
+      "id": "word_form",
+      "label": "Word form / plural / ending",
+      "repair": "Predict noun/verb/adjective and singular/plural before checking the transcript."
+    },
+    {
+      "id": "connected_speech",
+      "label": "Connected speech / reduced sounds",
+      "repair": "Use a short segment, listen for word boundaries, then shadow at normal speed."
+    },
+    {
+      "id": "accent",
+      "label": "Accent / unfamiliar pronunciation",
+      "repair": "Use an appropriately labelled natural recording and note the exact sound contrast."
+    },
+    {
+      "id": "attention",
+      "label": "Attention / next-question tracking",
+      "repair": "Mark the next question number and recover at the next signpost if one detail is missed."
+    },
+    {
+      "id": "memory",
+      "label": "Working memory / note-taking",
+      "repair": "Write compact anchors and abbreviations, not long sentences."
+    },
+    {
+      "id": "other",
+      "label": "Other / not yet identified",
+      "repair": "Replay in practice mode, locate the transcript difference and classify only when evidence is clear."
+    }
+  ],
+  "track_index": [
+    {
+      "day": 1,
+      "title": "In-App Listening · Day 1: Sleep And Work · Interview",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-01.mp3",
+      "duration_seconds": 181,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 2,
+      "title": "In-App Listening · Day 2: Food And Culture · Research Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-02.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 3,
+      "title": "In-App Listening · Day 3: Historical Objects · Seminar Discussion",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-03.mp3",
+      "duration_seconds": 160,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 4,
+      "title": "In-App Listening · Day 4: Daily Routines · Project Meeting",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-04.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 5,
+      "title": "In-App Listening · Day 5: Technology In Food · Podcast Review",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-05.mp3",
+      "duration_seconds": 165,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 6,
+      "title": "In-App Listening · Day 6: Technology In Food · Field Report",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-06.mp3",
+      "duration_seconds": 161,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 7,
+      "title": "In-App Listening · Day 7: Technology In Food · Advisory Session",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-07.mp3",
+      "duration_seconds": 182,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 8,
+      "title": "In-App Listening · Day 8: Artists And Writers · Panel Exchange",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-08.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 9,
+      "title": "In-App Listening · Day 9: Scientific Biographies · Study Tutorial",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-09.mp3",
+      "duration_seconds": 162,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 10,
+      "title": "In-App Listening · Day 10: Travel And Exploration · Public Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-10.mp3",
+      "duration_seconds": 171,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 11,
+      "title": "In-App Listening · Day 11: Literary Movements · Case Review",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-11.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 12,
+      "title": "In-App Listening · Day 12: Nature And Art · Audio Guide",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-12.mp3",
+      "duration_seconds": 168,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 13,
+      "title": "In-App Listening · Day 13: Nature And Art · Interview",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-13.mp3",
+      "duration_seconds": 162,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 14,
+      "title": "In-App Listening · Day 14: Nature And Art · Research Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-14.mp3",
+      "duration_seconds": 183,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 15,
+      "title": "In-App Listening · Day 15: Scientific Discoveries · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-15.mp3",
+      "duration_seconds": 180,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 16,
+      "title": "In-App Listening · Day 16: Culture And Identity · Project Meeting",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-16.mp3",
+      "duration_seconds": 171,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 17,
+      "title": "In-App Listening · Day 17: Education And Language · Podcast Review",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-17.mp3",
+      "duration_seconds": 165,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 18,
+      "title": "In-App Listening · Day 18: Attention And Media · Field Report",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-18.mp3",
+      "duration_seconds": 166,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 19,
+      "title": "In-App Listening · Day 19: Health And Cognition · Advisory Session",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-19.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 20,
+      "title": "In-App Listening · Day 20: Health And Cognition · Panel Exchange",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-20.mp3",
+      "duration_seconds": 159,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 21,
+      "title": "In-App Listening · Day 21: Health And Cognition · Study Tutorial",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-21.mp3",
+      "duration_seconds": 175,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 22,
+      "title": "In-App Listening · Day 22: Learning And Research · Public Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-22.mp3",
+      "duration_seconds": 180,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 23,
+      "title": "In-App Listening · Day 23: Management And Business · Case Review",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-23.mp3",
+      "duration_seconds": 171,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 24,
+      "title": "In-App Listening · Day 24: Technology Development · Audio Guide",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-24.mp3",
+      "duration_seconds": 166,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 25,
+      "title": "In-App Listening · Day 25: Biology And Classification · Interview",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-25.mp3",
+      "duration_seconds": 181,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 26,
+      "title": "In-App Listening · Day 26: Academic Discussion · Research Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-26.mp3",
+      "duration_seconds": 171,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 27,
+      "title": "In-App Listening · Day 27: Academic Discussion · Seminar Discussion",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-27.mp3",
+      "duration_seconds": 160,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 28,
+      "title": "In-App Listening · Day 28: Academic Discussion · Project Meeting",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-28.mp3",
+      "duration_seconds": 174,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 29,
+      "title": "In-App Listening · Day 29: Language Acquisition · Podcast Review",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-29.mp3",
+      "duration_seconds": 178,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 30,
+      "title": "In-App Listening · Day 30: Attention Economy · Field Report",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-30.mp3",
+      "duration_seconds": 167,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 31,
+      "title": "In-App Listening · Day 31: Nutrition And Sleep · Advisory Session",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-31.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 32,
+      "title": "In-App Listening · Day 32: Thinking And Focus · Panel Exchange",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-32.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 33,
+      "title": "In-App Listening · Day 33: Learning Strategies · Study Tutorial",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-33.mp3",
+      "duration_seconds": 164,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 34,
+      "title": "In-App Listening · Day 34: Learning Strategies · Public Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-34.mp3",
+      "duration_seconds": 166,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 35,
+      "title": "In-App Listening · Day 35: Learning Strategies · Case Review",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-35.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 36,
+      "title": "In-App Listening · Day 36: Mistakes And Learning · Audio Guide",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-36.mp3",
+      "duration_seconds": 177,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 37,
+      "title": "In-App Listening · Day 37: Procrastination · Interview",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-37.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 38,
+      "title": "In-App Listening · Day 38: Health Communication · Research Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-38.mp3",
+      "duration_seconds": 169,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 39,
+      "title": "In-App Listening · Day 39: Memory And Brain · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-39.mp3",
+      "duration_seconds": 168,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 40,
+      "title": "In-App Listening · Day 40: Biology And Systems · Project Meeting",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-40.mp3",
+      "duration_seconds": 169,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 41,
+      "title": "In-App Listening · Day 41: Biology And Systems · Podcast Review",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-41.mp3",
+      "duration_seconds": 165,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 42,
+      "title": "In-App Listening · Day 42: Biology And Systems · Field Report",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-42.mp3",
+      "duration_seconds": 179,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 43,
+      "title": "In-App Listening · Day 43: Online Education · Advisory Session",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-43.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 44,
+      "title": "In-App Listening · Day 44: Productivity · Panel Exchange",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-44.mp3",
+      "duration_seconds": 168,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 45,
+      "title": "In-App Listening · Day 45: Ageing Society · Study Tutorial",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-45.mp3",
+      "duration_seconds": 164,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 46,
+      "title": "In-App Listening · Day 46: Stress Management · Public Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-46.mp3",
+      "duration_seconds": 175,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 47,
+      "title": "In-App Listening · Day 47: Wellbeing · Case Review",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-47.mp3",
+      "duration_seconds": 165,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 48,
+      "title": "In-App Listening · Day 48: Wellbeing · Audio Guide",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-48.mp3",
+      "duration_seconds": 157,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 49,
+      "title": "In-App Listening · Day 49: Wellbeing · Interview",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-49.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 50,
+      "title": "In-App Listening · Day 50: Happiness And Evidence · Research Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-50.mp3",
+      "duration_seconds": 184,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 51,
+      "title": "In-App Listening · Day 51: Intelligence Claims · Seminar Discussion",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-51.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 52,
+      "title": "In-App Listening · Day 52: Memory · Project Meeting",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-52.mp3",
+      "duration_seconds": 166,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 53,
+      "title": "In-App Listening · Day 53: Play And Development · Podcast Review",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-53.mp3",
+      "duration_seconds": 179,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 54,
+      "title": "In-App Listening · Day 54: Space And Science · Field Report",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-54.mp3",
+      "duration_seconds": 165,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 55,
+      "title": "In-App Listening · Day 55: Space And Science · Advisory Session",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-55.mp3",
+      "duration_seconds": 168,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 56,
+      "title": "In-App Listening · Day 56: Space And Science · Panel Exchange",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-56.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 57,
+      "title": "In-App Listening · Day 57: Uzbekistan And Innovation · Study Tutorial",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-57.mp3",
+      "duration_seconds": 180,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 58,
+      "title": "In-App Listening · Day 58: Meaning And Lifestyle · Public Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-58.mp3",
+      "duration_seconds": 170,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 59,
+      "title": "In-App Listening · Day 59: History And Biography · Case Review",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-59.mp3",
+      "duration_seconds": 174,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 60,
+      "title": "In-App Listening · Day 60: Migration And Navigation · Audio Guide",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-60.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 61,
+      "title": "In-App Listening · Day 61: Medical Technology · Interview",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-61.mp3",
+      "duration_seconds": 171,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 62,
+      "title": "In-App Listening · Day 62: Medical Technology · Research Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-62.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 63,
+      "title": "In-App Listening · Day 63: Medical Technology · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-63.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 64,
+      "title": "In-App Listening · Day 64: Probability And Research · Project Meeting",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-64.mp3",
+      "duration_seconds": 192,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 65,
+      "title": "In-App Listening · Day 65: Adaptation And Climate · Podcast Review",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-65.mp3",
+      "duration_seconds": 173,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 66,
+      "title": "In-App Listening · Day 66: Digital Media · Field Report",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-66.mp3",
+      "duration_seconds": 163,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 67,
+      "title": "In-App Listening · Day 67: Computing Innovation · Advisory Session",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-67.mp3",
+      "duration_seconds": 178,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 68,
+      "title": "In-App Listening · Day 68: Research Quality · Panel Exchange",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-68.mp3",
+      "duration_seconds": 164,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 69,
+      "title": "In-App Listening · Day 69: Research Quality · Study Tutorial",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-69.mp3",
+      "duration_seconds": 157,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 70,
+      "title": "In-App Listening · Day 70: Research Quality · Public Briefing",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-70.mp3",
+      "duration_seconds": 182,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 71,
+      "title": "In-App Listening · Day 71: Marine Biology · Case Review",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-71.mp3",
+      "duration_seconds": 179,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 72,
+      "title": "In-App Listening · Day 72: Writing And Communication · Audio Guide",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-72.mp3",
+      "duration_seconds": 166,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 73,
+      "title": "In-App Listening · Day 73: Literature And Culture · Interview",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-73.mp3",
+      "duration_seconds": 167,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 74,
+      "title": "In-App Listening · Day 74: Climate And Geography · Research Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-74.mp3",
+      "duration_seconds": 183,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 75,
+      "title": "In-App Listening · Day 75: Space Ethics · Seminar Discussion",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-75.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 76,
+      "title": "In-App Listening · Day 76: Space Ethics · Project Meeting",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-76.mp3",
+      "duration_seconds": 160,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 77,
+      "title": "In-App Listening · Day 77: Space Ethics · Podcast Review",
+      "format": "project_update",
+      "format_label": "Project update",
+      "audio_asset": "./audio/listening-day-77.mp3",
+      "duration_seconds": 180,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 78,
+      "title": "In-App Listening · Day 78: Public Health · Field Report",
+      "format": "roundtable",
+      "format_label": "Roundtable discussion",
+      "audio_asset": "./audio/listening-day-78.mp3",
+      "duration_seconds": 178,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 79,
+      "title": "In-App Listening · Day 79: Genes And Environment · Advisory Session",
+      "format": "museum_audio_guide",
+      "format_label": "Museum audio guide",
+      "audio_asset": "./audio/listening-day-79.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 80,
+      "title": "In-App Listening · Day 80: Business And Sustainability · Panel Exchange",
+      "format": "researcher_reflection",
+      "format_label": "Researcher reflection",
+      "audio_asset": "./audio/listening-day-80.mp3",
+      "duration_seconds": 167,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "table_completion",
+        "sentence_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 81,
+      "title": "In-App Listening · Day 81: Forest Ecology · Study Tutorial",
+      "format": "expert_interview",
+      "format_label": "Interview / guided conversation",
+      "audio_asset": "./audio/listening-day-81.mp3",
+      "duration_seconds": 172,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 82,
+      "title": "In-App Listening · Day 82: Energy Transition · Public Briefing",
+      "format": "student_conversation",
+      "format_label": "Student conversation",
+      "audio_asset": "./audio/listening-day-82.mp3",
+      "duration_seconds": 176,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 83,
+      "title": "In-App Listening · Day 83: Nutrition And Measurement · Case Review",
+      "format": "podcast_explainer",
+      "format_label": "Podcast explainer",
+      "audio_asset": "./audio/listening-day-83.mp3",
+      "duration_seconds": 157,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "note_completion",
+        "short_answer"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    },
+    {
+      "day": 84,
+      "title": "In-App Listening · Day 84: Nutrition And Measurement · Audio Guide",
+      "format": "seminar_extract",
+      "format_label": "Seminar extract",
+      "audio_asset": "./audio/listening-day-84.mp3",
+      "duration_seconds": 178,
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ],
+      "official_type_links": [
+        "multiple_choice",
+        "sentence_completion",
+        "form_completion"
+      ],
+      "listening_skills": [
+        "gist and purpose",
+        "number recognition",
+        "listening for correction and final decision",
+        "specific detail recognition",
+        "inference grounded in stated observation"
+      ],
+      "voice_profile": "synthetic_voice",
+      "official_ielts_audio": false,
+      "source_kind": "original_ielts_boost_practice"
+    }
+  ],
+  "track_policy": {
+    "bundled_track_count": 84,
+    "bundled_question_count": 420,
+    "voice_profile": "synthetic_voice",
+    "accent_claim": "No natural accent is claimed for bundled tracks. Stage 60 labels them synthetic. Imported audio accent labels are learner-entered metadata and should be verified by the learner.",
+    "not_a_mock_test": true,
+    "question_text_or_answer_keys_duplicated": false
+  },
+  "privacy_and_scoring": {
+    "storage": "local_state_via_existing_core_backup",
+    "microphone_required": false,
+    "external_upload": false,
+    "band_score_prediction": false,
+    "raw_scores_only": true,
+    "manual_review_required": true
+  },
+  "rights_and_limits": {
+    "publisher_question_text_included": false,
+    "publisher_transcripts_included": false,
+    "publisher_answer_keys_included": false,
+    "official_ielts_audio_included": false,
+    "official_mock_test_claimed": false
+  }
+}

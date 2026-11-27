@@ -1,0 +1,41 @@
+{
+  "stage": 103,
+  "schema_version": 1,
+  "release": "103.0.0-academic-collocation-lab",
+  "title": "Academic Collocation Learning System",
+  "source": {
+    "title": "The Academic Collocation List (ACL)",
+    "attribution": "Pearson PTE Academic · 2021 Teachers PTE Academic Collocation List",
+    "creator": "Kirsten Ackermann and Yu-Hua Chen",
+    "corpus": "Pearson International Corpus of Academic English (PICAE)",
+    "expected_entries": 2469,
+    "coverage_percent_of_picAE": 1.4,
+    "is_official_ielts_material": false,
+    "distribution_policy": "Do not bundle or republish the publisher's full list. Learners may import a lawful personal copy locally.",
+    "import_formats": ["layout-text", "csv", "json"]
+  },
+  "pos_codes": ["adj", "n", "v", "adv", "vpp"],
+  "categories": [
+    {"id":"adj-n","label":"Adjective + noun","pos1":"adj","pos2":"n","source_count":1773},
+    {"id":"v-n","label":"Verb + noun","pos1":"v","pos2":"n","source_count":310},
+    {"id":"adv-adj","label":"Adverb + adjective","pos1":"adv","pos2":"adj","source_count":124},
+    {"id":"adv-vpp","label":"Adverb + past participle","pos1":"adv","pos2":"vpp","source_count":124},
+    {"id":"n-n","label":"Noun + noun","pos1":"n","pos2":"n","source_count":62},
+    {"id":"v-adj","label":"Verb + adjective","pos1":"v","pos2":"adj","source_count":30},
+    {"id":"v-adv","label":"Verb + adverb","pos1":"v","pos2":"adv","source_count":29},
+    {"id":"adv-v","label":"Adverb + verb","pos1":"adv","pos2":"v","source_count":17}
+  ],
+  "integrity": {
+    "id_min": 1,
+    "id_max": 2469,
+    "require_contiguous_ids_for_full_import": true,
+    "duplicate_ids_allowed": false,
+    "progress_is_not_mastery": true,
+    "recognition_and_application_are_separate": true
+  },
+  "privacy": {
+    "local_only": true,
+    "no_automatic_upload": true,
+    "imported_source_data_included_in_user_backup": true
+  }
+}

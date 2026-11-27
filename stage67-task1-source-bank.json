@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "67",
+  "title": "Academic IELTS Writing Task 1 — Source-only Masterclass",
+  "rights_policy": "Public package stores bibliographic locators and short descriptive labels only. It does not republish Cambridge IELTS task images, prompts, model answers, or official descriptors verbatim. Learners open their own lawful PDF copy.",
+  "official_sources": {
+    "academic_format": {
+      "title": "IELTS Academic Writing test format",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "verified_facts": [
+        "Task 1: describe visual information in own words",
+        "At least 150 words",
+        "About 20 minutes recommended",
+        "Full connected text, not bullet points",
+        "Task Achievement, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy"
+      ]
+    },
+    "sample_tasks": {
+      "title": "IELTS Academic sample test questions — Academic Writing Sample task Part 1",
+      "url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "direct_interactive_access": "The official page links to an interactive sample task. Automated retrieval was blocked by the provider, so its exact visual type is not asserted in this package.",
+      "verified_scope": "Official sample task hub; open externally and select Academic Writing Sample task Part 1."
+    },
+    "band_descriptors": {
+      "title": "IELTS Writing Band Descriptors (Task 1 section)",
+      "url": "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf",
+      "updated": "May 2023; consult IELTS.org for updates",
+      "criteria": [
+        "Task Achievement",
+        "Coherence & Cohesion",
+        "Lexical Resource",
+        "Grammatical Range & Accuracy"
+      ],
+      "guidance_summary": {
+        "task_achievement": {
+          "band_5": "Key features may be inadequately covered; response may focus on details without the bigger picture; support/data may be missing.",
+          "band_6": "A relevant overview is attempted; selected key features are adequately highlighted and supported with figures/data.",
+          "band_7": "Clear overview; key features are selected and covered; data is appropriately categorised; main trends/differences are identified.",
+          "band_8": "Key features are skilfully selected, clearly presented, highlighted and illustrated.",
+          "band_9": "All task requirements are fully and appropriately satisfied."
+        },
+        "coherence_cohesion": "Logical sequence and progression; appropriate paragraphing; cohesive devices, reference and substitution used flexibly rather than mechanically.",
+        "lexical_resource": "Range, precision, appropriacy, collocation, spelling and word formation are considered; forced impressive words do not substitute for accurate use.",
+        "grammatical_range_accuracy": "Range and accurate control of simple/complex structures, punctuation and sentence-level accuracy are considered."
+      }
+    }
+  },
+  "publisher_sources": [
+    {
+      "id": "CAM10_T1_PIE_PDF31",
+      "source": "Cambridge IELTS 10",
+      "test": 1,
+      "task": "Academic Writing Task 1",
+      "visual_type": "pie_chart_pair",
+      "label": "Two pie charts — Australian household energy use and associated greenhouse-gas emissions",
+      "printed_page": 30,
+      "pdf_page": 31,
+      "pdf_page_note": "Verified against the uploaded PDF page image; printed page 30.",
+      "usage": "First attempt in Week 1 Sunday; later review/retest must be labelled as reuse, not unseen practice.",
+      "skills_focus": [
+        "two related distributions",
+        "compare large and small proportions",
+        "identify mismatches between consumption and emissions",
+        "clear overview without listing every slice"
+      ],
+      "rights": "User-provided PDF reference only; no chart image or full task wording bundled."
+    },
+    {
+      "id": "CAM10_T2_TABLE_PDF55",
+      "source": "Cambridge IELTS 10",
+      "test": 2,
+      "task": "Academic Writing Task 1",
+      "visual_type": "table_pair",
+      "label": "Two tables — Fairtrade-labelled coffee and banana sales across five European countries in 1999 and 2004",
+      "printed_page": 54,
+      "pdf_page": 55,
+      "pdf_page_note": "Verified against the uploaded PDF page image; printed page 54.",
+      "usage": "First attempt in Week 1 Wednesday; later Saturday rewrite or review is not a new unseen prompt.",
+      "skills_focus": [
+        "compare two product tables",
+        "group countries by change pattern",
+        "preserve units and years",
+        "select the largest and smallest changes"
+      ],
+      "rights": "User-provided PDF reference only; no table image or full task wording bundled."
+    },
+    {
+      "id": "CAM10_T3_BAR_PDF78",
+      "source": "Cambridge IELTS 10",
+      "test": 3,
+      "task": "Academic Writing Task 1",
+      "visual_type": "bar_chart_pair",
+      "label": "Two bar charts — destinations of UK graduates and postgraduates not entering full-time work in 2008",
+      "printed_page": 77,
+      "pdf_page": 78,
+      "pdf_page_note": "Verified against the uploaded PDF page image; printed page 77.",
+      "usage": "First attempt in Week 1 Monday; subsequent rotation is review/retest unless the learner has not seen it before.",
+      "skills_focus": [
+        "compare two related bar charts",
+        "compare categories across groups",
+        "identify highest/lowest categories",
+        "avoid calling this a line graph"
+      ],
+      "rights": "User-provided PDF reference only; no chart image or full task wording bundled."
+    },
+    {
+      "id": "CAM10_T4_PROCESS_PDF102",
+      "source": "Cambridge IELTS 10",
+      "test": 4,
+      "task": "Academic Writing Task 1",
+      "visual_type": "process_diagram",
+      "label": "Process diagram — life cycle of a species of salmon",
+      "printed_page": 101,
+      "pdf_page": 102,
+      "pdf_page_note": "Verified against the uploaded PDF page image; printed page 101.",
+      "usage": "First attempt in Week 2 Wednesday; later review/retest must be labelled as reuse.",
+      "skills_focus": [
+        "identify start and end points",
+        "sequence the stages",
+        "describe movement and changes accurately",
+        "use suitable tense and passive forms where appropriate"
+      ],
+      "rights": "User-provided PDF reference only; no process image or full task wording bundled."
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "visual_type": "line_graph",
+      "status": "not_verified_in_uploaded_Cambridge_10_Tests_1_to_4",
+      "next_step": "Use the official IELTS Academic sample task hub; exact line-graph image not confirmed in this build.",
+      "source_id": "IELTS_OFFICIAL_SAMPLE_TASK1_HUB"
+    },
+    {
+      "visual_type": "map_plan",
+      "status": "not_verified_in_uploaded_Cambridge_10_Tests_1_to_4",
+      "next_step": "Use the official IELTS Academic sample task hub; exact map image not confirmed in this build.",
+      "source_id": "IELTS_OFFICIAL_SAMPLE_TASK1_HUB"
+    }
+  ],
+  "synthetic_practice_policy": "The pre-existing 84 fictional IELTS Boost visual datasets are retained for backward compatibility but removed from the primary Task 1 source route. They are explicitly non-official synthetic drills and are not counted as authentic IELTS questions."
+}

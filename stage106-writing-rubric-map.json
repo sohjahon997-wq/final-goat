@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "descriptor_source": "IELTS Writing Band Descriptors · updated May 2023",
+  "copyright_policy": "All cues below are concise paraphrases; the published descriptors are not copied into the application.",
+  "task1": {
+    "task_achievement": {
+      "label": "Task Achievement",
+      "band_cues": {
+        "9": "All task requirements are fully and accurately met; omissions are exceptionally rare.",
+        "8": "The visual task is covered appropriately and sufficiently; key features are well selected and illustrated.",
+        "7": "A clear overview identifies main patterns or differences; selected features are relevant, with some room for fuller support.",
+        "6": "The format and response are relevant; an overview is attempted and selected features have data support, though coverage or precision may vary.",
+        "5": "The response addresses the task generally but may recount details mechanically, miss key features or lack a clear overall picture.",
+        "4": "The response makes an attempt but selects few important features; irrelevant, repetitive or inaccurate details may appear.",
+        "3": "The visual task is substantially misunderstood or not meaningfully addressed; few relevant features are selected.",
+        "2": "The content has only a slight connection to the visual task.",
+        "1": "The response is unrelated or provides almost no meaningful task content.",
+        "0": "Use only for the exceptional no-attempt/invalid-response cases in the public descriptor."
+      }
+    }
+  },
+  "task2": {
+    "task_response": {
+      "label": "Task Response",
+      "band_cues": {
+        "9": "The prompt is explored in depth; a clear, fully developed position is directly supported by relevant ideas.",
+        "8": "All prompt requirements are sufficiently addressed; position is clear and ideas are well developed and supported.",
+        "7": "The main parts are addressed with a clear position and developed ideas; some support may generalise or lack precision.",
+        "6": "The main parts are addressed, but some ideas, support or conclusions may be unclear, underdeveloped or inadequate.",
+        "5": "The prompt is addressed incompletely; position development is uneven and ideas may be limited, repetitive or insufficiently supported.",
+        "4": "The prompt is handled minimally or tangentially; position is difficult to identify and main ideas lack relevance, clarity or support.",
+        "3": "The prompt is misunderstood or not adequately addressed; a relevant position is missing and ideas are few or underdeveloped.",
+        "2": "The content is barely related to the prompt and no clear position is present.",
+        "1": "The response is wholly unrelated or fails to communicate meaningful task content.",
+        "0": "Use only for the exceptional no-attempt/invalid-response cases in the public descriptor."
+      }
+    }
+  },
+  "shared": {
+    "coherence_cohesion": {
+      "label": "Coherence & Cohesion",
+      "band_cues": {
+        "9": "Progression is effortless, cohesion is unobtrusive and paragraphing is skilfully managed.",
+        "8": "Ideas are logically sequenced with well-managed links and appropriate paragraphs; only occasional lapses occur.",
+        "7": "Clear overall progression and generally effective paragraphing; cohesive devices are used with some flexibility but minor misuse may occur.",
+        "6": "A generally clear progression is present, but links may be mechanical, repetitive, overused or omitted.",
+        "5": "Organisation is visible but not fully logical; linking and referencing are limited or repetitive and progression may be uneven.",
+        "4": "Ideas are not clearly arranged and progression is weak; basic links may be inaccurate or repetitive.",
+        "3": "There is little logical organisation; few links help the reader follow relationships.",
+        "2": "Very little relevant message or control of organisation is evident.",
+        "1": "The response fails to communicate a message.",
+        "0": "Use only for the exceptional no-attempt/invalid-response cases in the public descriptor."
+      }
+    },
+    "lexical_resource": {
+      "label": "Lexical Resource",
+      "band_cues": {
+        "9": "Vocabulary is broad, precise, flexible and natural; spelling and word formation lapses are extremely rare.",
+        "8": "A wide range conveys precise meaning; less-common wording is generally apt, with occasional minor collocation or word-choice issues.",
+        "7": "Range allows some precision and flexibility; style and collocation awareness is visible, though occasional inappropriacy remains.",
+        "6": "Vocabulary is generally adequate and appropriate, but range or precision is limited and some errors occur.",
+        "5": "Range is limited but minimally sufficient; repetition, simplification and noticeable word-choice or spelling problems occur.",
+        "4": "Vocabulary is basic and repetitive; inappropriate chunks or word-choice/formation errors can impede meaning.",
+        "3": "Vocabulary control is inadequate; errors are frequent and may seriously impede meaning.",
+        "2": "The resource is extremely limited, with only a few recognisable language strings.",
+        "1": "Only isolated words or no rateable vocabulary are evident.",
+        "0": "Use only for the exceptional no-attempt/invalid-response cases in the public descriptor."
+      }
+    },
+    "grammatical_range_accuracy": {
+      "label": "Grammatical Range & Accuracy",
+      "band_cues": {
+        "9": "A wide range of structures is controlled flexibly and accurately; grammatical errors are exceptionally rare.",
+        "8": "A wide range is used accurately, with most sentences error-free and occasional non-systematic lapses.",
+        "7": "Complex structures show variety and generally good control; many sentences are error-free.",
+        "6": "Simple and complex forms are mixed, but flexibility is limited and complex structures are less accurate.",
+        "5": "Structures are narrow and repetitive; complex attempts are often faulty and errors can cause difficulty.",
+        "4": "The range is very limited and simple sentences dominate; frequent grammar and punctuation errors may impede meaning.",
+        "3": "Errors dominate sentence attempts and prevent much meaning from being communicated.",
+        "2": "There is little or no evidence of controlled sentence forms.",
+        "1": "No rateable grammatical language is evident.",
+        "0": "Use only for the exceptional no-attempt/invalid-response cases in the public descriptor."
+      }
+    }
+  },
+  "scoring_policy": {
+    "descriptor_levels_are_integer_anchors": true,
+    "estimated_half_bands_may_be_used_between_adjacent_levels": true,
+    "four_criteria_equal_within_task": true,
+    "task2_double_weight_only_if_both_tasks_are_present": true,
+    "no_auto_deduction_for_stage105_flags": true,
+    "no_automatic_score_adjustment_from_benchmark_anchors": true,
+    "minimum_words_are_context_not_mechanical_band_deduction": true
+  }
+}

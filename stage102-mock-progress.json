@@ -1,0 +1,28 @@
+{
+  "stage": 102,
+  "schema_version": 1,
+  "release": "102.0.0-mock-progress-evidence-timeline",
+  "title": "Longitudinal Mock Review & Evidence Comparison",
+  "source_stage": 100,
+  "diagnostic_source_stage": 101,
+  "completed_sessions_only": true,
+  "max_sessions": 10,
+  "official_band_prediction": false,
+  "cross_skill_average": false,
+  "listening_comparison_requires_same_form_id": true,
+  "reading_metric": "answer_coverage_only",
+  "writing_metric": "word_count_process_only",
+  "speaking_metric": "learner_self_report_only",
+  "local_first": true,
+  "stores_full_essays": false,
+  "stores_audio_clips": false,
+  "exports": ["json", "csv"],
+  "evidence_rules": [
+    {"skill":"listening","rule":"Compare raw /40 only if exact non-adaptive test form ID matches; adaptive or different forms are not directly compared."},
+    {"skill":"reading","rule":"Compare answered coverage /40 only; do not infer correctness."},
+    {"skill":"writing","rule":"Compare task word counts and 150/250 reference minimum status only; do not infer quality."},
+    {"skill":"speaking","rule":"Compare learner-entered rubric self-ratings only; state subjectivity and non-examiner nature."}
+  ],
+  "retention": {"sessions": 10, "notes_per_session_chars": 600},
+  "privacy": {"store_only_metrics_and_learner_notes": true, "never_copy_essays_or_audio": true}
+}

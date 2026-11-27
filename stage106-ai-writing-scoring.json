@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "stage": 106,
+  "release": "106.0.0-calibrated-writing-ai-scoring",
+  "title": "Calibrated Writing AI Scoring",
+  "provider": {
+    "name": "OpenAI Responses API",
+    "endpoint": "/api/assess",
+    "structured_output": "strict-json-schema",
+    "default_model_recommendation": "gpt-6.2-astra",
+    "model_is_server_configured": true,
+    "api_key_location": "Cloudflare Worker secret OPENAI_API_KEY",
+    "never_expose_key_to_client": true
+  },
+  "serverless": {
+    "platform": "Cloudflare Workers",
+    "endpoint_url": "",
+    "turnstile_site_key": "",
+    "turnstile_secret_server_only": true,
+    "allowed_origins_server_configured": true,
+    "rate_limit": "5 requests per 60 seconds per connecting IP; Cloudflare location-local approximate limit",
+    "max_body_bytes": 42000,
+    "max_draft_chars": 18000,
+    "max_prompt_chars": 3500,
+    "max_visual_brief_chars": 5000,
+    "request_timeout_ms": 45000,
+    "provider_store": false,
+    "draft_stored_by_worker": false
+  },
+  "assessment": {
+    "task1_criteria": [
+      "task_achievement",
+      "coherence_cohesion",
+      "lexical_resource",
+      "grammatical_range_accuracy"
+    ],
+    "task2_criteria": [
+      "task_response",
+      "coherence_cohesion",
+      "lexical_resource",
+      "grammatical_range_accuracy"
+    ],
+    "criteria_within_task_weight": 0.25,
+    "band_min": 0,
+    "band_max": 9,
+    "band_step": 0.5,
+    "task1_share": 0.3333333333333333,
+    "task2_share": 0.6666666666666666,
+    "task2_weight_multiplier": 2,
+    "overall_band_from_model_accepted": false,
+    "task_mean_calculated_server_side": true,
+    "evidence_quote_per_criterion": true,
+    "quote_must_exist_in_draft": true
+  },
+  "pipeline": [
+    "Stage105 deterministic advisory checks",
+    "Server-side AI criterion assessment using a strict structured output schema",
+    "Server-side evidence quote validation and score integrity checks",
+    "Deterministic uncertainty index and confidence label",
+    "Server-side calculation of the four-criterion task mean",
+    "Local-only optional human-vs-AI criterion comparison"
+  ],
+  "calibration": {
+    "descriptor_source": "IELTS Writing Band Descriptors, updated May 2023",
+    "benchmark_anchors": [
+      {
+        "id": "sample-task1-band4",
+        "task": "task1",
+        "reported_whole_task_band": 4,
+        "criterion_level_gold_labels": false
+      },
+      {
+        "id": "sample-task1-band6",
+        "task": "task1",
+        "reported_whole_task_band": 6,
+        "criterion_level_gold_labels": false
+      },
+      {
+        "id": "sample-task2-band5-5",
+        "task": "task2",
+        "reported_whole_task_band": 5.5,
+        "criterion_level_gold_labels": false
+      },
+      {
+        "id": "sample-task2-band7-5",
+        "task": "task2",
+        "reported_whole_task_band": 7.5,
+        "criterion_level_gold_labels": false
+      }
+    ],
+    "benchmark_status": "reference-anchors-only-not-statistically-calibrated",
+    "automatic_score_adjustment": false,
+    "reason": "Uploaded sample PDF reports whole-task bands and examiner comments, not separate numerical scores for each of the four criteria."
+  },
+  "uncertainty": {
+    "index_min": 0,
+    "index_max": 100,
+    "is_probability": false,
+    "confidence_labels": {
+      "high": "0–24 heuristic uncertainty",
+      "medium": "25–49 heuristic uncertainty",
+      "low": "50–100 heuristic uncertainty"
+    },
+    "signals": [
+      "missing Task 1 visual brief",
+      "learner-transcribed visual brief not independently verified",
+      "under-length response",
+      "Stage 105 advisory warnings",
+      "model self-reported confidence",
+      "reused evidence quotes",
+      "wide spread between criterion estimates"
+    ],
+    "never_apply_automatic_band_deduction": true
+  },
+  "privacy": {
+    "explicit_consent_required": true,
+    "turnstile_required": true,
+    "no_automatic_remote_upload": true,
+    "send_only_on_user_click": true,
+    "no_prompt_or_draft_server_persistence": true,
+    "no_prompt_or_draft_local_assessment_history": true,
+    "avoid_personal_information": true,
+    "provider_store_false": true,
+    "provider_abuse_monitoring_may_apply": true,
+    "worker_logs_must_not_contain_prompt_draft_token_or_api_key": true
+  },
+  "human_comparison": {
+    "enabled": true,
+    "reviewer_types": [
+      "teacher",
+      "self_review",
+      "other_human"
+    ],
+    "criteria_compared_separately": true,
+    "metrics": [
+      "criterion_delta",
+      "mean_absolute_error",
+      "max_absolute_error"
+    ],
+    "stored_locally_only": true,
+    "comparison_does_not_retrain_or_modify_ai_scores": true
+  },
+  "official_source_alignment": [
+    {
+      "source": "IELTS Writing Band Descriptors (public version), Updated May 2023",
+      "uploaded_file": "ielts-writing-band-descriptors.pdf",
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "role": "Paraphrased band-level criterion guidance for Task 1 and Task 2; not reproduced verbatim."
+    },
+    {
+      "source": "IELTS Writing Key Assessment Criteria",
+      "uploaded_file": "ielts-writing-key-assessment-criteria.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "role": "Four criterion definitions, 150/250 minimums, connected writing, Task 1 visual grounding, Task 2 task response and task weighting."
+    },
+    {
+      "source": "Sample Candidate Writing Responses and Examiner Comments",
+      "uploaded_file": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "role": "Four whole-task benchmark anchors at 4, 5.5, 6 and 7.5 with examiner comments; no per-criterion score labels supplied."
+    }
+  ],
+  "disclaimer": "Practice feedback only. Not an official IELTS score or examiner decision. The uncertainty index is a heuristic review signal, not a statistical probability. Human review remains important."
+}

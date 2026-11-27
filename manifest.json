@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "release": "119.0.0-vocabulary-search-index",
+  "sourceSha256": "93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051",
+  "recordCount": 19000,
+  "shardSize": 1000,
+  "shardCount": 19,
+  "fields": [
+    "word",
+    "meaning_en",
+    "uzbek",
+    "example",
+    "part_of_speech"
+  ],
+  "shards": [
+    {
+      "id": 1,
+      "file": "./data/vocabulary-search/shard-01.json",
+      "startId": 1,
+      "endId": 1000,
+      "recordCount": 1000,
+      "bytes": 185654,
+      "sha256": "c9a03adc143f98ba0a312bba5acda38d29bbc3090ff20144d781afd5fe73e487"
+    },
+    {
+      "id": 2,
+      "file": "./data/vocabulary-search/shard-02.json",
+      "startId": 1001,
+      "endId": 2000,
+      "recordCount": 1000,
+      "bytes": 107095,
+      "sha256": "8bae2c4f5700ffbdf87cb9ef5cdf12951d970a9eb273fc2fc4c28af55ff98df1"
+    },
+    {
+      "id": 3,
+      "file": "./data/vocabulary-search/shard-03.json",
+      "startId": 2001,
+      "endId": 3000,
+      "recordCount": 1000,
+      "bytes": 107408,
+      "sha256": "1227f5b17a517cc19f95f65db488fd9612dc7306f4027f07835ffbcb03bcca6a"
+    },
+    {
+      "id": 4,
+      "file": "./data/vocabulary-search/shard-04.json",
+      "startId": 3001,
+      "endId": 4000,
+      "recordCount": 1000,
+      "bytes": 108617,
+      "sha256": "db08cb5d05f4c279fd28d7008c33510f2142c1b134c9331d0c6b1dd39f4cac32"
+    },
+    {
+      "id": 5,
+      "file": "./data/vocabulary-search/shard-05.json",
+      "startId": 4001,
+      "endId": 5000,
+      "recordCount": 1000,
+      "bytes": 112178,
+      "sha256": "71b3d83927f6de372b59152804978c4246769776ec7809a4dc3b6dd70bd39859"
+    },
+    {
+      "id": 6,
+      "file": "./data/vocabulary-search/shard-06.json",
+      "startId": 5001,
+      "endId": 6000,
+      "recordCount": 1000,
+      "bytes": 112345,
+      "sha256": "9f02769f4fa9d63fefa4c2f4bb0949041ffbcce99636041005403a19f27b716f"
+    },
+    {
+      "id": 7,
+      "file": "./data/vocabulary-search/shard-07.json",
+      "startId": 6001,
+      "endId": 7000,
+      "recordCount": 1000,
+      "bytes": 112708,
+      "sha256": "e97f8d2161c1ac3502ed17047983e6a347a4abddfedabdafe5a0f307a982b564"
+    },
+    {
+      "id": 8,
+      "file": "./data/vocabulary-search/shard-08.json",
+      "startId": 7001,
+      "endId": 8000,
+      "recordCount": 1000,
+      "bytes": 110782,
+      "sha256": "a7db2bcc0bf9514d2d1e03aa0003138d2899903b9d93790184b5c13f2282aca8"
+    },
+    {
+      "id": 9,
+      "file": "./data/vocabulary-search/shard-09.json",
+      "startId": 8001,
+      "endId": 9000,
+      "recordCount": 1000,
+      "bytes": 107390,
+      "sha256": "c4f561297d58a0f02022e1b6e5cac9f66752f9e80ac1ff35e4cdb38a2006f377"
+    },
+    {
+      "id": 10,
+      "file": "./data/vocabulary-search/shard-10.json",
+      "startId": 9001,
+      "endId": 10000,
+      "recordCount": 1000,
+      "bytes": 107547,
+      "sha256": "30ce0838521eab080b81fd2754ec49d2dd10358eff7046b46fc7db96dc4ccbcc"
+    },
+    {
+      "id": 11,
+      "file": "./data/vocabulary-search/shard-11.json",
+      "startId": 10001,
+      "endId": 11000,
+      "recordCount": 1000,
+      "bytes": 108464,
+      "sha256": "4d223ed9d41363f8937b71a70f5dff0263565606e7041891648d72510fab6d07"
+    },
+    {
+      "id": 12,
+      "file": "./data/vocabulary-search/shard-12.json",
+      "startId": 11001,
+      "endId": 12000,
+      "recordCount": 1000,
+      "bytes": 110036,
+      "sha256": "58bdc178299fd20e1c9a476aa90e6b942ec0fd21efc92401716feab76fd7a15a"
+    },
+    {
+      "id": 13,
+      "file": "./data/vocabulary-search/shard-13.json",
+      "startId": 12001,
+      "endId": 13000,
+      "recordCount": 1000,
+      "bytes": 111696,
+      "sha256": "a9f88aa0f125c574ee62de9be95f9151bbec622bf98e879f37a928b16599492a"
+    },
+    {
+      "id": 14,
+      "file": "./data/vocabulary-search/shard-14.json",
+      "startId": 13001,
+      "endId": 14000,
+      "recordCount": 1000,
+      "bytes": 111117,
+      "sha256": "ae3fadd1a68b725cf9d0db7338821fa364fd18615c984f148fc0a6126250eac6"
+    },
+    {
+      "id": 15,
+      "file": "./data/vocabulary-search/shard-15.json",
+      "startId": 14001,
+      "endId": 15000,
+      "recordCount": 1000,
+      "bytes": 110748,
+      "sha256": "95cc7725c630b99fcbdbe0a85d42039e783cd82ee078de057fe8929056a5afa7"
+    },
+    {
+      "id": 16,
+      "file": "./data/vocabulary-search/shard-16.json",
+      "startId": 15001,
+      "endId": 16000,
+      "recordCount": 1000,
+      "bytes": 111230,
+      "sha256": "57cea244ec2b235e13e718ce815e3ba848abae5d87df0c6d4f51d8f2894e961a"
+    },
+    {
+      "id": 17,
+      "file": "./data/vocabulary-search/shard-17.json",
+      "startId": 16001,
+      "endId": 17000,
+      "recordCount": 1000,
+      "bytes": 112585,
+      "sha256": "a16ed445be2a86f5237b9f4e807f46aab131204296040b27c694efb4aa92dcba"
+    },
+    {
+      "id": 18,
+      "file": "./data/vocabulary-search/shard-18.json",
+      "startId": 17001,
+      "endId": 18000,
+      "recordCount": 1000,
+      "bytes": 111610,
+      "sha256": "9ca2f3b2a80d74120e441ec34da08da62d5bdaf0c980d466bb567a0248ff6067"
+    },
+    {
+      "id": 19,
+      "file": "./data/vocabulary-search/shard-19.json",
+      "startId": 18001,
+      "endId": 19000,
+      "recordCount": 1000,
+      "bytes": 112081,
+      "sha256": "e851257b7ec0300c0d9010f55bf59f2906ac04d147ab67b46a333dda50d31494"
+    }
+  ]
+}

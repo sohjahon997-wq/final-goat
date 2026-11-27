@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 72,
+  "release": "72.0.0-speaking-intelligence",
+  "title": "IELTS Boost · Speaking Intelligence 2.0",
+  "policy": {
+    "source_policy": "USER_UPLOADED_AND_OFFICIAL_SOURCES_ONLY",
+    "no_generated_prompts": true,
+    "copyright": "Only bibliography, exact PDF page locators, source identifiers, and learner-authored data are stored. Publisher test prompts and copyrighted phrase-bank expressions are not copied into this public package.",
+    "local_pdf": "User selects a matching local PDF in the browser. It is viewed through a temporary object URL and is not uploaded to a server or bundled in the ZIP.",
+    "page_locator": "PDF physical page and printed page are stored separately; only visually checked locators are active."
+  },
+  "sources": [
+    {
+      "id": "cam10_test1",
+      "title": "Cambridge IELTS 10 · Academic Test 1",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "test": 1,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam10_test2",
+      "title": "Cambridge IELTS 10 · Academic Test 2",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "test": 2,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam10_test3",
+      "title": "Cambridge IELTS 10 · Academic Test 3",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "test": 3,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam10_test4",
+      "title": "Cambridge IELTS 10 · Academic Test 4",
+      "book": "Cambridge IELTS 10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "test": 4,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam18_test1",
+      "title": "Cambridge IELTS 18 · Academic Test 1",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "test": 1,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam18_test2",
+      "title": "Cambridge IELTS 18 · Academic Test 2",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "test": 2,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam18_test3",
+      "title": "Cambridge IELTS 18 · Academic Test 3",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "test": 3,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "cam18_test4",
+      "title": "Cambridge IELTS 18 · Academic Test 4",
+      "book": "Cambridge IELTS 18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "pdf_page": 100,
+      "printed_page": 98,
+      "test": 4,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; uchala Speaking qismi va cue card mavjud."
+    },
+    {
+      "id": "barrons_test1",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 1",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "test": 1,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi."
+    },
+    {
+      "id": "barrons_test2",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 2",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "test": 2,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi."
+    },
+    {
+      "id": "barrons_test3",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 3",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "test": 3,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi."
+    },
+    {
+      "id": "barrons_test4",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 4",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "test": 4,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi."
+    },
+    {
+      "id": "barrons_test6",
+      "title": "Barron's IELTS 2nd Edition · Academic Practice Test 6",
+      "book": "Barron's IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "test": 6,
+      "verified_visually": true,
+      "parts": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "available": true,
+      "note": "PDF sahifasi ko‘z bilan tekshirildi; Part 1, Part 2, Part 3 va cue card ko‘rinadi."
+    },
+    {
+      "id": "barrons_test5",
+      "title": "Barron’s IELTS 2nd Edition · Academic Practice Test 5",
+      "book": "Barron’s IELTS Practice Exams 2nd Edition",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "pdf_page": null,
+      "printed_page": null,
+      "test": 5,
+      "verified_visually": false,
+      "parts": [],
+      "available": false,
+      "note": "Test 5 uchun ushbu yuklangan nusxada to‘liq Speaking prompt sahifasi aniqlanmadi; taxminiy sahifa kiritilmadi."
+    }
+  ],
+  "weekly_rotation": [
+    {
+      "week": 1,
+      "source_id": "cam10_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Poydevor va ravonlik: Part 2 javobini fikrlar ketma-ketligi bilan 1–2 daqiqaga yetkazish.",
+      "pdf_page": 33,
+      "printed_page": 32,
+      "verified": true
+    },
+    {
+      "week": 2,
+      "source_id": "cam10_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 1 aniqligi va Part 3 chuqurligi: javobni sabab va misol bilan rivojlantirish.",
+      "pdf_page": 57,
+      "printed_page": 56,
+      "verified": true
+    },
+    {
+      "week": 3,
+      "source_id": "cam10_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 2 qayta gapirish: transkript, takror va grammatik tuzatish.",
+      "pdf_page": 80,
+      "printed_page": 79,
+      "verified": true
+    },
+    {
+      "week": 4,
+      "source_id": "cam10_test4",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Grammatik aniqlik: murakkab gaplarni ma’noga mos va nazorat bilan ishlatish.",
+      "pdf_page": 104,
+      "printed_page": 103,
+      "verified": true
+    },
+    {
+      "week": 5,
+      "source_id": "barrons_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Murakkablikka o‘tish: fikr zanjiri, paraphrase va kollokatsiya tanlovi.",
+      "pdf_page": 32,
+      "printed_page": 23,
+      "verified": true
+    },
+    {
+      "week": 6,
+      "source_id": "barrons_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Part 3 muhokama: sabab, oqibat, misol va muvozanatli qarash.",
+      "pdf_page": 62,
+      "printed_page": 62,
+      "verified": true
+    },
+    {
+      "week": 7,
+      "source_id": "barrons_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Pronunciation audit: audio tinglash, urg‘u, chunking va tushunarlilik.",
+      "pdf_page": 94,
+      "printed_page": 101,
+      "verified": true
+    },
+    {
+      "week": 8,
+      "source_id": "barrons_test4",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Fluency consistency: uzoq javobda mavzudan chetga chiqmaslik.",
+      "pdf_page": 125,
+      "printed_page": 141,
+      "verified": true
+    },
+    {
+      "week": 9,
+      "source_id": "barrons_test6",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Mini-mock barqarorligi: uch qismni yordam olmasdan bajarish.",
+      "pdf_page": 186,
+      "printed_page": 220,
+      "verified": true
+    },
+    {
+      "week": 10,
+      "source_id": "cam18_test1",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Imtihon rejimi: faqat yangi source set, birinchi urinishni saqlash.",
+      "pdf_page": 33,
+      "printed_page": 31,
+      "verified": true
+    },
+    {
+      "week": 11,
+      "source_id": "cam18_test2",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Imtihon rejimi: to‘liq mock, mezonlar bo‘yicha o‘zini kalibrlash.",
+      "pdf_page": 56,
+      "printed_page": 54,
+      "verified": true
+    },
+    {
+      "week": 12,
+      "source_id": "cam18_test3",
+      "mode": "first_attempt_unseen_source_set",
+      "focus": "Final calibration: yangi test set, dalil va ikki haftalik insoniy feedback.",
+      "pdf_page": 79,
+      "printed_page": 77,
+      "verified": true
+    }
+  ],
+  "daily_pattern": [
+    {
+      "weekday": "Dushanba",
+      "focus": "Part 2 · qayta gapirish texnikasi",
+      "part_focus": [
+        "part2",
+        "part2b"
+      ],
+      "task": "Band 7+ namunalardan olingan 8–10 ta tabiiy iborani o‘z ma’nongda sinab ko‘r. Manbadagi 2 ta Part 2 kartochkani alohida ishlat: har biriga 1 daqiqa tayyorlan, 1–2 daqiqa gapir. Audio yoz, aynan aytganingni transcript qil, 3 ta to‘xtash/takror/xatoni belgilab, tuzatib qayta gapir."
+    },
+    {
+      "weekday": "Seshanba",
+      "focus": "Part 3 · chuqur mantiq zanjiri",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Manbadan 6–8 ta aniq Part 3 savolini ol. Har javobni Fikr → Sabab → Misol → Qarama-qarshi tomon yoki cheklov zanjiri bilan rivojlantir. Hafta grammatik nishonini ma’noga mos ishlat. Eng qiyin javobni yozib, xato jurnaliga qo‘sh va qayta gapir."
+    },
+    {
+      "weekday": "Chorshanba",
+      "focus": "Part 1 + Part 2 · tabiiylik",
+      "part_focus": [
+        "part1",
+        "part2"
+      ],
+      "task": "Manbadan 10 ta Part 1 savoliga yodlanmagan, tabiiy 2–4 jumlali javob ber. Ortida 1 ta Part 2 cue card ishlat. Audio/transcript orqali so‘z takrori va xatolarni top, tuzat va qayta gapir."
+    },
+    {
+      "weekday": "Payshanba",
+      "focus": "Part 3 · grammatik aniqlik laboratoriyasi",
+      "part_focus": [
+        "part3"
+      ],
+      "task": "Manbadagi Part 3 savollari bilan relative clauses, although/whereas va conditionals kabi maqsadli tuzilmalarni tabiiy kontekstda ishlat. Audio yozuvni transcript qil; 10 ta gapdan nechtasi grammatik jihatdan to‘g‘ri ekanini tekshir. Xatoli gaplarni tuzatib qayta ayt."
+    },
+    {
+      "weekday": "Juma",
+      "focus": "Part 1–3 · mini-mock",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Manbadagi bitta to‘liq Speaking testni Part 1 → Part 2 → Part 3 tartibida, coaching’siz yozib ol. Keyin transcriptni ko‘rib, AI voice mode yoki ustozga follow-up savollar berishni so‘ra. Eng muhim 3 ta grammatik/leksik xatoni tuzatib yoz."
+    },
+    {
+      "weekday": "Shanba",
+      "focus": "Jonli suhbat / debate + zaiflikni yo‘qotish",
+      "part_focus": [
+        "part2",
+        "part3"
+      ],
+      "task": "Manba testidagi mavzuni sherik bilan muhokama/debate qil. Haftalik xato jurnalidagi eng ko‘p uchragan 3 xatoni 10 ta yangi o‘z gapingda to‘g‘ri qo‘lla. Haftaning eng zaif Part 2 javobini qayta gapirib yozib ol."
+    },
+    {
+      "weekday": "Yakshanba",
+      "focus": "To‘liq mock · kalibrovka va tiklanish",
+      "part_focus": [
+        "part1",
+        "part2",
+        "part3"
+      ],
+      "task": "Manbadan yangi yoki hali ishlatilmagan to‘liq 3-part Speaking mockni sinov sharoitida bajar. Avval to‘rtta rasmiy mezon bo‘yicha o‘zingni bahola, keyin AI/ustoz fikri bilan taqqosla. Xatosiz gaplar ulushini yoz va keyingi haftaning 3 asosiy nishonini belgilab, keyin yangi og‘ir mashqni to‘xtat."
+    }
+  ],
+  "daily_minutes": 65,
+  "study_blocks": [
+    {
+      "minutes": 5,
+      "title": "Recall & pronunciation warm-up",
+      "detail": "Oldingi haftadagi 3 xato va 5 ta phrase’ni esla; qisqa audio namunangdan urg‘u va chunkingni qayta tingla."
+    },
+    {
+      "minutes": 10,
+      "title": "Source vocabulary & phrase transfer",
+      "detail": "100 Phrases PDF’dan 2–3 mos iborani tanla, 50 Synonyms PDF’dan 2–3 contextual alternative farqini tekshir; har biri uchun o‘z gapingni tuz."
+    },
+    {
+      "minutes": 20,
+      "title": "Core source speaking task",
+      "detail": "Bugungi haftalik manbadan aniq Part 1/2/3 promptlarini bajar. Part 2 uchun 1 daqiqa tayyorgarlik va 1–2 daqiqa long turn."
+    },
+    {
+      "minutes": 15,
+      "title": "Recording, transcript & evidence",
+      "detail": "Audio yozuvni tingla va raw transcript qil. Pauza, takror, lexical choice va grammatical errorsni dalil bilan belgila."
+    },
+    {
+      "minutes": 10,
+      "title": "Error repair & re-speaking",
+      "detail": "Eng muhim 3 xatoni tuzat; 10 ta o‘z gapingda mashq qil yoki zaif javobni qayta yozib ol."
+    },
+    {
+      "minutes": 5,
+      "title": "Self-check & next target",
+      "detail": "To‘rtta mezon bo‘yicha 0–10 practice self-check, ishonch va keyingi bitta nishonni yoz."
+    }
+  ],
+  "growth_phases": [
+    {
+      "weeks": "1–4",
+      "title": "Poydevor va aniqlik",
+      "focus": [
+        "oddiy zamon, artikl va subject-verb agreement xatolarini kamaytirish",
+        "Part 2 long turn’ni 1–2 daqiqada mazmunan izchil ushlab turish",
+        "qisqa va murakkab gaplar muvozanati"
+      ]
+    },
+    {
+      "weeks": "5–8",
+      "title": "Tezlik va murakkablik",
+      "focus": [
+        "relative clauses, concession va conditionalsni tabiiy ishlatish",
+        "Part 3 javobini fikr–sabab–misol–cheklov bilan rivojlantirish",
+        "paraphrase va collocation’larni kontekstga mos tanlash"
+      ]
+    },
+    {
+      "weeks": "9–12",
+      "title": "Imtihon rejimi va barqarorlik",
+      "focus": [
+        "haftalik source rotation’dagi yangi, ishlatilmagan testni birinchi urinishda bajarish",
+        "coaching’siz uch qismli mock va keyin dalilga asoslangan review",
+        "ketma-ket 3 ta mock natijasini ustoz bilan kalibrlash"
+      ]
+    }
+  ],
+  "assessment": {
+    "criteria": [
+      "Fluency and Coherence",
+      "Lexical Resource",
+      "Grammatical Range and Accuracy",
+      "Pronunciation"
+    ],
+    "practice_scale": "Each criterion 0–10 for reflection only. This is NOT an IELTS Band Score and is not converted to one. Four criteria are shown separately; average is only a personal practice indicator.",
+    "pronunciation_guard": "Transcript cannot measure pronunciation, stress, intonation, rhythm or intelligibility. Listen to the recording or obtain qualified human feedback.",
+    "calibration": "Every two weeks, compare learner self-rating with a qualified teacher/examiner or trained reviewer; save reviewer notes separately."
+  },
+  "phrase_resource": {
+    "file": "100-Essential-Words-and-Phrases-for-Band-7-9-Success-2.pdf",
+    "count": 100,
+    "category_pages": [
+      {
+        "category": "Sophisticated opinion expressions",
+        "pdf_page": 4
+      },
+      {
+        "category": "Natural thinking time and hesitation",
+        "pdf_page": 5
+      },
+      {
+        "category": "Advanced linking and cohesion",
+        "pdf_page": 6
+      },
+      {
+        "category": "Expressing degrees and nuance",
+        "pdf_page": 7
+      },
+      {
+        "category": "Sophisticated descriptive language",
+        "pdf_page": 8
+      },
+      {
+        "category": "Explaining and clarifying",
+        "pdf_page": 9
+      },
+      {
+        "category": "Comparing and contrasting",
+        "pdf_page": 10
+      },
+      {
+        "category": "Topic-specific vocabulary",
+        "pdf_page": 11
+      },
+      {
+        "category": "Giving examples and evidence",
+        "pdf_page": 12
+      },
+      {
+        "category": "Concluding and summarising",
+        "pdf_page": 13
+      }
+    ],
+    "integration": "Stage 66 notebook keeps 100 numbered slots and learner-entered expressions. Stage72 links to this existing notebook and does not republish the PDF phrase text."
+  },
+  "synonym_resource": {
+    "file": "50-Synonyms-That-Actually-Boost-Your-Score-2.pdf",
+    "count": 50,
+    "data_file": "data/stage58-vocabulary.json",
+    "integration": "Search 50 contextual vocabulary entries and save learner-authored spoken examples. Alternatives are not interchangeable; check nuance and collocation before use."
+  },
+  "privacy": {
+    "recording": "Existing Stage 66 recorder stores audio in local IndexedDB; audio is not included in progress JSON export. Download important recordings separately.",
+    "speech_recognition": "Browser SpeechRecognition support varies; some providers may send audio to an online service. Manual transcript is always available.",
+    "local_pdf": "PDF is not uploaded. Reselect after page reload.",
+    "scores": "No automated IELTS band estimate or pronunciation score."
+  }
+}

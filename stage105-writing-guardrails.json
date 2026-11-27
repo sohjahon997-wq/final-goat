@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "stage": 105,
+  "release": "105.0.0-writing-programmatic-guardrails",
+  "title": "Writing Programmatic Guardrails",
+  "writing": {
+    "testType": "IELTS Academic Writing",
+    "totalMinutes": 60,
+    "task1Minutes": 20,
+    "task2Minutes": 40,
+    "task1MinimumWords": 150,
+    "task2MinimumWords": 250,
+    "task1Share": 0.3333333333333333,
+    "task2Share": 0.6666666666666666,
+    "task2WeightMultiplier": 2,
+    "criteriaWithinEachTask": 4,
+    "criteriaWithinTaskWeight": 0.25
+  },
+  "checks": {
+    "connectedTextRequired": true,
+    "bulletAndNumberedListDetection": true,
+    "noteFormHeuristic": true,
+    "academicTask1Overview": true,
+    "academicTask1KeyFeatures": true,
+    "visualDataGrounding": true,
+    "possibleOutsideSpeculation": true,
+    "mechanicalNumberListing": true,
+    "allHeuristicFindingsAdvisory": true,
+    "noAutomaticBandDeduction": true,
+    "noOfficialExaminerClaim": true
+  },
+  "visual_types": ["chart", "graph", "table", "process", "map", "other"],
+  "guardrail_policy": {
+    "wordCountUsesStage86TokenContract": true,
+    "minimumWordShortfallIsFlaggedNotBandDeducted": true,
+    "visualBriefIsLearnerSuppliedAndUnverified": true,
+    "numbersNotMatchingBriefAreManualCheckCandidates": true,
+    "overviewPhraseDetectionIsNotSemanticProof": true,
+    "trendSignalsDependOnVisualType": true,
+    "causalLanguageIsFlaggedOnlyWhenNoCauseAppearsInBrief": true,
+    "mechanicalNumberListIsHeuristicOnly": true,
+    "noAutoUpload": true,
+    "noEssayOrVisualBriefStoredInStage105State": true
+  },
+  "official_source_alignment": [
+    {
+      "source": "IELTS Writing Key Assessment Criteria",
+      "uploaded_file": "ielts-writing-key-assessment-criteria.pdf",
+      "facts_used": ["Task 1 minimum 150 words", "Task 2 minimum 250 words", "Task 2 carries more weight", "responses should be full connected text", "Academic Task 1 reports only information in the visual", "select key features and report data/trends accurately"]
+    },
+    {
+      "source": "IELTS Writing Band Descriptors",
+      "uploaded_file": "ielts-writing-band-descriptors.pdf",
+      "facts_used": ["Academic Task 1 band descriptors include an overview and main trends/differences", "paragraphing and logical progression are considered", "word choice and collocation must be appropriate"]
+    },
+    {
+      "source": "Sample Candidate Writing Responses and Examiner Comments",
+      "uploaded_file": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "facts_used": ["Task 1/Task 2 sample responses with overall band labels and examiner comments", "examples are illustrative and not definitive band templates"]
+    }
+  ],
+  "disclaimer": "Stage105 output is deterministic practice feedback and heuristic warnings only. It is not an IELTS band score, not an official examiner decision, and not proof that all task requirements or visual facts have been satisfied."
+}

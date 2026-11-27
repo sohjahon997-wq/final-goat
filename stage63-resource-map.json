@@ -1,0 +1,2198 @@
+{
+  "schema_version": "1.0.0",
+  "stage": 63,
+  "title": "IELTS Boost · Resource Audit and Source Mapping",
+  "generated_for": "IELTS_Boost_Finally_Stage60_GITHUB_READY.zip + current user-supplied PDFs",
+  "mapping_status": "STAGE69_SOURCE_AUDIT_UPDATED; DAILY_SKILL_SOURCE_INTEGRATION_CONTINUES_IN_STAGES_70_TO_74",
+  "source_catalogue": [
+    {
+      "source_id": "USER_61_ARTICLES",
+      "file_name": "61_Articles_for_IELTS.pdf",
+      "source_title": "61 Articles for IELTS",
+      "type": "reading collection",
+      "availability": "metadata_and_page_locators_only",
+      "verified_quantity": 61,
+      "verified_vocabulary_quantity": 732,
+      "verified_per_article_vocabulary": 12,
+      "verified_exercise_types": [
+        "contextual word list",
+        "match the words",
+        "complete the summary",
+        "answer key"
+      ],
+      "notes": "Verified PDF contains 61 articles and 732 words (12 per article). ZIP app-data stores article metadata and PDF locators only; full prose, vocabulary lists, exercises and answer keys remain in the learner’s own PDF."
+    },
+    {
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "file_name": "National Geographic UK_Jan 2026.pdf",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "type": "magazine reading source",
+      "availability": "user_supplied_pdf_reference_only",
+      "verified_quantity": 8,
+      "verified_unit": "main feature articles",
+      "mapped_sessions": 23,
+      "notes": "Eight feature articles are split into 23 page-based reading sessions. This issue does not provide a dedicated 5–8-word IELTS glossary for each session; vocabulary needs page-grounded extraction in Stage 65."
+    },
+    {
+      "source_id": "USER_CAMBRIDGE_IELTS_10",
+      "file_name": "Cambridge IELTS 10.pdf",
+      "source_title": "Cambridge IELTS 10 with Answers",
+      "type": "licensed authentic test collection",
+      "availability": "user_supplied_pdf_reference_only",
+      "verified_quantity": 4,
+      "verified_unit": "Academic tests in contents",
+      "test_start_print_pages": [
+        10,
+        33,
+        57,
+        80
+      ],
+      "notes": "Use as licensed test checkpoints and references. Do not copy protected question pages or audio into a public repository. Exact Task 1/Task 2 page references require page-by-page source review."
+    },
+    {
+      "source_id": "USER_SYNONYMS_50",
+      "file_name": "50-Synonyms-That-Actually-Boost-Your-Score-2.pdf",
+      "source_title": "50 Synonyms That Actually Boost Your Score",
+      "type": "contextual writing vocabulary",
+      "availability": "already_imported_in_data",
+      "verified_quantity": 50,
+      "data_file": "data/stage58-vocabulary.json",
+      "notes": "ZIP data already declares this user PDF as the source and contains 50 contextual items. Preserve meaning distinctions; alternatives are not universally interchangeable."
+    },
+    {
+      "source_id": "USER_SPEAKING_100_PHRASES",
+      "file_name": "100-Essential-Words-and-Phrases-for-Band-7-9-Success-2.pdf",
+      "source_title": "100 Essential Words and Phrases for Band 7–9 Success",
+      "type": "speaking phrase bank",
+      "availability": "new_structured_bank_added_stage63",
+      "verified_quantity": 100,
+      "data_file": "data/stage63-speaking-phrase-bank.json",
+      "notes": "100 items grouped under the PDF’s ten headings. The guide explicitly cautions against forced memorisation. These are phrases, not a 100-question Speaking bank."
+    },
+    {
+      "source_id": "USER_BARRONS_IELTS_PRACTICE_EXAMS",
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "source_title": "Barron’s IELTS Practice Exams · Dr. Lin Lougheed",
+      "type": "publisher IELTS practice exam collection",
+      "availability": "user_supplied_pdf_reference_only",
+      "notes": "Six Academic practice tests are mapped in Stage 69. This is not a Collins book. No separately uploaded audio tracks were found. Collins remains not uploaded.",
+      "verified_quantity": 6,
+      "verified_unit": "Academic practice tests"
+    },
+    {
+      "source_id": "OFFICIAL_IELTS_WRITING",
+      "file_name": null,
+      "source_title": "IELTS.org Academic Writing format and official sample tasks",
+      "type": "official external standard and sample tasks",
+      "availability": "official_external_links",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "sample_url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "notes": "Task 1/Task 2 format, time, minimum word counts, task weight and four assessment criteria."
+    },
+    {
+      "source_id": "OFFICIAL_IELTS_WRITING_BAND_DESCRIPTORS",
+      "file_name": null,
+      "source_title": "IELTS Writing Band Descriptors",
+      "type": "official external descriptors",
+      "availability": "official_external_link",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "notes": "Use for Task Achievement/Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy."
+    },
+    {
+      "source_id": "OFFICIAL_IELTS_SPEAKING_SAMPLE",
+      "file_name": null,
+      "source_title": "IELTS Speaking Sample Tasks",
+      "type": "official external sample questions",
+      "availability": "official_external_link",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "notes": "Official source for sample Part 1 questions, Part 2 cue card and Part 3 discussion prompts; a small sample, not enough alone for 84 days."
+    },
+    {
+      "source_id": "USER_READING_CHALLENGE_30",
+      "file_name": "30 - Day Reading Challenge",
+      "source_title": "30-Day Reading Challenge",
+      "type": "supplementary reading challenge",
+      "availability": "user_supplied_pdf_reference_only",
+      "verified_quantity": 30,
+      "verified_unit": "reading passages",
+      "notes": "TOC mapped for optional challenge; answer explanations and word list are in the user PDF, not copied into ZIP."
+    },
+    {
+      "source_id": "USER_CAMBRIDGE_IELTS_18",
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "type": "licensed authentic test collection",
+      "availability": "user_supplied_pdf_reference_only",
+      "verified_quantity": 4,
+      "verified_unit": "Academic tests in contents",
+      "test_start_print_pages": [
+        10,
+        33,
+        57,
+        80
+      ],
+      "notes": "Four Academic tests registered; exact Task 1/Task 2 and Speaking source integrations are deferred to dedicated later stages; no question text bundled."
+    }
+  ],
+  "reading_days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 1,
+      "article_title": "Sleeping on the job",
+      "source_pdf_printed_page_start": 3,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 847,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 8,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 2,
+      "article_title": "A Brief History of Humans and Food",
+      "source_pdf_printed_page_start": 7,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 852,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 9,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 3,
+      "article_title": "The History of the Picnic",
+      "source_pdf_printed_page_start": 11,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 791,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 10,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 4,
+      "article_title": "The History of Dolls",
+      "source_pdf_printed_page_start": 15,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 910,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 11,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 5,
+      "article_title": "The History of Ice Cream",
+      "source_pdf_printed_page_start": 19,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 838,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 12,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 6,
+      "article_title": "Katherine Mansfield",
+      "source_pdf_printed_page_start": 23,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 851,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 13,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 7,
+      "article_title": "The Life and Work of Marie Curie",
+      "source_pdf_printed_page_start": 27,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 932,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 14,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 8,
+      "article_title": "Cyriacus – An early cultural tourist",
+      "source_pdf_printed_page_start": 31,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 826,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 15,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 9,
+      "article_title": "The Romantic Poets",
+      "source_pdf_printed_page_start": 35,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 806,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 16,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 10,
+      "article_title": "Thomas Cole: American Nature Painter",
+      "source_pdf_printed_page_start": 39,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 894,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 17,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 11,
+      "article_title": "Dmitri Ivanovich Mendeleev",
+      "source_pdf_printed_page_start": 43,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 876,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 18,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 12,
+      "article_title": "Australian artist Margaret Preston",
+      "source_pdf_printed_page_start": 47,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 848,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 19,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 13,
+      "article_title": "Geoff Brash",
+      "source_pdf_printed_page_start": 51,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 653,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 20,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 14,
+      "article_title": "South Pole Adventurer",
+      "source_pdf_printed_page_start": 55,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 914,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 21,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 15,
+      "article_title": "The women scientists of Bologna",
+      "source_pdf_printed_page_start": 59,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 904,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 22,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 16,
+      "article_title": "The New Zealand writer Margaret Mahy",
+      "source_pdf_printed_page_start": 63,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 937,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 23,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 17,
+      "article_title": "Jean Piaget 1896–1980",
+      "source_pdf_printed_page_start": 67,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 923,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 24,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 18,
+      "article_title": "Peter Drucker – Father of modern management",
+      "source_pdf_printed_page_start": 71,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 979,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 25,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 19,
+      "article_title": "Gordon Moore – Titan of Technology",
+      "source_pdf_printed_page_start": 75,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 868,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 26,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 20,
+      "article_title": "Bovids",
+      "source_pdf_printed_page_start": 79,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 748,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 27,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 21,
+      "article_title": "Learning a language – 10 things you need to know",
+      "source_pdf_printed_page_start": 83,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 932,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 28,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 22,
+      "article_title": "Top of the morning",
+      "source_pdf_printed_page_start": 87,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 640,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 29,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 23,
+      "article_title": "Global attention span is narrowing and trends don’t last as long,",
+      "source_pdf_printed_page_start": 91,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 586,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 30,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 24,
+      "article_title": "Should I worry about how much sugar I consume?",
+      "source_pdf_printed_page_start": 95,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 739,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 31,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 25,
+      "article_title": "Why thinking on paper is a fast way to focus",
+      "source_pdf_printed_page_start": 99,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 891,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 32,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 26,
+      "article_title": "The alarming truth about how sugar ruins your sleep",
+      "source_pdf_printed_page_start": 103,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 787,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 33,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 27,
+      "article_title": "How to overcome your mistakes",
+      "source_pdf_printed_page_start": 107,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 629,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 34,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 28,
+      "article_title": "Why you procrastinate even when it feels bad",
+      "source_pdf_printed_page_start": 111,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 700,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 35,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 29,
+      "article_title": "Headache 101",
+      "source_pdf_printed_page_start": 115,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1200,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 36,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 30,
+      "article_title": "Recharging the brain",
+      "source_pdf_printed_page_start": 120,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 949,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 37,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 31,
+      "article_title": "Oxygen",
+      "source_pdf_printed_page_start": 124,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 641,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 38,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 32,
+      "article_title": "Online learning’s big issue",
+      "source_pdf_printed_page_start": 128,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 556,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 39,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 33,
+      "article_title": "The Truth About Work-From-Home Productivity",
+      "source_pdf_printed_page_start": 132,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1115,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 40,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 34,
+      "article_title": "Who should care for older people?",
+      "source_pdf_printed_page_start": 137,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 942,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 41,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 35,
+      "article_title": "4 Simple Ways to Destress in One Minute or Less",
+      "source_pdf_printed_page_start": 141,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 783,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 42,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 36,
+      "article_title": "Adding Up To Happiness",
+      "source_pdf_printed_page_start": 145,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1332,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 43,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 37,
+      "article_title": "Five Signs of a Highly Intelligent Person",
+      "source_pdf_printed_page_start": 150,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1091,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 44,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 38,
+      "article_title": "Surely you remember?",
+      "source_pdf_printed_page_start": 155,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 799,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 45,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 39,
+      "article_title": "Why Play Is Important",
+      "source_pdf_printed_page_start": 159,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1231,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 46,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 40,
+      "article_title": "95 Percent of the Universe Is Missing",
+      "source_pdf_printed_page_start": 164,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 415,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 47,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 41,
+      "article_title": "Meet Uzbekistan’s first unicorn: e-commerce startup Uzum",
+      "source_pdf_printed_page_start": 167,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 807,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 48,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 42,
+      "article_title": "If you want to live a life rich in meaning, first you must learn how",
+      "source_pdf_printed_page_start": 171,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 928,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 49,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 43,
+      "article_title": "The Black Sailor Whose Heroic Actions During a Shipwreck Made",
+      "source_pdf_printed_page_start": 175,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1459,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 50,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 44,
+      "article_title": "One Reason Migrating Birds Get Lost Is Out of This World",
+      "source_pdf_printed_page_start": 180,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1281,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 51,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 45,
+      "article_title": "New Devices Could Change the Way We Measure Blood Pressure",
+      "source_pdf_printed_page_start": 185,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1548,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 52,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 46,
+      "article_title": "Coin flips don’t truly have a 50/50 chance of being heads or tails",
+      "source_pdf_printed_page_start": 190,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 492,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 53,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 47,
+      "article_title": "Arctic seals have weird bones in their noses that help them stay",
+      "source_pdf_printed_page_start": 193,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 330,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 54,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 48,
+      "article_title": "Doomscrolling dangers",
+      "source_pdf_printed_page_start": 196,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1165,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 55,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 49,
+      "article_title": "Molecular computer is extremely energy efficient",
+      "source_pdf_printed_page_start": 201,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 405,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 56,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 50,
+      "article_title": "Predatory Journals That Publish Shoddy Research Put People’s",
+      "source_pdf_printed_page_start": 204,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 696,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 57,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 51,
+      "article_title": "Sea Dragons Are Incredibly Strange Creatures, And We May",
+      "source_pdf_printed_page_start": 208,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 732,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 58,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 52,
+      "article_title": "The everyday miracle of writing",
+      "source_pdf_printed_page_start": 212,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 762,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 59,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 53,
+      "article_title": "The Importance of Dostoevsky",
+      "source_pdf_printed_page_start": 216,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 908,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 60,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 54,
+      "article_title": "Climate-fuelled wave patterns pose an erosion risk for developing",
+      "source_pdf_printed_page_start": 220,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 915,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 61,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "weekday": "Shanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 55,
+      "article_title": "Controversy Grows Over whether Mars Samples Endanger Earth",
+      "source_pdf_printed_page_start": 224,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1628,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 62,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "weekday": "Yakshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 56,
+      "article_title": "COVID reinfections could be more severe for some – but overall",
+      "source_pdf_printed_page_start": 229,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 908,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 63,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "weekday": "Dushanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 57,
+      "article_title": "Do Your Genes or Environment Predict Your Weight? The Science",
+      "source_pdf_printed_page_start": 233,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 845,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 64,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "weekday": "Seshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 58,
+      "article_title": "ESG should be boiled down to one simple measure: emissions",
+      "source_pdf_printed_page_start": 237,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1011,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 65,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "weekday": "Chorshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 59,
+      "article_title": "Friendly fungi help forests fight climate change",
+      "source_pdf_printed_page_start": 241,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 730,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 66,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "weekday": "Payshanba",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 60,
+      "article_title": "Glycaemic index doesn’t reliably predict blood sugar",
+      "source_pdf_printed_page_start": 245,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 562,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 67,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "weekday": "Juma",
+      "source_id": "USER_61_ARTICLES",
+      "source_title": "61 Articles for IELTS",
+      "source_author": "Abdurazzoq Khanov and Shokhrukhbek Olimov",
+      "article_id": 61,
+      "article_title": "Green gases can help in the shift from fossil fuels to electricity",
+      "source_pdf_printed_page_start": 248,
+      "in_app_library_path": "data/app-data.json#/library/articles (metadata and page locator only)",
+      "vocabulary_items_available": 12,
+      "article_word_count_expected": 1067,
+      "source_exercises": [
+        "A · contextual word list",
+        "B · Match the words",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "spaced_review_day": 68,
+      "integration_status": "SOURCE_REFERENCE_UI_WITH_LOCAL_PDF_PICKER",
+      "copyright_note": "Only article title, word count and page locator are bundled; open personal PDF copy for the actual article, source word-list, exercises and answer key."
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "weekday": "Shanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Alpha females reign supreme in meerkat world",
+      "pdf_page_range": [
+        17,
+        21
+      ],
+      "pdf_pages_label": "17-21",
+      "reading_focus_from_source_section": "Social hierarchy, heat stress and the opening research question",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "weekday": "Yakshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Alpha females reign supreme in meerkat world",
+      "pdf_page_range": [
+        22,
+        27
+      ],
+      "pdf_pages_label": "22-27",
+      "reading_focus_from_source_section": "Matriarch advantages, group conflict and explanatory evidence",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "weekday": "Dushanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Alpha females reign supreme in meerkat world",
+      "pdf_page_range": [
+        28,
+        35
+      ],
+      "pdf_pages_label": "28-35",
+      "reading_focus_from_source_section": "Adaptation, threats, maps/infographics and concluding implications",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "weekday": "Seshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "What to do with an ancient Maya pot",
+      "pdf_page_range": [
+        36,
+        40
+      ],
+      "pdf_pages_label": "36-40",
+      "reading_focus_from_source_section": "Provenance, ownership, museum ethics and personal responsibility",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "weekday": "Chorshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_page_range": [
+        42,
+        45
+      ],
+      "pdf_pages_label": "42-45",
+      "reading_focus_from_source_section": "Disaster impact and first-person accounts",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "weekday": "Payshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_page_range": [
+        46,
+        51
+      ],
+      "pdf_pages_label": "46-51",
+      "reading_focus_from_source_section": "Case studies, loss and recovery narratives",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "weekday": "Juma",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_page_range": [
+        52,
+        56
+      ],
+      "pdf_pages_label": "52-56",
+      "reading_focus_from_source_section": "Community, identity and rebuilding decisions",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "weekday": "Shanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: building back better",
+      "pdf_page_range": [
+        57,
+        62
+      ],
+      "pdf_pages_label": "57-62",
+      "reading_focus_from_source_section": "Earthquake case study and urban damage",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "weekday": "Yakshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: building back better",
+      "pdf_page_range": [
+        63,
+        67
+      ],
+      "pdf_pages_label": "63-67",
+      "reading_focus_from_source_section": "Urban planning, resilience and community needs",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "weekday": "Dushanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: building back better",
+      "pdf_page_range": [
+        68,
+        73
+      ],
+      "pdf_pages_label": "68-73",
+      "reading_focus_from_source_section": "Infrastructure, risk reduction and trade-offs",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "weekday": "Seshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Learning from disasters: building back better",
+      "pdf_page_range": [
+        74,
+        79
+      ],
+      "pdf_pages_label": "74-79",
+      "reading_focus_from_source_section": "Comparative solutions and article synthesis",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "weekday": "Chorshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Elephants talk with their trunks",
+      "pdf_page_range": [
+        80,
+        81
+      ],
+      "pdf_pages_label": "80-81",
+      "reading_focus_from_source_section": "Animal communication and interpretation of research",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "weekday": "Payshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "How to engineer the perfect hike",
+      "pdf_page_range": [
+        82,
+        85
+      ],
+      "pdf_pages_label": "82-85",
+      "reading_focus_from_source_section": "Trail design goals and visitor experience",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "weekday": "Juma",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "How to engineer the perfect hike",
+      "pdf_page_range": [
+        86,
+        89
+      ],
+      "pdf_pages_label": "86-89",
+      "reading_focus_from_source_section": "Hydrology, slope and sustainable design",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "weekday": "Shanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "How to engineer the perfect hike",
+      "pdf_page_range": [
+        90,
+        93
+      ],
+      "pdf_pages_label": "90-93",
+      "reading_focus_from_source_section": "Human impact, maintenance and design choices",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "weekday": "Yakshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "How to engineer the perfect hike",
+      "pdf_page_range": [
+        94,
+        97
+      ],
+      "pdf_pages_label": "94-97",
+      "reading_focus_from_source_section": "Case studies, evaluation and concluding argument",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "weekday": "Dushanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "The industrial waste site that glitters like a glacier",
+      "pdf_page_range": [
+        98,
+        100
+      ],
+      "pdf_pages_label": "98-100",
+      "reading_focus_from_source_section": "Industrial by-products, visual illusion and tourism",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "weekday": "Seshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "The industrial waste site that glitters like a glacier",
+      "pdf_page_range": [
+        101,
+        103
+      ],
+      "pdf_pages_label": "101-103",
+      "reading_focus_from_source_section": "Environmental risk, evidence and competing claims",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Decoding the lost scripts of the ancient world",
+      "pdf_page_range": [
+        104,
+        107
+      ],
+      "pdf_pages_label": "104-107",
+      "reading_focus_from_source_section": "Undeciphered scripts and research context",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "weekday": "Payshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Decoding the lost scripts of the ancient world",
+      "pdf_page_range": [
+        108,
+        111
+      ],
+      "pdf_pages_label": "108-111",
+      "reading_focus_from_source_section": "Geographical evidence, scripts and comparisons",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "weekday": "Juma",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Decoding the lost scripts of the ancient world",
+      "pdf_page_range": [
+        112,
+        115
+      ],
+      "pdf_pages_label": "112-115",
+      "reading_focus_from_source_section": "Methods, hypotheses and evidence interpretation",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "weekday": "Shanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Decoding the lost scripts of the ancient world",
+      "pdf_page_range": [
+        116,
+        119
+      ],
+      "pdf_pages_label": "116-119",
+      "reading_focus_from_source_section": "Competing interpretations and uncertainty",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "weekday": "Yakshanba",
+      "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "source_title": "National Geographic UK · January 2026 · Volume 249, Number 01",
+      "article_title": "Decoding the lost scripts of the ancient world",
+      "pdf_page_range": [
+        120,
+        123
+      ],
+      "pdf_pages_label": "120-123",
+      "reading_focus_from_source_section": "Research limitations, synthesis and conclusion",
+      "source_vocabulary_available_as_glossary": false,
+      "vocabulary_workflow": "Select 5–8 useful words/chunks from this assigned section; verify meaning, part of speech, collocation and pronunciation against a learner dictionary before adding. Do not invent a publisher-provided glossary.",
+      "integration_status": "MAPPED_AS_USER_SUPPLIED_PDF_REFERENCE; PAGE_SEGMENT_EXTRACTION_PENDING_STAGE65",
+      "copyright_note": "Do not bundle or republish the magazine PDF/article text in a public GitHub archive without the publisher’s permission."
+    }
+  ],
+  "speaking_phrase_categories": [
+    {
+      "category": "Sophisticated opinion expressions",
+      "count": 10,
+      "phrase_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "category": "Natural thinking time and hesitation",
+      "count": 10,
+      "phrase_ids": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "category": "Advanced linking and cohesion",
+      "count": 10,
+      "phrase_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "category": "Expressing degrees and nuance",
+      "count": 10,
+      "phrase_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "category": "Sophisticated descriptive language",
+      "count": 10,
+      "phrase_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "category": "Explaining and clarifying",
+      "count": 10,
+      "phrase_ids": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "category": "Comparing and contrasting",
+      "count": 10,
+      "phrase_ids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "category": "Topic-specific vocabulary",
+      "count": 10,
+      "phrase_ids": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "category": "Giving examples and evidence",
+      "count": 10,
+      "phrase_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "category": "Concluding and summarising",
+      "count": 10,
+      "phrase_ids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "official_ielts_sources": [
+    {
+      "id": "ielts_academic_writing_format",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "purpose": "Academic Task 1/Task 2 requirements, format and weighting"
+    },
+    {
+      "id": "ielts_academic_sample_questions",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "purpose": "Official Academic sample tasks, Listening/Reading/Writing practice experience and Speaking samples"
+    },
+    {
+      "id": "ielts_writing_band_descriptors",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "purpose": "Official Writing performance descriptors"
+    },
+    {
+      "id": "ielts_speaking_format",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "purpose": "Speaking test format and four criteria"
+    },
+    {
+      "id": "ielts_speaking_sample_tasks",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+      "purpose": "Official sample questions, cue card and discussion"
+    }
+  ],
+  "current_content_audit": {
+    "reading": {
+      "current": "84-day primary Reading path: days 1–61 use 61 Articles for IELTS metadata/PDF locators; days 62–84 use 23 National Geographic sessions. The 30-Day Reading Challenge is separately catalogued as optional supplementary practice.",
+      "verified_boundary": "The 61 Articles full text, source vocabulary list, matching items and answer key are not embedded in app-data; only metadata and page locators are present. National Geographic vocabulary is learner support, not publisher glossary."
+    },
+    "speaking": {
+      "current": "Stage 66 active source rotation retains four verified Cambridge IELTS 10 Speaking pages and official IELTS sample tasks; Stage 69 additionally catalogs six Barrons Academic Speaking page locators.",
+      "verified_boundary": "100 Essential Words and Phrases is a phrase bank, not a Speaking question bank. Barrons pages are catalogued but active weekly rotation is deferred to Stage 72. Collins file has not been uploaded. No new questions are generated."
+    },
+    "writing_task1": {
+      "current": "Stage 67 source bank retains four visually verified Cambridge IELTS 10 Task 1 locators. Cambridge IELTS 18 is registered at test level; Barrons six tests are catalogued for later task-level verification.",
+      "verified_boundary": "Do not treat source titles or test-start pages as verified task prompts. Exact prompt text and diagrams are not bundled. Line graph and map gaps remain until official/sample source pages are individually verified."
+    },
+    "writing_task2": {
+      "current": "Stage 68 source bank retains four visually verified Cambridge IELTS 10 Task 2 locators. Cambridge IELTS 18 and Barrons are registered for later task-level verification.",
+      "verified_boundary": "Four Cambridge 10 tasks are repeated only as review/retest/rewrite/mock after first exposure, never as unseen prompts. Other essay categories are not invented."
+    },
+    "listening": {
+      "current": "84 synthetic IELTS Boost listening practice tracks and scripts remain supplementary. Cambridge 10, Cambridge 18 and Barrons are catalogued as book references.",
+      "verified_boundary": "No separate Cambridge or Barrons audio assets were uploaded. A printed CD or audioscript reference is not an accessible audio recording."
+    },
+    "redistribution": "Public GitHub package stores bibliographic metadata, page locators, learner-authored workflow metadata and official links only; no full publisher passages, protected prompts, diagrams, answer keys or magazine text."
+  },
+  "writing_source_rules": {
+    "task1_types_from_official_ielts": [
+      "graphs",
+      "charts",
+      "tables",
+      "diagrams",
+      "processes",
+      "maps/plans"
+    ],
+    "minimum_words": 150,
+    "recommended_time_minutes": 20,
+    "task2_minimum_words": 250,
+    "task2_recommended_time_minutes": 40,
+    "total_writing_minutes": 60,
+    "task2_weight": "2x task1",
+    "task1_criteria": [
+      "Task Achievement",
+      "Coherence and Cohesion",
+      "Lexical Resource",
+      "Grammatical Range and Accuracy"
+    ],
+    "task2_criteria": [
+      "Task Response",
+      "Coherence and Cohesion",
+      "Lexical Resource",
+      "Grammatical Range and Accuracy"
+    ],
+    "policy": "Only official IELTS samples or licensed publisher tasks may populate the primary prompt bank. Never fabricate prompt provenance or present fictional datasets as official."
+  },
+  "release_rights_policy": "Public GitHub package contains only metadata/page references for copyrighted books. Full source PDFs, article text, phrase lists, prompts and answer keys remain in the learner’s own lawful copies."
+}

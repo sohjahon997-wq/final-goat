@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "stage": 116,
+  "version": "116.0.0-platform-optimization",
+  "title": "Platform Optimization",
+  "principles": [
+    "Do not remove a feature unless static references, dynamic routes, module dependencies and learner-data dependencies have all been checked.",
+    "Keep the 84-day curriculum, four IELTS skills, existing learner progress and publisher-owned source files unchanged.",
+    "Keep large vocabulary indexes lazy-loaded and audio cached on demand; never force all 84 audio tracks into the first-load shell.",
+    "Make storage degradation visible; never describe session-only data as persistent."
+  ],
+  "navigation": {
+    "primaryDestinations": [
+      "dashboard",
+      "plan",
+      "practice",
+      "games",
+      "language",
+      "errors",
+      "mock",
+      "mastery",
+      "library",
+      "settings"
+    ],
+    "mobileShortcuts": [
+      "dashboard",
+      "plan",
+      "practice",
+      "games",
+      "mastery"
+    ],
+    "tabsUsePressedButtons": true,
+    "activeRouteUsesAriaCurrent": true
+  },
+  "responsive": {
+    "breakpointsPx": [
+      620,
+      760,
+      900
+    ],
+    "mobileSafeArea": true,
+    "horizontalPageOverflow": false,
+    "minimumPrimaryTouchTargetPx": 42,
+    "visibleKeyboardFocus": true,
+    "reducedMotionSupported": true
+  },
+  "performance": {
+    "serviceWorkerShellConcurrency": 6,
+    "largeVocabularyIndex": "lazy-loaded-on-vocabulary-entry",
+    "audioCache": "on-demand-per-track-or-explicit-user-request",
+    "bundledAudio": {
+      "tracks": 84,
+      "bytes": 75563778,
+      "mib": 72.06323432922363
+    },
+    "initialShellExcludesAudio": true,
+    "initialShellExcludesVocabularyIndex": true
+  },
+  "storage": {
+    "primary": "IndexedDB",
+    "fallback": "localStorage",
+    "lastResort": "memory-only-session",
+    "memoryOnlyMustWarn": true,
+    "neverDeleteExistingProgressAutomatically": true
+  },
+  "cleanupPolicy": {
+    "deleteOnlyAfterDependencyAudit": true,
+    "legacyCoreRetained": "contains compatibility routing and dynamically invoked legacy functions",
+    "publisherMediaBundled": false
+  },
+  "acceptance": {
+    "androidDeviceTestRequired": true,
+    "realBrowserTestRequired": true,
+    "offlinePwaTestRequired": true,
+    "backupRestoreRequired": true
+  }
+}

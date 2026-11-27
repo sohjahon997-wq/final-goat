@@ -1,0 +1,16 @@
+{
+  "stage": 90,
+  "release": "90.0.0-learning-loop",
+  "modules": ["error-lab", "adaptive-route", "practice-arena"],
+  "skills": ["reading", "listening", "speaking", "writing1", "writing2"],
+  "adaptive_priority": ["due_fsrs_cards", "open_evidence_errors", "lowest_recent_formative_skill", "new_diagnostic_practice"],
+  "arena_steps": ["diagnose", "repair", "transfer", "evidence"],
+  "policy": {
+    "no_leaderboard": true,
+    "no_competitive_streak": true,
+    "no_forced_timer": true,
+    "credits_mean_evidence_workflow_only": true,
+    "completion_is_not_mastery": true,
+    "all_new_records_require_learner_evidence": true
+  }
+}

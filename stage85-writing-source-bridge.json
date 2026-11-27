@@ -1,0 +1,3675 @@
+{
+  "schema_version": 1,
+  "stage": 85,
+  "release": "85.0.0-writing-source-bridge",
+  "title": "Writing Source Bridge · Academic Task 1 + Task 2 · 84-day crosswalk",
+  "rights_policy": {
+    "publisher_content": "No Cambridge/Barron’s/other publisher prompt text, chart/table/map image, candidate essay, answer key or sample response is bundled.",
+    "official_content": "Official sample prompts, visuals, candidate essays and full descriptor text are not reproduced; only PDF page locators, bibliographic metadata, official links and short learning notes are provided.",
+    "local_pdf": "Learner chooses their own matching PDF in the browser. File stays on the device and is not uploaded. Exact filename is checked before page navigation.",
+    "exposure": "A page already opened or used is not automatically unseen. Previously used sources and learner-supplied prompts are visibly distinguished.",
+    "scoring": "Four criterion reflections use an indicative 0–9 practice scale. The 9/10 readiness checklist is a separate internal completion gate, never an IELTS band."
+  },
+  "official_format": {
+    "checked_on": "2026-11-22",
+    "test_total_minutes": 60,
+    "task1": {
+      "minimum_words": 150,
+      "recommended_minutes": 20,
+      "criterion_first": "Task Achievement",
+      "criteria": [
+        "Task Achievement",
+        "Coherence & Cohesion",
+        "Lexical Resource",
+        "Grammatical Range & Accuracy"
+      ]
+    },
+    "task2": {
+      "minimum_words": 250,
+      "recommended_minutes": 40,
+      "criterion_first": "Task Response",
+      "criteria": [
+        "Task Response",
+        "Coherence & Cohesion",
+        "Lexical Resource",
+        "Grammatical Range & Accuracy"
+      ]
+    },
+    "within_task_criteria_equal_weight": true,
+    "task2_overall_writing_weight": "2x Task 1",
+    "full_connected_text_required": true,
+    "bullet_point_answers_not_appropriate": true,
+    "source_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+    "preparation_url": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+    "band_descriptors_url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+    "key_criteria_url": "https://ielts.org/cdn/ielts-guides/ielts-writing-key-assessment-criteria.pdf"
+  },
+  "task1_publisher_sources": [
+    {
+      "id": "CAM10_T1_PIE_PDF31",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task1",
+      "visual_type": "pie_chart_pair",
+      "label": "Two pie charts — Australian household energy use and associated greenhouse-gas emissions",
+      "pdf_page": 31,
+      "printed_page": 30,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM10_T2_TABLE_PDF55",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task1",
+      "visual_type": "table_pair",
+      "label": "Two tables — Fairtrade coffee and banana sales across five European countries, 1999 and 2004",
+      "pdf_page": 55,
+      "printed_page": 54,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM10_T3_BAR_PDF78",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task1",
+      "visual_type": "bar_chart_pair",
+      "label": "Two bar charts — destinations of UK graduates and postgraduates not entering full-time work in 2008",
+      "pdf_page": 78,
+      "printed_page": 77,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM10_T4_PROCESS_PDF102",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task1",
+      "visual_type": "process_diagram",
+      "label": "Process diagram — life cycle of a species of salmon",
+      "pdf_page": 102,
+      "printed_page": 101,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM18_T1_LINE_PDF31",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task1",
+      "visual_type": "line_graph",
+      "label": "Line graph — proportions of people living in cities in four Asian countries, 1970–2020, with forecasts",
+      "pdf_page": 31,
+      "printed_page": 29,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM18_T2_BAR_PDF54",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task1",
+      "visual_type": "bar_chart",
+      "label": "Bar chart — US households grouped by annual income in 2007, 2011 and 2015",
+      "pdf_page": 54,
+      "printed_page": 52,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM18_T3_MAP_PDF77",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task1",
+      "visual_type": "map_plan",
+      "label": "Two plans — a central library layout 20 years ago and at present",
+      "pdf_page": 77,
+      "printed_page": 75,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "CAM18_T4_LINE_PDF98",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task1",
+      "visual_type": "line_graph",
+      "label": "Line graph — average monthly prices of copper, nickel and zinc during 2014",
+      "pdf_page": 98,
+      "printed_page": 96,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T1_PROCESS_PDF30",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task1",
+      "visual_type": "process_diagram",
+      "label": "Process diagram — how wood pellets are made from sawdust",
+      "pdf_page": 30,
+      "printed_page": 21,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T2_BAR_PDF61",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task1",
+      "visual_type": "bar_chart",
+      "label": "Bar chart — urban/suburban and rural household internet access in a European country, 1999–2004",
+      "pdf_page": 61,
+      "printed_page": 61,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T3_PIE_PDF93",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task1",
+      "visual_type": "pie_chart_set",
+      "label": "Three pie charts — degrees awarded in different university fields in 1990, 2000 and 2010",
+      "pdf_page": 93,
+      "printed_page": 100,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T4_PROCESS_PDF124",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task1",
+      "visual_type": "process_diagram",
+      "label": "Process diagram — how plastic bottles are recycled for new uses",
+      "pdf_page": 124,
+      "printed_page": 140,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T5_TABLE_PDF154",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 5,
+      "task": "task1",
+      "visual_type": "table",
+      "label": "Table — cost-of-living percentage averages in two cities compared with a national average",
+      "pdf_page": 154,
+      "printed_page": 179,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    },
+    {
+      "id": "BARRONS_T6_DUAL_BAR_PDF184",
+      "source_title": "Barron's IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 6,
+      "task": "task1",
+      "visual_type": "bar_chart_pair",
+      "label": "Two bar charts — unemployment rates and average weekly earnings by education level in 2008",
+      "pdf_page": 184,
+      "printed_page": 218,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "verified_on": "2026-11-21",
+        "method": "Uploaded PDF page rendered and visually inspected",
+        "printed_page_confirmed": true,
+        "pdf_page_confirmed": true
+      },
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 73; opening it is not automatically considered a new/unseen attempt."
+    }
+  ],
+  "task2_publisher_sources": [
+    {
+      "id": "CAM10_T1_TASK2_PDF32",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task2",
+      "task_type": "two_part_opinion",
+      "label": "Children, early moral learning and discipline",
+      "pdf_page": 32,
+      "printed_page": 31,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "prior_verified_registry",
+        "method": "Stage 68 verified user-PDF locator; carried forward unchanged"
+      },
+      "exposure_status": "previously_used_stage68",
+      "first_seen_day": 2,
+      "reuse_policy": "First source exposure on Day 2; later sessions are review/retest/rewrite/mock, never described as unseen.",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM10_T2_TASK2_PDF56",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task2",
+      "task_type": "discussion",
+      "label": "University subject choice and future usefulness",
+      "pdf_page": 56,
+      "printed_page": 55,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "prior_verified_registry",
+        "method": "Stage 68 verified user-PDF locator; carried forward unchanged"
+      },
+      "exposure_status": "previously_used_stage68",
+      "first_seen_day": 4,
+      "reuse_policy": "First source exposure on Day 4; later sessions are review/retest/rewrite/mock, never described as unseen.",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM10_T3_TASK2_PDF79",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task2",
+      "task_type": "positive_negative_development",
+      "label": "Global similarity through access to the same products",
+      "pdf_page": 79,
+      "printed_page": 78,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "prior_verified_registry",
+        "method": "Stage 68 verified user-PDF locator; carried forward unchanged"
+      },
+      "exposure_status": "previously_used_stage68",
+      "first_seen_day": 5,
+      "reuse_policy": "First source exposure on Day 5; later sessions are review/retest/rewrite/mock, never described as unseen.",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM10_T4_TASK2_PDF103",
+      "source_title": "Cambridge IELTS 10",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task2",
+      "task_type": "advantages_outweigh_disadvantages",
+      "label": "Museum admission charges",
+      "pdf_page": 103,
+      "printed_page": 102,
+      "file_name": "Cambridge IELTS 10.pdf",
+      "verification": {
+        "status": "prior_verified_registry",
+        "method": "Stage 68 verified user-PDF locator; carried forward unchanged"
+      },
+      "exposure_status": "previously_used_stage68",
+      "first_seen_day": 12,
+      "reuse_policy": "First source exposure on Day 12; later sessions are review/retest/rewrite/mock, never described as unseen.",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM18_T1_TASK2_PDF32",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task2",
+      "task_type": "opinion_extent",
+      "label": "Science and improving human life",
+      "pdf_page": 32,
+      "printed_page": 30,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM18_T2_TASK2_PDF55",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task2",
+      "task_type": "discussion",
+      "label": "University students: supplementary subjects versus qualification focus",
+      "pdf_page": 55,
+      "printed_page": 53,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM18_T3_TASK2_PDF78",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task2",
+      "task_type": "positive_negative_development",
+      "label": "Rural-to-urban migration and shrinking countryside population",
+      "pdf_page": 78,
+      "printed_page": 76,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "CAM18_T4_TASK2_PDF99",
+      "source_title": "Cambridge IELTS 18 Academic",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task2",
+      "task_type": "advantages_outweigh_disadvantages",
+      "label": "Benefits and challenges of an ageing population",
+      "pdf_page": 99,
+      "printed_page": 97,
+      "file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T1_TASK2_PDF31",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 1,
+      "task": "task2",
+      "task_type": "opinion_extent",
+      "label": "University admission and academic ability",
+      "pdf_page": 31,
+      "printed_page": 22,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T2_TASK2_PDF61",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 2,
+      "task": "task2",
+      "task_type": "explain_importance",
+      "label": "Children’s time outdoors and its importance",
+      "pdf_page": 61,
+      "printed_page": 61,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T3_TASK2_PDF93",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 3,
+      "task": "task2",
+      "task_type": "agree_disagree",
+      "label": "Learning a foreign language from early school years",
+      "pdf_page": 93,
+      "printed_page": 100,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T4_TASK2_PDF124",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 4,
+      "task": "task2",
+      "task_type": "two_part_opinion",
+      "label": "Public transport investment versus lower-emission cars",
+      "pdf_page": 124,
+      "printed_page": 140,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T5_TASK2_PDF154",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 5,
+      "task": "task2",
+      "task_type": "agree_disagree",
+      "label": "Whether life today is better than a century ago",
+      "pdf_page": 154,
+      "printed_page": 179,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    },
+    {
+      "id": "BAR2_T6_TASK2_PDF185",
+      "source_title": "Barron’s IELTS 2nd Edition",
+      "source_type": "publisher_pdf",
+      "test": 6,
+      "task": "task2",
+      "task_type": "opinion_extent",
+      "label": "Who should guide young people’s career choices",
+      "pdf_page": 185,
+      "printed_page": 219,
+      "file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF",
+      "verification": {
+        "status": "visually_verified",
+        "method": "Page image manually inspected in uploaded PDF during Stage 74"
+      },
+      "exposure_status": "not_in_stage68_source_bank",
+      "first_seen_day": null,
+      "reuse_policy": "",
+      "content_included": false,
+      "first_exposure_note": "Source locator carried forward from Stage 74; previously used Cambridge 10 material remains review/retest, not unseen."
+    }
+  ],
+  "official_task1_samples": [
+    {
+      "id": "IELTS_OFFICIAL_T1_1A",
+      "task": "task1",
+      "title": "IELTS.org Academic Writing Sample Task 1A",
+      "source_file": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pdf_page": 3,
+      "printed_page": 3,
+      "visual_type": "bar_chart_pair",
+      "status": "visually_reviewed_local_pdf",
+      "content_included": false,
+      "note": "Official sample task locator. The visual/prompt stays in the official PDF; this package stores metadata only."
+    },
+    {
+      "id": "IELTS_OFFICIAL_T1_1B",
+      "task": "task1",
+      "title": "IELTS.org Academic Writing Sample Task 1B",
+      "source_file": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "visual_type": "line_graph",
+      "status": "visually_reviewed_local_pdf",
+      "content_included": false,
+      "note": "Official sample task locator. The visual/prompt stays in the official PDF; this package stores metadata only."
+    },
+    {
+      "id": "IELTS_OFFICIAL_T1_1C",
+      "task": "task1",
+      "title": "IELTS.org Academic Writing Sample Task 1C",
+      "source_file": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "visual_type": "process_diagram",
+      "status": "visually_reviewed_local_pdf",
+      "content_included": false,
+      "note": "Official sample task locator. The visual/prompt stays in the official PDF; this package stores metadata only."
+    }
+  ],
+  "official_task2_samples": [
+    {
+      "id": "IELTS_OFFICIAL_T2_2A",
+      "task": "task2",
+      "title": "IELTS.org Academic Writing Sample Task 2A",
+      "source_file": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "task_type": "opinion_extent",
+      "status": "visually_reviewed_local_pdf",
+      "content_included": false,
+      "note": "Official sample task locator. Full question text is not copied into the app."
+    },
+    {
+      "id": "IELTS_OFFICIAL_T2_2B",
+      "task": "task2",
+      "title": "IELTS.org Academic Writing Sample Task 2B",
+      "source_file": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "task_type": "outweigh_advantages_disadvantages",
+      "status": "visually_reviewed_local_pdf",
+      "content_included": false,
+      "note": "Official sample task locator. Full question text is not copied into the app."
+    }
+  ],
+  "official_task2_candidate_benchmarks": [
+    {
+      "id": "IELTS_OFFICIAL_TASK2_BAND55",
+      "task": "task2",
+      "title": "IELTS official candidate response calibration · Band 5.5",
+      "source_file": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "url": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "pdf_page": 4,
+      "band_label": "5.5",
+      "status": "visually_reviewed_local_pdf",
+      "learning_focus": "Identify why a clear position alone is insufficient when ideas are underdeveloped and the response is short.",
+      "content_included": false,
+      "note": "Candidate essay and examiner comment text are not copied; only band/page reference and paraphrased learning focus."
+    },
+    {
+      "id": "IELTS_OFFICIAL_TASK2_BAND75",
+      "task": "task2",
+      "title": "IELTS official candidate response calibration · Band 7.5",
+      "source_file": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "url": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "pdf_page": 5,
+      "band_label": "7.5",
+      "status": "visually_reviewed_local_pdf",
+      "learning_focus": "Find the strengths and remaining limitations in a strong response; Band 7.5 is not a universal template.",
+      "content_included": false,
+      "note": "Candidate essay and examiner comment text are not copied; only band/page reference and paraphrased learning focus."
+    }
+  ],
+  "official_documents": [
+    {
+      "id": "IELTS_WRITING_KEY_CRITERIA",
+      "title": "IELTS Writing Key Assessment Criteria",
+      "file_name": "ielts-writing-key-assessment-criteria.pdf",
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-key-assessment-criteria.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verified": "Locally rendered and visually reviewed; criteria headings/pages checked."
+    },
+    {
+      "id": "IELTS_WRITING_BAND_DESCRIPTORS",
+      "title": "IELTS Writing Band Descriptors",
+      "file_name": null,
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verified": "Official IELTS descriptor PDF link; current web source checked 2026-11-22; user should revisit IELTS.org for later revisions."
+    },
+    {
+      "id": "IELTS_WRITING_SAMPLE_TASKS",
+      "title": "IELTS Academic Writing Sample Tasks 2023",
+      "file_name": "ielts-academic-writing-sample-tasks-2023.pdf",
+      "url": "https://ielts.org/cdn/ielts-sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "verified": "Pages 3–7 rendered and visually reviewed; Task 1 A–C and Task 2 A–B sections confirmed."
+    },
+    {
+      "id": "IELTS_CANDIDATE_RESPONSES",
+      "title": "IELTS Academic Writing sample candidate responses with examiner comments",
+      "file_name": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "url": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "verified": "Band 5.5 and Band 7.5 calibration pages are locators only; candidate text is not redistributed."
+    }
+  ],
+  "task1_weekly_rotation": [
+    {
+      "week": 1,
+      "phase": "Foundation & accuracy",
+      "monday": {
+        "source_id": "CAM18_T1_LINE_PDF31",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare long-term trends, turning points and forecasts; distinguish historical data from projections."
+      },
+      "wednesday": {
+        "source_id": "CAM10_T2_TABLE_PDF55",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Group countries by change pattern; preserve units and years; select largest/smallest changes."
+      }
+    },
+    {
+      "week": 2,
+      "phase": "Foundation & accuracy",
+      "monday": {
+        "source_id": "CAM10_T3_BAR_PDF78",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare categories across two related groups; identify the highest and lowest destinations."
+      },
+      "wednesday": {
+        "source_id": "BARRONS_T1_PROCESS_PDF30",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Explain sequential production stages; use passive structures where the diagram supports them."
+      }
+    },
+    {
+      "week": 3,
+      "phase": "Foundation & accuracy",
+      "monday": {
+        "source_id": "BARRONS_T2_BAR_PDF61",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare two groups over time; identify persistent gaps and convergence/divergence."
+      },
+      "wednesday": {
+        "source_id": "CAM18_T3_MAP_PDF77",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Group major spatial changes; use accurate locations and avoid inventing functions or directions."
+      }
+    },
+    {
+      "week": 4,
+      "phase": "Foundation & accuracy",
+      "monday": {
+        "source_id": "CAM18_T2_BAR_PDF54",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare categories across years; describe distribution shifts and important contrasts."
+      },
+      "wednesday": {
+        "source_id": "BARRONS_T4_PROCESS_PDF124",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Group collection/sorting and processing stages; preserve the diagram sequence."
+      }
+    },
+    {
+      "week": 5,
+      "phase": "Speed & complexity",
+      "monday": {
+        "source_id": "BARRONS_T6_DUAL_BAR_PDF184",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare two related measures; keep percentages and currency units distinct."
+      },
+      "wednesday": {
+        "source_id": "BARRONS_T5_TABLE_PDF154",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare values above/below a shared benchmark; keep positive and negative values accurate."
+      }
+    },
+    {
+      "week": 6,
+      "phase": "Speed & complexity",
+      "monday": {
+        "source_id": "CAM18_T4_LINE_PDF98",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Compare three time series; identify relative volatility, peaks, lows and end positions."
+      },
+      "wednesday": {
+        "source_id": "CAM10_T4_PROCESS_PDF102",
+        "use_type": "first_attempt",
+        "exposure": "first_seen",
+        "focus": "Identify start/end points; sequence the stages; choose tense/voice from the diagram."
+      }
+    },
+    {
+      "week": 7,
+      "phase": "Speed & complexity",
+      "monday": {
+        "source_id": "ADAPTIVE_WEAK_TREND",
+        "use_type": "adaptive_review",
+        "exposure": "reused_or_review",
+        "focus": "Choose the weakest previously attempted trend/chart task using saved errors; do not label as unseen."
+      },
+      "wednesday": {
+        "source_id": "ADAPTIVE_WEAK_STRUCTURE",
+        "use_type": "adaptive_review",
+        "exposure": "reused_or_review",
+        "focus": "Choose the weakest table/process/map attempt using saved errors; do not label as unseen."
+      }
+    },
+    {
+      "week": 8,
+      "phase": "Speed & complexity",
+      "monday": {
+        "source_id": "ADAPTIVE_RETEST_TREND",
+        "use_type": "retest",
+        "exposure": "reused_or_review",
+        "focus": "Redo a previously seen line/bar visual under a stricter 20-minute exam timer."
+      },
+      "wednesday": {
+        "source_id": "ADAPTIVE_RETEST_STRUCTURE",
+        "use_type": "retest",
+        "exposure": "reused_or_review",
+        "focus": "Redo a previously seen table/process/map visual; compare original and revised response."
+      }
+    },
+    {
+      "week": 9,
+      "phase": "Unseen exam mode",
+      "monday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it."
+      },
+      "wednesday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead."
+      }
+    },
+    {
+      "week": 10,
+      "phase": "Unseen exam mode",
+      "monday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it."
+      },
+      "wednesday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead."
+      }
+    },
+    {
+      "week": 11,
+      "phase": "Unseen exam mode",
+      "monday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it."
+      },
+      "wednesday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead."
+      }
+    },
+    {
+      "week": 12,
+      "phase": "Unseen exam mode",
+      "monday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it."
+      },
+      "wednesday": {
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure": "requires_learner_confirmation",
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead."
+      }
+    }
+  ],
+  "task2_weekly_rotation": [
+    {
+      "week": 1,
+      "phase": "Foundation & accuracy",
+      "tuesday": "CAM10_T1_TASK2_PDF32",
+      "thursday": "CAM10_T2_TASK2_PDF56",
+      "friday": "CAM18_T1_TASK2_PDF32",
+      "saturday": "CAM18_T1_TASK2_PDF32",
+      "sunday": "CAM18_T1_TASK2_PDF32",
+      "goal": "Foundation: direct answer, position, paragraph logic, accurate grammar"
+    },
+    {
+      "week": 2,
+      "phase": "Foundation & accuracy",
+      "tuesday": "CAM10_T2_TASK2_PDF56",
+      "thursday": "CAM10_T3_TASK2_PDF79",
+      "friday": "CAM18_T2_TASK2_PDF55",
+      "saturday": "CAM18_T2_TASK2_PDF55",
+      "sunday": "CAM18_T2_TASK2_PDF55",
+      "goal": "Foundation: direct answer, position, paragraph logic, accurate grammar"
+    },
+    {
+      "week": 3,
+      "phase": "Foundation & accuracy",
+      "tuesday": "CAM10_T3_TASK2_PDF79",
+      "thursday": "CAM10_T4_TASK2_PDF103",
+      "friday": "CAM18_T3_TASK2_PDF78",
+      "saturday": "CAM18_T3_TASK2_PDF78",
+      "sunday": "CAM18_T3_TASK2_PDF78",
+      "goal": "Foundation: direct answer, position, paragraph logic, accurate grammar"
+    },
+    {
+      "week": 4,
+      "phase": "Foundation & accuracy",
+      "tuesday": "CAM10_T4_TASK2_PDF103",
+      "thursday": "CAM10_T1_TASK2_PDF32",
+      "friday": "CAM18_T4_TASK2_PDF99",
+      "saturday": "CAM18_T4_TASK2_PDF99",
+      "sunday": "CAM18_T4_TASK2_PDF99",
+      "goal": "Foundation: direct answer, position, paragraph logic, accurate grammar"
+    },
+    {
+      "week": 5,
+      "phase": "Speed & complexity",
+      "tuesday": "CAM10_T1_TASK2_PDF32",
+      "thursday": "CAM10_T2_TASK2_PDF56",
+      "friday": "BAR2_T1_TASK2_PDF31",
+      "saturday": "BAR2_T1_TASK2_PDF31",
+      "sunday": "BAR2_T1_TASK2_PDF31",
+      "goal": "Speed and complexity: stronger development, flexible cohesion, accurate complex sentences"
+    },
+    {
+      "week": 6,
+      "phase": "Speed & complexity",
+      "tuesday": "CAM10_T2_TASK2_PDF56",
+      "thursday": "CAM10_T3_TASK2_PDF79",
+      "friday": "BAR2_T2_TASK2_PDF61",
+      "saturday": "BAR2_T2_TASK2_PDF61",
+      "sunday": "BAR2_T2_TASK2_PDF61",
+      "goal": "Speed and complexity: stronger development, flexible cohesion, accurate complex sentences"
+    },
+    {
+      "week": 7,
+      "phase": "Speed & complexity",
+      "tuesday": "CAM10_T3_TASK2_PDF79",
+      "thursday": "CAM10_T4_TASK2_PDF103",
+      "friday": "BAR2_T3_TASK2_PDF93",
+      "saturday": "BAR2_T3_TASK2_PDF93",
+      "sunday": "BAR2_T3_TASK2_PDF93",
+      "goal": "Speed and complexity: stronger development, flexible cohesion, accurate complex sentences"
+    },
+    {
+      "week": 8,
+      "phase": "Speed & complexity",
+      "tuesday": "CAM10_T4_TASK2_PDF103",
+      "thursday": "CAM10_T1_TASK2_PDF32",
+      "friday": "BAR2_T4_TASK2_PDF124",
+      "saturday": "BAR2_T4_TASK2_PDF124",
+      "sunday": "BAR2_T4_TASK2_PDF124",
+      "goal": "Speed and complexity: stronger development, flexible cohesion, accurate complex sentences"
+    },
+    {
+      "week": 9,
+      "phase": "Exam mode & consistency",
+      "tuesday": "CAM10_T1_TASK2_PDF32",
+      "thursday": "CAM10_T2_TASK2_PDF56",
+      "friday": "BAR2_T5_TASK2_PDF154",
+      "saturday": "BAR2_T5_TASK2_PDF154",
+      "sunday": "BAR2_T5_TASK2_PDF154",
+      "goal": "Exam mode: unseen prompts confirmed by learner, stable quality and calibrated feedback"
+    },
+    {
+      "week": 10,
+      "phase": "Exam mode & consistency",
+      "tuesday": "CAM10_T2_TASK2_PDF56",
+      "thursday": "CAM10_T3_TASK2_PDF79",
+      "friday": "BAR2_T6_TASK2_PDF185",
+      "saturday": "BAR2_T6_TASK2_PDF185",
+      "sunday": "BAR2_T6_TASK2_PDF185",
+      "goal": "Exam mode: unseen prompts confirmed by learner, stable quality and calibrated feedback"
+    },
+    {
+      "week": 11,
+      "phase": "Exam mode & consistency",
+      "tuesday": "CAM10_T3_TASK2_PDF79",
+      "thursday": "CAM10_T4_TASK2_PDF103",
+      "friday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "saturday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "sunday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "goal": "Exam mode: unseen prompts confirmed by learner, stable quality and calibrated feedback"
+    },
+    {
+      "week": 12,
+      "phase": "Exam mode & consistency",
+      "tuesday": "CAM10_T4_TASK2_PDF103",
+      "thursday": "CAM10_T1_TASK2_PDF32",
+      "friday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "saturday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "sunday": "LEARNER_SUPPLIED_UNSEEN_TASK",
+      "goal": "Exam mode: unseen prompts confirmed by learner, stable quality and calibrated feedback"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekday": "Dushanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_LINE_PDF31",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "line_graph",
+        "label": "Line graph — proportions of people living in cities in four Asian countries, 1970–2020, with forecasts",
+        "pdf_page": 31,
+        "printed_page": 29,
+        "focus": "Compare long-term trends, turning points and forecasts; distinguish historical data from projections.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekday": "Seshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekday": "Chorshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TABLE_PDF55",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "table_pair",
+        "label": "Two tables — Fairtrade coffee and banana sales across five European countries, 1999 and 2004",
+        "pdf_page": 55,
+        "printed_page": 54,
+        "focus": "Group countries by change pattern; preserve units and years; select largest/smallest changes.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekday": "Payshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekday": "Juma",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_TASK2_PDF32",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "opinion_extent",
+        "label": "Science and improving human life",
+        "pdf_page": 32,
+        "printed_page": 30,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "weekday": "Shanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_LINE_PDF31",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "line_graph",
+        "label": "Line graph — proportions of people living in cities in four Asian countries, 1970–2020, with forecasts",
+        "pdf_page": 31,
+        "printed_page": 29,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_TASK2_PDF32",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "opinion_extent",
+        "label": "Science and improving human life",
+        "pdf_page": 32,
+        "printed_page": 30,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "weekday": "Yakshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_LINE_PDF31",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "line_graph",
+        "label": "Line graph — proportions of people living in cities in four Asian countries, 1970–2020, with forecasts",
+        "pdf_page": 31,
+        "printed_page": 29,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T1_TASK2_PDF32",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "opinion_extent",
+        "label": "Science and improving human life",
+        "pdf_page": 32,
+        "printed_page": 30,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekday": "Dushanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_BAR_PDF78",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — destinations of UK graduates and postgraduates not entering full-time work in 2008",
+        "pdf_page": 78,
+        "printed_page": 77,
+        "focus": "Compare categories across two related groups; identify the highest and lowest destinations.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekday": "Seshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekday": "Chorshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T1_PROCESS_PDF30",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "process_diagram",
+        "label": "Process diagram — how wood pellets are made from sawdust",
+        "pdf_page": 30,
+        "printed_page": 21,
+        "focus": "Explain sequential production stages; use passive structures where the diagram supports them.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "weekday": "Payshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "weekday": "Juma",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_TASK2_PDF55",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "discussion",
+        "label": "University students: supplementary subjects versus qualification focus",
+        "pdf_page": 55,
+        "printed_page": 53,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "weekday": "Shanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_BAR_PDF78",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — destinations of UK graduates and postgraduates not entering full-time work in 2008",
+        "pdf_page": 78,
+        "printed_page": 77,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_TASK2_PDF55",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "discussion",
+        "label": "University students: supplementary subjects versus qualification focus",
+        "pdf_page": 55,
+        "printed_page": 53,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_BAR_PDF78",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — destinations of UK graduates and postgraduates not entering full-time work in 2008",
+        "pdf_page": 78,
+        "printed_page": 77,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_TASK2_PDF55",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "discussion",
+        "label": "University students: supplementary subjects versus qualification focus",
+        "pdf_page": 55,
+        "printed_page": 53,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekday": "Dushanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T2_BAR_PDF61",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — urban/suburban and rural household internet access in a European country, 1999–2004",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "Compare two groups over time; identify persistent gaps and convergence/divergence.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "weekday": "Seshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "weekday": "Chorshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T3_MAP_PDF77",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "map_plan",
+        "label": "Two plans — a central library layout 20 years ago and at present",
+        "pdf_page": 77,
+        "printed_page": 75,
+        "focus": "Group major spatial changes; use accurate locations and avoid inventing functions or directions.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "weekday": "Payshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "weekday": "Juma",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T3_TASK2_PDF78",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "positive_negative_development",
+        "label": "Rural-to-urban migration and shrinking countryside population",
+        "pdf_page": 78,
+        "printed_page": 76,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "weekday": "Shanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T2_BAR_PDF61",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — urban/suburban and rural household internet access in a European country, 1999–2004",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T3_TASK2_PDF78",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "positive_negative_development",
+        "label": "Rural-to-urban migration and shrinking countryside population",
+        "pdf_page": 78,
+        "printed_page": 76,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "weekday": "Yakshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T2_BAR_PDF61",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — urban/suburban and rural household internet access in a European country, 1999–2004",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T3_TASK2_PDF78",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "positive_negative_development",
+        "label": "Rural-to-urban migration and shrinking countryside population",
+        "pdf_page": 78,
+        "printed_page": 76,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_BAR_PDF54",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — US households grouped by annual income in 2007, 2011 and 2015",
+        "pdf_page": 54,
+        "printed_page": 52,
+        "focus": "Compare categories across years; describe distribution shifts and important contrasts.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "weekday": "Seshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "weekday": "Chorshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T4_PROCESS_PDF124",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "process_diagram",
+        "label": "Process diagram — how plastic bottles are recycled for new uses",
+        "pdf_page": 124,
+        "printed_page": 140,
+        "focus": "Group collection/sorting and processing stages; preserve the diagram sequence.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "weekday": "Payshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "weekday": "Juma",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_TASK2_PDF99",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Benefits and challenges of an ageing population",
+        "pdf_page": 99,
+        "printed_page": 97,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "weekday": "Shanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_BAR_PDF54",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — US households grouped by annual income in 2007, 2011 and 2015",
+        "pdf_page": 54,
+        "printed_page": 52,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_TASK2_PDF99",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Benefits and challenges of an ageing population",
+        "pdf_page": 99,
+        "printed_page": 97,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "weekday": "Yakshanba",
+      "phase": "Foundation & accuracy",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T2_BAR_PDF54",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart",
+        "label": "Bar chart — US households grouped by annual income in 2007, 2011 and 2015",
+        "pdf_page": 54,
+        "printed_page": 52,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_TASK2_PDF99",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Benefits and challenges of an ageing population",
+        "pdf_page": 99,
+        "printed_page": 97,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      }
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "weekday": "Dushanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T6_DUAL_BAR_PDF184",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — unemployment rates and average weekly earnings by education level in 2008",
+        "pdf_page": 184,
+        "printed_page": 218,
+        "focus": "Compare two related measures; keep percentages and currency units distinct.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "weekday": "Seshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "weekday": "Chorshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T5_TABLE_PDF154",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "table",
+        "label": "Table — cost-of-living percentage averages in two cities compared with a national average",
+        "pdf_page": 154,
+        "printed_page": 179,
+        "focus": "Compare values above/below a shared benchmark; keep positive and negative values accurate.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "weekday": "Payshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "weekday": "Juma",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T1_TASK2_PDF31",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "opinion_extent",
+        "label": "University admission and academic ability",
+        "pdf_page": 31,
+        "printed_page": 22,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "weekday": "Shanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T6_DUAL_BAR_PDF184",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — unemployment rates and average weekly earnings by education level in 2008",
+        "pdf_page": 184,
+        "printed_page": 218,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T1_TASK2_PDF31",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "opinion_extent",
+        "label": "University admission and academic ability",
+        "pdf_page": 31,
+        "printed_page": 22,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "weekday": "Yakshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "BARRONS_T6_DUAL_BAR_PDF184",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "bar_chart_pair",
+        "label": "Two bar charts — unemployment rates and average weekly earnings by education level in 2008",
+        "pdf_page": 184,
+        "printed_page": 218,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T1_TASK2_PDF31",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "opinion_extent",
+        "label": "University admission and academic ability",
+        "pdf_page": 31,
+        "printed_page": 22,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "weekday": "Dushanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_LINE_PDF98",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "line_graph",
+        "label": "Line graph — average monthly prices of copper, nickel and zinc during 2014",
+        "pdf_page": 98,
+        "printed_page": 96,
+        "focus": "Compare three time series; identify relative volatility, peaks, lows and end positions.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "weekday": "Seshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "weekday": "Chorshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_PROCESS_PDF102",
+        "use_type": "first_attempt",
+        "exposure_status": "first_seen",
+        "visual_type": "process_diagram",
+        "label": "Process diagram — life cycle of a species of salmon",
+        "pdf_page": 102,
+        "printed_page": 101,
+        "focus": "Identify start/end points; sequence the stages; choose tense/voice from the diagram.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "weekday": "Juma",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T2_TASK2_PDF61",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "explain_importance",
+        "label": "Children’s time outdoors and its importance",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "weekday": "Shanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_LINE_PDF98",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "line_graph",
+        "label": "Line graph — average monthly prices of copper, nickel and zinc during 2014",
+        "pdf_page": 98,
+        "printed_page": 96,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T2_TASK2_PDF61",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "explain_importance",
+        "label": "Children’s time outdoors and its importance",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "weekday": "Yakshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "CAM18_T4_LINE_PDF98",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "line_graph",
+        "label": "Line graph — average monthly prices of copper, nickel and zinc during 2014",
+        "pdf_page": 98,
+        "printed_page": 96,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": "@IELTS_CAMBRIDGE1-IELTS-18-Academic.pdf"
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T2_TASK2_PDF61",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "explain_importance",
+        "label": "Children’s time outdoors and its importance",
+        "pdf_page": 61,
+        "printed_page": 61,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "weekday": "Dushanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_WEAK_TREND",
+        "use_type": "adaptive_review",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose the weakest previously attempted trend/chart task using saved errors; do not label as unseen.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "weekday": "Seshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "weekday": "Chorshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_WEAK_STRUCTURE",
+        "use_type": "adaptive_review",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose the weakest table/process/map attempt using saved errors; do not label as unseen.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "weekday": "Payshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "weekday": "Juma",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T3_TASK2_PDF93",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "agree_disagree",
+        "label": "Learning a foreign language from early school years",
+        "pdf_page": 93,
+        "printed_page": 100,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "weekday": "Shanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_WEAK_STRUCTURE",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T3_TASK2_PDF93",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "agree_disagree",
+        "label": "Learning a foreign language from early school years",
+        "pdf_page": 93,
+        "printed_page": 100,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "weekday": "Yakshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_WEAK_STRUCTURE",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T3_TASK2_PDF93",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "agree_disagree",
+        "label": "Learning a foreign language from early school years",
+        "pdf_page": 93,
+        "printed_page": 100,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "weekday": "Dushanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_RETEST_TREND",
+        "use_type": "retest",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Redo a previously seen line/bar visual under a stricter 20-minute exam timer.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "weekday": "Seshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "weekday": "Chorshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_RETEST_STRUCTURE",
+        "use_type": "retest",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Redo a previously seen table/process/map visual; compare original and revised response.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "weekday": "Payshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "weekday": "Juma",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T4_TASK2_PDF124",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "two_part_opinion",
+        "label": "Public transport investment versus lower-emission cars",
+        "pdf_page": 124,
+        "printed_page": 140,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "weekday": "Shanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_RETEST_STRUCTURE",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T4_TASK2_PDF124",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "two_part_opinion",
+        "label": "Public transport investment versus lower-emission cars",
+        "pdf_page": 124,
+        "printed_page": 140,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "weekday": "Yakshanba",
+      "phase": "Speed & complexity",
+      "task1": {
+        "scheduled": true,
+        "source_id": "ADAPTIVE_RETEST_STRUCTURE",
+        "use_type": "full_mock",
+        "exposure_status": "reused_or_review",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T4_TASK2_PDF124",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "two_part_opinion",
+        "label": "Public transport investment versus lower-emission cars",
+        "pdf_page": 124,
+        "printed_page": 140,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "weekday": "Dushanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "weekday": "Seshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "weekday": "Chorshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "weekday": "Payshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "weekday": "Juma",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T5_TASK2_PDF154",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "agree_disagree",
+        "label": "Whether life today is better than a century ago",
+        "pdf_page": 154,
+        "printed_page": 179,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "weekday": "Shanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T5_TASK2_PDF154",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "agree_disagree",
+        "label": "Whether life today is better than a century ago",
+        "pdf_page": 154,
+        "printed_page": 179,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "weekday": "Yakshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "full_mock",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T5_TASK2_PDF154",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "agree_disagree",
+        "label": "Whether life today is better than a century ago",
+        "pdf_page": 154,
+        "printed_page": 179,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "weekday": "Dushanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "weekday": "Seshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T2_TASK2_PDF56",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "discussion",
+        "label": "University subject choice and future usefulness",
+        "pdf_page": 56,
+        "printed_page": 55,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "weekday": "Chorshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "weekday": "Payshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "weekday": "Juma",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T6_TASK2_PDF185",
+        "use_type": "timed_unseen_full_essay",
+        "exposure_status": "learner_confirmation_required",
+        "task_type": "opinion_extent",
+        "label": "Who should guide young people’s career choices",
+        "pdf_page": 185,
+        "printed_page": 219,
+        "focus": "40 daqiqalik mustaqil to‘liq essay; faqat o‘quvchi bu promptni oldin ko‘rmaganini tasdiqlasa first-attempt/unseen deb belgilanadi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "weekday": "Shanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T6_TASK2_PDF185",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": "opinion_extent",
+        "label": "Who should guide young people’s career choices",
+        "pdf_page": 185,
+        "printed_page": 219,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "weekday": "Yakshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "full_mock",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "BAR2_T6_TASK2_PDF185",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": "opinion_extent",
+        "label": "Who should guide young people’s career choices",
+        "pdf_page": 185,
+        "printed_page": 219,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": "uwe9rwvaaP6Pynp5XF0qAXYhF0oC9IrIqMZWMhMe(1)(2).PDF"
+      }
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "weekday": "Dushanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "weekday": "Seshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T3_TASK2_PDF79",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "positive_negative_development",
+        "label": "Global similarity through access to the same products",
+        "pdf_page": 79,
+        "printed_page": 78,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "weekday": "Chorshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "weekday": "Payshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "weekday": "Juma",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen_full_essay",
+        "exposure_status": "learner_supplied_unverified",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "O‘quvchi o‘zining qonuniy PDF nusxasidan oldin ko‘rilmagan savolni kiritadi; platforma yangi savol to‘qimaydi.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "weekday": "Shanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "weekday": "Yakshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "full_mock",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "weekday": "Dushanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose a genuinely unseen Academic Task 1 prompt from a lawful Cambridge Academic 14–19 / official source PDF; register its exact page and visual type. The package does not invent or claim to verify it.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "weekday": "Seshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T4_TASK2_PDF103",
+        "use_type": "three_quick_plans_and_two_body_paragraphs",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "advantages_outweigh_disadvantages",
+        "label": "Museum admission charges",
+        "pdf_page": 103,
+        "printed_page": 102,
+        "focus": "3 xil publisher savoli uchun tezkor reja: position + 2 idea; bitta rejadan 2 to‘liq body paragraph.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "O‘quvchi tanlaydigan yangi yoki avval ko‘rilgan manba",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Choose another genuinely unseen Task 1 prompt from your own lawful source. Register exact PDF page; if you have already seen it, mark it as review instead.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi jadvalga ko‘ra Task 2 asosiy mashg‘ulot emas; Task 1 yoki boshqa skillga e’tibor.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "weekday": "Payshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "CAM10_T1_TASK2_PDF32",
+        "use_type": "grammar_lab_two_intro_conclusion",
+        "exposure_status": "previously_seen_or_review",
+        "task_type": "two_part_opinion",
+        "label": "Children, early moral learning and discipline",
+        "pdf_page": 32,
+        "printed_page": 31,
+        "focus": "10 ta o‘z gapini transformatsiya qilish; 2 savol uchun introduction/conclusion; target grammar + 2 collocation bilan bitta body.",
+        "expected_file_name": "Cambridge IELTS 10.pdf"
+      }
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "weekday": "Juma",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": false,
+        "source_id": null,
+        "use_type": "not_scheduled",
+        "exposure_status": "not_applicable",
+        "visual_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Task 1 asosiy vazifa emas; promptdagi haftalik reja bo‘yicha boshqa skill yoki dam olish.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "learner_supplied_unseen_full_essay",
+        "exposure_status": "learner_supplied_unverified",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "O‘quvchi o‘zining qonuniy PDF nusxasidan oldin ko‘rilmagan savolni kiritadi; platforma yangi savol to‘qimaydi.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "weekday": "Shanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "weakest_paragraph_rewrite",
+        "exposure_status": "reused_or_review",
+        "visual_type": "adaptive_selection",
+        "label": "Haftadagi eng zaif Task 1 topshirig‘i",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Prompt bo‘yicha haftadagi eng kuchsiz Task 1 overview yoki Body paragrafini feedback va Error Log asosida qayta yoz. Yangi savol tuzma.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "full_rewrite_and_task1_weak_paragraph",
+        "exposure_status": "previously_seen_rewrite_only",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Juma kungi essay’ni feedback asosida noldan qayta yozish; Task 1 eng zaif paragrafini ham qayta ishlash; 10 topic collocationni tekshirish.",
+        "expected_file_name": null
+      }
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "weekday": "Yakshanba",
+      "phase": "Unseen exam mode",
+      "task1": {
+        "scheduled": true,
+        "source_id": "LEARNER_UNSEEN_TASK",
+        "use_type": "full_mock",
+        "exposure_status": "requires_learner_confirmation",
+        "visual_type": "learner_unseen",
+        "label": "Learner-supplied source required",
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "To‘liq Writing mock: Task 1 + Task 2. Task 1 uchun avval ko‘rilgan bo‘lsa review deb belgila; imtihon rejimida 20 daqiqa, keyin self-review va keyingi haftaning Top-3 nishoni.",
+        "expected_file_name": null
+      },
+      "task2": {
+        "scheduled": true,
+        "source_id": "LEARNER_SUPPLIED_UNSEEN_TASK",
+        "use_type": "full_mock_task1_task2_and_calibration",
+        "exposure_status": "previously_seen_mock_only",
+        "task_type": null,
+        "label": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "focus": "Promptdagi yakshanba full mock: Reading + Task 1 + Task 2 + Speaking. Ushbu Studio’dagi 70 daqiqa Writing bloki: Task 1 (20 min) + Task 2 (40 min) + descriptor calibration (10 min); boshqa skill bloklari o‘z studiyalarida bajariladi.",
+        "expected_file_name": null
+      }
+    }
+  ],
+  "source_counts": {
+    "task1_publisher_sources": 14,
+    "task1_visually_verified": 14,
+    "task2_publisher_sources": 14,
+    "task2_visually_verified": 10,
+    "task2_carried_forward": 4,
+    "task1_scheduled_days": 48,
+    "task2_scheduled_days": 60,
+    "task1_first_attempts": 12,
+    "task2_friday_first_attempts": 10
+  },
+  "coverage_gaps": {
+    "task1": [],
+    "task2": [
+      "Cambridge 10 sources were already in Stage68 and are therefore treated as previously used, not unseen.",
+      "The 10 Cambridge IELTS 18 / Barron’s sources are visually verified in the uploaded PDF; learner must still confirm prior exposure.",
+      "Weeks 11–12 Friday tasks require a learner-supplied or official fresh unseen source; no synthetic question is generated.",
+      "The uploaded university admissions essay-preparation PDF is not an IELTS Task 2 question bank and is not used."
+    ],
+    "collins": "No Collins Academic Writing test PDF/source locator was found in the accessible library. Collins Vocabulary for IELTS is not used as an essay-prompt bank.",
+    "unseen": "Weeks 9–12 use learner-supplied genuinely unseen Task 1/2 sources according to the existing Stage73/74 policy; the app does not invent unseen prompts."
+  },
+  "verification": {
+    "task1_source_ids_unique": true,
+    "task2_source_ids_unique": true,
+    "day_crosswalk": 84,
+    "task1_map_matches_stage73": true,
+    "task2_map_matches_stage74": true,
+    "copyright_payload_included": false,
+    "prompt_text_included": false,
+    "prompt_images_included": false,
+    "candidate_essays_included": false,
+    "answer_keys_included": false
+  }
+}

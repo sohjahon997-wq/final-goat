@@ -1,0 +1,34 @@
+{
+  "release": "75.0.0-unified-focus",
+  "title": "Unified Focus Hub",
+  "subviews": ["overview", "errors", "adaptive", "arena"],
+  "skill_count": 5,
+  "integrated_modules": ["core-error-log", "advanced-studio", "stage65-reading", "stage70-reading", "stage71-listening", "stage72-speaking", "stage73-task1", "stage74-task2"],
+  "persistence": "core-backup-state",
+  "adaptive_policy": {
+    "deterministic": true,
+    "minimum_samples_for_high_confidence": 15,
+    "minimum_samples_for_medium_confidence": 5,
+    "score_signal_threshold": 6.5,
+    "decline_signal_points": 0.8,
+    "max_recommendations": 3,
+    "completion_is_not_mastery": true
+  },
+  "arena_policy": {
+    "source": "learner-owned-error-log-only",
+    "publisher_questions_embedded": false,
+    "automatic_language_correctness_grading": false,
+    "credits_meaning": "Completed learner-evidence workflow only; not mastery, IELTS band or verified correctness",
+    "leaderboard": false,
+    "forced_timer": false,
+    "streak_penalty": false
+  },
+  "ux_policy": {
+    "quiet_layout": true,
+    "single_primary_recommendation": true,
+    "progressive_disclosure": true,
+    "reduced_motion": true,
+    "local_first": true,
+    "keyboard_accessible": true
+  }
+}

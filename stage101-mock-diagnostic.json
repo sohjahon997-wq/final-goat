@@ -1,0 +1,22 @@
+{
+  "stage": 101,
+  "schema_version": 1,
+  "release": "101.0.0-mock-diagnostic-action-plan",
+  "title": "Full Mock Diagnostic & 7-Day Action Plan",
+  "source_stage": 100,
+  "completed_sessions_only": true,
+  "plan_days": 7,
+  "evidence_rules": [
+    {"skill":"listening","field":"raw_score_40","interpretation":"raw result only; optional four part scores may be compared only within this mock"},
+    {"skill":"reading","field":"answered_count_40","interpretation":"answer coverage only; correctness unavailable without verified answer key"},
+    {"skill":"writing","field":"task_word_counts","interpretation":"150/250 word reference minimum process checks only; not a band score"},
+    {"skill":"speaking","field":"learner_self_ratings","interpretation":"four learner reflections only; not examiner assessment or automatic speech analysis"}
+  ],
+  "official_band_prediction": false,
+  "cross_skill_average": false,
+  "stores_full_essays": false,
+  "stores_audio_clips": false,
+  "local_first": true,
+  "max_completed_sources": 10,
+  "max_saved_plans": 20
+}

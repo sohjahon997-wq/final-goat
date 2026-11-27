@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "release": "65.0.0-reading-intelligence-studio",
+  "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+  "source_title": "National Geographic UK · January 2026",
+  "source_file": "National Geographic UK_Jan 2026.pdf",
+  "page_indexing": "1-indexed PDF pages in the uploaded 126-page file; not printed magazine page numbers.",
+  "editorial_note": "The English explanations and Uzbek glosses are editorial learner aids based on the assigned source context. They are not a publisher-provided glossary. Every headword was checked for occurrence in its assigned PDF page range.",
+  "sessions": [
+    {
+      "day": 62,
+      "title": "Alpha females reign supreme in meerkat world",
+      "pdf_pages": [
+        17,
+        21
+      ],
+      "page_label": "PDF 17–21",
+      "focus": "Social hierarchy, heat stress and the opening research question",
+      "vocabulary": [
+        {
+          "term": "matriarchy",
+          "part_of_speech": "noun",
+          "meaning_en": "a social system in which females hold the leading roles",
+          "uzbek": "matriarxat; urg‘ochilar yetakchiligi",
+          "pdf_page": 18,
+          "context_hint": "A female-led group structure"
+        },
+        {
+          "term": "dominant",
+          "part_of_speech": "adjective",
+          "meaning_en": "having the greatest power or influence in a group",
+          "uzbek": "hukmron; ustun",
+          "pdf_page": 18,
+          "context_hint": "A dominant female controls group decisions"
+        },
+        {
+          "term": "clan",
+          "part_of_speech": "noun",
+          "meaning_en": "a close social group, often related by family ties",
+          "uzbek": "urug‘; guruh",
+          "pdf_page": 18,
+          "context_hint": "A meerkat social group"
+        },
+        {
+          "term": "forage",
+          "part_of_speech": "verb",
+          "meaning_en": "to search widely for food",
+          "uzbek": "ozuqa qidirmoq",
+          "pdf_page": 18,
+          "context_hint": "Searching for insects and other food"
+        },
+        {
+          "term": "withstand",
+          "part_of_speech": "verb",
+          "meaning_en": "to remain strong despite pressure or difficulty",
+          "uzbek": "bardosh bermoq",
+          "pdf_page": 18,
+          "context_hint": "Surviving heat and environmental pressure"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 63,
+      "title": "Alpha females reign supreme in meerkat world",
+      "pdf_pages": [
+        22,
+        27
+      ],
+      "page_label": "PDF 22–27",
+      "focus": "Matriarch advantages, group conflict and explanatory evidence",
+      "vocabulary": [
+        {
+          "term": "subordinate",
+          "part_of_speech": "adjective/noun",
+          "meaning_en": "lower in rank or authority than another member",
+          "uzbek": "quyi mavqedagi; bo‘ysunuvchi",
+          "pdf_page": 22,
+          "context_hint": "A lower-ranking female"
+        },
+        {
+          "term": "precariously",
+          "part_of_speech": "adverb",
+          "meaning_en": "in a way that is uncertain or risky",
+          "uzbek": "xavfli; beqaror tarzda",
+          "pdf_page": 22,
+          "context_hint": "A position with little security"
+        },
+        {
+          "term": "sentry",
+          "part_of_speech": "noun",
+          "meaning_en": "a person or animal that watches for danger",
+          "uzbek": "qo‘riqchi; kuzatuvchi",
+          "pdf_page": 22,
+          "context_hint": "An animal watching for threats"
+        },
+        {
+          "term": "sustenance",
+          "part_of_speech": "noun",
+          "meaning_en": "food or other things needed to stay alive",
+          "uzbek": "tirikchilik uchun zarur ozuqa",
+          "pdf_page": 22,
+          "context_hint": "Food needed to survive"
+        },
+        {
+          "term": "matriarch",
+          "part_of_speech": "noun",
+          "meaning_en": "a woman who leads a family or social group",
+          "uzbek": "ayol yetakchi; matriarx",
+          "pdf_page": 22,
+          "context_hint": "The leading female in the group"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 64,
+      "title": "Alpha females reign supreme in meerkat world",
+      "pdf_pages": [
+        28,
+        35
+      ],
+      "page_label": "PDF 28–35",
+      "focus": "Adaptation, threats, maps/infographics and concluding implications",
+      "vocabulary": [
+        {
+          "term": "evict",
+          "part_of_speech": "verb",
+          "meaning_en": "to force someone to leave a place or group",
+          "uzbek": "chiqarib yubormoq",
+          "pdf_page": 28,
+          "context_hint": "Older or pregnant females may be removed"
+        },
+        {
+          "term": "offspring",
+          "part_of_speech": "noun",
+          "meaning_en": "the young or children of an animal or person",
+          "uzbek": "avlod; bolalar",
+          "pdf_page": 28,
+          "context_hint": "Young produced by the dominant female"
+        },
+        {
+          "term": "prey",
+          "part_of_speech": "noun",
+          "meaning_en": "an animal hunted and eaten by another animal",
+          "uzbek": "o‘lja",
+          "pdf_page": 31,
+          "context_hint": "Small animals hunted for food"
+        },
+        {
+          "term": "co-opt",
+          "part_of_speech": "verb",
+          "meaning_en": "to adopt or use something for a new purpose",
+          "uzbek": "o‘z maqsadida foydalanmoq",
+          "pdf_page": 31,
+          "context_hint": "Using another animal’s burrow"
+        },
+        {
+          "term": "imperiled",
+          "part_of_speech": "adjective/verb",
+          "meaning_en": "put at risk or in danger",
+          "uzbek": "xavf ostida qolgan",
+          "pdf_page": 35,
+          "context_hint": "A species facing future threats"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 65,
+      "title": "What to do with an ancient Maya pot",
+      "pdf_pages": [
+        36,
+        40
+      ],
+      "page_label": "PDF 36–40",
+      "focus": "Provenance, ownership, museum ethics and personal responsibility",
+      "vocabulary": [
+        {
+          "term": "provenance",
+          "part_of_speech": "noun",
+          "meaning_en": "the history of where an object came from and who owned it",
+          "uzbek": "kelib chiqish tarixi",
+          "pdf_page": 38,
+          "context_hint": "The pot’s ownership history"
+        },
+        {
+          "term": "artifact",
+          "part_of_speech": "noun",
+          "meaning_en": "an object made or used by people in the past",
+          "uzbek": "tarixiy buyum; artefakt",
+          "pdf_page": 36,
+          "context_hint": "An object from an earlier culture"
+        },
+        {
+          "term": "authentic",
+          "part_of_speech": "adjective",
+          "meaning_en": "genuine and not fake",
+          "uzbek": "haqiqiy; asl",
+          "pdf_page": 36,
+          "context_hint": "Experts confirmed that the pot was genuine"
+        },
+        {
+          "term": "antiquities",
+          "part_of_speech": "plural noun",
+          "meaning_en": "objects from ancient times, especially those collected or traded",
+          "uzbek": "qadimiy buyumlar",
+          "pdf_page": 38,
+          "context_hint": "Objects sold by dealers"
+        },
+        {
+          "term": "repatriating",
+          "part_of_speech": "verb",
+          "meaning_en": "returning cultural objects to their country or community of origin",
+          "uzbek": "madaniy buyumni vatanga qaytarish",
+          "pdf_page": 39,
+          "context_hint": "Returning artifacts to their place of origin"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 66,
+      "title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_pages": [
+        41,
+        45
+      ],
+      "page_label": "PDF 41–45",
+      "focus": "Los Angeles disaster reflections: opening feature and first-person accounts",
+      "vocabulary": [
+        {
+          "term": "superlative",
+          "part_of_speech": "noun/adjective",
+          "meaning_en": "the strongest or highest possible form of a description",
+          "uzbek": "eng yuqori daraja; orttirma",
+          "pdf_page": 42,
+          "context_hint": "An adjective such as “worst” or “largest”"
+        },
+        {
+          "term": "ferocity",
+          "part_of_speech": "noun",
+          "meaning_en": "extreme intensity or violence",
+          "uzbek": "shiddat; kuchli zo‘ravonlik",
+          "pdf_page": 42,
+          "context_hint": "The intensity of the fires"
+        },
+        {
+          "term": "affluent",
+          "part_of_speech": "adjective",
+          "meaning_en": "wealthy and having a high standard of living",
+          "uzbek": "badavlat",
+          "pdf_page": 42,
+          "context_hint": "A wealthy neighbourhood"
+        },
+        {
+          "term": "evacuations",
+          "part_of_speech": "plural noun",
+          "meaning_en": "the organised movement of people away from danger",
+          "uzbek": "evakuatsiyalar",
+          "pdf_page": 42,
+          "context_hint": "People leaving an area at risk"
+        },
+        {
+          "term": "irretrievable",
+          "part_of_speech": "adjective",
+          "meaning_en": "impossible to recover or get back",
+          "uzbek": "qaytarib bo‘lmaydigan",
+          "pdf_page": 42,
+          "context_hint": "A loss that cannot be reversed"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 67,
+      "title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_pages": [
+        46,
+        51
+      ],
+      "page_label": "PDF 46–51",
+      "focus": "Case studies, loss and recovery narratives",
+      "vocabulary": [
+        {
+          "term": "salvaged",
+          "part_of_speech": "verb/adjective",
+          "meaning_en": "rescued or recovered from damage or destruction",
+          "uzbek": "qutqarib qolingan",
+          "pdf_page": 46,
+          "context_hint": "An object recovered from ruins"
+        },
+        {
+          "term": "unscathed",
+          "part_of_speech": "adjective",
+          "meaning_en": "not harmed or damaged",
+          "uzbek": "zarar ko‘rmagan",
+          "pdf_page": 46,
+          "context_hint": "An object found without damage"
+        },
+        {
+          "term": "tabernacle",
+          "part_of_speech": "noun",
+          "meaning_en": "a sacred container in a church for the Eucharist",
+          "uzbek": "tabernakl; muqaddas idish",
+          "pdf_page": 46,
+          "context_hint": "A brass box in the church"
+        },
+        {
+          "term": "wreckage",
+          "part_of_speech": "noun",
+          "meaning_en": "the damaged remains of something destroyed",
+          "uzbek": "vayrona qoldiqlari",
+          "pdf_page": 46,
+          "context_hint": "Debris left after a fire"
+        },
+        {
+          "term": "multigenerational",
+          "part_of_speech": "adjective",
+          "meaning_en": "involving several generations of a family or community",
+          "uzbek": "bir necha avlodga oid",
+          "pdf_page": 47,
+          "context_hint": "Families with roots across generations"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 68,
+      "title": "Learning from disasters: reflections from Los Angeles",
+      "pdf_pages": [
+        52,
+        56
+      ],
+      "page_label": "PDF 52–56",
+      "focus": "Community, identity and rebuilding decisions",
+      "vocabulary": [
+        {
+          "term": "congregation",
+          "part_of_speech": "noun",
+          "meaning_en": "a group of people who gather for religious worship",
+          "uzbek": "jamoat; diniy yig‘in",
+          "pdf_page": 53,
+          "context_hint": "Members of a church community"
+        },
+        {
+          "term": "diaspora",
+          "part_of_speech": "noun",
+          "meaning_en": "a population dispersed from its original homeland or community",
+          "uzbek": "tarqalib ketgan jamoa",
+          "pdf_page": 53,
+          "context_hint": "A community whose members are spread across places"
+        },
+        {
+          "term": "obliterated",
+          "part_of_speech": "verb/adjective",
+          "meaning_en": "completely destroyed or removed",
+          "uzbek": "butunlay vayron qilingan",
+          "pdf_page": 55,
+          "context_hint": "A home destroyed by fire"
+        },
+        {
+          "term": "perspective",
+          "part_of_speech": "noun",
+          "meaning_en": "a particular way of thinking about or understanding something",
+          "uzbek": "nuqtayi nazar",
+          "pdf_page": 55,
+          "context_hint": "A way of interpreting an experience"
+        },
+        {
+          "term": "rebuild",
+          "part_of_speech": "verb",
+          "meaning_en": "to build something again after it has been damaged",
+          "uzbek": "qayta qurmoq",
+          "pdf_page": 53,
+          "context_hint": "Restoring a home or community"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 69,
+      "title": "Learning from disasters: building back better",
+      "pdf_pages": [
+        57,
+        62
+      ],
+      "page_label": "PDF 57–62",
+      "focus": "Earthquake case study and urban damage",
+      "vocabulary": [
+        {
+          "term": "magnitude",
+          "part_of_speech": "noun",
+          "meaning_en": "the size, strength or importance of something",
+          "uzbek": "ko‘lam; kattalik",
+          "pdf_page": 57,
+          "context_hint": "The scale of an earthquake"
+        },
+        {
+          "term": "seismic",
+          "part_of_speech": "adjective",
+          "meaning_en": "connected with earthquakes or vibrations in the Earth",
+          "uzbek": "seysmik; zilzilaga oid",
+          "pdf_page": 61,
+          "context_hint": "Seismic waves after an earthquake"
+        },
+        {
+          "term": "tsunami",
+          "part_of_speech": "noun",
+          "meaning_en": "a very large sea wave caused by an underwater event",
+          "uzbek": "sunami",
+          "pdf_page": 57,
+          "context_hint": "A wave that floods coastal areas"
+        },
+        {
+          "term": "swamping",
+          "part_of_speech": "verb",
+          "meaning_en": "flooding or overwhelming an area with water",
+          "uzbek": "suv bosishi",
+          "pdf_page": 57,
+          "context_hint": "Water covering coastal settlements"
+        },
+        {
+          "term": "shoreline",
+          "part_of_speech": "noun",
+          "meaning_en": "the line where land meets a sea or lake",
+          "uzbek": "qirg‘oq chizig‘i",
+          "pdf_page": 57,
+          "context_hint": "The boundary between land and sea"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 70,
+      "title": "Learning from disasters: building back better",
+      "pdf_pages": [
+        63,
+        67
+      ],
+      "page_label": "PDF 63–67",
+      "focus": "Urban planning, resilience and community needs",
+      "vocabulary": [
+        {
+          "term": "equitable",
+          "part_of_speech": "adjective",
+          "meaning_en": "fair and reasonable for different people or groups",
+          "uzbek": "adolatli; tenglikka asoslangan",
+          "pdf_page": 63,
+          "context_hint": "A fairer urban environment"
+        },
+        {
+          "term": "vibrant",
+          "part_of_speech": "adjective",
+          "meaning_en": "full of life, activity and energy",
+          "uzbek": "jo‘shqin; faol",
+          "pdf_page": 63,
+          "context_hint": "A city with lively daily activity"
+        },
+        {
+          "term": "interactions",
+          "part_of_speech": "plural noun",
+          "meaning_en": "actions or communication between people or things",
+          "uzbek": "o‘zaro aloqalar",
+          "pdf_page": 63,
+          "context_hint": "Everyday contact between neighbours"
+        },
+        {
+          "term": "catastrophe",
+          "part_of_speech": "noun",
+          "meaning_en": "a sudden event causing very great damage or suffering",
+          "uzbek": "falokat",
+          "pdf_page": 63,
+          "context_hint": "A major disaster affecting a city"
+        },
+        {
+          "term": "vulnerabilities",
+          "part_of_speech": "plural noun",
+          "meaning_en": "weak points that can be harmed or exploited",
+          "uzbek": "zaif nuqtalar",
+          "pdf_page": 63,
+          "context_hint": "Design weaknesses exposed by disasters"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 71,
+      "title": "Learning from disasters: building back better",
+      "pdf_pages": [
+        68,
+        73
+      ],
+      "page_label": "PDF 68–73",
+      "focus": "Infrastructure, risk reduction and trade-offs",
+      "vocabulary": [
+        {
+          "term": "hypocenter",
+          "part_of_speech": "noun",
+          "meaning_en": "the point inside the Earth where an earthquake begins",
+          "uzbek": "zilzila o‘chog‘i",
+          "pdf_page": 68,
+          "context_hint": "The underground starting point of a quake"
+        },
+        {
+          "term": "inundation",
+          "part_of_speech": "noun",
+          "meaning_en": "the flooding of an area with water",
+          "uzbek": "suv ostida qolish",
+          "pdf_page": 68,
+          "context_hint": "An area covered by floodwater"
+        },
+        {
+          "term": "contaminated",
+          "part_of_speech": "adjective/verb",
+          "meaning_en": "made harmful or impure by unwanted substances",
+          "uzbek": "ifloslangan",
+          "pdf_page": 68,
+          "context_hint": "Land affected by harmful material"
+        },
+        {
+          "term": "decontaminated",
+          "part_of_speech": "adjective/verb",
+          "meaning_en": "cleaned to remove harmful substances",
+          "uzbek": "zararsizlantirilgan",
+          "pdf_page": 68,
+          "context_hint": "Soil treated to remove contamination"
+        },
+        {
+          "term": "floodwaters",
+          "part_of_speech": "plural noun",
+          "meaning_en": "water that has overflowed onto normally dry land",
+          "uzbek": "toshqin suvlari",
+          "pdf_page": 68,
+          "context_hint": "Water spreading inland after a disaster"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 72,
+      "title": "Learning from disasters: building back better",
+      "pdf_pages": [
+        74,
+        75
+      ],
+      "page_label": "PDF 74–75",
+      "focus": "Building back better: comparative solutions and closing synthesis",
+      "vocabulary": [
+        {
+          "term": "resilience",
+          "part_of_speech": "noun",
+          "meaning_en": "the ability to recover after difficulty or damage",
+          "uzbek": "tiklana olish qobiliyati",
+          "pdf_page": 74,
+          "context_hint": "A community’s ability to recover"
+        },
+        {
+          "term": "retaining walls",
+          "part_of_speech": "plural noun",
+          "meaning_en": "structures built to hold back soil or water",
+          "uzbek": "tayanch devorlar",
+          "pdf_page": 74,
+          "context_hint": "Walls designed to hold back floodwater"
+        },
+        {
+          "term": "floodwaters",
+          "part_of_speech": "plural noun",
+          "meaning_en": "water that has overflowed onto normally dry land",
+          "uzbek": "toshqin suvlari",
+          "pdf_page": 74,
+          "context_hint": "Water that moves through a riverfront area"
+        },
+        {
+          "term": "riverfront",
+          "part_of_speech": "noun",
+          "meaning_en": "the land or area alongside a river",
+          "uzbek": "daryo bo‘yi hududi",
+          "pdf_page": 74,
+          "context_hint": "A park beside a river"
+        },
+        {
+          "term": "displaced",
+          "part_of_speech": "adjective/verb",
+          "meaning_en": "forced to leave a usual home or place",
+          "uzbek": "uy-joyidan ayrilgan; ko‘chishga majbur",
+          "pdf_page": 74,
+          "context_hint": "Residents who must move after a disaster"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 73,
+      "title": "Elephants talk with their trunks",
+      "pdf_pages": [
+        76,
+        77
+      ],
+      "page_label": "PDF 76–77",
+      "focus": "Elephant communication feature opener and infographic spread",
+      "vocabulary": [
+        {
+          "term": "gestures",
+          "part_of_speech": "plural noun",
+          "meaning_en": "movements of the body used to express meaning",
+          "uzbek": "imo-ishoralar",
+          "pdf_page": 76,
+          "context_hint": "Body movements used in communication"
+        },
+        {
+          "term": "semi-captive",
+          "part_of_speech": "adjective",
+          "meaning_en": "partly living under human care rather than fully wild",
+          "uzbek": "yarim asirlikdagi",
+          "pdf_page": 76,
+          "context_hint": "Animals living with some human management"
+        },
+        {
+          "term": "primates",
+          "part_of_speech": "plural noun",
+          "meaning_en": "the mammal group that includes monkeys, apes and humans",
+          "uzbek": "primatlar",
+          "pdf_page": 76,
+          "context_hint": "A group used for comparison in research"
+        },
+        {
+          "term": "intentional",
+          "part_of_speech": "adjective",
+          "meaning_en": "done deliberately rather than by accident",
+          "uzbek": "qasddan; ataylab",
+          "pdf_page": 76,
+          "context_hint": "A deliberate communicative action"
+        },
+        {
+          "term": "documented",
+          "part_of_speech": "verb/adjective",
+          "meaning_en": "recorded or described as evidence",
+          "uzbek": "hujjatlashtirilgan; qayd etilgan",
+          "pdf_page": 76,
+          "context_hint": "Behaviour recorded by researchers"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 74,
+      "title": "How to engineer the perfect hike",
+      "pdf_pages": [
+        77,
+        81
+      ],
+      "page_label": "PDF 77–81",
+      "focus": "Hiking feature opener, landscape and introductory text",
+      "vocabulary": [
+        {
+          "term": "climbers",
+          "part_of_speech": "plural noun",
+          "meaning_en": "people who climb mountains or steep routes",
+          "uzbek": "alpinistlar; chiquvchilar",
+          "pdf_page": 80,
+          "context_hint": "People walking and climbing on a trail"
+        },
+        {
+          "term": "outnumber",
+          "part_of_speech": "verb",
+          "meaning_en": "to be greater in number than another group",
+          "uzbek": "son jihatdan ustun bo‘lmoq",
+          "pdf_page": 80,
+          "context_hint": "One group being larger than another"
+        },
+        {
+          "term": "amphitheater",
+          "part_of_speech": "noun",
+          "meaning_en": "a natural or built area shaped like a large open bowl",
+          "uzbek": "amfiteatr; kosasimon maydon",
+          "pdf_page": 80,
+          "context_hint": "A bowl-shaped landscape feature"
+        },
+        {
+          "term": "colloquially",
+          "part_of_speech": "adverb",
+          "meaning_en": "in informal everyday language",
+          "uzbek": "oddiy so‘zlashuvda",
+          "pdf_page": 80,
+          "context_hint": "A name used in everyday speech"
+        },
+        {
+          "term": "abrasion",
+          "part_of_speech": "noun",
+          "meaning_en": "damage caused by rubbing or scraping",
+          "uzbek": "ishqalanishdan shikastlanish",
+          "pdf_page": 80,
+          "context_hint": "Wear caused by repeated contact"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 75,
+      "title": "How to engineer the perfect hike",
+      "pdf_pages": [
+        82,
+        86
+      ],
+      "page_label": "PDF 82–86",
+      "focus": "Trail engineering, hydrology, slope and sustainable design",
+      "vocabulary": [
+        {
+          "term": "hydrology",
+          "part_of_speech": "noun",
+          "meaning_en": "the study of water and how it moves through the environment",
+          "uzbek": "gidrologiya",
+          "pdf_page": 85,
+          "context_hint": "Water flow and drainage in trail design"
+        },
+        {
+          "term": "grade",
+          "part_of_speech": "noun",
+          "meaning_en": "the steepness or slope of a path or surface",
+          "uzbek": "nishablik darajasi",
+          "pdf_page": 85,
+          "context_hint": "How steep a trail is"
+        },
+        {
+          "term": "outsloped",
+          "part_of_speech": "adjective/verb",
+          "meaning_en": "sloping slightly outward to let water drain away",
+          "uzbek": "tashqariga qiya qilingan",
+          "pdf_page": 85,
+          "context_hint": "A path surface designed to shed water"
+        },
+        {
+          "term": "erosion",
+          "part_of_speech": "noun",
+          "meaning_en": "the gradual wearing away of soil or rock",
+          "uzbek": "eroziya; yemirilish",
+          "pdf_page": 84,
+          "context_hint": "Soil loss caused by water or use"
+        },
+        {
+          "term": "sustainable",
+          "part_of_speech": "adjective",
+          "meaning_en": "able to continue without causing long-term harm",
+          "uzbek": "barqaror; uzoq muddatli",
+          "pdf_page": 85,
+          "context_hint": "Trail design that protects the environment"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 76,
+      "title": "How to engineer the perfect hike",
+      "pdf_pages": [
+        87,
+        91
+      ],
+      "page_label": "PDF 87–91",
+      "focus": "Visitor experience, route design and human-impact choices",
+      "vocabulary": [
+        {
+          "term": "novelty",
+          "part_of_speech": "noun",
+          "meaning_en": "the quality of being new, unusual or interesting",
+          "uzbek": "yangilik; noodatiylik",
+          "pdf_page": 87,
+          "context_hint": "A new feature that keeps a route engaging"
+        },
+        {
+          "term": "vistas",
+          "part_of_speech": "plural noun",
+          "meaning_en": "wide and attractive views across a landscape",
+          "uzbek": "keng manzaralar",
+          "pdf_page": 87,
+          "context_hint": "Expansive views along a trail"
+        },
+        {
+          "term": "switchbacks",
+          "part_of_speech": "plural noun",
+          "meaning_en": "sharp zigzag turns on a steep path",
+          "uzbek": "serpantin burilishlar",
+          "pdf_page": 87,
+          "context_hint": "Turns that make a steep route easier"
+        },
+        {
+          "term": "clinometer",
+          "part_of_speech": "noun",
+          "meaning_en": "an instrument used to measure angles or slope",
+          "uzbek": "klinometr; qiyalik o‘lchagich",
+          "pdf_page": 89,
+          "context_hint": "A tool for measuring a trail’s grade"
+        },
+        {
+          "term": "momentum",
+          "part_of_speech": "noun",
+          "meaning_en": "the force or speed gained as something continues moving",
+          "uzbek": "harakat sur’ati; inersiya",
+          "pdf_page": 88,
+          "context_hint": "The flow of movement along a route"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 77,
+      "title": "How to engineer the perfect hike",
+      "pdf_pages": [
+        92,
+        97
+      ],
+      "page_label": "PDF 92–97",
+      "focus": "Trail-building fieldwork, methods, case studies and conclusion",
+      "vocabulary": [
+        {
+          "term": "Paleolithic",
+          "part_of_speech": "adjective/noun",
+          "meaning_en": "relating to the early part of the Stone Age",
+          "uzbek": "paleolit davriga oid",
+          "pdf_page": 92,
+          "context_hint": "A very early period of human history"
+        },
+        {
+          "term": "star bits",
+          "part_of_speech": "plural noun",
+          "meaning_en": "special drill bits used for working into hard rock",
+          "uzbek": "yulduzsimon burg‘u uchlari",
+          "pdf_page": 92,
+          "context_hint": "Tools used to drill into rock"
+        },
+        {
+          "term": "feather wedges",
+          "part_of_speech": "plural noun",
+          "meaning_en": "paired shims inserted into a drilled hole to split stone",
+          "uzbek": "tosh yoruvchi ponalar",
+          "pdf_page": 92,
+          "context_hint": "Wedges used to split a rock"
+        },
+        {
+          "term": "blight",
+          "part_of_speech": "noun",
+          "meaning_en": "something that damages or spoils a place or situation",
+          "uzbek": "zararli holat; dog‘",
+          "pdf_page": 93,
+          "context_hint": "A feature that spoils the landscape"
+        },
+        {
+          "term": "viewshed",
+          "part_of_speech": "noun",
+          "meaning_en": "the area of land visible from a particular viewpoint",
+          "uzbek": "ko‘rinish maydoni",
+          "pdf_page": 93,
+          "context_hint": "The landscape visible from a trail"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 78,
+      "title": "The industrial waste site that glitters like a glacier",
+      "pdf_pages": [
+        98,
+        100
+      ],
+      "page_label": "PDF 98–100",
+      "focus": "Industrial by-products, visual illusion and tourism",
+      "vocabulary": [
+        {
+          "term": "depository",
+          "part_of_speech": "noun",
+          "meaning_en": "a place where material is stored or deposited",
+          "uzbek": "to‘planadigan joy; ombor",
+          "pdf_page": 98,
+          "context_hint": "A place where industrial waste is deposited"
+        },
+        {
+          "term": "marble",
+          "part_of_speech": "noun",
+          "meaning_en": "a hard decorative stone often used in buildings",
+          "uzbek": "marmar",
+          "pdf_page": 98,
+          "context_hint": "Stone processed by the local industry"
+        },
+        {
+          "term": "slurry",
+          "part_of_speech": "noun",
+          "meaning_en": "a thick mixture of liquid and small solid particles",
+          "uzbek": "quyuq suyuq aralashma",
+          "pdf_page": 99,
+          "context_hint": "A wet mixture from stone processing"
+        },
+        {
+          "term": "by-product",
+          "part_of_speech": "noun",
+          "meaning_en": "a secondary material made during a production process",
+          "uzbek": "qo‘shimcha mahsulot",
+          "pdf_page": 99,
+          "context_hint": "Waste material created by industry"
+        },
+        {
+          "term": "particulate",
+          "part_of_speech": "adjective/noun",
+          "meaning_en": "made of or relating to tiny particles suspended in air",
+          "uzbek": "mayda zarrachali; zarracha",
+          "pdf_page": 100,
+          "context_hint": "Fine particles in dust"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 79,
+      "title": "The industrial waste site that glitters like a glacier",
+      "pdf_pages": [
+        101,
+        103
+      ],
+      "page_label": "PDF 101–103",
+      "focus": "Environmental risk, evidence and competing claims",
+      "vocabulary": [
+        {
+          "term": "asbestos",
+          "part_of_speech": "noun",
+          "meaning_en": "a naturally occurring mineral fibre that can be hazardous when inhaled",
+          "uzbek": "asbest; xavfli mineral tolalar",
+          "pdf_page": 101,
+          "context_hint": "A substance discussed in dust studies"
+        },
+        {
+          "term": "fibers",
+          "part_of_speech": "plural noun",
+          "meaning_en": "very thin thread-like pieces of a material",
+          "uzbek": "tolalar",
+          "pdf_page": 101,
+          "context_hint": "Small strands found in dust"
+        },
+        {
+          "term": "validity",
+          "part_of_speech": "noun",
+          "meaning_en": "the quality of being well-founded or logically acceptable",
+          "uzbek": "asoslanganlik; haqiqiylik",
+          "pdf_page": 101,
+          "context_hint": "Whether a study’s findings are reliable"
+        },
+        {
+          "term": "preliminary",
+          "part_of_speech": "adjective",
+          "meaning_en": "done or reported as an early stage, not final",
+          "uzbek": "dastlabki",
+          "pdf_page": 101,
+          "context_hint": "Early research findings"
+        },
+        {
+          "term": "complaints",
+          "part_of_speech": "plural noun",
+          "meaning_en": "expressions of dissatisfaction or reports of a problem",
+          "uzbek": "shikoyatlar",
+          "pdf_page": 101,
+          "context_hint": "Reports made by visitors or residents"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 80,
+      "title": "Decoding the lost scripts of the ancient world",
+      "pdf_pages": [
+        104,
+        107
+      ],
+      "page_label": "PDF 104–107",
+      "focus": "Undeciphered scripts and research context",
+      "vocabulary": [
+        {
+          "term": "decipher",
+          "part_of_speech": "verb",
+          "meaning_en": "to discover the meaning of writing or a code that is difficult to read",
+          "uzbek": "shifrni yechmoq; o‘qib anglamoq",
+          "pdf_page": 107,
+          "context_hint": "Trying to read an unknown writing system"
+        },
+        {
+          "term": "mysterious",
+          "part_of_speech": "adjective",
+          "meaning_en": "difficult to explain or understand",
+          "uzbek": "sirli; tushunarsiz",
+          "pdf_page": 105,
+          "context_hint": "A writing system whose meaning is unknown"
+        },
+        {
+          "term": "breakthroughs",
+          "part_of_speech": "plural noun",
+          "meaning_en": "important discoveries that make progress possible",
+          "uzbek": "muhim kashfiyotlar; yutuqlar",
+          "pdf_page": 105,
+          "context_hint": "New discoveries that help research advance"
+        },
+        {
+          "term": "writing",
+          "part_of_speech": "noun",
+          "meaning_en": "a system of written signs used to communicate",
+          "uzbek": "yozuv tizimi",
+          "pdf_page": 105,
+          "context_hint": "Ancient forms of written communication"
+        },
+        {
+          "term": "technology",
+          "part_of_speech": "noun",
+          "meaning_en": "tools and methods developed through scientific knowledge",
+          "uzbek": "texnologiya",
+          "pdf_page": 105,
+          "context_hint": "New tools used in research"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 81,
+      "title": "Decoding the lost scripts of the ancient world",
+      "pdf_pages": [
+        108,
+        111
+      ],
+      "page_label": "PDF 108–111",
+      "focus": "Geographical evidence, scripts and comparisons",
+      "vocabulary": [
+        {
+          "term": "inscriptions",
+          "part_of_speech": "plural noun",
+          "meaning_en": "words or symbols written or carved on a surface",
+          "uzbek": "bitiklar; yozuvlar",
+          "pdf_page": 108,
+          "context_hint": "Signs recorded on stone or clay"
+        },
+        {
+          "term": "philologists",
+          "part_of_speech": "plural noun",
+          "meaning_en": "scholars who study language in historical texts",
+          "uzbek": "filologlar",
+          "pdf_page": 108,
+          "context_hint": "Researchers studying ancient writing"
+        },
+        {
+          "term": "corpus",
+          "part_of_speech": "noun",
+          "meaning_en": "a collection of written or spoken material used for study",
+          "uzbek": "matnlar to‘plami",
+          "pdf_page": 108,
+          "context_hint": "The limited set of known examples"
+        },
+        {
+          "term": "symbols",
+          "part_of_speech": "plural noun",
+          "meaning_en": "signs or pictures that represent ideas, sounds or objects",
+          "uzbek": "ramzlar; belgilar",
+          "pdf_page": 108,
+          "context_hint": "Repeated signs in an ancient script"
+        },
+        {
+          "term": "cuneiform",
+          "part_of_speech": "noun/adjective",
+          "meaning_en": "an ancient writing system made with wedge-shaped marks",
+          "uzbek": "mixxat",
+          "pdf_page": 110,
+          "context_hint": "A script mentioned in comparison with other systems"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 82,
+      "title": "Decoding the lost scripts of the ancient world",
+      "pdf_pages": [
+        112,
+        115
+      ],
+      "page_label": "PDF 112–115",
+      "focus": "Methods, hypotheses and evidence interpretation",
+      "vocabulary": [
+        {
+          "term": "phonetic",
+          "part_of_speech": "adjective",
+          "meaning_en": "related to speech sounds or the way sounds are represented",
+          "uzbek": "fonetik; tovushlarga oid",
+          "pdf_page": 112,
+          "context_hint": "A script that records sounds"
+        },
+        {
+          "term": "consonants",
+          "part_of_speech": "plural noun",
+          "meaning_en": "speech sounds made with some restriction of airflow",
+          "uzbek": "undosh tovushlar",
+          "pdf_page": 112,
+          "context_hint": "The consonant set in a writing system"
+        },
+        {
+          "term": "vowels",
+          "part_of_speech": "plural noun",
+          "meaning_en": "speech sounds made with relatively open airflow",
+          "uzbek": "unli tovushlar",
+          "pdf_page": 112,
+          "context_hint": "The vowel set in a script"
+        },
+        {
+          "term": "artifacts",
+          "part_of_speech": "plural noun",
+          "meaning_en": "objects made or used by people in the past",
+          "uzbek": "artefaktlar; tarixiy buyumlar",
+          "pdf_page": 112,
+          "context_hint": "Ancient objects carrying written signs"
+        },
+        {
+          "term": "inspect",
+          "part_of_speech": "verb",
+          "meaning_en": "to look at something carefully in order to learn about it",
+          "uzbek": "sinchiklab tekshirgan",
+          "pdf_page": 112,
+          "context_hint": "A scholar examining historic objects"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 83,
+      "title": "Decoding the lost scripts of the ancient world",
+      "pdf_pages": [
+        116,
+        119
+      ],
+      "page_label": "PDF 116–119",
+      "focus": "Competing interpretations and uncertainty",
+      "vocabulary": [
+        {
+          "term": "rebus",
+          "part_of_speech": "noun",
+          "meaning_en": "a puzzle or method that uses pictures or symbols to represent sounds or words",
+          "uzbek": "rebus; rasm-belgi orqali so‘z ifodalash",
+          "pdf_page": 116,
+          "context_hint": "A symbol interpreted for its sound"
+        },
+        {
+          "term": "connoted",
+          "part_of_speech": "verb",
+          "meaning_en": "suggested or implied a particular meaning",
+          "uzbek": "anglatgan; ishora qilgan",
+          "pdf_page": 116,
+          "context_hint": "A sign implying a sound or idea"
+        },
+        {
+          "term": "signify",
+          "part_of_speech": "verb",
+          "meaning_en": "to mean or represent something",
+          "uzbek": "anglatmoq; ifodalamoq",
+          "pdf_page": 116,
+          "context_hint": "What a symbol is meant to represent"
+        },
+        {
+          "term": "disagreement",
+          "part_of_speech": "noun",
+          "meaning_en": "a difference of opinion between people",
+          "uzbek": "kelishmovchilik",
+          "pdf_page": 116,
+          "context_hint": "Scholars interpreting signs differently"
+        },
+        {
+          "term": "celestial",
+          "part_of_speech": "adjective",
+          "meaning_en": "relating to the sky, stars or planets",
+          "uzbek": "osmon jismlariga oid",
+          "pdf_page": 116,
+          "context_hint": "Names or symbols linked to planets"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    },
+    {
+      "day": 84,
+      "title": "Decoding the lost scripts of the ancient world",
+      "pdf_pages": [
+        120,
+        123
+      ],
+      "page_label": "PDF 120–123",
+      "focus": "Research limitations, synthesis and conclusion",
+      "vocabulary": [
+        {
+          "term": "underlying",
+          "part_of_speech": "adjective",
+          "meaning_en": "existing beneath the surface or forming the basic cause",
+          "uzbek": "asosida yotgan; tub",
+          "pdf_page": 120,
+          "context_hint": "A language beneath a writing system"
+        },
+        {
+          "term": "decipher",
+          "part_of_speech": "verb",
+          "meaning_en": "to discover the meaning of difficult writing or a code",
+          "uzbek": "o‘qib anglamoq; yechmoq",
+          "pdf_page": 120,
+          "context_hint": "Attempting to read an ancient script"
+        },
+        {
+          "term": "dialect",
+          "part_of_speech": "noun",
+          "meaning_en": "a form of a language used in a particular region or group",
+          "uzbek": "sheva; lahja",
+          "pdf_page": 120,
+          "context_hint": "A regional or historical form of language"
+        },
+        {
+          "term": "predecessor",
+          "part_of_speech": "noun",
+          "meaning_en": "a person or thing that came before another",
+          "uzbek": "oldingi avlod; salaf",
+          "pdf_page": 120,
+          "context_hint": "An earlier language or writing system"
+        },
+        {
+          "term": "linguistics",
+          "part_of_speech": "noun",
+          "meaning_en": "the scientific study of language",
+          "uzbek": "tilshunoslik",
+          "pdf_page": 120,
+          "context_hint": "The academic study of language"
+        }
+      ],
+      "learner_extension": "Select 0–3 additional words/chunks from the assigned pages to make a personal 5–8 item bank."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "release": "118.0.0-learning-intelligence-contract",
+  "privacy": {
+    "defaultProcessing": "on-device",
+    "remoteRequests": "only-through-existing-user-consented-ai-provider-flow",
+    "neverUpload": ["raw-audio-by-default", "passwords", "unrelated-personal-data"],
+    "noAutomaticOfficialBandClaim": true
+  },
+  "adaptiveVocabulary": {
+    "minNewWordsPerDay": 5,
+    "defaultNewWordsPerDay": 8,
+    "standardNewWordsPerDay": 15,
+    "hardMaximumNewWordsPerDay": 20,
+    "dueReviewsCapped": false,
+    "policy": [
+      {"condition": "recent accuracy below 60% or high reported load or overdue backlog at least 35", "newWords": 5},
+      {"condition": "overdue backlog at least 20", "newWords": 6},
+      {"condition": "recent accuracy 60–74%", "newWords": 8},
+      {"condition": "recent accuracy 75–89%", "newWords": 12},
+      {"condition": "recent accuracy at least 90%", "newWords": 15},
+      {"condition": "explicit learner opt-in, at least 3 stable high-accuracy sessions, low reported load, backlog below 10 and completion at least 85%", "newWords": 20}
+    ],
+    "priority": "preserve-fsrs-due-reviews; reduce-new-material-before-discarding-reviews"
+  },
+  "smartFix": {
+    "taskTypes": ["task1", "task2"],
+    "rubricVersion": "IELTS-Writing-May-2023",
+    "criteria": ["task_response_or_achievement", "coherence_and_cohesion", "lexical_resource", "grammatical_range_and_accuracy"],
+    "maxIssuesPerDraft": 12,
+    "issueMustInclude": ["exact-original-span", "diagnosis", "criterion", "contextual-revision", "rationale", "meaning-preservation", "confidence", "transfer-task"],
+    "evidencePolicy": "every sentence-level correction must point to the exact learner draft span; source references must be from the caller-provided allowlist",
+    "revisionPolicy": "preserve intended meaning, task context, register and factual content; do not force complex vocabulary or memorised templates",
+    "officialScore": false,
+    "humanReviewRecommended": true,
+    "retryLoop": ["diagnose", "explain", "revise", "learner-rewrite", "recheck", "update-private-progress"]
+  }
+}

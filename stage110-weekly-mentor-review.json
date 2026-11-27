@@ -1,0 +1,43 @@
+{
+  "stage": 110,
+  "schema_version": 1,
+  "release": "110.0.0-weekly-mentor-review-export",
+  "source_stages": [86, 87, 99, 106, 109],
+  "week_policy": {
+    "type": "calendar-week",
+    "first_day": "monday",
+    "last_day": "sunday",
+    "timezone": "browser-local",
+    "writing_date_field": "draft.savedAt",
+    "speaking_date_field": "clip.createdAt"
+  },
+  "requirements": {
+    "writing_items": 2,
+    "speaking_audio_items": 1,
+    "teacher_comment_max_chars": 3000,
+    "writing_draft_max_chars": 18000,
+    "transcript_max_chars": 12000,
+    "audio_max_bytes": 20971520
+  },
+  "exports": {
+    "pdf": "browser-print-save-as-pdf",
+    "json": "application/json",
+    "bundle": "zip-store-method-json-html-and-one-audio",
+    "audio_is_embedded_in_json": false,
+    "audio_is_in_bundle": true
+  },
+  "privacy": {
+    "local_only": true,
+    "automatic_upload": false,
+    "explicit_export_confirmation": true,
+    "include_only_selected_items": true,
+    "never_delete_source_records": true,
+    "api_keys_in_client": false
+  },
+  "scoring_policy": {
+    "official_ielts_score": false,
+    "task_estimates_are_practice_evidence_only": true,
+    "missing_scores_are_not_inferred": true,
+    "ai_and_human_reviews_remain_distinct": true
+  }
+}

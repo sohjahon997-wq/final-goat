@@ -1,0 +1,2930 @@
+{
+  "schema_version": 1,
+  "stage": 80,
+  "release": "80.0.0-reading-studio",
+  "title": "Reading Studio · Guided practice, evidence and calibration",
+  "goal": "Stage 65 source workbook, Stage 70 evidence ledger, Stage 78 84-day progression and Stage 79 verified source locators are joined into one repeatable Reading workflow without changing canonical data.",
+  "assessment": {
+    "scale": "0–10 internal learning-quality score; not IELTS band score and not an examiner prediction.",
+    "method": "Five rubric dimensions, each 0 / 1 / 2 points. Total is the sum of the five ratings.",
+    "levels": {
+      "0": "Not yet demonstrated or no evidence saved.",
+      "1": "Partly demonstrated; some support or correction still needed.",
+      "2": "Clearly demonstrated with a specific source reference or written evidence."
+    },
+    "completion_requirements": [
+      "Source was read",
+      "A task from the authorised source or a documented reading activity was attempted",
+      "Answers/notes were reviewed against the source or a teacher check",
+      "A source page/paragraph locator was recorded",
+      "A short evidence explanation of at least 20 characters was saved",
+      "All five rubric ratings were selected"
+    ],
+    "raw_accuracy": "Optional separate measure, not included in the 0–10 rubric. For Days 1–61, enter only actual scores from the A/B/C exercises and answer key in 61 Articles. For Days 62–84, no publisher answer key is provided; leave raw accuracy blank unless a teacher has checked your work.",
+    "source_integrity": "A source locator is not itself a test. The app does not create or auto-score substitute Reading questions from publisher articles."
+  },
+  "workflow": [
+    {
+      "step": 1,
+      "name": "Preview",
+      "uzbek": "Ko‘zdan kechir",
+      "action": "Sarlavha, subheading, sahifa tuzilishi, paragraf soni va task instructionsni ko‘zdan kechir; asosiy savolni bir jumlada belgilab ol."
+    },
+    {
+      "step": 2,
+      "name": "Read for structure",
+      "uzbek": "Tuzilmani o‘qi",
+      "action": "Avval gistni top; keyin har bir paragrafning vazifasini qisqa qayd et. Har bir so‘zni tarjima qilishga urinma."
+    },
+    {
+      "step": 3,
+      "name": "Locate & prove",
+      "uzbek": "Dalilni top va isbotla",
+      "action": "Savoldagi g‘oyani matndagi parafraz bilan bog‘la; aniq PDF page/paragraph locatorni yoz. T/F/NG uchun True, False va Not Given farqini dalil bilan tekshir."
+    },
+    {
+      "step": 4,
+      "name": "Review",
+      "uzbek": "Tekshir",
+      "action": "Faqat o‘zingdagi answer key yoki o‘qituvchi tekshiruviga tayan. Natija bo‘lmasa, accuracy ballini kiritma; dalil va reflectionni saqla."
+    },
+    {
+      "step": 5,
+      "name": "Repair",
+      "uzbek": "Tuzat va qayta qo‘lla",
+      "action": "Xatoni L/P/T/V/F/X guruhlaridan biriga bog‘la; sababini va keyingi urinishda bajariladigan bitta aniq qadamni yoz."
+    }
+  ],
+  "weekly_pattern": [
+    {
+      "weekday": "Dushanba",
+      "reading": "Assigned source page reading and main idea."
+    },
+    {
+      "weekday": "Seshanba",
+      "reading": "Assigned source exercise or learner-created paragraph/evidence map."
+    },
+    {
+      "weekday": "Chorshanba",
+      "reading": "Vocabulary/context and paragraph function from the actual source."
+    },
+    {
+      "weekday": "Payshanba",
+      "reading": "Source evidence, references and accurate summary."
+    },
+    {
+      "weekday": "Juma",
+      "reading": "Check book answer key only when one exists; otherwise teacher/self-review, not invented key."
+    },
+    {
+      "weekday": "Shanba",
+      "reading": "Personal vocabulary and paraphrase retrieval."
+    },
+    {
+      "weekday": "Yakshanba",
+      "reading": "Original Cambridge/Collins test only when explicitly assigned; otherwise source synthesis."
+    }
+  ],
+  "phase_model": [
+    {
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": "Poydevor va aniqlik",
+      "objective": "Asosiy Reading strategiyalari va dalil topishni mustahkamlash; Task 1 overview va taqqoslashni o‘rganish; Speaking Part 2 javobini izchil rivojlantirish; Writing grammatik xatolarini aniqlash va tuzatish."
+    },
+    {
+      "weeks": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": "Tezlik va murakkablik",
+      "objective": "Paraphrase va distractorlarni tezroq ajratish; murakkabroq matnlar bilan ishlash; cohesion va grammatik diapazonni tabiiy qo‘llash; Speaking Part 3 fikrni dalil bilan kengaytirish."
+    },
+    {
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": "Imtihon rejimi va barqarorlik",
+      "objective": "To‘liq mock sharoitida barqaror ishlash; birinchi urinish va qayta urinishni farqlash; zaif skillni alohida ko‘rsatish; natijalarni yetarli dalil bilan kalibrlash."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekday": "Dushanba",
+      "theme": "Sleeping on the job",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 1,
+        "title": "Sleeping on the job",
+        "printed_page": 3,
+        "pdf_page": 4,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            4,
+            5
+          ],
+          "word_list_page": 6,
+          "match_words_page": 7,
+          "complete_summary_page": 7,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekday": "Seshanba",
+      "theme": "A Brief History of Humans and Food",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 2,
+        "title": "A Brief History of Humans and Food",
+        "printed_page": 7,
+        "pdf_page": 8,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            8,
+            9
+          ],
+          "word_list_page": 10,
+          "match_words_page": 11,
+          "complete_summary_page": 11,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekday": "Chorshanba",
+      "theme": "The History of the Picnic",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 3,
+        "title": "The History of the Picnic",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            12,
+            13
+          ],
+          "word_list_page": 14,
+          "match_words_page": 15,
+          "complete_summary_page": 15,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekday": "Payshanba",
+      "theme": "The History of Dolls",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 4,
+        "title": "The History of Dolls",
+        "printed_page": 15,
+        "pdf_page": 16,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            16,
+            17
+          ],
+          "word_list_page": 18,
+          "match_words_page": 19,
+          "complete_summary_page": 19,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekday": "Juma",
+      "theme": "The History of Ice Cream",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 5,
+        "title": "The History of Ice Cream",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            20,
+            21
+          ],
+          "word_list_page": 22,
+          "match_words_page": 23,
+          "complete_summary_page": 23,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "weekday": "Shanba",
+      "theme": "Katherine Mansfield",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 6,
+        "title": "Katherine Mansfield",
+        "printed_page": 23,
+        "pdf_page": 24,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            24,
+            25
+          ],
+          "word_list_page": 26,
+          "match_words_page": 27,
+          "complete_summary_page": 27,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "weekday": "Yakshanba",
+      "theme": "The Life and Work of Marie Curie",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 7,
+        "title": "The Life and Work of Marie Curie",
+        "printed_page": 27,
+        "pdf_page": 28,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            28,
+            29
+          ],
+          "word_list_page": 30,
+          "match_words_page": 31,
+          "complete_summary_page": 31,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekday": "Dushanba",
+      "theme": "Cyriacus – An early cultural tourist",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 8,
+        "title": "Cyriacus – An early cultural tourist",
+        "printed_page": 31,
+        "pdf_page": 32,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            32,
+            33
+          ],
+          "word_list_page": 34,
+          "match_words_page": 35,
+          "complete_summary_page": 35,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekday": "Seshanba",
+      "theme": "The Romantic Poets",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 9,
+        "title": "The Romantic Poets",
+        "printed_page": 35,
+        "pdf_page": 36,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            36,
+            37
+          ],
+          "word_list_page": 38,
+          "match_words_page": 39,
+          "complete_summary_page": 39,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekday": "Chorshanba",
+      "theme": "Thomas Cole: American Nature Painter",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 10,
+        "title": "Thomas Cole: American Nature Painter",
+        "printed_page": 39,
+        "pdf_page": 40,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            40,
+            41
+          ],
+          "word_list_page": 42,
+          "match_words_page": 43,
+          "complete_summary_page": 43,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "weekday": "Payshanba",
+      "theme": "Dmitri Ivanovich Mendeleev",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 11,
+        "title": "Dmitri Ivanovich Mendeleev",
+        "printed_page": 43,
+        "pdf_page": 44,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            44,
+            45
+          ],
+          "word_list_page": 46,
+          "match_words_page": 47,
+          "complete_summary_page": 47,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "weekday": "Juma",
+      "theme": "Australian artist Margaret Preston",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 12,
+        "title": "Australian artist Margaret Preston",
+        "printed_page": 47,
+        "pdf_page": 48,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            48,
+            49
+          ],
+          "word_list_page": 50,
+          "match_words_page": 51,
+          "complete_summary_page": 51,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "weekday": "Shanba",
+      "theme": "Geoff Brash",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 13,
+        "title": "Geoff Brash",
+        "printed_page": 51,
+        "pdf_page": 52,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            52,
+            53
+          ],
+          "word_list_page": 54,
+          "match_words_page": 55,
+          "complete_summary_page": 55,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "theme": "South Pole Adventurer",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 14,
+        "title": "South Pole Adventurer",
+        "printed_page": 55,
+        "pdf_page": 56,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            56,
+            57
+          ],
+          "word_list_page": 58,
+          "match_words_page": 59,
+          "complete_summary_page": 59,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekday": "Dushanba",
+      "theme": "The women scientists of Bologna",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 15,
+        "title": "The women scientists of Bologna",
+        "printed_page": 59,
+        "pdf_page": 60,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            60,
+            61
+          ],
+          "word_list_page": 62,
+          "match_words_page": 63,
+          "complete_summary_page": 63,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "weekday": "Seshanba",
+      "theme": "The New Zealand writer Margaret Mahy",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 16,
+        "title": "The New Zealand writer Margaret Mahy",
+        "printed_page": 63,
+        "pdf_page": 64,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            64,
+            65
+          ],
+          "word_list_page": 66,
+          "match_words_page": 67,
+          "complete_summary_page": 67,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "weekday": "Chorshanba",
+      "theme": "Jean Piaget 1896–1980",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 17,
+        "title": "Jean Piaget 1896–1980",
+        "printed_page": 67,
+        "pdf_page": 68,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            68,
+            69
+          ],
+          "word_list_page": 70,
+          "match_words_page": 71,
+          "complete_summary_page": 71,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "weekday": "Payshanba",
+      "theme": "Peter Drucker – Father of modern management",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 18,
+        "title": "Peter Drucker – Father of modern management",
+        "printed_page": 71,
+        "pdf_page": 72,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            72,
+            73
+          ],
+          "word_list_page": 74,
+          "match_words_page": 75,
+          "complete_summary_page": 75,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "weekday": "Juma",
+      "theme": "Gordon Moore – Titan of Technology",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 19,
+        "title": "Gordon Moore – Titan of Technology",
+        "printed_page": 75,
+        "pdf_page": 76,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            76,
+            77
+          ],
+          "word_list_page": 78,
+          "match_words_page": 79,
+          "complete_summary_page": 79,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "weekday": "Shanba",
+      "theme": "Bovids",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 20,
+        "title": "Bovids",
+        "printed_page": 79,
+        "pdf_page": 80,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            80,
+            81
+          ],
+          "word_list_page": 82,
+          "match_words_page": 83,
+          "complete_summary_page": 83,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "weekday": "Yakshanba",
+      "theme": "Learning a language – 10 things you need to know",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 21,
+        "title": "Learning a language – 10 things you need to know",
+        "printed_page": 83,
+        "pdf_page": 84,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            84,
+            85
+          ],
+          "word_list_page": 86,
+          "match_words_page": 87,
+          "complete_summary_page": 87,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "theme": "Top of the morning",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 22,
+        "title": "Top of the morning",
+        "printed_page": 87,
+        "pdf_page": 88,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            88,
+            89
+          ],
+          "word_list_page": 90,
+          "match_words_page": 91,
+          "complete_summary_page": 91,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "weekday": "Seshanba",
+      "theme": "Global attention span is narrowing and trends don’t last as long,",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 23,
+        "title": "Global attention span is narrowing and trends don’t last as long,",
+        "printed_page": 91,
+        "pdf_page": 92,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            92,
+            93
+          ],
+          "word_list_page": 94,
+          "match_words_page": 95,
+          "complete_summary_page": 95,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "weekday": "Chorshanba",
+      "theme": "Should I worry about how much sugar I consume?",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 24,
+        "title": "Should I worry about how much sugar I consume?",
+        "printed_page": 95,
+        "pdf_page": 96,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            96,
+            97
+          ],
+          "word_list_page": 98,
+          "match_words_page": 99,
+          "complete_summary_page": 99,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "weekday": "Payshanba",
+      "theme": "Why thinking on paper is a fast way to focus",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 25,
+        "title": "Why thinking on paper is a fast way to focus",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            100,
+            101
+          ],
+          "word_list_page": 102,
+          "match_words_page": 103,
+          "complete_summary_page": 103,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "weekday": "Juma",
+      "theme": "The alarming truth about how sugar ruins your sleep",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 26,
+        "title": "The alarming truth about how sugar ruins your sleep",
+        "printed_page": 103,
+        "pdf_page": 104,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            104,
+            105
+          ],
+          "word_list_page": 106,
+          "match_words_page": 107,
+          "complete_summary_page": 107,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "weekday": "Shanba",
+      "theme": "How to overcome your mistakes",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 27,
+        "title": "How to overcome your mistakes",
+        "printed_page": 107,
+        "pdf_page": 108,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            108,
+            109
+          ],
+          "word_list_page": 110,
+          "match_words_page": 111,
+          "complete_summary_page": 111,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "weekday": "Yakshanba",
+      "theme": "Why you procrastinate even when it feels bad",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 28,
+        "title": "Why you procrastinate even when it feels bad",
+        "printed_page": 111,
+        "pdf_page": 112,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            112,
+            113
+          ],
+          "word_list_page": 114,
+          "match_words_page": 115,
+          "complete_summary_page": 115,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "weekday": "Dushanba",
+      "theme": "Headache 101",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 29,
+        "title": "Headache 101",
+        "printed_page": 115,
+        "pdf_page": 116,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            116,
+            118
+          ],
+          "word_list_page": 119,
+          "match_words_page": 120,
+          "complete_summary_page": 120,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "weekday": "Seshanba",
+      "theme": "Recharging the brain",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 30,
+        "title": "Recharging the brain",
+        "printed_page": 120,
+        "pdf_page": 121,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            121,
+            122
+          ],
+          "word_list_page": 123,
+          "match_words_page": 124,
+          "complete_summary_page": 124,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "week": 5,
+      "weekday": "Chorshanba",
+      "theme": "Oxygen",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 31,
+        "title": "Oxygen",
+        "printed_page": 124,
+        "pdf_page": 125,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            125,
+            126
+          ],
+          "word_list_page": 127,
+          "match_words_page": 128,
+          "complete_summary_page": 128,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "week": 5,
+      "weekday": "Payshanba",
+      "theme": "Online learning’s big issue",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 32,
+        "title": "Online learning’s big issue",
+        "printed_page": 128,
+        "pdf_page": 129,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            129,
+            130
+          ],
+          "word_list_page": 131,
+          "match_words_page": 132,
+          "complete_summary_page": 132,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "week": 5,
+      "weekday": "Juma",
+      "theme": "The Truth About Work-From-Home Productivity",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 33,
+        "title": "The Truth About Work-From-Home Productivity",
+        "printed_page": 132,
+        "pdf_page": 133,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            133,
+            135
+          ],
+          "word_list_page": 136,
+          "match_words_page": 137,
+          "complete_summary_page": 137,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "week": 5,
+      "weekday": "Shanba",
+      "theme": "Who should care for older people?",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 34,
+        "title": "Who should care for older people?",
+        "printed_page": 137,
+        "pdf_page": 138,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            138,
+            139
+          ],
+          "word_list_page": 140,
+          "match_words_page": 141,
+          "complete_summary_page": 141,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 35,
+      "week": 5,
+      "weekday": "Yakshanba",
+      "theme": "4 Simple Ways to Destress in One Minute or Less",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 35,
+        "title": "4 Simple Ways to Destress in One Minute or Less",
+        "printed_page": 141,
+        "pdf_page": 142,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            142,
+            143
+          ],
+          "word_list_page": 144,
+          "match_words_page": 145,
+          "complete_summary_page": 145,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 36,
+      "week": 6,
+      "weekday": "Dushanba",
+      "theme": "Adding Up To Happiness",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 36,
+        "title": "Adding Up To Happiness",
+        "printed_page": 145,
+        "pdf_page": 146,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            146,
+            148
+          ],
+          "word_list_page": 149,
+          "match_words_page": 150,
+          "complete_summary_page": 150,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 37,
+      "week": 6,
+      "weekday": "Seshanba",
+      "theme": "Five Signs of a Highly Intelligent Person",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 37,
+        "title": "Five Signs of a Highly Intelligent Person",
+        "printed_page": 150,
+        "pdf_page": 151,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            151,
+            153
+          ],
+          "word_list_page": 154,
+          "match_words_page": 155,
+          "complete_summary_page": 155,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 38,
+      "week": 6,
+      "weekday": "Chorshanba",
+      "theme": "Surely you remember?",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 38,
+        "title": "Surely you remember?",
+        "printed_page": 155,
+        "pdf_page": 156,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            156,
+            157
+          ],
+          "word_list_page": 158,
+          "match_words_page": 159,
+          "complete_summary_page": 159,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "theme": "Why Play Is Important",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 39,
+        "title": "Why Play Is Important",
+        "printed_page": 159,
+        "pdf_page": 160,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            160,
+            162
+          ],
+          "word_list_page": 163,
+          "match_words_page": 164,
+          "complete_summary_page": 164,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 40,
+      "week": 6,
+      "weekday": "Juma",
+      "theme": "95 Percent of the Universe Is Missing",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 40,
+        "title": "95 Percent of the Universe Is Missing",
+        "printed_page": 164,
+        "pdf_page": 165,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            165,
+            165
+          ],
+          "word_list_page": 166,
+          "match_words_page": 167,
+          "complete_summary_page": 167,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 41,
+      "week": 6,
+      "weekday": "Shanba",
+      "theme": "Meet Uzbekistan’s first unicorn: e-commerce startup Uzum",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 41,
+        "title": "Meet Uzbekistan’s first unicorn: e-commerce startup Uzum",
+        "printed_page": 167,
+        "pdf_page": 168,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            168,
+            169
+          ],
+          "word_list_page": 170,
+          "match_words_page": 171,
+          "complete_summary_page": 171,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 42,
+      "week": 6,
+      "weekday": "Yakshanba",
+      "theme": "If you want to live a life rich in meaning, first you must learn how",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 42,
+        "title": "If you want to live a life rich in meaning, first you must learn how",
+        "printed_page": 171,
+        "pdf_page": 172,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            172,
+            173
+          ],
+          "word_list_page": 174,
+          "match_words_page": 175,
+          "complete_summary_page": 175,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 43,
+      "week": 7,
+      "weekday": "Dushanba",
+      "theme": "The Black Sailor Whose Heroic Actions During a Shipwreck Made",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 43,
+        "title": "The Black Sailor Whose Heroic Actions During a Shipwreck Made",
+        "printed_page": 175,
+        "pdf_page": 176,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            176,
+            178
+          ],
+          "word_list_page": 179,
+          "match_words_page": 180,
+          "complete_summary_page": 180,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 44,
+      "week": 7,
+      "weekday": "Seshanba",
+      "theme": "One Reason Migrating Birds Get Lost Is Out of This World",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 44,
+        "title": "One Reason Migrating Birds Get Lost Is Out of This World",
+        "printed_page": 180,
+        "pdf_page": 181,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            181,
+            183
+          ],
+          "word_list_page": 184,
+          "match_words_page": 185,
+          "complete_summary_page": 185,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 45,
+      "week": 7,
+      "weekday": "Chorshanba",
+      "theme": "New Devices Could Change the Way We Measure Blood Pressure",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 45,
+        "title": "New Devices Could Change the Way We Measure Blood Pressure",
+        "printed_page": 185,
+        "pdf_page": 186,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            186,
+            188
+          ],
+          "word_list_page": 189,
+          "match_words_page": 190,
+          "complete_summary_page": 190,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 46,
+      "week": 7,
+      "weekday": "Payshanba",
+      "theme": "Coin flips don’t truly have a 50/50 chance of being heads or tails",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 46,
+        "title": "Coin flips don’t truly have a 50/50 chance of being heads or tails",
+        "printed_page": 190,
+        "pdf_page": 191,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            191,
+            191
+          ],
+          "word_list_page": 192,
+          "match_words_page": 193,
+          "complete_summary_page": 193,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 47,
+      "week": 7,
+      "weekday": "Juma",
+      "theme": "Arctic seals have weird bones in their noses that help them stay",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 47,
+        "title": "Arctic seals have weird bones in their noses that help them stay",
+        "printed_page": 193,
+        "pdf_page": 194,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            194,
+            194
+          ],
+          "word_list_page": 195,
+          "match_words_page": 196,
+          "complete_summary_page": 196,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 48,
+      "week": 7,
+      "weekday": "Shanba",
+      "theme": "Doomscrolling dangers",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 48,
+        "title": "Doomscrolling dangers",
+        "printed_page": 196,
+        "pdf_page": 197,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            197,
+            199
+          ],
+          "word_list_page": 200,
+          "match_words_page": 201,
+          "complete_summary_page": 201,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 49,
+      "week": 7,
+      "weekday": "Yakshanba",
+      "theme": "Molecular computer is extremely energy efficient",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 49,
+        "title": "Molecular computer is extremely energy efficient",
+        "printed_page": 201,
+        "pdf_page": 202,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            202,
+            202
+          ],
+          "word_list_page": 203,
+          "match_words_page": 204,
+          "complete_summary_page": 204,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 50,
+      "week": 8,
+      "weekday": "Dushanba",
+      "theme": "Predatory Journals That Publish Shoddy Research Put People’s",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 50,
+        "title": "Predatory Journals That Publish Shoddy Research Put People’s",
+        "printed_page": 204,
+        "pdf_page": 205,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            205,
+            206
+          ],
+          "word_list_page": 207,
+          "match_words_page": 208,
+          "complete_summary_page": 208,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 51,
+      "week": 8,
+      "weekday": "Seshanba",
+      "theme": "Sea Dragons Are Incredibly Strange Creatures, And We May",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 51,
+        "title": "Sea Dragons Are Incredibly Strange Creatures, And We May",
+        "printed_page": 208,
+        "pdf_page": 209,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            209,
+            210
+          ],
+          "word_list_page": 211,
+          "match_words_page": 212,
+          "complete_summary_page": 212,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 52,
+      "week": 8,
+      "weekday": "Chorshanba",
+      "theme": "The everyday miracle of writing",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 52,
+        "title": "The everyday miracle of writing",
+        "printed_page": 212,
+        "pdf_page": 213,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            213,
+            214
+          ],
+          "word_list_page": 215,
+          "match_words_page": 216,
+          "complete_summary_page": 216,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 53,
+      "week": 8,
+      "weekday": "Payshanba",
+      "theme": "The Importance of Dostoevsky",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 53,
+        "title": "The Importance of Dostoevsky",
+        "printed_page": 216,
+        "pdf_page": 217,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            217,
+            218
+          ],
+          "word_list_page": 219,
+          "match_words_page": 220,
+          "complete_summary_page": 220,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 54,
+      "week": 8,
+      "weekday": "Juma",
+      "theme": "Climate-fuelled wave patterns pose an erosion risk for developing",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 54,
+        "title": "Climate-fuelled wave patterns pose an erosion risk for developing",
+        "printed_page": 220,
+        "pdf_page": 221,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            221,
+            222
+          ],
+          "word_list_page": 223,
+          "match_words_page": 224,
+          "complete_summary_page": 224,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 55,
+      "week": 8,
+      "weekday": "Shanba",
+      "theme": "Controversy Grows Over whether Mars Samples Endanger Earth",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 55,
+        "title": "Controversy Grows Over whether Mars Samples Endanger Earth",
+        "printed_page": 224,
+        "pdf_page": 225,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            225,
+            227
+          ],
+          "word_list_page": 228,
+          "match_words_page": 229,
+          "complete_summary_page": 229,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 56,
+      "week": 8,
+      "weekday": "Yakshanba",
+      "theme": "COVID reinfections could be more severe for some – but overall",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 56,
+        "title": "COVID reinfections could be more severe for some – but overall",
+        "printed_page": 229,
+        "pdf_page": 230,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            230,
+            231
+          ],
+          "word_list_page": 232,
+          "match_words_page": 233,
+          "complete_summary_page": 233,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 57,
+      "week": 9,
+      "weekday": "Dushanba",
+      "theme": "Do Your Genes or Environment Predict Your Weight? The Science",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 57,
+        "title": "Do Your Genes or Environment Predict Your Weight? The Science",
+        "printed_page": 233,
+        "pdf_page": 234,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            234,
+            235
+          ],
+          "word_list_page": 236,
+          "match_words_page": 237,
+          "complete_summary_page": 237,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 58,
+      "week": 9,
+      "weekday": "Seshanba",
+      "theme": "ESG should be boiled down to one simple measure: emissions",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 58,
+        "title": "ESG should be boiled down to one simple measure: emissions",
+        "printed_page": 237,
+        "pdf_page": 238,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            238,
+            239
+          ],
+          "word_list_page": 240,
+          "match_words_page": 241,
+          "complete_summary_page": 241,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 59,
+      "week": 9,
+      "weekday": "Chorshanba",
+      "theme": "Friendly fungi help forests fight climate change",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 59,
+        "title": "Friendly fungi help forests fight climate change",
+        "printed_page": 241,
+        "pdf_page": 242,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            242,
+            243
+          ],
+          "word_list_page": 244,
+          "match_words_page": 245,
+          "complete_summary_page": 245,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 60,
+      "week": 9,
+      "weekday": "Payshanba",
+      "theme": "Glycaemic index doesn’t reliably predict blood sugar",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 60,
+        "title": "Glycaemic index doesn’t reliably predict blood sugar",
+        "printed_page": 245,
+        "pdf_page": 246,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            246,
+            246
+          ],
+          "word_list_page": 247,
+          "match_words_page": 248,
+          "complete_summary_page": 248,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 61,
+      "week": 9,
+      "weekday": "Juma",
+      "theme": "Green gases can help in the shift from fossil fuels to electricity",
+      "reading_focus": "61 Articles source day: read the assigned article and complete its own A/B/C exercises.",
+      "reading_method": "PDFdagi maqolani o‘qi; A · Word-list (12), B · Match the words (12 juftlik), C · Complete the summary mashqlarini asl kitobda bajar. Tegishli answer key sahifasida tekshir; raw score’da haqiqiy totalni ham qayd et.",
+      "source": {
+        "kind": "article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 61,
+        "title": "Green gases can help in the shift from fossil fuels to electricity",
+        "printed_page": 248,
+        "pdf_page": 249,
+        "vocabulary_items_in_source": 12,
+        "source_only": true,
+        "activity_pages": {
+          "article_pages": [
+            249,
+            250
+          ],
+          "word_list_page": 251,
+          "match_words_page": 252,
+          "complete_summary_page": 252,
+          "answer_key_page": 255,
+          "page_indexing": "1-indexed physical PDF page"
+        },
+        "exercise_labels": [
+          "Article reading",
+          "A · Word-list (12 source items)",
+          "B · Match the words (12 pairs)",
+          "C · Complete the summary",
+          "Answer key"
+        ]
+      }
+    },
+    {
+      "day": 62,
+      "week": 9,
+      "weekday": "Shanba",
+      "theme": "Alpha females reign supreme in meerkat world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Alpha females reign supreme in meerkat world",
+        "pdf_pages": [
+          17,
+          21
+        ],
+        "page_label": "17-21",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 63,
+      "week": 9,
+      "weekday": "Yakshanba",
+      "theme": "Alpha females reign supreme in meerkat world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Alpha females reign supreme in meerkat world",
+        "pdf_pages": [
+          22,
+          27
+        ],
+        "page_label": "22-27",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 64,
+      "week": 10,
+      "weekday": "Dushanba",
+      "theme": "Alpha females reign supreme in meerkat world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Alpha females reign supreme in meerkat world",
+        "pdf_pages": [
+          28,
+          35
+        ],
+        "page_label": "28-35",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 65,
+      "week": 10,
+      "weekday": "Seshanba",
+      "theme": "What to do with an ancient Maya pot",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "What to do with an ancient Maya pot",
+        "pdf_pages": [
+          36,
+          40
+        ],
+        "page_label": "36-40",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 66,
+      "week": 10,
+      "weekday": "Chorshanba",
+      "theme": "Learning from disasters: reflections from Los Angeles",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: reflections from Los Angeles",
+        "pdf_pages": [
+          41,
+          45
+        ],
+        "page_label": "41–45",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 67,
+      "week": 10,
+      "weekday": "Payshanba",
+      "theme": "Learning from disasters: reflections from Los Angeles",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: reflections from Los Angeles",
+        "pdf_pages": [
+          46,
+          51
+        ],
+        "page_label": "46-51",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 68,
+      "week": 10,
+      "weekday": "Juma",
+      "theme": "Learning from disasters: reflections from Los Angeles",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: reflections from Los Angeles",
+        "pdf_pages": [
+          52,
+          56
+        ],
+        "page_label": "52-56",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 69,
+      "week": 10,
+      "weekday": "Shanba",
+      "theme": "Learning from disasters: building back better",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: building back better",
+        "pdf_pages": [
+          57,
+          62
+        ],
+        "page_label": "57-62",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 70,
+      "week": 10,
+      "weekday": "Yakshanba",
+      "theme": "Learning from disasters: building back better",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: building back better",
+        "pdf_pages": [
+          63,
+          67
+        ],
+        "page_label": "63-67",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 71,
+      "week": 11,
+      "weekday": "Dushanba",
+      "theme": "Learning from disasters: building back better",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: building back better",
+        "pdf_pages": [
+          68,
+          73
+        ],
+        "page_label": "68-73",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 72,
+      "week": 11,
+      "weekday": "Seshanba",
+      "theme": "Learning from disasters: building back better",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Learning from disasters: building back better",
+        "pdf_pages": [
+          74,
+          75
+        ],
+        "page_label": "74–75",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 73,
+      "week": 11,
+      "weekday": "Chorshanba",
+      "theme": "Elephants talk with their trunks",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Elephants talk with their trunks",
+        "pdf_pages": [
+          76,
+          77
+        ],
+        "page_label": "76–77",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 74,
+      "week": 11,
+      "weekday": "Payshanba",
+      "theme": "How to engineer the perfect hike",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "How to engineer the perfect hike",
+        "pdf_pages": [
+          77,
+          81
+        ],
+        "page_label": "77–81",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 75,
+      "week": 11,
+      "weekday": "Juma",
+      "theme": "How to engineer the perfect hike",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "How to engineer the perfect hike",
+        "pdf_pages": [
+          82,
+          86
+        ],
+        "page_label": "82–86",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 76,
+      "week": 11,
+      "weekday": "Shanba",
+      "theme": "How to engineer the perfect hike",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "How to engineer the perfect hike",
+        "pdf_pages": [
+          87,
+          91
+        ],
+        "page_label": "87–91",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 77,
+      "week": 11,
+      "weekday": "Yakshanba",
+      "theme": "How to engineer the perfect hike",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "How to engineer the perfect hike",
+        "pdf_pages": [
+          92,
+          97
+        ],
+        "page_label": "92–97",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 78,
+      "week": 12,
+      "weekday": "Dushanba",
+      "theme": "The industrial waste site that glitters like a glacier",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "The industrial waste site that glitters like a glacier",
+        "pdf_pages": [
+          98,
+          100
+        ],
+        "page_label": "98-100",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 79,
+      "week": 12,
+      "weekday": "Seshanba",
+      "theme": "The industrial waste site that glitters like a glacier",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "The industrial waste site that glitters like a glacier",
+        "pdf_pages": [
+          101,
+          103
+        ],
+        "page_label": "101-103",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          104,
+          107
+        ],
+        "page_label": "104-107",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 81,
+      "week": 12,
+      "weekday": "Payshanba",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          108,
+          111
+        ],
+        "page_label": "108-111",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 82,
+      "week": 12,
+      "weekday": "Juma",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          112,
+          115
+        ],
+        "page_label": "112-115",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 83,
+      "week": 12,
+      "weekday": "Shanba",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          116,
+          119
+        ],
+        "page_label": "116-119",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    },
+    {
+      "day": 84,
+      "week": 12,
+      "weekday": "Yakshanba",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading_focus": "National Geographic source session: gist, paragraph map, evidence, synthesis and personal vocabulary.",
+      "reading_method": "Ko‘rsatilgan sahifalarni o‘qi; gist, paragraf vazifasi, uchta sahifali dalil qaydi va 5 ta shaxsiy vocabulary item yoz. Bu sahifalar uchun publisher answer key yoki platforma yaratgan savollar yo‘q; raw accuracy kiritma.",
+      "source": {
+        "kind": "magazine-pages",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          120,
+          123
+        ],
+        "page_label": "120-123",
+        "publisher_glossary": false,
+        "source_only": true,
+        "activity": "Learner-created gist, paragraph map, evidence notes and personal vocabulary only; no publisher answer key."
+      }
+    }
+  ],
+  "adaptive_link": {
+    "profile": "Stage 70 Reading Intelligence getProfile()",
+    "priority_codes": [
+      "L",
+      "P",
+      "T",
+      "V",
+      "F",
+      "X"
+    ],
+    "rule": "Recommend the highest pressure code(s) recorded from the learner’s actual Reading errors and evidence outcomes. If no data exists, show a neutral starter route; do not infer a weakness."
+  },
+  "study_time_policy": "No mandatory countdown or minimum study-time gate. The 60-minute clock remains in Stage 70 for full IELTS Academic Reading mock practice only.",
+  "rubric": [
+    {
+      "id": "comprehension",
+      "label": "Gist & comprehension",
+      "uzbek": "Asosiy g‘oya va mazmun",
+      "description": "Matnning asosiy xulosasi va muhim farqlarini o‘z so‘zing bilan tushuntira oldingmi?"
+    },
+    {
+      "id": "structure",
+      "label": "Paragraph structure",
+      "uzbek": "Paragraf vazifalari",
+      "description": "Paragraflarning vazifasi, ketma-ketligi yoki dalil rivojini to‘g‘ri xaritaladingmi?"
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence precision",
+      "uzbek": "Aniq manba dalili",
+      "description": "Javob yoki xulosani aniq PDF sahifasi/paragraf lokatori bilan asoslay oldingmi?"
+    },
+    {
+      "id": "paraphrase",
+      "label": "Paraphrase mapping",
+      "uzbek": "Parafraz bog‘lanishi",
+      "description": "Savol/g‘oya va manbadagi mazmun orasidagi ma’no aloqasini ko‘rsatdingmi?"
+    },
+    {
+      "id": "review",
+      "label": "Error repair & reflection",
+      "uzbek": "Xatoni tuzatish va reflection",
+      "description": "Xatoni sabab bilan tahlil qilib, keyingi urinish uchun aniq tuzatish qadamini yozdingmi?"
+    }
+  ]
+}

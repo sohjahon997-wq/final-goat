@@ -1,0 +1,1273 @@
+{
+  "schema_version": 1,
+  "stage": 113,
+  "release": "113.0.0-writing-evidence-calibration",
+  "title": "Writing reference index and evidence calibration contract",
+  "rights_policy": {
+    "publisher_payload_included": false,
+    "prompt_text_included": false,
+    "charts_or_visuals_included": false,
+    "candidate_essays_included": false,
+    "answer_keys_included": false,
+    "local_pdf_only": true,
+    "local_opening": "Learner selects their own local PDF; the browser opens a page locator from a local object URL. No upload or server persistence.",
+    "metadata_scope": "Short bibliographic section titles, section type, printed/PDF page locators and verification notes only."
+  },
+  "simon_task2": {
+    "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+    "pdf_pages": 101,
+    "method_sections": [
+      {
+        "id": "SIMON_T2_METHOD_01",
+        "section_number": 1,
+        "title": "IELTS Academic Writing Task 2",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_02",
+        "section_number": 2,
+        "title": "IELTS Writing Task 2: how to use your 40 minutes",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_03",
+        "section_number": 3,
+        "title": "IELTS Writing Task 2: how to answer any question",
+        "printed_page": 7,
+        "pdf_page": 8,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_04",
+        "section_number": 4,
+        "title": "IELTS Writing: problem / solution (life expectancy)",
+        "printed_page": 8,
+        "pdf_page": 9,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_05",
+        "section_number": 5,
+        "title": "IELTS Writing Task 2: 'opinion' essays",
+        "printed_page": 9,
+        "pdf_page": 10,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_06",
+        "section_number": 6,
+        "title": "IELTS Advice: argument or discussion?",
+        "printed_page": 10,
+        "pdf_page": 11,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_07",
+        "section_number": 7,
+        "title": "IELTS Writing Task 2: discussion without opinion",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_08",
+        "section_number": 8,
+        "title": "IELTS Grammar: cause and effect",
+        "printed_page": 12,
+        "pdf_page": 13,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_09",
+        "section_number": 9,
+        "title": "IELTS Writing: to what extent do you agree?",
+        "printed_page": 13,
+        "pdf_page": 14,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_10",
+        "section_number": 10,
+        "title": "IELTS Writing Task 2: how to write an introduction",
+        "printed_page": 14,
+        "pdf_page": 15,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_11",
+        "section_number": 11,
+        "title": "IELTS Writing Task 2: introductions",
+        "printed_page": 15,
+        "pdf_page": 16,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_12",
+        "section_number": 12,
+        "title": "IELTS Writing Task 2: how to write introductions",
+        "printed_page": 16,
+        "pdf_page": 17,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_13",
+        "section_number": 13,
+        "title": "IELTS Writing Task 2: short introductions",
+        "printed_page": 17,
+        "pdf_page": 18,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_14",
+        "section_number": 14,
+        "title": "IELTS Writing Task 2: different introductions",
+        "printed_page": 18,
+        "pdf_page": 19,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_15",
+        "section_number": 15,
+        "title": "IELTS Writing Task 2: rules for introductions",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_16",
+        "section_number": 16,
+        "title": "IELTS Writing Task 2: introductions and conclusions",
+        "printed_page": 20,
+        "pdf_page": 21,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_17",
+        "section_number": 17,
+        "title": "IELTS Writing Task 2: one view or both views?",
+        "printed_page": 21,
+        "pdf_page": 22,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_18",
+        "section_number": 18,
+        "title": "IELTS Writing Task 2: have a strong opinion",
+        "printed_page": 22,
+        "pdf_page": 23,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_19",
+        "section_number": 19,
+        "title": "IELTS Writing Task 2: balanced opinion",
+        "printed_page": 23,
+        "pdf_page": 24,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_20",
+        "section_number": 20,
+        "title": "IELTS Writing Task 2: strong or balanced opinion",
+        "printed_page": 24,
+        "pdf_page": 25,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_21",
+        "section_number": 21,
+        "title": "IELTS Writing Task 2: do the advantages outweigh...?",
+        "printed_page": 25,
+        "pdf_page": 26,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_22",
+        "section_number": 22,
+        "title": "IELTS Writing Task 2: difficult questions",
+        "printed_page": 26,
+        "pdf_page": 27,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_23",
+        "section_number": 23,
+        "title": "IELTS Writing Task 2: when to give your opinion",
+        "printed_page": 27,
+        "pdf_page": 28,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_24",
+        "section_number": 24,
+        "title": "IELTS Writing Task 2: how to write a paragraph",
+        "printed_page": 28,
+        "pdf_page": 29,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_25",
+        "section_number": 25,
+        "title": "IELTS Writing Task 2: use related words",
+        "printed_page": 29,
+        "pdf_page": 30,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_26",
+        "section_number": 26,
+        "title": "IELTS Writing Task 2: idea, explain, example",
+        "printed_page": 30,
+        "pdf_page": 31,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_27",
+        "section_number": 27,
+        "title": "IELTS Writing Task 2: band 9 paragraph",
+        "printed_page": 31,
+        "pdf_page": 32,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_28",
+        "section_number": 28,
+        "title": "IELTS Writing: 5 sentence paragraphs",
+        "printed_page": 32,
+        "pdf_page": 33,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_29",
+        "section_number": 29,
+        "title": "IELTS Writing Task 2: example paragraph",
+        "printed_page": 33,
+        "pdf_page": 34,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_30",
+        "section_number": 30,
+        "title": "IELTS Writing Task 2: plan your main paragraphs",
+        "printed_page": 34,
+        "pdf_page": 35,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_31",
+        "section_number": 31,
+        "title": "IELTS Writing Task 2: main body paragraphs",
+        "printed_page": 35,
+        "pdf_page": 36,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_32",
+        "section_number": 32,
+        "title": "\"Band 7 Vocabulary\"",
+        "printed_page": 36,
+        "pdf_page": 37,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_33",
+        "section_number": 33,
+        "title": "IELTS Writing Task 2: using examples",
+        "printed_page": 37,
+        "pdf_page": 38,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_34",
+        "section_number": 34,
+        "title": "IELTS Writing Task 2: main body paragraphs",
+        "printed_page": 38,
+        "pdf_page": 39,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_35",
+        "section_number": 35,
+        "title": "IELTS Writing Task 2: full essay",
+        "printed_page": 39,
+        "pdf_page": 40,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_METHOD_36",
+        "section_number": 36,
+        "title": "IELTS Writing Task 2: conclusions",
+        "printed_page": 40,
+        "pdf_page": 41,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      }
+    ],
+    "idea_sections": [
+      {
+        "id": "SIMON_T2_IDEA_01",
+        "section_number": 1,
+        "title": "IELTS Writing Task 2: 'traffic' topic",
+        "printed_page": 41,
+        "pdf_page": 42,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_02",
+        "section_number": 2,
+        "title": "IELTS Writing Task 2: 'vegetarianism' topic",
+        "printed_page": 42,
+        "pdf_page": 43,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_03",
+        "section_number": 3,
+        "title": "IELTS Writing Task 2: public/private healthcare",
+        "printed_page": 43,
+        "pdf_page": 44,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_04",
+        "section_number": 4,
+        "title": "IELTS Writing Task 2: 'children' topic",
+        "printed_page": 44,
+        "pdf_page": 45,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_05",
+        "section_number": 5,
+        "title": "IELTS Writing Task 2: 'immigration' topic",
+        "printed_page": 45,
+        "pdf_page": 46,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_06",
+        "section_number": 6,
+        "title": "IELTS Writing Task 2: 'genetic engineering' topic",
+        "printed_page": 46,
+        "pdf_page": 47,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_07",
+        "section_number": 7,
+        "title": "IELTS Writing Task 2: 'parents and children' topic",
+        "printed_page": 47,
+        "pdf_page": 48,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_08",
+        "section_number": 8,
+        "title": "IELTS Writing Task 2: studying abroad",
+        "printed_page": 48,
+        "pdf_page": 49,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_09",
+        "section_number": 9,
+        "title": "IELTS Writing Task 2: crime topic",
+        "printed_page": 49,
+        "pdf_page": 50,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_10",
+        "section_number": 10,
+        "title": "IELTS Writing Task 2: 'zoo' topic",
+        "printed_page": 50,
+        "pdf_page": 51,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_11",
+        "section_number": 11,
+        "title": "IELTS Writing Task 2: education / practical skills",
+        "printed_page": 51,
+        "pdf_page": 52,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_12",
+        "section_number": 12,
+        "title": "IELTS Writing Task 2: globalisation",
+        "printed_page": 52,
+        "pdf_page": 53,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_13",
+        "section_number": 13,
+        "title": "IELTS Writing Task 2: advertising topic",
+        "printed_page": 53,
+        "pdf_page": 54,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_14",
+        "section_number": 14,
+        "title": "IELTS Writing Task 2: tourism",
+        "printed_page": 54,
+        "pdf_page": 55,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_15",
+        "section_number": 15,
+        "title": "IELTS Writing Task 2: what is happiness?",
+        "printed_page": 55,
+        "pdf_page": 56,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_16",
+        "section_number": 16,
+        "title": "IELTS Writing Task 2: global language argument",
+        "printed_page": 56,
+        "pdf_page": 57,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_17",
+        "section_number": 17,
+        "title": "IELTS Writing Task 2: technology",
+        "printed_page": 57,
+        "pdf_page": 58,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_18",
+        "section_number": 18,
+        "title": "IELTS Writing Task 2: city problems",
+        "printed_page": 58,
+        "pdf_page": 59,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_19",
+        "section_number": 19,
+        "title": "Students' Questions: 'climate' topic",
+        "printed_page": 59,
+        "pdf_page": 60,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_20",
+        "section_number": 20,
+        "title": "IELTS Writing Task 2: governments",
+        "printed_page": 60,
+        "pdf_page": 61,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_21",
+        "section_number": 21,
+        "title": "IELTS Writing Task 2: health topic",
+        "printed_page": 61,
+        "pdf_page": 62,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_22",
+        "section_number": 22,
+        "title": "IELTS Writing Task 2: government spending",
+        "printed_page": 62,
+        "pdf_page": 63,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_23",
+        "section_number": 23,
+        "title": "IELTS Writing Task 2: 'bottled water' topic",
+        "printed_page": 63,
+        "pdf_page": 64,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_24",
+        "section_number": 24,
+        "title": "IELTS Writing Task 2: money and consumerism",
+        "printed_page": 64,
+        "pdf_page": 65,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_25",
+        "section_number": 25,
+        "title": "IELTS Writing Task 2: fixed punishments",
+        "printed_page": 65,
+        "pdf_page": 66,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_26",
+        "section_number": 26,
+        "title": "IELTS Writing Task 2: 'online shopping' topic",
+        "printed_page": 66,
+        "pdf_page": 67,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_27",
+        "section_number": 27,
+        "title": "IELTS Writing Task 2: using the ebook",
+        "printed_page": 67,
+        "pdf_page": 68,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_28",
+        "section_number": 28,
+        "title": "IELTS Writing Task 2: 'marriages' topic",
+        "printed_page": 68,
+        "pdf_page": 69,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_29",
+        "section_number": 29,
+        "title": "IELTS Writing Task 2: 'road safety' topic",
+        "printed_page": 69,
+        "pdf_page": 70,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_30",
+        "section_number": 30,
+        "title": "IELTS Writing Task 2: 'academic ability' topic",
+        "printed_page": 70,
+        "pdf_page": 71,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_31",
+        "section_number": 31,
+        "title": "IELTS Writing Task 2: 'robots' topic",
+        "printed_page": 71,
+        "pdf_page": 72,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_32",
+        "section_number": 32,
+        "title": "IELTS Writing Task 2: 'women and work' topic",
+        "printed_page": 72,
+        "pdf_page": 73,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_33",
+        "section_number": 33,
+        "title": "IELTS Writing Task 2: 'minority languages' essay",
+        "printed_page": 73,
+        "pdf_page": 74,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_34",
+        "section_number": 34,
+        "title": "IELTS Writing Task 2: 'dependence' question",
+        "printed_page": 74,
+        "pdf_page": 75,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_35",
+        "section_number": 35,
+        "title": "IELTS Writing Task 2: 'job satisfaction' topic",
+        "printed_page": 75,
+        "pdf_page": 76,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_36",
+        "section_number": 36,
+        "title": "IELTS Writing Task 2: sample discussion essay",
+        "printed_page": 76,
+        "pdf_page": 77,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_37",
+        "section_number": 37,
+        "title": "IELTS Writing Task 2: 'museums' essay",
+        "printed_page": 77,
+        "pdf_page": 78,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_38",
+        "section_number": 38,
+        "title": "IELTS Writing Task 2: 'sports salaries' topic",
+        "printed_page": 78,
+        "pdf_page": 79,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_39",
+        "section_number": 39,
+        "title": "IELTS Writing Task 2: 'helping poor countries' topic",
+        "printed_page": 79,
+        "pdf_page": 80,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_40",
+        "section_number": 40,
+        "title": "IELTS Writing Task 2: 'gender and university' topic",
+        "printed_page": 80,
+        "pdf_page": 81,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_41",
+        "section_number": 41,
+        "title": "IELTS Writing Task 2: 'gender and university' essay",
+        "printed_page": 81,
+        "pdf_page": 82,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_42",
+        "section_number": 42,
+        "title": "IELTS Writing Task 2: 'technology' topic",
+        "printed_page": 82,
+        "pdf_page": 83,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_43",
+        "section_number": 43,
+        "title": "IELTS Writing Task 2: the '2 part' question",
+        "printed_page": 83,
+        "pdf_page": 84,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_44",
+        "section_number": 44,
+        "title": "IELTS Writing Task 2: recent question",
+        "printed_page": 84,
+        "pdf_page": 85,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_45",
+        "section_number": 45,
+        "title": "IELTS Writing Task 2: globalisation of culture",
+        "printed_page": 85,
+        "pdf_page": 86,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_46",
+        "section_number": 46,
+        "title": "IELTS Writing Task 2: advertising",
+        "printed_page": 86,
+        "pdf_page": 87,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_47",
+        "section_number": 47,
+        "title": "IELTS Writing Task 2: method",
+        "printed_page": 87,
+        "pdf_page": 88,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_48",
+        "section_number": 48,
+        "title": "IELTS Writing Task 2: problem and solution",
+        "printed_page": 88,
+        "pdf_page": 89,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_49",
+        "section_number": 49,
+        "title": "IELTS Writing Task 2: problem and solution (obesity)",
+        "printed_page": 89,
+        "pdf_page": 90,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_50",
+        "section_number": 50,
+        "title": "IELTS Writing Task 2: higher education",
+        "printed_page": 90,
+        "pdf_page": 91,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_51",
+        "section_number": 51,
+        "title": "IELTS Writing Task 2: 'equality' topic",
+        "printed_page": 91,
+        "pdf_page": 92,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_52",
+        "section_number": 52,
+        "title": "IELTS Writing Task 2: who should we help?",
+        "printed_page": 92,
+        "pdf_page": 93,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_53",
+        "section_number": 53,
+        "title": "IELTS Writing Task 2: 'help' essay",
+        "printed_page": 93,
+        "pdf_page": 94,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_54",
+        "section_number": 54,
+        "title": "IELTS Writing Task 2: 'global warming' topic",
+        "printed_page": 94,
+        "pdf_page": 95,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_55",
+        "section_number": 55,
+        "title": "IELTS Writing Task 2: 'nuclear power' topic",
+        "printed_page": 95,
+        "pdf_page": 96,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_56",
+        "section_number": 56,
+        "title": "IELTS Writing Task 2: using the word \"I\"",
+        "printed_page": 96,
+        "pdf_page": 97,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_57",
+        "section_number": 57,
+        "title": "IELTS Writing Task 2: full essay",
+        "printed_page": 97,
+        "pdf_page": 98,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_58",
+        "section_number": 58,
+        "title": "IELTS Writing Task 2: books, radio, TV",
+        "printed_page": 98,
+        "pdf_page": 99,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_59",
+        "section_number": 59,
+        "title": "IELTS Writing Task 2: 'art and science' topic",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T2_IDEA_60",
+        "section_number": 60,
+        "title": "IELTS Writing Task 2: 'technology' essay",
+        "printed_page": 100,
+        "pdf_page": 101,
+        "file_name": "ielts-writing-task-2-simon-pdf.pdf",
+        "content_included": false
+      }
+    ],
+    "interpretation": "The PDF table of contents has 36 general-method/advice entries and 60 entries in the section titled Ideas for IELTS Writing Task 2. The 60 entries are a mixed topic/idea/article index; they are not 60 examiner-marked or criterion-scored candidate essays.",
+    "independent_examiner_marks_available": false,
+    "criterion_level_gold_labels_available": false
+  },
+  "simon_task1": {
+    "file_name": "writing-task-1-band-9-collection.pdf",
+    "pdf_pages": 31,
+    "visual_types": [
+      {
+        "id": "visual-1",
+        "visual_type": "Line graph",
+        "example_count": 5
+      },
+      {
+        "id": "visual-2",
+        "visual_type": "Bar chart",
+        "example_count": 4
+      },
+      {
+        "id": "visual-3",
+        "visual_type": "Table",
+        "example_count": 4
+      },
+      {
+        "id": "visual-4",
+        "visual_type": "Pie chart",
+        "example_count": 2
+      },
+      {
+        "id": "visual-5",
+        "visual_type": "Map",
+        "example_count": 4
+      },
+      {
+        "id": "visual-6",
+        "visual_type": "Process",
+        "example_count": 3
+      }
+    ],
+    "examples": [
+      {
+        "id": "SIMON_T1_1_2",
+        "section_number": "1.2",
+        "visual_type": "Line graph",
+        "title": "Internet Users as percentage of population",
+        "printed_page": 2,
+        "pdf_page": 2,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_1_3",
+        "section_number": "1.3",
+        "visual_type": "Line graph",
+        "title": "Internatioal migration in UK",
+        "printed_page": 4,
+        "pdf_page": 4,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_1_4",
+        "section_number": "1.4",
+        "visual_type": "Line graph",
+        "title": "UK acid rain emission",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_1_5",
+        "section_number": "1.5",
+        "visual_type": "Line graph",
+        "title": "Water consumption",
+        "printed_page": 6,
+        "pdf_page": 6,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_1_6",
+        "section_number": "1.6",
+        "visual_type": "Line graph",
+        "title": "Car ownership",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_2_1",
+        "section_number": "2.1",
+        "visual_type": "Bar chart",
+        "title": "Marriages and divorces",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_2_2",
+        "section_number": "2.2",
+        "visual_type": "Bar chart",
+        "title": "Levels of participation",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_2_3",
+        "section_number": "2.3",
+        "visual_type": "Bar chart",
+        "title": "Consumer good",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_2_4",
+        "section_number": "2.4",
+        "visual_type": "Bar chart",
+        "title": "House prices",
+        "printed_page": 12,
+        "pdf_page": 12,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_3_2",
+        "section_number": "3.2",
+        "visual_type": "Table",
+        "title": "Rail networks",
+        "printed_page": 14,
+        "pdf_page": 14,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_3_3",
+        "section_number": "3.3",
+        "visual_type": "Table",
+        "title": "Poverty proportion in Australia",
+        "printed_page": 15,
+        "pdf_page": 15,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_3_4",
+        "section_number": "3.4",
+        "visual_type": "Table",
+        "title": "Daily activities",
+        "printed_page": 16,
+        "pdf_page": 16,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_3_5",
+        "section_number": "3.5",
+        "visual_type": "Table",
+        "title": "Goods consumer",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_4_1",
+        "section_number": "4.1",
+        "visual_type": "Pie chart",
+        "title": "Cam7, page 101",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_4_2",
+        "section_number": "4.2",
+        "visual_type": "Pie chart",
+        "title": "Diet",
+        "printed_page": 18,
+        "pdf_page": 18,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_5_1",
+        "section_number": "5.1",
+        "visual_type": "Map",
+        "title": "Village of Chorleywood",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_5_2",
+        "section_number": "5.2",
+        "visual_type": "Map",
+        "title": "Gallery",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_5_3",
+        "section_number": "5.3",
+        "visual_type": "Map",
+        "title": "House design",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_5_4",
+        "section_number": "5.4",
+        "visual_type": "Map",
+        "title": "2 proposed supermarket",
+        "printed_page": 23,
+        "pdf_page": 23,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_6_2",
+        "section_number": "6.2",
+        "visual_type": "Process",
+        "title": "Forecast in Australia",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_6_3",
+        "section_number": "6.3",
+        "visual_type": "Process",
+        "title": "Brick manufactuting",
+        "printed_page": 26,
+        "pdf_page": 26,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      },
+      {
+        "id": "SIMON_T1_6_4",
+        "section_number": "6.4",
+        "visual_type": "Process",
+        "title": "Water cycle",
+        "printed_page": 26,
+        "pdf_page": 26,
+        "file_name": "writing-task-1-band-9-collection.pdf",
+        "collection_label": "Band 9 collection title; independent examiner verification not supplied",
+        "content_included": false
+      }
+    ],
+    "collection_label": "Band 9 collection",
+    "independent_examiner_verification_supplied": false,
+    "note": "This is a user-supplied Simon reference collection labelled Band 9. The supplied PDF does not provide independent examiner band verification for each individual example; use it as a model/reference source, not as a scored gold dataset."
+  },
+  "official_marking_sources": [
+    {
+      "id": "IELTS_WRITING_BAND_DESCRIPTORS",
+      "file_name": "ielts-writing-band-descriptors.pdf",
+      "pdf_pages": 9,
+      "updated_label": "May 2023",
+      "role": "Official public criterion descriptors; use paraphrased cues and link to source.",
+      "content_included": false,
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf"
+    },
+    {
+      "id": "IELTS_WRITING_KEY_CRITERIA",
+      "file_name": "ielts-writing-key-assessment-criteria.pdf",
+      "pdf_pages": 4,
+      "role": "Official criterion definitions and task requirements.",
+      "content_included": false,
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-key-assessment-criteria.pdf"
+    },
+    {
+      "id": "IELTS_OFFICIAL_CANDIDATE_EXAMPLES",
+      "file_name": "ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+      "pdf_pages": 5,
+      "role": "Four whole-task exemplars: Task 1 band 6 and 4; Task 2 band 5.5 and 7.5. Examiner comments are supplied, but four separate criterion numerical labels are not.",
+      "content_included": false,
+      "whole_task_anchors": 4,
+      "criterion_gold_labels": 0,
+      "candidate_examples": [
+        {
+          "id": "IELTS_T1_SAMPLE_BAND6",
+          "task": "task1",
+          "band_label": "6",
+          "pdf_page": 2,
+          "title": "Official Task 1 candidate response · Band 6"
+        },
+        {
+          "id": "IELTS_T1_SAMPLE_BAND4",
+          "task": "task1",
+          "band_label": "4",
+          "pdf_page": 3,
+          "title": "Official Task 1 candidate response · Band 4"
+        },
+        {
+          "id": "IELTS_T2_SAMPLE_BAND55",
+          "task": "task2",
+          "band_label": "5.5",
+          "pdf_page": 4,
+          "title": "Official Task 2 candidate response · Band 5.5"
+        },
+        {
+          "id": "IELTS_T2_SAMPLE_BAND75",
+          "task": "task2",
+          "band_label": "7.5",
+          "pdf_page": 5,
+          "title": "Official Task 2 candidate response · Band 7.5"
+        }
+      ]
+    }
+  ],
+  "calibration_contract": {
+    "status": "reference-anchored-not-statistically-calibrated",
+    "official_whole_task_anchors": 4,
+    "criterion_level_gold_scripts": 0,
+    "simon_method_entries": 36,
+    "simon_task2_idea_entries": 60,
+    "simon_task1_model_examples": 22,
+    "what_can_be_claimed": "Source-grounded practice feedback, transparent criterion references, and local reviewer-vs-AI comparisons on the same draft.",
+    "what_cannot_be_claimed": "Statistical calibration, examiner equivalence, official IELTS band prediction, or 60 expert-marked essay benchmarks.",
+    "minimum_external_gold_set_for_future_calibration": {
+      "task1_scripts": 30,
+      "task2_scripts": 30,
+      "required_labels": "Each script must have independently awarded numerical scores for all four criteria, plus examiner comments and reviewer qualification/provenance.",
+      "separation": "Use a held-out validation split; never tune and validate on the same scripts."
+    }
+  },
+  "quality_notes": [
+    {
+      "id": "source-advice-is-not-law",
+      "scope": "Task 1 and Task 2 Simon materials",
+      "note": "Treat author advice as contextual guidance, not an IELTS rule. Avoid rigid universal templates or blanket bans on grammatical structures; assess actual task fit and descriptor evidence."
+    },
+    {
+      "id": "band9-label",
+      "scope": "Task 1 model collection",
+      "note": "The file title is a collection label, not evidence of independent examiner validation of every sample."
+    },
+    {
+      "id": "official-sample-limits",
+      "scope": "Official candidate examples",
+      "note": "The official sample PDF labels whole-task bands and comments; it does not provide criterion-level numerical gold labels."
+    }
+  ],
+  "verification": {
+    "simont2_method_count": 36,
+    "simon_t2_idea_count": 60,
+    "simon_t1_example_count": 22,
+    "all_locators_pdf_pages": true,
+    "no_source_body_text_copied": true,
+    "task1_pdf_page_rule": "Physical PDF page equals printed page for this file; pages 1–27 contain content and pages 28–31 are blank."
+  }
+}
