@@ -1,0 +1,74 @@
+name: Deploy Final GOAT to GitHub Pages
+on:
+workflow_run:
+workflows: ["Final GOAT · Pull Request CI"]
+types: [completed]
+branches: [main, master]
+permissions:
+contents: read
+concurrency:
+group: final-goat-pages
+cancel-in-progress: true
+jobs:
+deploy:
+name: Deploy only a successful, trusted main-branch commit
+if: >-
+${{
+github.event.workflow_run.conclusion == 'success' &&
+github.event.workflow_run.event == 'push' &&
+github.event.workflow_run.head_repository.full_name == github.repository &&
+(github.event.workflow_run.head_branch == 'main' ||
+github.event.workflow_run.head_branch == 'master')
+}}
+runs-on: ubuntu-latest
+timeout-minutes: 30
+permissions:
+contents: read
+pages: write
+id-token: write
+environment:
+name: github-pages
+url: ${{ steps.deployment.outputs.page_url }}
+env:
+VERIFIED_SHA: ${{ github.event.workflow_run.head_sha }}
+TARGET_BRANCH: ${{ github.event.workflow_run.head_branch }}
+steps:
+- name: Checkout the exact commit that passed CI
+uses: actions/checkout@v7.0.1
+with:
+ref: ${{ github.event.workflow_run.head_sha }}
+persist-credentials: false
+- name: Confirm this is still the latest branch commit
+run: |
+set -euo pipefail
+remote_sha="$(git ls-remote origin "refs/heads/${TARGET_BRANCH}" | awk 'NR==1
+{print $1}')"
+if [ -z "$remote_sha" ] || [ "$remote_sha" != "$VERIFIED_SHA" ]; then
+echo "::error::The successful CI commit is no longer the latest ${TARGET_BRANCH}
+commit. A newer push must deploy instead."
+exit 1
+fi
+test "$(git rev-parse HEAD)" = "$VERIFIED_SHA"
+- name: Set up Python for public artifact construction
+uses: actions/setup-python@v7.1.0
+with:
+python-version: '3.13'
+cache: pip
+cache-dependency-path: requirements-ci.txt
+- name: Verify source checksums and build the allowlisted Pages site
+run: |
+sha256sum --check SHA256SUMS.txt
+python tools/build_pages_artifact.py --output "$RUNNER_TEMP/final-goat-pages"
+python tests/run_stage117_pages_smoke.py --site "$RUNNER_TEMP/final-goatpages"
+- name: Configure GitHub Pages
+uses: actions/configure-pages@v6.0.0
+- name: Upload only the verified public site
+uses: actions/upload-pages-artifact@v5.0.0
+with:
+path: ${{ runner.temp }}/final-goat-pages
+include-hidden-files: true
+- name: Deploy the verified Final GOAT site
+id: deployment
+uses: actions/deploy-pages@v5.0.1
+- name: Verify the deployed public Pages URL and every app asset
+run: python tests/verify_live_pages.py "${{ steps.deployment.outputs.page_url }}"
