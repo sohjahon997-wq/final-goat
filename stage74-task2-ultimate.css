@@ -1,0 +1,19 @@
+/* Stage 74 Task 2 Ultimate — additive layer; legacy Task 2 styles remain intact. */
+.s74-source-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:start}
+.s74-source-card .s74-file-name{display:block;margin-top:.45rem;padding:.45rem .6rem;border-radius:.55rem;background:var(--surface-2,#f1f5f9);overflow-wrap:anywhere}
+.s74-workflow{border-inline-start:4px solid var(--accent,#315fbd)}
+.s74-workflow-list{display:grid;gap:.45rem;margin:.8rem 0}
+.s74-workflow-list label{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:.6rem .7rem;border:1px solid var(--line,#dbe2eb);border-radius:.65rem;background:var(--surface,#fff)}
+.s74-workflow-list b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.s74-transform-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:1rem 0}
+.s74-transform-grid article{padding:.8rem;border:1px solid var(--line,#dbe2eb);border-radius:.75rem;background:var(--surface,#fff);min-width:0}
+.s74-transform-grid article>b{display:block;margin-bottom:.5rem}
+.s74-transform-grid label,.s74-manual-source label{display:block;margin:.5rem 0}
+.s74-manual-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.s74-manual-source{border:1px dashed var(--accent,#315fbd)}
+.s74-exposure{border-inline-start:4px solid #b7791f}
+.s74-ai textarea{width:100%;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.84rem}
+.s74-ai .s68-actions{align-items:center}
+.s74-ai button,.s74-manual-source button{min-height:42px}
+.s74-file-name{font-size:.8rem;color:var(--muted,#526174)}
+@media(max-width:760px){.s74-source-card{grid-template-columns:1fr}.s74-transform-grid{grid-template-columns:1fr}.s74-manual-pages{grid-template-columns:1fr}.s74-workflow-list label{gap:.55rem}}

@@ -1,0 +1,21 @@
+/* IELTS Boost · Stage 108 · timed speaking exam mode */
+.s99-question-timer,
+.s99-speech-timer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0;padding:14px 16px;border:1px solid var(--line,#d9e0e8);border-radius:14px;background:var(--surface-2,#f8fafc)}
+.s99-question-timer>div,.s99-speech-timer>div{display:grid;gap:3px;min-width:0}
+.s99-question-timer b,.s99-speech-timer b{font-size:.82rem;color:var(--text,#182330)}
+.s99-question-timer small,.s99-speech-timer small{font-size:.68rem;line-height:1.4;color:var(--muted,#68778a)}
+.s99-timer-clock,.s99-speech-timer>strong{flex:0 0 auto;font-size:1.65rem;line-height:1;font-weight:900;letter-spacing:.025em;font-variant-numeric:tabular-nums;color:var(--text,#182330)}
+.s99-question-timer.is-expired{border-color:rgba(185,117,48,.42);background:rgba(185,117,48,.07)}
+.s99-question-timer.is-complete,.s99-speech-timer.is-complete{border-color:rgba(38,143,113,.32);background:rgba(38,143,113,.07)}
+.s99-speech-timer.is-live{border-color:rgba(35,113,145,.38);background:rgba(35,113,145,.08)}
+.s99-speech-timer.is-live .s99-speech-clock{color:#1a6688}
+.s99-question-timer .s99-btn,.s99-speech-timer .s99-btn{flex:0 0 auto;white-space:nowrap}
+.s99-speech-timer{margin:14px 0 4px}
+.s99-speech-timer>div{flex:1}
+.s99-question-timer:focus-within,.s99-speech-timer:focus-within{outline:2px solid rgba(35,113,145,.55);outline-offset:2px}
+@media(max-width:560px){
+ .s99-question-timer,.s99-speech-timer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px}
+ .s99-question-timer .s99-btn,.s99-speech-timer .s99-btn{grid-column:1/-1;width:100%}
+ .s99-timer-clock,.s99-speech-timer>strong{font-size:1.45rem}
+}
+@media(prefers-reduced-motion:reduce){.s99-question-timer,.s99-speech-timer{scroll-behavior:auto}}

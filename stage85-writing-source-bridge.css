@@ -1,0 +1,3 @@
+/* Stage 85 · Writing source locator badges and policy */
+.s85-source-status{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:99px;background:rgba(38,114,183,.10);font-size:11px;font-weight:700}
+.s85-source-warning{border-left:3px solid #c78a35;padding:8px 11px;background:rgba(199,138,53,.08);font-size:12px;line-height:1.55}

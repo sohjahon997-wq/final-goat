@@ -1,0 +1,14 @@
+/* Stage 64 — source-led curriculum cards */
+.stage64-reading-source{border-top:3px solid var(--accent,#65a9a0);margin-bottom:14px}
+.stage64-reading-source .passage{max-height:540px;overflow:auto;line-height:1.75;padding:12px;border-radius:12px;background:var(--surface-2,#f6f8fb)}
+.stage64-reading-source details{margin-top:10px;padding:10px;border:1px solid var(--border,#dfe5ee);border-radius:10px}
+.stage64-reading-source summary{cursor:pointer;font-weight:650}
+.stage64-reading-source .data-table-wrap{overflow:auto}
+.stage64-reading-source .data-table{min-width:650px;width:100%;border-collapse:collapse}
+.stage64-reading-source .data-table td,.stage64-reading-source .data-table th{padding:8px;border-bottom:1px solid var(--border,#dfe5ee);text-align:left;vertical-align:top}
+.source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:10px}
+.source-card{padding:10px;border:1px solid var(--border,#dfe5ee);border-radius:10px;background:var(--surface-2,#f7f9fc);display:grid;gap:5px}
+.source-card small{color:var(--muted,#64748b);font-size:.82rem;line-height:1.45}
+.stage64-writing-source{margin:12px 0;padding:14px;border-left:4px solid var(--accent,#65a9a0)}
+.tabs button:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+@media(max-width:640px){.source-grid{grid-template-columns:1fr}.stage64-reading-source .data-table{min-width:560px}}

@@ -1,0 +1,40 @@
+/* Stage 116 · global accessibility and responsive polish. Keep existing component styling. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible {
+  outline: 3px solid #1769c2 !important;
+  outline-offset: 3px !important;
+}
+:where(button,[role="button"],input,select,textarea) { font: inherit; }
+:where(button,[role="button"]) { touch-action: manipulation; }
+#app, .app, .card, .panel, .s51-section-intro { min-width: 0; }
+#app img, #app video, #app canvas, #app svg { max-width: 100%; }
+#app pre, #app code, #app p, #app li, #app label, #app a { overflow-wrap: anywhere; }
+#nav { scrollbar-width: thin; overscroll-behavior-x: contain; }
+.s51-hub-tabs { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.s51-hub-tabs > button, .s51-nav-item { min-height: 42px; }
+.mobile-bottom { padding-bottom: max(4px, env(safe-area-inset-bottom)); }
+.mobile-bottom > button { min-height: 48px; }
+.s95-storage-card [disabled] { opacity: .48; cursor: not-allowed; }
+.s95-storage-card .pill.warn { max-width: 100%; white-space: normal; text-align: center; }
+.s32-dash-strip { min-width: 0; }
+.s32-dash-strip > * { min-width: 0; }
+@media (max-width: 760px) {
+  body { overflow-x: hidden; }
+  .app { width: 100%; max-width: 100%; }
+  #app { padding-bottom: max(88px, calc(76px + env(safe-area-inset-bottom))); }
+  .s51-section-intro { padding-inline: 14px; }
+  .s32-dash-strip { grid-template-columns: minmax(0,1fr); }
+  .s32-dash-metrics { width: 100%; }
+  .s32-dash-strip .s32-primary { width: 100%; justify-content: center; }
+}
+@media (max-width: 420px) {
+  .s51-hub-tabs > button { min-height: 44px; padding-inline: 10px; }
+  .mobile-bottom > button { min-width: 0; padding-inline: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
