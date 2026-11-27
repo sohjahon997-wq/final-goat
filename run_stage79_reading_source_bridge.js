@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),path=require('path'),assert=require('assert');
+const ROOT=path.resolve(__dirname,'..');
+const payload=JSON.parse(fs.readFileSync(path.join(ROOT,'data/stage79-reading-source-bridge.json'),'utf8'));
+const stubDoc={getElementById:()=>null,querySelector:()=>null,addEventListener:()=>{}};
+const windowStub={__IELTS_BOOST_CORE__:{getDay:()=>1,getPage:()=> 'plan'},addEventListener:()=>{},MutationObserver:class{observe(){}},IELTSBoostStage65Reading:{getPdfState:()=>null}};
+const context={window:windowStub,document:stubDoc,fetch:async()=>({ok:true,json:async()=>payload}),console,URL,Date,Math,Set,Array,Object,String,Number,JSON,Promise,CustomEvent:class{}};
+vm.runInNewContext(fs.readFileSync(path.join(ROOT,'assets/js/stages/stage79-reading-source-bridge.js'),'utf8'),context);
+(async()=>{
+ const api=windowStub.IELTSBoostStage79ReadingSource;assert(api,'Stage79 API exported');
+ const audit=api.auditData(payload);assert(audit.valid);assert.strictEqual(audit.days,84);assert.strictEqual(audit.articles,61);assert.strictEqual(audit.nationalGeographic,23);assert.strictEqual(audit.articleVocabularyReferences,732);assert.strictEqual(audit.nationalGeographicVocabulary,115);
+ assert.strictEqual(api.version,'79.0.0-reading-source-bridge');
+ const info=await api.init();assert(info.ready);assert.strictEqual(info.days,84);
+ assert.strictEqual(api.getDaySource(1).title,'Sleeping on the job');assert.strictEqual(api.getDaySource(1).pdf_page,4);
+ assert.strictEqual(api.getDaySource(61).article_id,61);assert.strictEqual(api.getDaySource(61).pdf_page,249);
+ assert.strictEqual(api.getDaySource(62).title,'Alpha females reign supreme in meerkat world');assert.deepStrictEqual(Array.from(api.getDaySource(62).pdf_pages),[17,21]);
+ assert.deepStrictEqual(Array.from(api.getDaySource(84).pdf_pages),[120,123]);
+ assert.strictEqual(payload.supplementary.sessions.length,30);
+ const broken=JSON.parse(JSON.stringify(payload));broken.sessions.pop();assert.strictEqual(api.auditData(broken).valid,false);
+ const brokenPage=JSON.parse(JSON.stringify(payload));brokenPage.sessions[83].pdf_pages=[120,127];assert.strictEqual(api.auditData(brokenPage).valid,false);
+ console.log('STAGE79 PASS | 84-day order | 61 Articles | 23 NG | 732+115 vocab refs | source page endpoints | 30-day supplementary');
+})().catch(e=>{console.error(e);process.exit(1);});

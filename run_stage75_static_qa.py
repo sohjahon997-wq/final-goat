@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Stage 75 static integration, accessibility and release contract QA."""
+from pathlib import Path
+import hashlib, json, re, subprocess, sys
+ROOT=Path(__file__).resolve().parents[1]
+checks=[]
+def read(p): return (ROOT/p).read_text(encoding='utf-8')
+def ck(name, ok, detail=''):
+    checks.append({'name':name,'pass':bool(ok),'detail':str(detail)})
+module=read('assets/js/stages/stage75-unified-focus.js')
+css=read('assets/css/stage75-unified-focus.css')
+adv=read('assets/js/modules/advanced-studio.js')
+boot=read('assets/js/core/boot.js')
+contract=read('assets/js/core/contract.js')
+registry=read('assets/js/core/module-registry.js')
+sw=read('sw.js')
+index=read('index.html')
+release=read('assets/js/release-check.js')
+config=json.loads(read('data/stage75-focus-arena.json'))
+manifest=json.loads(read('manifest.webmanifest'))
+ck('Stage 75 config identity, four subviews, five skill domains',config.get('release')=='75.0.0-unified-focus' and len(config.get('subviews',[]))==4 and config.get('skill_count')==5)
+ck('Stage 75 app contract alignment',"release: '92.0.0-final-goat'" in contract and "release: '92.0.0-final-goat'" in registry and "compatibilityRelease:'92.0.0-final-goat'" in boot)
+ck('Stage75 boot dependency registration and ordered init',"id:'stage75-unified-focus'" in boot and "ARCH.assertDependencies('stage75-unified-focus')" in boot and "IELTSBoostStage75Focus.init()" in boot and boot.index("id:'stage75-unified-focus'")>boot.index("id:'stage74-writing-task2-ultimate'"))
+ck('Single Advanced Studio Focus tab, no duplicated Error/Adaptive tabs',"['focus','Mening fokusim']" in adv and "['errors','Errors']" not in adv and "['adaptive','Adaptive']" not in adv)
+ck('Legacy saved Errors/Adaptive tab migration',"['errors','adaptive'].includes(migrated.activeTab)" in adv and "['errors','adaptive'].includes(tab)?'focus':tab" in adv)
+ck('Old error sources are read-only aggregated',all(x in module for x in ['core.errors','adv.errors','IELTSBoostStage60?.getState','core.stage65Reading','core.stage70Reading','core.stage71Listening','core.stage72Speaking']))
+ck('Writing Task 1 and Task 2 source provenance retained',"item.source||source" in module and "core.writingReviews" in module and 'Writing Task 1' in adv and 'Writing Task 2' in adv)
+ck('Task 1 and Task 2 self-review scores feed distinct adaptive lanes',"task==='task1'?'writing1':'writing2'" in module and "Writing ${task.toUpperCase()} four-criterion review" in module)
+ck('Stable ID deduplication prevents double counting','duplicateKey' in module and 'seen.has(duplicateKey)' in module)
+ck('Unknown legacy skill values are not misclassified as Task 2',"return 'general'" in module and "id === 'general' ? 'General / aniqlanmagan'" in module and "value=\"general\"" in module)
+ck('Adaptive confidence uses the selected skill sample count',"priority.samples>=15?'high':priority.samples>=5?'medium':'low'" in module and 'totalSamples>=15?' not in module)
+ck('Adaptive recommendations remain deterministic and transparent',config['adaptive_policy']['deterministic'] is True and 'pressure = open.length*1.25' in module and 'priority.samples' in module and 'reason' in module)
+ck('No automatic IELTS band or language correctness claims',config['arena_policy']['automatic_language_correctness_grading'] is False and 'not automatic correctness or mastery' in module and 'IELTS 0–9 bandiga avtomatik aylantirilmaydi' in module)
+ck('Unified Error Lab add writes to canonical core error state','CORE.updateState(state=>{state.errors' in module and 'source:\'stage75-unified-error-lab\'' in module)
+ck('Resolve and reopen logic respects original resolved state','const current=all.find(x=>x.id===id).resolved===true' in module and 'const nextResolved=!current' in module)
+ck('Arena completion requires real unresolved issue and user transfer evidence',all(x in module for x in ['aggregateErrors().find(x=>x.id===errorId&&!x.resolved)','cause.length<15','repair.length<15','transferId.length<4','transferEvidence.length<20','confirmed']))
+ck('Arena blocks duplicate transfer attempts','focus.arena.history.some(x=>x.errorId===errorId&&norm(x.transferId)===norm(transferId))' in module)
+ck('Arena progress saved in core backup state',config['persistence']=='core-backup-state' and 'CORE.updateState' in module and 'state.stage75Unified = current' in module)
+ck('No fabricated publisher questions, leaderboard or forced timer',config['arena_policy']['publisher_questions_embedded'] is False and config['arena_policy']['leaderboard'] is False and config['arena_policy']['forced_timer'] is False and 'no leaderboard' in module and 'no forced countdown' in module)
+ck('No forced timer / no timed penalties in player-facing interface','setInterval' not in module and 's75-timer' not in module and config['arena_policy']['forced_timer'] is False and 'majburiy vaqt cheklovi yo‘q' in module)
+ck('Error Lab offers skill, status and text search filters',all(x in module for x in ['s75-error-filter','s75-error-status-filter','s75-error-search','errorSearch']))
+ck('Search/filter interaction uses change event without keystroke-by-keystroke writes','if(el.id===\'s75-error-search\')' in module and 'onInput(event) { /* Drafts are written on change' in module)
+ck('Accessible tablist, tabpanel and roving focus',all(x in module for x in ['role="tablist"','role="tab"','role="tabpanel"','aria-selected=','tabindex=']))
+ck('Keyboard navigation supports arrows, Home and End',all(x in module for x in ["event.key==='ArrowRight'","event.key==='ArrowLeft'","event.key==='Home'","event.key==='End'"]))
+ck('Focus visibility and reduced motion styles exist',':focus-visible' in css and 'prefers-reduced-motion:reduce' in css)
+ck('Responsive mobile breakpoints and low-distraction compact navigation','@media(max-width:720px)' in css and '@media(max-width:420px)' in css and 'overflow-x:auto' in css)
+ck('Progressive disclosure keeps forms/method behind details','<details class="s75-panel s75-form-disclosure">' in module and '<details class="s75-panel s75-method">' in module)
+ck('No nested main landmark in Focus Hub','<main class="s75-content"' not in module and 'role="tabpanel"' in module)
+ck('No PDF, screenshot or publisher task source bundled',not any(p.is_file() and p.suffix.lower() in {'.pdf','.jpg','.jpeg'} for p in ROOT.rglob('*') if 'icons' not in p.parts))
+ck('Stage75 CSS linked by index and service worker precache','stage75-unified-focus.css' in index and 'stage75-unified-focus.css' in sw)
+ck('Stage75 JS and config cached by service worker','stage75-unified-focus.js' in sw and 'stage75-focus-arena.json' in sw)
+ck('Service worker uses unique Stage75 shell cache','ielts-boost-final-goat-120-shell-v1' in sw and '120.0.0-lazy-mock-and-selective-recall' in sw)
+ck('Manifest identity updated for Stage 75',manifest.get('short_name')=='IELTS Boost' and 'Stage 116' in manifest.get('name',''))
+ck('Release preflight covers Stage 75 assets and migration',all(x in release for x in ['Stage 92 Final GOAT release contract','Stage 75 boot, one-tab Focus Hub','Stage 75 advanced-studio legacy tab migration','Stage 75 backup-compatible persistence']))
+ck('Main curriculum data hash matches Stage90 contract after audio metadata update',hashlib.sha256((ROOT/'data/app-data.json').read_bytes()).hexdigest()==re.search(r"dataSha256: '([0-9a-f]{64})'",contract).group(1) and json.loads((ROOT/'data/stage96-manifest.json').read_text()).get('sourceIntegrity',{}).get('originalAppDataSha256')=='2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3' and json.loads((ROOT/'data/stage96-manifest.json').read_text()).get('sourceIntegrity',{}).get('originalCanonicalSha256')=='dd8279c060dcd158866d588f6977ffa57fc6957dd913e4528313e3cfde4ef962')
+ck('19K vocabulary index digest preserved',hashlib.sha256((ROOT/'data/vocabulary-index.json').read_bytes()).hexdigest()=='93ede67d828ea7922e45365fd8f5821eea2356053ba7c998a478d88089497051')
+syntax_files=['assets/js/stages/stage75-unified-focus.js','assets/js/modules/advanced-studio.js','assets/js/core/boot.js','assets/js/core/contract.js','assets/js/core/module-registry.js','assets/js/release-check.js','sw.js','tests/run_stage75_unified_focus.js']
+syntax=[]
+for item in syntax_files:
+    r=subprocess.run(['node','--check',str(ROOT/item)],capture_output=True,text=True)
+    syntax.append((item,r.returncode==0,r.stderr.strip()))
+ck('All changed JavaScript syntax clean',all(x[1] for x in syntax),'; '.join(f'{p}: {"PASS" if ok else err}' for p,ok,err in syntax))
+failed=[x for x in checks if not x['pass']]
+out={'release':'78.0.0-curriculum-protected','suite':'Stage75 unified error aggregation, adaptive confidence, learner-evidence arena, low-distraction UX, accessibility, migration, backups, SW/manifest and integrity','passed':len(checks)-len(failed),'failed':len(failed),'total':len(checks),'checks':checks,'syntax_files':syntax}
+(ROOT/'docs/STAGE75_STATIC_QA.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(f"Stage 75 Static QA: {out['passed']}/{out['total']} PASS")
+for x in failed: print('FAIL',x['name'],'—',x['detail'])
+if failed: sys.exit(1)

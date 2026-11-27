@@ -1,0 +1,31 @@
+#!/usr/bin/env node
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..'),cfg=JSON.parse(fs.readFileSync(path.join(ROOT,'data/stage89-fsrs.json'),'utf8'));
+let state={};const CORE={getStateSnapshot:()=>JSON.parse(JSON.stringify(state)),updateState(fn){fn(state);}};
+const fakeWindow={__IELTS_BOOST_CORE__:CORE};const fakeDocument={};
+const context={window:fakeWindow,document:fakeDocument,fetch:async()=>({ok:true,json:async()=>cfg}),Date,Math,Number,String,Object,Array,JSON,Promise,TypeError,RangeError,Error,console};
+vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(ROOT,'assets/js/stages/stage89-fsrs-scheduler.js'),'utf8'),context);
+(async()=>{
+ const api=fakeWindow.IELTSBoostStage89FSRS;assert.ok(api);const info=await api.init();
+ assert.equal(info.algorithm,'FSRS-6');assert.equal(info.weights,21);assert.equal(info.desiredRetention,.9);
+ const s=10;assert.ok(Math.abs(api.retrievability(s,s)-.9)<1e-5,'R(S,S) must be 90%');
+ const due90=api.scheduleDays(10,.9),due95=api.scheduleDays(10,.95);assert.equal(due90,10);assert.ok(due95<due90,'higher desired retention should shorten interval');
+ const t0=Date.UTC(2026,0,1,9,0,0);const first=api.review({cardId:'vocab:1001',rating:'good',now:t0});
+ assert.equal(first.stability,cfg.weights[2]);assert.ok(Math.abs(first.difficulty-Math.max(1,Math.min(10,cfg.weights[4]-Math.exp(cfg.weights[5]*2)+1)))<1e-5);
+ assert.equal(first.scheduledDays,0);assert.equal(first.dueAt,t0+cfg.learningStepsMinutes.good*60000);assert.equal(first.state,'learning');
+ const newHard=api.review({cardId:'vocab:new-hard',rating:'hard',now:t0});assert.equal(newHard.dueAt,t0+cfg.learningStepsMinutes.hard*60000);assert.equal(newHard.state,'learning');
+ const newEasy=api.review({cardId:'vocab:new-easy',rating:'easy',now:t0});assert.equal(newEasy.dueAt,t0+cfg.learningStepsMinutes.easy*60000);assert.equal(newEasy.state,'learning');
+ const newAgain=api.review({cardId:'vocab:new-again',rating:'again',now:t0});assert.equal(newAgain.dueAt,t0+cfg.learningStepsMinutes.again*60000);assert.equal(newAgain.state,'relearning');
+ const sameDay=api.review({cardId:'vocab:1001',rating:'hard',now:t0+4*3600000});assert.equal(sameDay.elapsedDays,0);assert.equal(sameDay.state,'learning');assert.equal(sameDay.dueAt,t0+4*3600000+6*3600000);assert.ok(sameDay.stability>=first.stability,'Hard same-day stability must not decrease');
+ const again=api.review({cardId:'vocab:1001',rating:'again',now:t0+5*3600000});assert.equal(again.state,'relearning');assert.equal(again.dueAt,t0+5*3600000+10*60000);assert.equal(again.lapses,1);
+ const next=api.review({cardId:'vocab:1001',rating:'good',now:t0+3*86400000});assert.ok(next.elapsedDays>=1);assert.equal(next.state,'review');assert.ok(next.stability>0);
+ assert.throws(()=>api.review({cardId:'x',rating:'bad',now:t0}),/rating/i);
+ assert.throws(()=>api.review({cardId:'',rating:'good',now:t0}),/cardId/i);
+ assert.throws(()=>api.setDesiredRetention(.99),/0.80–0.97/);
+ api.setDesiredRetention(.95);assert.equal(api.stats().desiredRetention,.95);
+ const stats=api.stats(t0+4*86400000);assert.equal(stats.cards,4);assert.ok(stats.reviews>=7);assert.ok(state.stage89FSRS.reviews.length>=7);
+ assert.equal(state.stage89FSRS.cards['vocab:1001'].algorithm,'FSRS-6');
+ const due=api.dueCards(t0+4*86400000);assert.ok(Array.isArray(due));
+ console.log('Stage89 FSRS-6 tests: 18/18 PASS');
+})().catch(e=>{console.error(e);process.exit(1);});

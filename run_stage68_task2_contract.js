@@ -1,0 +1,78 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto'),vm=require('node:vm');
+const ROOT=path.resolve(__dirname,'..');
+const read=p=>fs.readFileSync(path.join(ROOT,p),'utf8');
+const json=p=>JSON.parse(read(p));
+const bank=json('data/stage68-task2-source-bank.json');
+const map=json('data/stage68-task2-day-map.json');
+const curriculum=json('data/stage64-curriculum.json');
+const app=json('data/app-data.json');
+const advanced=read('assets/js/modules/advanced-studio.js');
+const legacy=read('assets/js/compat/legacy-core.js');
+const sw=read('sw.js');
+const preflight=read('assets/js/release-check.js');
+const contract=read('assets/js/core/contract.js');
+const css=read('assets/css/stage68-task2.css');
+const checks=[];
+function test(name,fn){try{fn();checks.push({name,pass:true});}catch(e){checks.push({name,pass:false,error:e.message});}}
+
+test('four Cambridge Task 2 sources verified from uploaded Cambridge 10 pages',()=>assert.equal(bank.publisher_sources.length,4));
+test('Cambridge Task2 source IDs unique',()=>assert.equal(new Set(bank.publisher_sources.map(x=>x.id)).size,4));
+test('Cambridge PDF page locations exact',()=>assert.deepEqual(bank.publisher_sources.map(x=>x.pdf_page),[32,56,79,103]));
+test('printed and PDF page numbering separate',()=>assert.deepEqual(bank.publisher_sources.map(x=>x.printed_page),[31,55,78,102]));
+test('source task-type classifications correct',()=>assert.deepEqual(bank.publisher_sources.map(x=>x.task_type),['two_part_opinion','discussion','positive_negative_development','advantages_disadvantages']));
+test('all source records have short summaries and clear requirements',()=>{for(const x of bank.publisher_sources){assert.ok(x.label.length>8);assert.ok(x.short_summary.length>30);assert.ok(x.requirements.length>=2);assert.equal(x.status,'verified_in_user_pdf_image');}});
+test('public source bank does not republish Cambridge prompt wording',()=>{const t=JSON.stringify(bank);for(const phrase of ['Write at least 250 words.','Discuss both these views and give your own opinion.','Some people think that all university students','Many museums charge for admission while others are free'])assert.equal(t.includes(phrase),false,phrase);});
+test('official IELTS format source and 5 key facts present',()=>{assert.match(bank.official_sources.format.url,/^https:\/\/ielts\.org\//);const facts=bank.official_sources.format.verified_facts.join(' ').toLowerCase();for(const x of ['250 words','40 minutes','task response','coherence','lexical resource','grammatical','twice as much'])assert.ok(facts.includes(x),x);});
+test('official descriptors source links to current May 2023 public PDF',()=>{assert.match(bank.official_sources.band_descriptors.url,/ielts-writing-band-descriptors\.pdf/);assert.equal(bank.official_sources.band_descriptors.updated,'May 2023; check IELTS.org for updates');});
+test('official candidate sample benchmarks are paraphrased and page-referenced',()=>{assert.deepEqual(bank.official_candidate_benchmarks.map(x=>x.band),['5.5','7.5']);assert.deepEqual(bank.official_candidate_benchmarks.map(x=>x.pdf_page),[4,5]);for(const x of bank.official_candidate_benchmarks)assert.ok(x.paraphrased_examiner_observations.length>=5);});
+test('admissions Personal Statement file explicitly excluded from IELTS prompt bank',()=>assert(bank.known_source_gaps.some(x=>x.includes('personal statements'))));
+test('official sample hub is extension only, not falsely shown as embedded prompt',()=>assert(bank.known_source_gaps.some(x=>x.includes('interactive prompt text'))));
+test('84-day Task2 source map has 60 scheduled sessions',()=>{assert.equal(map.days.length,84);assert.equal(map.scheduled_days,60);assert.equal(map.unscheduled_days,24);assert.equal(map.days.filter(x=>x.task2_scheduled).length,60);});
+test('four Cambridge Task2 prompts reused 15 times each',()=>{assert.deepEqual(Object.values(map.source_use_counts),[15,15,15,15]);assert.deepEqual(Object.keys(map.source_use_counts).sort(),bank.publisher_sources.map(x=>x.id).sort());});
+test('every scheduled day maps to a verified source ID',()=>{const ids=new Set(bank.publisher_sources.map(x=>x.id));for(const d of map.days.filter(x=>x.task2_scheduled))assert(ids.has(d.source_id),`Day ${d.day}: ${d.source_id}`);});
+test('no repeated exposure is mislabeled as unseen',()=>{for(const src of bank.publisher_sources){const rows=map.days.filter(x=>x.source_id===src.id).sort((a,b)=>a.day-b.day);assert.equal(rows.filter(x=>x.exposure_status==='first_seen').length,1,src.id);const first=rows.find(x=>x.exposure_status==='first_seen');for(const later of rows.filter(x=>x.day>first.day)){assert.notEqual(later.exposure_status,'first_seen');assert.match(later.reuse_status,/review|rewrite|mock|previously/i);}}});
+test('weekday Task2 types preserve the supplied plan',()=>{for(const d of map.days){if(!d.task2_scheduled)continue;const w=d.weekday; if(w==='Seshanba')assert.equal(d.use_type,'plan_plus_body_paragraphs');if(w==='Payshanba')assert.equal(d.use_type,'structure_and_argument_development');if(w==='Juma')assert.equal(d.use_type,'timed_full_essay');if(w==='Shanba')assert.equal(d.use_type,'full_rewrite_review');if(w==='Yakshanba')assert.equal(d.use_type,'full_mock_reuse');}});
+test('canonical curriculum has 84 days and Stage68 metadata',()=>{assert.equal(curriculum.days.length,84);assert.equal(String(curriculum.stage),'68');assert.match(curriculum.release,/68\.0\.0/);});
+test('app-data embedded canonical curriculum matches separate file',()=>assert.deepEqual(app.stage64Curriculum.days,curriculum.days));
+test('app-data SHA-256 matches release contract',()=>assert.equal(crypto.createHash('sha256').update(read('data/app-data.json')).digest('hex'),contract.match(/dataSha256: '([0-9a-f]{64})'/)?.[1]));
+test('Task2 source bank and map included in Advanced Studio loader',()=>{assert(advanced.includes("task2Sources:'./data/stage68-task2-source-bank.json'"));assert(advanced.includes("task2DayMap:'./data/stage68-task2-day-map.json'"));assert(advanced.includes('data.task2Sources=pack.task2Sources||null'));assert(advanced.includes('data.task2DayMap=pack.task2DayMap||null'));});
+test('Task2 tab and renderer route exist',()=>{assert(advanced.includes("['task2','Academic Task 2 Masterclass']"));assert(advanced.includes('task2:task2View'));assert(advanced.includes("showTab('task2')"));});
+test('main Writing page Task2 CTA launches Task2 Masterclass and syncs day',()=>{assert(legacy.includes('data-ib4050-task2-open'));assert(advanced.includes('data-ib4050-task2-open'));assert(advanced.includes("window.__IELTS_BOOST_CORE__?.getDay?.()"));});
+test('seven-part source deconstruction and argument map exist',()=>{for(const x of ['promptParts','taskFocus','position','body1','body2','counterpoint','conclusion'])assert(advanced.includes(`data-s68-plan="${x}"`),x);});
+test('Tuesday three-source quick-plan lab is present and source-only',()=>{assert(advanced.includes("row.weekday==='Seshanba'"));assert(advanced.includes('data-s68-quick-source'));assert(advanced.includes('3 xil manbadan tezkor reja'));assert(advanced.includes('s68SaveQuickPlans'));});
+test('Tuesday quick-plan save enforces three distinct sourced prompts',()=>{assert(advanced.includes('new Set(items.map(x=>x.sourceId)).size!==3'));assert(advanced.includes('position.length<5'));assert(advanced.includes('idea1.length<5'));assert(advanced.includes('idea2.length<5'));});
+test('Thursday two-prompt Introduction/Conclusion lab is present',()=>{assert(advanced.includes("row.weekday==='Payshanba'"));assert(advanced.includes('data-s68-ic-source'));assert(advanced.includes('Paraphrased Introduction'));assert(advanced.includes('Position-led Conclusion'));assert(advanced.includes('s68SaveIntros'));});
+test('Thursday mini-lab enforces two distinct sourced questions',()=>{assert(advanced.includes('new Set(items.map(x=>x.sourceId)).size!==2'));assert(advanced.includes('introduction.length<20'));assert(advanced.includes('conclusion.length<20'));});
+test('250-word Task2 minimum gate enforced for review and rewrite',()=>{assert(advanced.includes('count<250'));assert(advanced.includes('if(n<250)'));});
+test('40-minute timer is optional and resettable',()=>{assert(advanced.includes('s68TimerRemaining=2400'));assert(advanced.includes('data-s68-timer-start'));assert(advanced.includes('data-s68-timer-reset'));assert(advanced.includes('Timer ixtiyoriy'));});
+test('10-point checklist expressly not represented as IELTS band',()=>{assert(advanced.includes('INTERNAL QUALITY GATE'));assert(advanced.includes('9/10 — ichki tayyorlik checklist’i xolos. IELTS bandi 0–9 shkalada, alohida 4 mezon bo‘yicha baholanadi.'));});
+test('four criteria have independent Band 5–9 anchors',()=>{for(const k of ['tr','cc','lr','gra']){assert(advanced.includes(`${k}:{5:`),k);assert(advanced.includes(`s68-anchor-${k}`),k);}});
+test('rubric save requires each descriptor anchor and evidence through Stage59',()=>{assert(advanced.includes("missingAnchor=keys.find(k=>!Number($('#s68-anchor-'+k)?.value))"));assert(advanced.includes("rubricScore({type:'writing2',criteria,responseText:draft})"));assert(advanced.includes('descriptorAnchors:Object.fromEntries'));assert(advanced.includes('anchor:Number($(\'#s68-anchor-\'+k)?.value)'));});
+test('Task2 formative score and 1:2 Writing weighting are transparent',()=>{assert(advanced.includes("writingOverall(a.score,b.score)"));assert(advanced.includes('internal 1:2 practice weighting'));assert(advanced.includes('not an official IELTS examiner score'));});
+test('FULL REWRITE is a separate saved version',()=>{assert(advanced.includes('r.rewrite=text'));assert(advanced.includes('r.rewriteSavedAt'));assert(advanced.includes('r.rewriteWordCount=n'));});
+test('Task2 errors connect to shared Error Lab with source/page provenance',()=>{assert(advanced.includes("skill:'Writing Task 2'"));assert(advanced.includes("source:'stage74-task2'"));assert(advanced.includes('printedPage:c.source?.printed_page'));});
+test('local Cambridge PDF preview uses object URL without upload',()=>{assert(advanced.includes('URL.createObjectURL(f)'));assert(advanced.includes('PDF qurilmangiz ichida ochiladi, serverga upload qilinmaydi'));assert(advanced.includes('pdf_page'));});
+test('official candidate sample calibration references only paraphrased notes',()=>{assert(advanced.includes('OFFICIAL EXAMINER CALIBRATION'));assert(advanced.includes('official_candidate_benchmarks'));assert(advanced.includes('paraphrased_examiner_observations'));});
+test('Task2 source CSS is attached to HTML and PWA shell',()=>{assert(read('index.html').includes('stage68-task2.css'));assert(sw.includes('stage68-task2.css'));assert(sw.includes('stage68-task2-source-bank.json'));assert(sw.includes('stage68-task2-day-map.json'));});
+test('PWA release and data contract are Stage68',()=>{assert(sw.includes('ielts-boost-final-goat90-shell-v1'));assert(contract.includes('78.0.0-curriculum-protected'));assert(read('assets/js/core/module-registry.js').includes("release: '76.0.0'"));});
+test('release preflight verifies Task2 map, source bank, main CTA and shell',()=>{for(const x of ['Stage 74 14 verified/traceable Task 2 PDF locators','Stage 74 copyright and source exposure safeguards','Legacy Writing Task2 CTA opens source-led Masterclass','ielts-boost-final-goat90-shell-v1'])assert(preflight.includes(x),x);});
+test('Stage68 stylesheet contains responsive Task2 layout',()=>{assert(css.includes('@media'));assert(css.includes('.s68-criteria'));assert(css.includes('.s68-plan-grid'));});
+test('legacy standalone HTML and copyrighted source PDFs are not bundled',()=>{for(const p of ['standalone.html','Cambridge IELTS 10.pdf','ielts-writing-samples.pdf','cambridge_checks'])assert.equal(fs.existsSync(path.join(ROOT,p)),false,p+' must not ship');});
+
+// Validate Stage59 rubric engine behavior used by Task2 Masterclass.
+const scoringSource=read('assets/js/stages/stage59-scoring-engine.js');
+const sandbox={window:{},console,Date,Math,Number,String,Array,Object,Set,RegExp};
+vm.runInNewContext(scoringSource,sandbox,{filename:'stage59-scoring-engine.js'});
+const engine=sandbox.window.IELTSBoostStage59Scoring;
+const essay=Array.from({length:35},()=>`Education can help people develop skills and make better choices.`).join(' ');
+const criteria=[5.5,6,6.5,7].map((rating,i)=>({rating,evidence:`Observed evidence in essay criterion ${i} is clear and relevant.`,source:'self'}));
+test('Stage59 writing2 rubric accepts 250+ word response with four evidence-backed criteria',()=>{const r=engine.rubricScore({type:'writing2',criteria,responseText:essay});assert.equal(r.wordTarget,250);assert.equal(r.wordTargetReached,true);assert.equal(r.score,6.25);assert.equal(r.criteria.length,4);});
+test('Stage59 writing2 rubric rejects incomplete criterion evidence',()=>{const bad=criteria.map(x=>({...x}));bad[2].evidence='short';assert.throws(()=>engine.rubricScore({type:'writing2',criteria:bad,responseText:essay}),/12 belgidan/);});
+test('Stage59 writing weighting applies Task2 at double weight',()=>assert.equal(engine.writingOverall(6,7),6.667));
+
+const failed=checks.filter(x=>!x.pass);
+const out={release:'78.0.0-curriculum-protected',suite:'Stage68 Task2 source provenance, 84-day mapping, rubric, workflow, storage, copyright and scoring integration',passed:checks.length-failed.length,failed:failed.length,total:checks.length,checks};
+fs.writeFileSync(path.join(ROOT,'docs/STAGE68_TASK2_CONTRACT_QA.json'),JSON.stringify(out,null,2)+'\n');
+console.log(`Stage 68 Task2 contract QA: ${out.passed}/${out.total} PASS`);
+if(failed.length){console.error(failed);process.exit(1);}

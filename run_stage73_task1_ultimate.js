@@ -1,0 +1,43 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..');
+const read=p=>fs.readFileSync(path.join(ROOT,p),'utf8');
+const data=JSON.parse(read('data/stage73-task1-ultimate.json'));
+const moduleSource=read('assets/js/stages/stage73-writing-task1.js');
+const checks=[];function test(name,fn){try{fn();checks.push({name,pass:true});}catch(e){checks.push({name,pass:false,error:e.message});}}
+let api;
+const sandbox={window:{},fetch:async(url)=>({ok:true,status:200,json:async()=>JSON.parse(JSON.stringify(data))}),console,Set,Array,Object,Number,JSON,Error,Promise,RegExp,Math};
+vm.runInNewContext(moduleSource,sandbox,{filename:'stage73-writing-task1.js'});api=sandbox.window.IELTSBoostStage73Task1;
+(async()=>{
+ const init=await api.init();
+ test('Stage 73 module initializes on matching release',()=>{assert.equal(init.ready,true);assert.equal(init.version,'73.0.0-writing-task1-ultimate');});
+ test('14 source records are unique and visually verified',()=>{assert.equal(init.sources,14);assert.equal(init.verifiedSources,14);assert.equal(new Set(data.publisher_sources.map(x=>x.id)).size,14);assert(data.publisher_sources.every(x=>x.verification.status==='visually_verified'&&x.verified===true));});
+ test('PDF and printed page locators are separate positive integers',()=>{for(const s of data.publisher_sources){assert(Number.isInteger(s.pdf_page)&&s.pdf_page>0);assert(Number.isInteger(s.printed_page)&&s.printed_page>0);assert(s.expected_file_name);}});
+ test('14 page locators use only the three uploaded Task 1 PDF sources',()=>{assert.deepEqual([...new Set(data.publisher_sources.map(x=>x.source))].sort(),["Barron's IELTS 2nd Edition",'Cambridge IELTS 10','Cambridge IELTS 18 Academic'].sort());});
+ test('Publisher content and answer keys are not redistributed',()=>{assert.equal(data.source_policy.publisher_content_republished,false);for(const s of data.publisher_sources){assert.equal(s.prompt_text_included,false);assert.equal(s.chart_image_included,false);assert.equal(s.answer_key_included,false);}});
+ test('Collins PDF absence is explicitly disclosed',()=>assert.equal(data.source_policy.collins_pdf_available,false));
+ test('84 day and 12 week maps are complete',()=>{assert.equal(init.days,84);assert.equal(init.weeks,12);assert.equal(data.day_map.days[0].day,1);assert.equal(data.day_map.days[83].day,84);});
+ test('Monday first-attempt sources are line/bar graphs',()=>{const rows=data.day_map.days.filter(x=>x.weekday==='Dushanba'&&x.use_type==='first_attempt');assert.equal(rows.length,6);assert(rows.every(x=>['line_graph','bar_chart','bar_chart_pair'].includes(x.visual_type)));});
+ test('Wednesday first-attempt sources are table/process/map',()=>{const rows=data.day_map.days.filter(x=>x.weekday==='Chorshanba'&&x.use_type==='first_attempt');assert.equal(rows.length,6);assert(rows.every(x=>['table','table_pair','process_diagram','map_plan'].includes(x.visual_type)));});
+ test('12 first attempts are distinct and mapped to verified source IDs',()=>{const ids=new Set(data.publisher_sources.map(x=>x.id));const first=data.day_map.days.filter(x=>x.use_type==='first_attempt');assert.equal(first.length,12);assert.equal(new Set(first.map(x=>x.source_id)).size,12);assert(first.every(x=>ids.has(x.source_id)&&x.exposure_status==='first_seen'));});
+ test('Adaptive weeks are explicitly review/retest, not unseen',()=>{const w=data.day_map.days.filter(x=>x.week===7||x.week===8).filter(x=>x.task1_scheduled);assert(w.length>0);assert(w.every(x=>x.exposure_status==='reused_or_review'&&String(x.source_id).startsWith('ADAPTIVE_')&&x.use_type!=='learner_supplied_unseen'));assert(w.some(x=>x.use_type==='adaptive_review')&&w.some(x=>x.use_type==='retest'));});
+ test('Weeks 9–12 require learner-supplied unseen source',()=>{const rows=data.day_map.days.filter(x=>x.use_type==='learner_supplied_unseen');assert(rows.length>=8);assert(rows.every(x=>x.source_id==='LEARNER_UNSEEN_TASK'&&x.exposure_status==='requires_learner_confirmation'));});
+ test('70 minute learning flow adds up without forcing a timer',()=>{assert.equal(init.workflowMinutes,70);assert.equal(data.daily_lesson_minutes,70);assert.equal(data.daily_workflow.reduce((n,x)=>n+x.minutes,0),70);assert(data.daily_workflow.every(x=>x.instruction));});
+ test('9/10 internal quality gate is not an IELTS band score',()=>{assert.equal(data.quality_gate.target,9);assert.equal(data.quality_gate.out_of,10);assert.match(data.quality_gate.meaning,/not an IELTS band/i);});
+ test('8/10 fails the readiness gate',()=>{const r=api.qualityGate([0,1,2,3,4,5,6,7]);assert.equal(r.passed,false);assert.equal(r.checked,8);});
+ test('9/10 passes the readiness gate',()=>{const r=api.qualityGate([0,1,2,3,4,5,6,7,8]);assert.equal(r.passed,true);assert.equal(r.checked,9);assert.equal(r.outOf,10);});
+ test('Duplicate ticks cannot inflate 9/10 readiness',()=>{const r=api.qualityGate([0,0,1,2,3,4,5,6,7,7]);assert.equal(r.passed,false);assert.equal(r.checked,8);});
+ test('Out-of-range values cannot inflate readiness',()=>{const r=api.qualityGate([0,1,2,3,4,5,6,7,10,99,-1]);assert.equal(r.passed,false);assert.equal(r.checked,8);});
+ test('Day and source lookups return defensive copies',()=>{const d=api.getDay(1),s=api.getSource('CAM18_T1_LINE_PDF31');assert.equal(d.source_id,'CAM18_T1_LINE_PDF31');assert.equal(s.pdf_page,31);d.label='edited';s.label='edited';assert.notEqual(api.getDay(1).label,'edited');assert.notEqual(api.getSource('CAM18_T1_LINE_PDF31').label,'edited');});
+ test('Invalid day and unknown source return null',()=>{assert.equal(api.getDay(0),null);assert.equal(api.getDay(85),null);assert.equal(api.getSource('invented'),null);});
+ test('Invalid payload release and missing verified locator are rejected',()=>{const wrong=JSON.parse(JSON.stringify(data));wrong.release='72.0.0';assert.throws(()=>api.validate(wrong),/release\/data version mismatch/);const bad=JSON.parse(JSON.stringify(data));bad.publisher_sources[0].pdf_page=null;assert.throws(()=>api.validate(bad),/Invalid PDF locator/);});
+ const boot=read('assets/js/core/boot.js'),sw=read('sw.js'),index=read('index.html'),studio=read('assets/js/modules/advanced-studio.js'),contract=read('assets/js/core/contract.js'),registry=read('assets/js/core/module-registry.js');
+ test('Stage 73 boot waits for and validates the source index',()=>{assert(boot.includes("id:'stage73-writing-task1-ultimate'"));assert(boot.includes('IELTSBoostStage73Task1.init()'));assert(boot.includes('stage73Info.sources !== 14'));assert(boot.includes('stage73Info.days !== 84'));});
+ test('Stage73 current contract, architecture and PWA cache aligned',()=>{assert(contract.includes("92.0.0-final-goat"));assert(registry.includes("release: '92.0.0-final-goat'"));assert(sw.includes('ielts-boost-final-goat-120-shell-v1'));assert(sw.includes('stage73-writing-task1.js')&&sw.includes('stage73-task1-ultimate.json')&&sw.includes('stage73-task1-ultimate.css'));});
+ test('Task1 Studio integrates source bank, local PDF and file-name guard',()=>{assert(studio.includes("task1Stage73:'./data/stage73-task1-ultimate.json'"));assert(studio.includes('URL.createObjectURL(f)'));assert(studio.includes('PDF mos emas'));assert(studio.includes('expected_file_name'));});
+ test('Task1 Studio connects AI feedback brief without auto-upload',()=>{assert(studio.includes('s73BuildAIFeedbackPrompt'));assert(studio.includes('platforma javobni o‘zi AI serveriga yubormaydi'));assert(studio.includes('Do not invent chart values'));});
+ test('Task1 Studio keeps local progress and Error Lab bridge',()=>{assert(studio.includes('stage73LearnerSources'));assert(studio.includes('s67SaveDraft'));assert(studio.includes("skill:'Writing Task 1'"));assert(studio.includes('data-s67-save-error'));});
+ test('Task2 and Speaking/Reading modules remain registered',()=>{assert(boot.includes('stage68Task2Sources:4'));assert(boot.includes("id:'stage72-speaking-intelligence'"));assert(boot.includes("id:'stage65-reading'"));assert(studio.includes('function task2View()'));});
+ const failed=checks.filter(x=>!x.pass),out={release:'73.0.0-writing-task1-ultimate',suite:'Stage73 data contract, 14 PDF locator audit, schedule, 9/10 gate, adaptive/unseen semantics, module integration and release guards',passed:checks.length-failed.length,failed:failed.length,total:checks.length,checks};
+ fs.writeFileSync(path.join(ROOT,'docs/STAGE73_TASK1_RUNTIME_QA.json'),JSON.stringify(out,null,2)+'\n');console.log(`Stage73 Task1 runtime QA: ${out.passed}/${out.total} PASS`);if(failed.length){console.error(failed);process.exit(1);}
+})().catch(e=>{console.error(e);process.exit(1)});

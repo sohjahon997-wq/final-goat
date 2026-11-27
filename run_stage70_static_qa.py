@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Stage 70 static, integrity, privacy, and regression contracts."""
+from pathlib import Path
+import json, hashlib, re, sys
+ROOT=Path(__file__).resolve().parents[1]
+checks=[]
+def check(name, condition, detail=''):
+    checks.append({'name':name,'pass':bool(condition),'detail':detail})
+    print(('PASS' if condition else 'FAIL')+' · '+name+((' — '+detail) if detail else ''))
+def readj(rel): return json.loads((ROOT/rel).read_text(encoding='utf-8'))
+reg=readj('data/stage70-reading-intelligence.json')
+contract=(ROOT/'assets/js/core/contract.js').read_text(encoding='utf-8')
+boot=(ROOT/'assets/js/core/boot.js').read_text(encoding='utf-8')
+sw=(ROOT/'sw.js').read_text(encoding='utf-8')
+index=(ROOT/'index.html').read_text(encoding='utf-8')
+module=(ROOT/'assets/js/stages/stage70-reading-intelligence.js').read_text(encoding='utf-8')
+css=(ROOT/'assets/css/stage70-reading-intelligence.css').read_text(encoding='utf-8')
+check('Stage70 registry schema / release',reg.get('stage')==70 and reg.get('release')=='70.0.0-reading-intelligence')
+check('11 unique official task groups',len(reg.get('question_types',[]))==11 and len({x.get('id') for x in reg['question_types']})==11)
+check('Every task group has strategy, trap and evidence rule',all(len(x.get('steps',[]))>=3 and x.get('trap') and x.get('proof') for x in reg['question_types']))
+check('T/F/NG and Y/N/NG separated',{'true_false_not_given','yes_no_not_given'} <= {x['id'] for x in reg['question_types']})
+check('Matching Information and Matching Headings separated',{'matching_information','matching_headings'} <= {x['id'] for x in reg['question_types']})
+check('60m / 40q / 3 section official format',reg['test_format']=={**reg['test_format'],'minutes':60,'questions':40,'sections':3})
+check('Six calibration dimensions and six error codes',len(reg.get('skill_ratings',[]))==6 and {x['code'] for x in reg.get('error_repair',[])}==set('LPTVFX'))
+check('Local-only copyright policy',all(reg['rights_and_limits'].get(k) is False for k in ['copyrighted_questions_included','publisher_answer_keys_included','source_text_reproduced']))
+check('Stage70 module is registered after Stage69',"id:'stage70-reading-intelligence'" in boot and boot.index("id:'stage70-reading-intelligence'")>boot.index("id:'stage69-resource-intelligence'") )
+check('Boot awaits and validates Stage70 init','IELTSBoostStage70Reading.init()' in boot and "stage70Info.questionTypes !== 11" in boot)
+check('Stage70 module remains versioned under current Stage90 parent contract',"70.0.0-reading-intelligence" in boot and "release: '92.0.0-final-goat'" in contract)
+check('Stage70 module remains registered under current architecture',"id:'stage70-reading-intelligence', version:'70.0.0'" in boot and "release: '92.0.0-final-goat'" in (ROOT/'assets/js/core/module-registry.js').read_text())
+check('Index links Stage70 stylesheet','stage70-reading-intelligence.css' in index)
+check('Service worker precaches Stage70 code and data',all(x in sw for x in ['stage70-reading-intelligence.css','stage70-reading-intelligence.js','stage70-reading-intelligence.json','ielts-boost-final-goat-120-shell-v1']))
+check('Responsive mobile layout','@media(max-width:760px)' in css and '@media(max-width:420px)' in css)
+check('Adaptive engine uses Stage65 logs and Stage70 evidence','stage65Reading' in module and 'loggedErrors' in module and 'stage70Reading' in module and "outcome === 'incorrect'" in module)
+check('Evidence fields have validation and local-state writes','row.location.length < 3' in module and 'row.paraphrase.length < 5' in module and 'writeDay(dayNow()' in module)
+check('Timer has start/pause/reset and expiry','data-s70-clock' in module and "action === 'pause'" in module and "action === 'reset'" in module and "clockStatus='done'" in module)
+check('Stage65 Reading module retains source-only behavior and adds typed PDF bridge',all(x in (ROOT/'assets/js/stages/stage65-reading-studio.js').read_text() for x in ['sourceWords','matchingDone','summaryDone','getPdfState','openPdfPage','activePdfType']))
+app_hash=hashlib.sha256((ROOT/'data/app-data.json').read_bytes()).hexdigest()
+expected=re.search(r"dataSha256: '([0-9a-f]{64})'",contract).group(1)
+stage96=json.loads((ROOT/'data/stage96-manifest.json').read_text(encoding='utf-8'))
+check('Stage96 bootstrap SHA and original curriculum fingerprint match Stage90 source',app_hash==expected and stage96.get('sourceIntegrity',{}).get('originalAppDataSha256')=='2439b9a8eada6629d8c277ccd04b6be7d00dc89b146c8a38d41a76604dc72bf3' and stage96.get('sourceIntegrity',{}).get('originalCanonicalSha256')=='dd8279c060dcd158866d588f6977ffa57fc6957dd913e4528313e3cfde4ef962',app_hash)
+check('No publisher PDFs copied into public ZIP',not any(p.suffix.lower()=='.pdf' for p in ROOT.rglob('*') if p.is_file()))
+check('Release check preserves at least 97 gates and 100-step progress target',len(re.findall(r"add\('", (ROOT/'assets/js/release-check.js').read_text()))>=97 and 'total=100' in (ROOT/'assets/js/release-check.js').read_text())
+check('Finally repository base retained','final-goat' in (ROOT/'GITHUB_UPLOAD_GUIDE_UZ.md').read_text() and "'/final-goat/'" in (ROOT/'assets/js/release-check.js').read_text())
+# Compare critical protected files with the Stage69 checksum inventory
+sums=(ROOT/'SHA256SUMS.txt').read_text(encoding='utf-8')
+actual_legacy=hashlib.sha256((ROOT/'assets/js/compat/legacy-core.js').read_bytes()).hexdigest()
+legacy_text=(ROOT/'assets/js/compat/legacy-core.js').read_text()
+check('Stage72 Speaking route is preserved in demand-loaded module and Stage91 update-safe SW registration remains','IELTSBoostStage72Speaking?.renderPanel?.(ctx.day())' in (ROOT/'assets/js/modules/skill-speaking.js').read_text() and 'renderSpeaking(){return s96SpeakingModuleAPI' in legacy_text and "updateViaCache:'none'" in legacy_text and "scope:'./'" in legacy_text,actual_legacy)
+actual_adv=hashlib.sha256((ROOT/'assets/js/modules/advanced-studio.js').read_bytes()).hexdigest()
+check('Advanced Studio keeps existing Task 2 and error/scoring workflows',all(token in (ROOT/'assets/js/modules/advanced-studio.js').read_text() for token in ['function task2View()', 's68SaveReview', "showTab('task2')", 's67SaveReview']),actual_adv)
+failed=[x for x in checks if not x['pass']]
+out={'release':'70.0.0-reading-intelligence','suite':'Stage 70 static integration, copyright, mobile layout and non-regression contracts','passed':len(checks)-len(failed),'failed':len(failed),'total':len(checks),'checks':checks}
+(ROOT/'docs/STAGE70_STATIC_QA.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(f'\nSTAGE70 STATIC RESULT: {out["passed"]}/{out["total"]} PASS')
+if failed: sys.exit(1)

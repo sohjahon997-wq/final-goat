@@ -1,0 +1,40 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..');
+const config=JSON.parse(fs.readFileSync(path.join(ROOT,'data/stage87-writing-assessment.json'),'utf8'));
+const state={stage87WritingAssessment:{schema:1,byDay:{'5':{task2:{mean:7.5,latest:{mean:7.5}}}}}};
+let ctx={day:5,task:'task1',draft:'A clear opening sentence describes the main feature. The overall trend increases steadily across the period. The largest category remains higher than the others throughout the chart.',sourceId:'IELTS_OFFICIAL_SAMPLE_T1_1A',draftId:'w86-old'};
+const core={getStateSnapshot:()=>JSON.parse(JSON.stringify(state)),updateState(fn){fn(state);return state;}};
+const writingApi={getContext:()=>({...ctx}),saveDraft(task,day,v){ctx={...ctx,draft:v.draft,sourceId:v.sourceId,draftId:'w86-saved-'+Date.now(),task};return {ok:true,record:{id:ctx.draftId}};}};
+const document={querySelector:()=>null,addEventListener(){}};
+const window={__IELTS_BOOST_CORE__:core,IELTSBoostStage86WritingStudio:writingApi,addEventListener(){},clearTimeout,setTimeout,URL:{}};
+const context={window,document,fetch:async()=>({ok:true,json:async()=>config}),console,Promise,Set,Map,Array,Object,Number,String,JSON,Error,Date,Math,Blob,setTimeout,clearTimeout,navigator:{clipboard:{writeText:async()=>{}}}};
+vm.runInNewContext(fs.readFileSync(path.join(ROOT,'assets/js/stages/stage87-writing-assessment.js'),'utf8'),context,{filename:'stage87-writing-assessment.js'});
+(async()=>{
+ const api=window.IELTSBoostStage87WritingAssessment,checks=[];
+ const ck=(name,fn)=>{fn();checks.push({name,status:'PASS'});};
+ const info=await api.init();
+ const draft='A clear opening sentence describes the main feature. The overall trend increases steadily across the period. The largest category remains higher than the others throughout the chart.';
+ const prompt='The chart compares three categories over a ten-year period. Summarise the information by selecting and reporting the main features.';
+ function valid(task='task1',override={}){
+  const keys=task==='task1'?['task_achievement','coherence_cohesion','lexical_resource','grammatical_range_accuracy']:['task_response','coherence_cohesion','lexical_resource','grammatical_range_accuracy'];
+  const quotes=['A clear opening sentence describes the main feature.','The overall trend increases steadily across the period.','The largest category remains higher than the others throughout the chart.','A clear opening sentence describes the main feature.'];
+  const criteria={};keys.forEach((k,i)=>criteria[k]={band:[7,7.5,7,6.5][i],evidence_quote:quotes[i],reason:'This criterion is supported by the wording and coverage visible in the submitted response.',next_step:'Add a precise comparison and explain why it matters.'});
+  return {task,confidence:'medium',criteria,summary:'The response communicates a clear main pattern but needs more precise supporting comparison.',priorities:['Improve evidence selection in the overview.','Compare the most important categories directly.','Check sentence accuracy before submission.'],...override};
+ }
+ ck('Stage87 initializes with the official 60-minute Academic Writing frame',()=>{assert(info.ready);assert.equal(info.examMinutes,60);assert.equal(info.task1MinWords,150);assert.equal(info.task2MinWords,250);assert.equal(info.task2Weight,2);assert.equal(info.task1Criteria,4);assert.equal(info.task2Criteria,4);});
+ ck('Task 1 AI prompt has 20-minute / 150-word constraints and Task Achievement criterion',()=>{const p=api.buildPrompt({task:'task1',draft,prompt});assert(p.includes('minimum 150 words; about 20 minutes'));assert(p.includes('Task Achievement'));assert(p.includes('evidence_quote'));assert(p.includes('Do not invent data'));});
+ ck('Task 2 AI prompt has 40-minute / 250-word constraints and Task Response criterion',()=>{const p=api.buildPrompt({task:'task2',draft,prompt:'Discuss both views and give your own opinion.'});assert(p.includes('minimum 250 words; about 40 minutes'));assert(p.includes('Task Response'));});
+ ck('Four criteria each use an equal 25% within-task share',()=>{for(const t of ['task1','task2'])assert.deepEqual(config.criteria[t].map(x=>x.weight),[25,25,25,25]);});
+ ck('Band validation accepts half-band increments only',()=>{assert(api.validate(valid(), 'task1',draft,prompt).valid);const bad=valid();bad.criteria.task_achievement.band=7.2;assert.equal(api.validate(bad,'task1',draft,prompt).valid,false);});
+ ck('All four literal evidence quotations must occur in the current draft',()=>{const bad=valid();bad.criteria.lexical_resource.evidence_quote='A quote from another essay that is not present.';const x=api.validate(bad,'task1',draft,prompt);assert.equal(x.valid,false);assert(x.errors.some(e=>e.includes('draft ichida aynan')));});
+ ck('Task mismatch and missing exact prompt are rejected',()=>{assert.equal(api.validate(valid('task2'),'task1',draft,prompt).valid,false);assert.equal(api.validate(valid(),'task1',draft,'   ').valid,false);});
+ ck('Criterion-specific explanation and actionable next step are mandatory',()=>{const bad=valid();bad.criteria.coherence_cohesion.reason='Too short';bad.criteria.coherence_cohesion.next_step='Fix it';const x=api.validate(bad,'task1',draft,prompt);assert.equal(x.valid,false);assert(x.errors.some(e=>e.includes('reason')));assert(x.errors.some(e=>e.includes('next_step')));});
+ ck('AI overall band is ignored; app calculates criterion mean',()=>{const x=api.validate({...valid(),overall_band:8.5},'task1',draft,prompt);assert(x.valid);assert.equal(x.mean,7);assert(x.warnings.length>0);});
+ ck('Task 2 double weighting is applied only after both task means exist',()=>{const score=api.validate(valid('task1'),'task1',draft,prompt);assert.equal(score.mean,7);const out=api.save({task:'task1',prompt,draft},score);assert(out.ok);assert.equal(out.record.weightedProjection,7.33);});
+ ck('Changed draft is first saved in Stage86 before the assessment record is linked',()=>{const nextDraft=draft+' A final sentence adds a careful qualification to the summary.';const x=api.validate(valid(),'task1',nextDraft,prompt);const out=api.save({task:'task1',prompt,draft:nextDraft},x);assert(out.ok);assert.equal(ctx.draft,nextDraft);assert.equal(out.record.draftId,ctx.draftId);assert.equal(out.record.draftFingerprintMethod,'FNV-1a 32-bit reference only; not a cryptographic hash');});
+ ck('Assessment history saves local metadata only, not task prompt or full essay text, with explicit non-examiner provenance',()=>{const saved=state.stage87WritingAssessment.byDay['5'].task1;assert(saved.latest);assert.equal(saved.latest.provenance,'AI-assisted practice feedback pasted by learner; not an official examiner result; Stage105 deterministic flags are advisory only');assert(saved.history.length>=2);assert.equal(saved.latest.prompt,undefined);assert.equal(saved.latest.promptStored,false);assert.equal(saved.latest.promptFingerprint.length,8);assert(!JSON.stringify(saved.latest).includes(draft));});
+ ck('No automatic external network submission exists in the assessment bridge',()=>{const src=fs.readFileSync(path.join(ROOT,'assets/js/stages/stage87-writing-assessment.js'),'utf8');assert(!/sendBeacon|XMLHttpRequest|fetch\([^)]*(draft|essay|prompt)/i.test(src));assert(src.includes('navigator.clipboard?.writeText'));});
+ console.log(`Stage87 Writing Assessment: ${checks.length}/${checks.length} PASS`);
+ checks.forEach(x=>console.log('PASS',x.name));
+})().catch(e=>{console.error(e.stack||e);process.exit(1);});

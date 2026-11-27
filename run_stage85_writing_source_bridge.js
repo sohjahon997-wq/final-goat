@@ -1,0 +1,28 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..');
+const data=JSON.parse(fs.readFileSync(path.join(ROOT,'data/stage85-writing-source-bridge.json'),'utf8'));
+const listeners={};
+const window={};
+const ctx={window,fetch:async(url)=>({ok:true,json:async()=>data}),console,Promise,Set,Array,Object,Number,String,JSON,Error};
+vm.runInNewContext(fs.readFileSync(path.join(ROOT,'assets/js/stages/stage85-writing-source-bridge.js'),'utf8'),ctx,{filename:'stage85-writing-source-bridge.js'});
+(async()=>{
+ const api=window.IELTSBoostStage85WritingSource,info=await api.init(),checks=[];
+ const ck=(name,fn)=>{fn();checks.push({name,status:'PASS'});};
+ ck('Bridge initializes with expected source counts',()=>{assert.equal(info.ready,true);assert.equal(info.task1Sources,14);assert.equal(info.task2Sources,14);assert.equal(info.days,84);});
+ ck('Task 1 and Task 2 maps retain independent 84-day routes',()=>{assert.equal(api.getDay(1).day,1);assert.equal(api.getDay(84).day,84);assert(api.getDay(1).task1.scheduled);assert.equal(api.getDay(1).task2.scheduled,false);});
+ ck('Task 1 contains 48 scheduled days and 12 first attempts',()=>{assert.equal(data.days.filter(x=>x.task1.scheduled).length,48);assert.equal(data.source_counts.task1_first_attempts,12);});
+ ck('Task 2 contains 60 scheduled days and 10 timed Friday first attempts',()=>{assert.equal(data.days.filter(x=>x.task2.scheduled).length,60);assert.equal(data.source_counts.task2_friday_first_attempts,10);});
+ ck('Each publisher source has unique id and valid page locators',()=>{for(const key of ['task1_publisher_sources','task2_publisher_sources']){const ids=new Set();for(const s of data[key]){assert(s.id);assert(!ids.has(s.id));ids.add(s.id);assert(Number.isInteger(s.pdf_page)&&s.pdf_page>0);assert(Number.isInteger(s.printed_page)&&s.printed_page>0);assert.equal(s.content_included,false);assert(['visually_verified','prior_verified_registry'].includes(s.verification.status));}}});
+ ck('Four carried-forward Task 2 locators are not mislabelled newly inspected',()=>{assert.equal(data.source_counts.task2_visually_verified,10);assert.equal(data.source_counts.task2_carried_forward,4);assert.equal(data.task2_publisher_sources.filter(x=>x.verification.status==='prior_verified_registry').length,4);});
+ ck('Official Task 1, Task 2 and candidate benchmark references are complete',()=>{assert.deepEqual(data.official_task1_samples.map(x=>x.pdf_page),[3,4,5]);assert.deepEqual(data.official_task2_samples.map(x=>x.pdf_page),[6,7]);assert.equal(data.official_task2_candidate_benchmarks.length,2);});
+ ck('Copyright contract excludes prompts, visuals, essays and keys',()=>{for(const x of ['copyright_payload_included','prompt_text_included','prompt_images_included','candidate_essays_included','answer_keys_included'])assert.equal(data.verification[x],false);for(const key of ['task1_publisher_sources','task2_publisher_sources'])assert(data[key].every(x=>x.content_included===false));});
+ ck('Bridge API returns cloned data so consumers cannot mutate canonical map',()=>{const a=api.getData();a.days[0].task1.label='changed';assert.notEqual(api.getDay(1).task1.label,'changed');});
+ ck('Unknown ids and non-writing skill return null/empty safely',()=>{assert.equal(api.getSource('task1','missing'),null);assert.deepEqual(api.getSources('listening'),[]);});
+ ck('Scheduled day rows preserve exposure labels; learner-supplied tasks are not given invented page locators',()=>{for(const d of data.days){assert(d.task1&&d.task2);for(const t of ['task1','task2'])if(d[t].scheduled){assert(d[t].source_id);assert(d[t].exposure_status);if(d[t].use_type==='first_attempt'&&d[t].source_id&&!String(d[t].source_id).startsWith('LEARNER_'))assert(d[t].pdf_page>0);if(String(d[t].source_id||'').startsWith('LEARNER_')||d[t].source_id==='ADAPTIVE_WEAK_TREND'||d[t].source_id==='ADAPTIVE_WEAK_STRUCTURE'||d[t].source_id==='ADAPTIVE_RETEST_TREND'||d[t].source_id==='ADAPTIVE_RETEST_STRUCTURE')assert(['requires_learner_confirmation','learner_supplied_unverified','previously_seen_rewrite_only','previously_seen_mock_only','reused_or_review'].includes(d[t].exposure_status));}}});
+ ck('Sources refer to user-local PDFs and carry exact expected filenames',()=>{for(const key of ['task1_publisher_sources','task2_publisher_sources'])assert(data[key].every(x=>x.file_name&&x.source_type==='publisher_pdf'));});
+ ck('Task1 and Task2 are not collapsed into one shared task bank',()=>{assert(data.task1_publisher_sources.every(x=>x.task==='task1'));assert(data.task2_publisher_sources.every(x=>x.task==='task2'));});
+ const report={release:'85.0.0-writing-source-bridge',suite:'84-day Writing source crosswalk, publisher page locators, provenance and copyright contract',passed:checks.length,failed:0,total:checks.length,checks};
+ fs.writeFileSync(path.join(ROOT,'docs/STAGE85_SOURCE_BRIDGE_QA.json'),JSON.stringify(report,null,2)+'\n');
+ console.log(`Stage85 Writing Source Bridge QA: ${checks.length}/${checks.length} PASS`);
+})().catch(e=>{console.error(e);process.exit(1);});
