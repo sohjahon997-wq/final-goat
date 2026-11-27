@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "day": 22,
+  "plan": {
+    "day": 22,
+    "week": 4,
+    "day_in_week": 1,
+    "phase": "Poydevor va aniqlik",
+    "weekly_focus": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+    "theme": "Top of the morning",
+    "article": 22,
+    "additional_article": null,
+    "modules": {
+      "reading": {
+        "title": "Day 22 · Top of the morning",
+        "steps": "Assigned maqolani o‘qi; A · Word-list (12), B · Match the words (12), C · Complete the summary mashqlarini kitobdagi sahifalarda bajar; answer key bilan tekshir.",
+        "required_output": "Source PDF locator; paragraph/gist note; A/B/C mashq holati; answer-key bilan tekshirilgan real raw total; xatolar jurnali.",
+        "quality_focus": "Source comprehension, word meaning in context, matching accuracy, summary completion and evidence-based error repair.",
+        "source": "61 Articles for IELTS · source PDF only",
+        "source_ref": {
+          "source_id": "USER_61_ARTICLES",
+          "article_id": 22,
+          "article_pages": [
+            88,
+            89
+          ],
+          "word_list_page": 90,
+          "matching_page": 91,
+          "summary_page": 91,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        }
+      },
+      "writing": {
+        "title": "Task 1 · Line/Bar Chart analysis",
+        "primary_task": "task1",
+        "steps": "Grafik namunasini tahlil qilish: savol talabi, birliklar, asosiy tendensiya, raqamsiz overview, keyin guruhlangan Body 1–2. Cambridge 10 Test 3 bar-chart topshirig‘i; line-graph varianti uchun faqat IELTS rasmiy sample tasks sahifasidagi mavjud namuna tanlanadi.",
+        "required_output": "A source-referenced report/essay plan or draft, four separate criterion notes and one evidence-based repair.",
+        "quality_focus": "Task Achievement/Response, Coherence & Cohesion, Lexical Resource and Grammatical Range & Accuracy. Internal 0–10 quality score only.",
+        "action_steps": [
+          "Grafik namunasini tahlil qilish: savol talabi, birliklar, asosiy tendensiya, raqamsiz overview, keyin guruhlangan Body 1–2. Cambridge 10 Test 3 bar-chart topshirig‘i; line-graph varianti uchun faqat IELTS rasmiy sample tasks sahifasidagi mavjud namuna tanlanadi.",
+          "Open the exact source title/page shown in the Writing Source card; use your own permitted copy.",
+          "Check the official IELTS public descriptors; Task 2 carries twice the weight of Task 1.",
+          "Save the draft, criterion evidence and one concrete rewrite."
+        ],
+        "source_ref": {
+          "task1": {
+            "kind": "bar_chart",
+            "test": 3,
+            "printed_page": 77,
+            "pdf_page": 78,
+            "label": "UK graduates and postgraduates after college (bar charts)",
+            "status": "verified_visual",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.77; PDF page 78",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "requested_focus": "Line graph / bar chart; exact Cambridge 10 item is a bar chart, not a line graph."
+          },
+          "task2": null,
+          "mock_test": null,
+          "official_source_hub": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        }
+      },
+      "speaking": {
+        "title": "Part 2 · Cue cards",
+        "steps": "2 ta manbadan olingan Part 2 cue card; 1 daqiqa reja, 2 daqiqa nutq, recording/transcript va qayta gapirish.",
+        "required_output": "Source question reference, audio or raw transcript, replay/revision evidence and four-criterion self-review.",
+        "quality_focus": "Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation — only with audio/reviewer evidence.",
+        "source": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "action_steps": [
+          "2 ta manbadan olingan Part 2 cue card; 1 daqiqa reja, 2 daqiqa nutq, recording/transcript va qayta gapirish.",
+          "Savollarni faqat IELTS rasmiy sample yoki shaxsiy litsenziyali manbadan tanla; prompt matnini source field’ga kirit.",
+          "1 daqiqa rejalashtir (Part 2), recording qil, transcriptni xatolar bilan saqla.",
+          "Bitta aniq xatoni to‘g‘rila va qayta gapir; 4 mezon bo‘yicha dalilga tayangan self-review qil."
+        ]
+      },
+      "listening": {
+        "title": "Listening support · Track 22",
+        "steps": "Mavjud kunlik MP3 trekni bir marta diqqat bilan tingla. Javoblarni yoz, keyin transcript/dictation bilan xato nuqtasini aniqlab qayta tingla. Bu qisqa yordamchi mashq, to‘liq IELTS Listening mock emas.",
+        "required_output": "Bitta tinglash natijasi, bitta audio evidence qaydi va 0–10 ichki sifat bahosi.",
+        "quality_focus": "Main idea, detail, paraphrase, distractor, spelling/number accuracy.",
+        "source": "Bundled synthetic-voice practice MP3; not official IELTS audio."
+      }
+    },
+    "optional_task": "Review due SRS cards; add a new card only when its example is understood.",
+    "daily_completion_rule": "Har bir skillni faqat real bajarilgan ish, saqlangan dalil va 0–10 ichki sifat bahosi bilan yakunla. Vaqt to‘ldirish uchun keraksiz vazifa qo‘shilmaydi."
+  },
+  "core": {
+    "day": 22,
+    "week": 4,
+    "weekday": "Dushanba",
+    "theme": "learning and research",
+    "weekly_focus": "Cambridge IELTS 11 Test 1; first external/human calibration",
+    "reading": {
+      "title": "Source Reading · Day 22: Top of the morning",
+      "sourceOnly": true,
+      "sourceId": "USER_61_ARTICLES",
+      "sourceTitle": "61 Articles for IELTS",
+      "articleId": 22,
+      "pdfPage": 88,
+      "activityPages": {
+        "article_pages": [
+          88,
+          89
+        ],
+        "word_list_page": 90,
+        "match_words_page": 91,
+        "complete_summary_page": 91,
+        "answer_key_page": 253,
+        "page_indexing": "1-indexed physical PDF page"
+      },
+      "activityLabels": [
+        "Article reading",
+        "A · Word-list (12 source items)",
+        "B · Match the words (12 pairs)",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "note": "Legacy synthetic passage/question bank removed from active curriculum. Open your own lawful PDF copy and use the book’s A/B/C exercises."
+    },
+    "listening": {
+      "title": "In-App Listening · Day 22: Learning And Research · Public Briefing",
+      "format": "roundtable",
+      "script": "Host: This short interview explores a project connected with learning and research.\n\nGuest: I will explain the decision-making process and the observation that mattered most. Please note the difference between what was proposed initially and what was finally agreed.\n\nHost: That distinction will become clear as we review the timeline.\n\nThe guest, Nadia Karim, explained that the team used a student support office as its setting. The case title was “The New Zealand writer Margaret Mahy”, and the observation period lasted 5 weeks. The report gives these details so the listener can judge how far the result might reasonably be transferred.\n\nHost: Before the project began, the proposed arrangement was a short written report. Why was it important to record that first idea?\n\nGuest: Because the initial proposal and the eventual choice are not interchangeable. A listener who records only the first option may misunderstand what the team actually did.\n\nToday we are looking at learning and research, using the case titled The New Zealand writer Margaret Mahy.\n\nWe began with 38 volunteers and followed the work for 5 weeks.\n\nThe final decision was a practical checklist.\n\nGuest: We will meet on Monday at 13:15, then compare the notes with a second group.\n\nGuest: The clearest observation was that people remembered the main point but missed two supporting details.\n\nHost: How should listeners interpret the observation about learning and research?\n\nGuest: Carefully. The observation describes what happened in this group. It does not, by itself, show that one factor caused the result or that every other group would respond in the same way.\n\nFor the next stage, the team intends to compare the record with another group. The comparison should use a clearly described procedure, otherwise differences between the groups may be caused by the method rather than the issue being studied. The team will record any change to the procedure before drawing conclusions.\n\nHost: What should a second team do before comparing its own work with this case?\n\nGuest: It should keep the same definitions where possible, explain any differences in method and report who was included. If the procedure changes, the comparison needs to say so openly.\n\nHost: Is there anything else that a reader should be careful about when interpreting work on learning and research?\n\nGuest: Yes. A memorable example can be useful, but it is not a substitute for a wider evidence base. The next stage should test whether the pattern appears under different conditions, and the report should include results that do not fit the first expectation.\n\nBefore the recording ends, the host asks the audience to note the main sequence: the project began with a defined group, the plan was reviewed, a final arrangement was selected, and the team identified a follow-up. The next comparison may strengthen the evidence, but it has not yet taken place.",
+      "questions": [
+        {
+          "type": "Multiple choice",
+          "question": "In Day 22’s audio segment about learning and research, what issue do the host and guest primarily examine?",
+          "options": [
+            "A separate report on memory and brain that contains no discussion of a project decision.",
+            "A discussion of learning and research, including the project’s findings and the change made to its plan.",
+            "A personal biography connected with biology and systems, rather than a discussion of evidence.",
+            "A commercial announcement about a product for online education."
+          ],
+          "answer": 1,
+          "explanation": "The speakers discuss learning and research, report an observation and explain how their project plan changed.",
+          "evidence": "Today we are looking at learning and research, using the case titled The New Zealand writer Margaret Mahy.",
+          "difficulty": "foundation",
+          "cognitive_skill": "gist and purpose"
+        },
+        {
+          "type": "Form completion",
+          "question": "How many volunteers does the guest say took part in the Day 22 learning and research project?",
+          "options": [
+            "42",
+            "38",
+            "53",
+            "27"
+          ],
+          "answer": 1,
+          "explanation": "The guest states that 38 volunteers joined the project.",
+          "evidence": "We began with 38 volunteers and followed the work for 5 weeks.",
+          "difficulty": "foundation",
+          "cognitive_skill": "number recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Distractor / correction cue",
+          "question": "After reviewing the alternatives for Day 22’s learning and research project, which arrangement do the speakers finally confirm?",
+          "options": [
+            "a follow-up interview",
+            "a practical checklist",
+            "a second trial in another group",
+            "a shorter session with clearer instructions"
+          ],
+          "answer": 1,
+          "explanation": "The speaker corrects the original plan and confirms a practical checklist as the final arrangement.",
+          "evidence": "The final decision was a practical checklist.",
+          "difficulty": "foundation",
+          "cognitive_skill": "listening for correction and final decision"
+        },
+        {
+          "type": "Short answer",
+          "question": "When is the next meeting to review Day 22’s learning and research project scheduled?",
+          "options": [
+            "Thursday at 13:15",
+            "Monday at 13:15",
+            "Monday at 16:45",
+            "Wednesday at 11:45"
+          ],
+          "answer": 1,
+          "explanation": "The guest gives the appointment as Monday at 13:15.",
+          "evidence": "Guest: We will meet on Monday at 13:15, then compare the notes with a second group.",
+          "difficulty": "foundation",
+          "cognitive_skill": "specific detail recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Inference / speaker purpose",
+          "question": "Which specific finding does the guest emphasise about the Day 22 learning and research project?",
+          "options": [
+            "participants completed more tasks when the instructions were visible",
+            "people remembered the main point but missed two supporting details",
+            "the results differed according to prior experience",
+            "a small change improved the clarity of the final explanation"
+          ],
+          "answer": 1,
+          "explanation": "The actual observation was that people remembered the main point but missed two supporting details.",
+          "evidence": "Guest: The clearest observation was that people remembered the main point but missed two supporting details.",
+          "difficulty": "foundation",
+          "cognitive_skill": "inference grounded in stated observation"
+        }
+      ],
+      "dictation_chunk": "The final decision was a practical checklist. The clearest observation was that people remembered the main point but missed two supporting details.",
+      "facts": {
+        "participants": 38,
+        "duration": "5 weeks",
+        "final_plan": "a practical checklist",
+        "follow_up_day": "Monday",
+        "meeting_time": "13:15",
+        "observation": "people remembered the main point but missed two supporting details"
+      },
+      "source_note": "Original IELTS Boost practice script with bundled MP3 playback. Synthetic computer-generated voice; not an official IELTS, Cambridge or British Council recording.",
+      "content_status": "original_script_mp3_available_synthetic_voice_not_official_exam_audio",
+      "audio_format": "MP3 mono 22050 Hz 40 kbps",
+      "audio_asset": "./audio/listening-day-22.mp3",
+      "audio_duration_seconds": 56.63,
+      "audio_provenance": "Original IELTS Boost transcript-to-speech synthetic practice; British English; male and female voices in every dialogue; not official IELTS audio.",
+      "audio_engine": "eSpeak 1.48.15 local offline TTS",
+      "audio_gender_profiles": {
+        "Host": "female",
+        "Guest": "male"
+      },
+      "audio_transcript_sha256": "01239a1238a1ad2a55c5c20ac550f6c98625e0b15bada85920c240cc0692b87a",
+      "audio_sha256": "09c4831b4eef4a66356d7ba9f47131fc76b6384049589c1db22e2cb29c320b1e"
+    },
+    "writing": {
+      "task1_prompt": "The table presents fictional results for four locations connected with learning and research. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "task1_type": "table",
+      "task2_prompt": "How can communities balance economic considerations with social and environmental concerns related to learning and research?",
+      "task2_target_words": 250,
+      "task1_target_words": 150,
+      "criteria": [
+        "Task Achievement / Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ],
+      "advice": "Javobni savolning barcha qismlariga mosla; pozitsiyani aniq bildir; har bir asosiy fikrni sabab, dalil yoki misol bilan rivojlantir; to‘rtta rasmiy Writing mezoni bo‘yicha qayta tekshir."
+    },
+    "speaking": {
+      "part1": [],
+      "part2": "",
+      "part3": [],
+      "daily_chunk": "A more balanced view recognises the immediate benefit while considering the longer-term trade-off. In this case, that distinction is especially relevant to learning and research.",
+      "follow_up_rule": "Javob tuzilishi: aniq fikr → sabab → konkret misol → natija yoki cheklov. Savolga javob ber; yodlangan iborani majburan tiqishtirma.",
+      "source_only": true,
+      "source_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf"
+    },
+    "stage64_source_assignment": {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "day_in_week": 1,
+      "phase": "Poydevor va aniqlik",
+      "phase_en": "Foundation & accuracy",
+      "phase_target": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+      "theme": "Top of the morning",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 22,
+        "title": "Top of the morning",
+        "printed_page": 87,
+        "expected_word_count": 640,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 29,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Article + T/F/NG + Matching Headings",
+        "method": "Maqolani avval gist, keyin paragraf vazifasi uchun o‘qi; 1 gaplik paragraph summary yoz. T/F/NG javobida 2–3 paraphrase taxmini va matndagi aniq dalilni qayd et.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 2 · Cue cards",
+        "method": "2 ta manbadan olingan Part 2 cue card; 1 daqiqa reja, 2 daqiqa nutq, recording/transcript va qayta gapirish.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task1",
+        "task1": {
+          "kind": "bar_chart",
+          "test": 3,
+          "printed_page": 77,
+          "pdf_page": 78,
+          "label": "UK graduates and postgraduates after college (bar charts)",
+          "status": "verified_visual",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.77; PDF page 78",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "requested_focus": "Line graph / bar chart; exact Cambridge 10 item is a bar chart, not a line graph."
+        },
+        "task2": null,
+        "day_method": "Grafik namunasini tahlil qilish: savol talabi, birliklar, asosiy tendensiya, raqamsiz overview, keyin guruhlangan Body 1–2. Cambridge 10 Test 3 bar-chart topshirig‘i; line-graph varianti uchun faqat IELTS rasmiy sample tasks sahifasidagi mavjud namuna tanlanadi."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-22.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  },
+  "resources": {
+    "day": 22,
+    "week": 4,
+    "weekday": "Dushanba",
+    "phase": "Checkpoint 1",
+    "theme": "learning and research",
+    "weekly_focus": "Cambridge IELTS 11 Test 1; first external/human calibration",
+    "resources": {
+      "reading": {
+        "in_app_article_id": 22,
+        "supplemental_topic_search": "https://www.theguardian.com/science",
+        "official_ielts": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "ted_ed_topic": "https://ed.ted.com/lessons",
+        "publisher_searches": [
+          {
+            "provider": "The Guardian Science",
+            "url": "https://www.theguardian.com/science",
+            "purpose": "Optional expert journalism; verify the specific article, author and date."
+          },
+          {
+            "provider": "National Geographic Science",
+            "url": "https://www.nationalgeographic.com/science",
+            "purpose": "Optional science and environment reading; verify the exact article and level."
+          },
+          {
+            "provider": "The Conversation",
+            "url": "https://theconversation.com/global",
+            "purpose": "Optional university-authored explainers; verify author, article and publication date."
+          }
+        ],
+        "daily_reading_output": [
+          "Read original passage once for gist",
+          "Mark evidence for each answer",
+          "Highlight 5 useful words/chunks",
+          "Write a one-sentence summary without copying"
+        ],
+        "note": "Day-specific original practice passage; the 61 Articles collection is a separate optional library.",
+        "stage64_reference": {
+          "type": "in_app_article",
+          "source_id": "USER_61_ARTICLES",
+          "source_title": "61 Articles for IELTS",
+          "article_id": 22,
+          "title": "Top of the morning",
+          "printed_page": 87,
+          "expected_word_count": 640,
+          "vocabulary_items": 12,
+          "exercises": [
+            "Article reading",
+            "Contextual word list",
+            "Match the words",
+            "Complete the summary",
+            "Answer key"
+          ],
+          "spaced_review_day": 29,
+          "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+          "weekly_task_title": "Article + T/F/NG + Matching Headings",
+          "method": "Maqolani avval gist, keyin paragraf vazifasi uchun o‘qi; 1 gaplik paragraph summary yoz. T/F/NG javobida 2–3 paraphrase taxmini va matndagi aniq dalilni qayd et.",
+          "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+        }
+      },
+      "listening": {
+        "ted_ed_video_search": "https://ed.ted.com/lessons",
+        "ted_talk_search": "https://www.ted.com/talks",
+        "transcript_help": "https://help.ted.com/hc/en-us/articles/360018572954-How-do-I-find-transcripts-for-TED-and-TEDx-talks",
+        "verification_status": "topic_search_link_not_an_individual_video_endorsement",
+        "ted_ed_topic": "https://www.ted.com/podcasts/ted-talks-daily",
+        "resource_selection_rule": "Choose a short, understandable source related to this day theme; prefer human-reviewed transcript; record exact URL and source date.",
+        "transcript_url": "",
+        "in_app_script_id": 22,
+        "primary_mode": "Bundled in-app MP3 from the original daily IELTS Boost script; transcript, comprehension questions and dictation are in the app. Synthetic computer-generated voice; not official IELTS audio.",
+        "optional_podcast_sources": [
+          {
+            "provider": "British Council LearnEnglish Podcasts",
+            "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts",
+            "note": "Optional A2/B1 podcast warm-up with transcript and interactive exercises; core daily practice remains inside IELTS Boost."
+          },
+          {
+            "provider": "British Council Audio Zone",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-zone",
+            "note": "Optional B2/C1 natural audio with transcript and interactive exercises."
+          },
+          {
+            "provider": "TED Talks Daily",
+            "url": "https://www.ted.com/podcasts/ted-talks-daily",
+            "note": "Optional expert-talk podcast for topic extension; use the individual talk page for a transcript where available."
+          }
+        ],
+        "internal_audio_note": "Bundled MP3 is an original scripted practice recording generated with computer speech. It is real playable audio but not a human-recorded official IELTS test recording.",
+        "external_share_target": "5_percent_optional",
+        "audio_asset": "./audio/listening-day-22.mp3",
+        "stage64_role": "supporting_short_track_only_not_full_mock"
+      },
+      "writing": {
+        "task1": {
+          "type": "table",
+          "title": "Learning And Research: results across four locations",
+          "labels": [
+            "Group A",
+            "Group B",
+            "Group C",
+            "Group D"
+          ],
+          "values": [
+            96,
+            25,
+            36,
+            64
+          ],
+          "unit": "units recorded (fictional practice data)",
+          "prompt": "The table presents fictional results for four locations connected with learning and research. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "analysis_steps": [
+            "Scan rows and identify extremes",
+            "Compare locations with similar results",
+            "Group values logically",
+            "Avoid repeating every table cell",
+            "Check the unit in every comparison"
+          ],
+          "data_note": "Original IELTS Boost practice dataset. All values and locations are illustrative/fictional, created for graph-description practice; they are not published statistics and must not be cited as real-world evidence.",
+          "x_axis_label": "Comparison group",
+          "y_axis_label": "units recorded (fictional practice data)",
+          "source_type": "original_practice_dataset",
+          "display_units": "units recorded (fictional practice data)",
+          "visual_checklist": [
+            "Read the exact title and identify what is being measured.",
+            "Check every date, category, unit and legend before writing.",
+            "Select the most important pattern; do not describe every figure.",
+            "Write an overview that reports the main picture without explanation or opinion.",
+            "Check that every number in the report matches the visual."
+          ],
+          "series": [
+            {
+              "name": "Group A",
+              "values": [
+                96.0,
+                25.0,
+                36.0,
+                64.0
+              ]
+            },
+            {
+              "name": "Comparison column",
+              "values": [
+                109.4,
+                23.8,
+                40.2,
+                49.9
+              ]
+            }
+          ],
+          "comparison_note": "Two-series comparison; original fictional practice data. Both series share the stated unit and categories."
+        },
+        "task2_prompt": "Some people think individuals can make the greatest improvements in learning and research, while others believe organisations have more responsibility. Discuss both views and give your opinion.",
+        "official_criteria": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring/resources-for-setting-your-ielts-scores",
+        "official_writing_resources": "https://ielts.org/take-a-test/preparation-resources",
+        "official_task_samples": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "official_writing_criteria": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+        "task1_analysis_protocol": [
+          "Identify chart/process/map type",
+          "Read title, units, dates and categories",
+          "Find overall trend or process stages",
+          "Select 2–3 key features for body paragraphs",
+          "Compare figures or sequence stages accurately",
+          "Write an overview without unsupported explanation"
+        ],
+        "task2_quality_gate": [
+          "Answer every part of the prompt",
+          "Make position clear in introduction and conclusion",
+          "Develop each main idea with reason and example",
+          "Use precise topic vocabulary, not memorised phrases",
+          "Check paragraph logic and sentence accuracy"
+        ],
+        "stage27": {
+          "week": 4,
+          "day": 22,
+          "task1_data_status": "original fictional practice dataset",
+          "task2_status": "original IELTS-style prompt",
+          "source_use": "Weekly research sources are for idea generation and evidence literacy, not copied IELTS prompts.",
+          "source_pack_week": 4,
+          "source_pack_title": "Urban development and public services"
+        },
+        "task2_type": "Discuss both views + opinion",
+        "task2_requirements": [
+          "Explain the first view fairly.",
+          "Explain the opposing view fairly.",
+          "State and support your own position."
+        ],
+        "stage64_source": {
+          "active_task": "task1",
+          "task1": {
+            "kind": "bar_chart",
+            "test": 3,
+            "printed_page": 77,
+            "pdf_page": 78,
+            "label": "UK graduates and postgraduates after college (bar charts)",
+            "status": "verified_visual",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.77; PDF page 78",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "requested_focus": "Line graph / bar chart; exact Cambridge 10 item is a bar chart, not a line graph."
+          },
+          "task2": null,
+          "day_method": "Grafik namunasini tahlil qilish: savol talabi, birliklar, asosiy tendensiya, raqamsiz overview, keyin guruhlangan Body 1–2. Cambridge 10 Test 3 bar-chart topshirig‘i; line-graph varianti uchun faqat IELTS rasmiy sample tasks sahifasidagi mavjud namuna tanlanadi."
+        },
+        "primary_prompt_policy": "SOURCE_REFERENCE_ONLY; do not display original fictional Stage 27 prompt/visual as the primary task."
+      },
+      "speaking": {
+        "source_only": true,
+        "official_speaking_sample_tasks": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_speaking_format": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_upload_status": "not_uploaded"
+      }
+    },
+    "task_completion": {
+      "reading": false,
+      "writing": false,
+      "speaking": false,
+      "listening": false
+    },
+    "daily_advice": "Dalilni ko‘rsat: Reading/Listening javobini matn yoki transcript bilan asosla; Writing/Speaking ishini rasmiy 4 mezon bilan tekshir. Bir xatoni tuzatmasdan yangi mockga o‘tma.",
+    "source_check_policy": {
+      "official_exam_format": "IELTS.org",
+      "practice": "British Council / Cambridge English",
+      "topic_input": "The Conversation / TED-Ed / TED / National Geographic Education",
+      "verify_individual_item": "Check exact publisher page, date, transcript availability and level before using."
+    },
+    "stage64_source_assignment": {
+      "day": 22,
+      "week": 4,
+      "weekday": "Dushanba",
+      "day_in_week": 1,
+      "phase": "Poydevor va aniqlik",
+      "phase_en": "Foundation & accuracy",
+      "phase_target": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+      "theme": "Top of the morning",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 22,
+        "title": "Top of the morning",
+        "printed_page": 87,
+        "expected_word_count": 640,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 29,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Article + T/F/NG + Matching Headings",
+        "method": "Maqolani avval gist, keyin paragraf vazifasi uchun o‘qi; 1 gaplik paragraph summary yoz. T/F/NG javobida 2–3 paraphrase taxmini va matndagi aniq dalilni qayd et.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 2 · Cue cards",
+        "method": "2 ta manbadan olingan Part 2 cue card; 1 daqiqa reja, 2 daqiqa nutq, recording/transcript va qayta gapirish.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task1",
+        "task1": {
+          "kind": "bar_chart",
+          "test": 3,
+          "printed_page": 77,
+          "pdf_page": 78,
+          "label": "UK graduates and postgraduates after college (bar charts)",
+          "status": "verified_visual",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.77; PDF page 78",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "requested_focus": "Line graph / bar chart; exact Cambridge 10 item is a bar chart, not a line graph."
+        },
+        "task2": null,
+        "day_method": "Grafik namunasini tahlil qilish: savol talabi, birliklar, asosiy tendensiya, raqamsiz overview, keyin guruhlangan Body 1–2. Cambridge 10 Test 3 bar-chart topshirig‘i; line-graph varianti uchun faqat IELTS rasmiy sample tasks sahifasidagi mavjud namuna tanlanadi."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-22.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  }
+}

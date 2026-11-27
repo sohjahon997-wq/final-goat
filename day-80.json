@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "day": 80,
+  "plan": {
+    "day": 80,
+    "week": 12,
+    "day_in_week": 3,
+    "phase": "Imtihon rejimi va barqarorlik",
+    "weekly_focus": "Ko‘rilmagan yoki oldin ko‘rilgan deb belgilangan materialda qat’iy mock; natijani barqaror tekshirish.",
+    "theme": "Decoding the lost scripts of the ancient world",
+    "article": null,
+    "additional_article": "Decoding the lost scripts of the ancient world",
+    "modules": {
+      "reading": {
+        "title": "Day 80 · Decoding the lost scripts of the ancient world",
+        "steps": "Belgilangan National Geographic PDF sahifalarini o‘qi; gist, paragraph map, dalil lokatorlari va shaxsiy vocabulary qayd et.",
+        "required_output": "PDF page range; one-sentence gist; paragraph function map; three evidence notes with page locators; five personal vocabulary notes.",
+        "quality_focus": "Main idea, paragraph function, evidence traceability, synthesis and vocabulary-in-context. No publisher answer key is available.",
+        "source": "National Geographic UK · January 2026 · source pages only",
+        "source_ref": {
+          "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+          "pdf_pages": [
+            104,
+            107
+          ],
+          "page_label": "PDF 104–107",
+          "content_status": "locator_and_learner_created_notes_only"
+        }
+      },
+      "writing": {
+        "title": "Task 1 · Table/Process/Map",
+        "primary_task": "task1",
+        "steps": "Faqat IELTS rasmiy sample tasks sahifasida mavjud Map/Plan namunasini tanla; joylashuv, qo‘shilgan/olib tashlangan/ko‘chirilgan elementlarni dalil bilan taqqosla.",
+        "required_output": "A source-referenced report/essay plan or draft, four separate criterion notes and one evidence-based repair.",
+        "quality_focus": "Task Achievement/Response, Coherence & Cohesion, Lexical Resource and Grammatical Range & Accuracy. Internal 0–10 quality score only.",
+        "action_steps": [
+          "Faqat IELTS rasmiy sample tasks sahifasida mavjud Map/Plan namunasini tanla; joylashuv, qo‘shilgan/olib tashlangan/ko‘chirilgan elementlarni dalil bilan taqqosla.",
+          "Open the exact source title/page shown in the Writing Source card; use your own permitted copy.",
+          "Check the official IELTS public descriptors; Task 2 carries twice the weight of Task 1.",
+          "Save the draft, criterion evidence and one concrete rewrite."
+        ],
+        "source_ref": {
+          "task1": {
+            "kind": "map_official_source_hub",
+            "test": null,
+            "printed_page": null,
+            "pdf_page": null,
+            "label": "Map / plan task — official sample task directory; no verified map item in Cambridge IELTS 10 upload",
+            "status": "official_source_hub_only",
+            "source": "IELTS.org",
+            "source_id": "IELTS_OFFICIAL_SAMPLE_TASKS",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "printed_page_note": "Official IELTS sample task page; exact map item must be selected there",
+            "requested_focus": "Map / plan"
+          },
+          "task2": null,
+          "mock_test": null,
+          "official_source_hub": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        }
+      },
+      "speaking": {
+        "title": "Part 1 + Part 2",
+        "steps": "10 ta Part 1 savoli va 1 ta Part 2 kartochkasi — faqat manbadan; recording, transcript va tuzatib qayta gapirish.",
+        "required_output": "Source question reference, audio or raw transcript, replay/revision evidence and four-criterion self-review.",
+        "quality_focus": "Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation — only with audio/reviewer evidence.",
+        "source": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "action_steps": [
+          "10 ta Part 1 savoli va 1 ta Part 2 kartochkasi — faqat manbadan; recording, transcript va tuzatib qayta gapirish.",
+          "Savollarni faqat IELTS rasmiy sample yoki shaxsiy litsenziyali manbadan tanla; prompt matnini source field’ga kirit.",
+          "1 daqiqa rejalashtir (Part 2), recording qil, transcriptni xatolar bilan saqla.",
+          "Bitta aniq xatoni to‘g‘rila va qayta gapir; 4 mezon bo‘yicha dalilga tayangan self-review qil."
+        ]
+      },
+      "listening": {
+        "title": "Listening support · Track 80",
+        "steps": "Mavjud kunlik MP3 trekni bir marta diqqat bilan tingla. Javoblarni yoz, keyin transcript/dictation bilan xato nuqtasini aniqlab qayta tingla. Bu qisqa yordamchi mashq, to‘liq IELTS Listening mock emas.",
+        "required_output": "Bitta tinglash natijasi, bitta audio evidence qaydi va 0–10 ichki sifat bahosi.",
+        "quality_focus": "Main idea, detail, paraphrase, distractor, spelling/number accuracy.",
+        "source": "Bundled synthetic-voice practice MP3; not official IELTS audio."
+      }
+    },
+    "optional_task": "Optional Reading extension: summarise one paragraph in three sentences.",
+    "daily_completion_rule": "Har bir skillni faqat real bajarilgan ish, saqlangan dalil va 0–10 ichki sifat bahosi bilan yakunla. Vaqt to‘ldirish uchun keraksiz vazifa qo‘shilmaydi."
+  },
+  "core": {
+    "day": 80,
+    "week": 12,
+    "weekday": "Chorshanba",
+    "theme": "business and sustainability",
+    "weekly_focus": "Health, genetics, sustainability, ecology, energy; Cambridge Test 4",
+    "reading": {
+      "title": "Source Reading · Day 80: Decoding the lost scripts of the ancient world",
+      "sourceOnly": true,
+      "sourceId": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+      "sourceTitle": "National Geographic UK · January 2026",
+      "pdfPages": [
+        104,
+        107
+      ],
+      "pageLabel": "PDF 104–107",
+      "note": "No generated comprehension passage/questions and no publisher answer key. Read the assigned magazine pages and save your own evidence notes."
+    },
+    "listening": {
+      "title": "In-App Listening · Day 80: Business And Sustainability · Panel Exchange",
+      "format": "researcher_reflection",
+      "script": "Host: In this report, we follow a small team working on business and sustainability.\n\nGuest: The team kept a record of its decisions, the sample and the observations. That allowed a later reviewer to understand what changed and what remained uncertain.\n\nHost: Could you take us through the sequence?\n\nIn introducing the case, the host identifies “ESG should be boiled down to one simple measure: emissions”. The guest, Dr Maya Chen, worked with the project at a university study group. Its recorded period was 4 weeks, which gives the team a limited but usable basis for reviewing the sequence.\n\nHost: The initial proposal was a formal weekly meeting. Does that mean the project followed it exactly?\n\nGuest: No. The review process matters. The record needs to distinguish the first proposal from the arrangement confirmed after the team considered the practical details.\n\nToday we are looking at business and sustainability, using the case titled ESG should be boiled down to one simple measure: emissions.\n\nWe began with 47 volunteers and followed the work for 4 weeks.\n\nThe final decision was a shorter session with clearer instructions.\n\nGuest: We will meet on Tuesday at 13:15, then compare the notes with a second group.\n\nGuest: The clearest observation was that participants completed more tasks when the instructions were visible.\n\nHost: How should listeners interpret the observation about business and sustainability?\n\nGuest: Carefully. The observation describes what happened in this group. It does not, by itself, show that one factor caused the result or that every other group would respond in the same way.\n\nFor the next stage, the team intends to compare the record with another group. The comparison should use a clearly described procedure, otherwise differences between the groups may be caused by the method rather than the issue being studied. The team will record any change to the procedure before drawing conclusions.\n\nHost: What should a second team do before comparing its own work with this case?\n\nGuest: It should keep the same definitions where possible, explain any differences in method and report who was included. If the procedure changes, the comparison needs to say so openly.\n\nHost: Is there anything else that a reader should be careful about when interpreting work on business and sustainability?\n\nGuest: Yes. A memorable example can be useful, but it is not a substitute for a wider evidence base. The next stage should test whether the pattern appears under different conditions, and the report should include results that do not fit the first expectation.\n\nThe speakers agree that transparent reporting is more valuable than an overconfident headline. The team will keep the original record, describe any new procedure and explain what can reasonably be concluded. That is the standard they intend to use when the next group is reviewed.",
+      "questions": [
+        {
+          "type": "Multiple choice",
+          "question": "In Day 80’s audio segment about business and sustainability, what issue do the host and guest primarily examine?",
+          "options": [
+            "A separate report on attention economy that contains no discussion of a project decision.",
+            "A personal biography connected with nutrition and sleep, rather than a discussion of evidence.",
+            "A commercial announcement about a product for thinking and focus.",
+            "A discussion of business and sustainability, including the project’s findings and the change made to its plan."
+          ],
+          "answer": 3,
+          "explanation": "The speakers discuss business and sustainability, report an observation and explain how their project plan changed.",
+          "evidence": "Today we are looking at business and sustainability, using the case titled ESG should be boiled down to one simple measure: emissions.",
+          "difficulty": "advanced",
+          "cognitive_skill": "gist and purpose"
+        },
+        {
+          "type": "Table completion",
+          "question": "How many volunteers does the guest say took part in the Day 80 business and sustainability project?",
+          "options": [
+            "24",
+            "35",
+            "46",
+            "47"
+          ],
+          "answer": 3,
+          "explanation": "The guest states that 47 volunteers joined the project.",
+          "evidence": "We began with 47 volunteers and followed the work for 4 weeks.",
+          "difficulty": "advanced",
+          "cognitive_skill": "number recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Distractor / correction cue",
+          "question": "After reviewing the alternatives for Day 80’s business and sustainability project, which arrangement do the speakers finally confirm?",
+          "options": [
+            "a second trial in another group",
+            "a shared digital record",
+            "a practical checklist",
+            "a shorter session with clearer instructions"
+          ],
+          "answer": 3,
+          "explanation": "The speaker corrects the original plan and confirms a shorter session with clearer instructions as the final arrangement.",
+          "evidence": "The final decision was a shorter session with clearer instructions.",
+          "difficulty": "advanced",
+          "cognitive_skill": "listening for correction and final decision"
+        },
+        {
+          "type": "Sentence completion",
+          "question": "When is the next meeting to review Day 80’s business and sustainability project scheduled?",
+          "options": [
+            "Tuesday at 09:15",
+            "Thursday at 13:15",
+            "Monday at 16:45",
+            "Tuesday at 13:15"
+          ],
+          "answer": 3,
+          "explanation": "The guest gives the appointment as Tuesday at 13:15.",
+          "evidence": "Guest: We will meet on Tuesday at 13:15, then compare the notes with a second group.",
+          "difficulty": "advanced",
+          "cognitive_skill": "specific detail recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Inference / speaker purpose",
+          "question": "Which specific finding does the guest emphasise about the Day 80 business and sustainability project?",
+          "options": [
+            "people remembered the main point but missed two supporting details",
+            "a small change improved the clarity of the final explanation",
+            "the group needed more time than expected to compare the options",
+            "participants completed more tasks when the instructions were visible"
+          ],
+          "answer": 3,
+          "explanation": "The actual observation was that participants completed more tasks when the instructions were visible.",
+          "evidence": "Guest: The clearest observation was that participants completed more tasks when the instructions were visible.",
+          "difficulty": "advanced",
+          "cognitive_skill": "inference grounded in stated observation"
+        }
+      ],
+      "dictation_chunk": "The final decision was a shorter session with clearer instructions. The clearest observation was that participants completed more tasks when the instructions were visible.",
+      "facts": {
+        "participants": 47,
+        "duration": "4 weeks",
+        "final_plan": "a shorter session with clearer instructions",
+        "follow_up_day": "Tuesday",
+        "meeting_time": "13:15",
+        "observation": "participants completed more tasks when the instructions were visible"
+      },
+      "source_note": "Original IELTS Boost practice script with bundled MP3 playback. Synthetic computer-generated voice; not an official IELTS, Cambridge or British Council recording.",
+      "content_status": "original_script_mp3_available_synthetic_voice_not_official_exam_audio",
+      "audio_format": "MP3 mono 22050 Hz 40 kbps",
+      "audio_asset": "./audio/listening-day-80.mp3",
+      "audio_duration_seconds": 180.66,
+      "audio_provenance": "Original IELTS Boost transcript-to-speech synthetic practice; British English; male and female voices in every dialogue; not official IELTS audio.",
+      "audio_engine": "eSpeak 1.48.15 local offline TTS",
+      "audio_gender_profiles": {
+        "Host": "female",
+        "Guest": "male"
+      },
+      "audio_transcript_sha256": "b630e179d923ee1618ce97a07673ba7d40134188fefc4dc5313aaaf7ba4316da",
+      "audio_sha256": "2de4d0b4163bcb7fbb25bda8553581fc8d5b1db71a6243ec050c5150ffeb17d7"
+    },
+    "writing": {
+      "task1_prompt": "The bar chart compares four stages in a fictional programme related to business and sustainability. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "task1_type": "bar_chart",
+      "task2_prompt": "Should governments give priority to immediate needs or long-term planning when dealing with business and sustainability? Discuss both sides and give your view.",
+      "task2_target_words": 250,
+      "task1_target_words": 150,
+      "criteria": [
+        "Task Achievement / Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ],
+      "advice": "Javobni savolning barcha qismlariga mosla; pozitsiyani aniq bildir; har bir asosiy fikrni sabab, dalil yoki misol bilan rivojlantir; to‘rtta rasmiy Writing mezoni bo‘yicha qayta tekshir."
+    },
+    "speaking": {
+      "part1": [],
+      "part2": "",
+      "part3": [],
+      "daily_chunk": "The evidence may point in one direction, but the conclusion should remain proportionate to what was actually observed. In this case, that distinction is especially relevant to business and sustainability.",
+      "follow_up_rule": "Javob tuzilishi: aniq fikr → sabab → konkret misol → natija yoki cheklov. Savolga javob ber; yodlangan iborani majburan tiqishtirma.",
+      "source_only": true,
+      "source_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf"
+    },
+    "stage64_source_assignment": {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "day_in_week": 3,
+      "phase": "Imtihon rejimi va barqarorlik",
+      "phase_en": "Exam mode & consistency",
+      "phase_target": "Ko‘rilmagan yoki oldin ko‘rilgan deb belgilangan materialda qat’iy mock; natijani barqaror tekshirish.",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading": {
+        "type": "user_pdf_page_reference",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          104,
+          107
+        ],
+        "page_label": "104-107",
+        "focus": "Undeciphered scripts and research context",
+        "publisher_glossary": false,
+        "vocabulary_rule": "Pick 5–8 useful words/chunks from these exact pages; verify them in a learner dictionary. No publisher glossary is claimed.",
+        "weekly_task_title": "Article + Completion",
+        "method": "Maqolani o‘qi; Matching va Summary mashqlarini bajar. Completion mashqida so‘z turkumini oldindan taxmin qil, word limit va word formni tekshir.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 1 + Part 2",
+        "method": "10 ta Part 1 savoli va 1 ta Part 2 kartochkasi — faqat manbadan; recording, transcript va tuzatib qayta gapirish.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task1",
+        "task1": {
+          "kind": "map_official_source_hub",
+          "test": null,
+          "printed_page": null,
+          "pdf_page": null,
+          "label": "Map / plan task — official sample task directory; no verified map item in Cambridge IELTS 10 upload",
+          "status": "official_source_hub_only",
+          "source": "IELTS.org",
+          "source_id": "IELTS_OFFICIAL_SAMPLE_TASKS",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "printed_page_note": "Official IELTS sample task page; exact map item must be selected there",
+          "requested_focus": "Map / plan"
+        },
+        "task2": null,
+        "day_method": "Faqat IELTS rasmiy sample tasks sahifasida mavjud Map/Plan namunasini tanla; joylashuv, qo‘shilgan/olib tashlangan/ko‘chirilgan elementlarni dalil bilan taqqosla."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-80.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  },
+  "resources": {
+    "day": 80,
+    "week": 12,
+    "weekday": "Chorshanba",
+    "phase": "Final consolidation",
+    "theme": "business and sustainability",
+    "weekly_focus": "Health, genetics, sustainability, ecology, energy; Cambridge Test 4",
+    "resources": {
+      "reading": {
+        "in_app_article_id": null,
+        "supplemental_topic_search": "https://www.theguardian.com/science",
+        "official_ielts": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "ted_ed_topic": "https://ed.ted.com/lessons",
+        "publisher_searches": [
+          {
+            "provider": "The Guardian Science",
+            "url": "https://www.theguardian.com/science",
+            "purpose": "Optional expert journalism; verify the specific article, author and date."
+          },
+          {
+            "provider": "National Geographic Science",
+            "url": "https://www.nationalgeographic.com/science",
+            "purpose": "Optional science and environment reading; verify the exact article and level."
+          },
+          {
+            "provider": "The Conversation",
+            "url": "https://theconversation.com/global",
+            "purpose": "Optional university-authored explainers; verify author, article and publication date."
+          }
+        ],
+        "daily_reading_output": [
+          "Read original passage once for gist",
+          "Mark evidence for each answer",
+          "Highlight 5 useful words/chunks",
+          "Write a one-sentence summary without copying"
+        ],
+        "note": "Day-specific original practice passage; the 61 Articles collection is a separate optional library.",
+        "stage64_reference": {
+          "type": "user_pdf_page_reference",
+          "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+          "source_title": "National Geographic UK · January 2026",
+          "title": "Decoding the lost scripts of the ancient world",
+          "pdf_pages": [
+            104,
+            107
+          ],
+          "page_label": "104-107",
+          "focus": "Undeciphered scripts and research context",
+          "publisher_glossary": false,
+          "vocabulary_rule": "Pick 5–8 useful words/chunks from these exact pages; verify them in a learner dictionary. No publisher glossary is claimed.",
+          "weekly_task_title": "Article + Completion",
+          "method": "Maqolani o‘qi; Matching va Summary mashqlarini bajar. Completion mashqida so‘z turkumini oldindan taxmin qil, word limit va word formni tekshir.",
+          "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+        }
+      },
+      "listening": {
+        "ted_ed_video_search": "https://ed.ted.com/lessons",
+        "ted_talk_search": "https://www.ted.com/talks",
+        "transcript_help": "https://help.ted.com/hc/en-us/articles/360018572954-How-do-I-find-transcripts-for-TED-and-TEDx-talks",
+        "verification_status": "topic_search_link_not_an_individual_video_endorsement",
+        "ted_ed_topic": "https://www.ted.com/podcasts/ted-talks-daily",
+        "resource_selection_rule": "Choose a short, understandable source related to this day theme; prefer human-reviewed transcript; record exact URL and source date.",
+        "transcript_url": "",
+        "in_app_script_id": 80,
+        "primary_mode": "Bundled in-app MP3 from the original daily IELTS Boost script; transcript, comprehension questions and dictation are in the app. Synthetic computer-generated voice; not official IELTS audio.",
+        "optional_podcast_sources": [
+          {
+            "provider": "British Council LearnEnglish Podcasts",
+            "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts",
+            "note": "Optional A2/B1 podcast warm-up with transcript and interactive exercises; core daily practice remains inside IELTS Boost."
+          },
+          {
+            "provider": "British Council Audio Zone",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-zone",
+            "note": "Optional B2/C1 natural audio with transcript and interactive exercises."
+          },
+          {
+            "provider": "TED Talks Daily",
+            "url": "https://www.ted.com/podcasts/ted-talks-daily",
+            "note": "Optional expert-talk podcast for topic extension; use the individual talk page for a transcript where available."
+          }
+        ],
+        "internal_audio_note": "Bundled MP3 is an original scripted practice recording generated with computer speech. It is real playable audio but not a human-recorded official IELTS test recording.",
+        "external_share_target": "5_percent_optional",
+        "audio_asset": "./audio/listening-day-80.mp3",
+        "stage64_role": "supporting_short_track_only_not_full_mock"
+      },
+      "writing": {
+        "task1": {
+          "type": "bar_chart",
+          "title": "Business And Sustainability: comparison across four programme stages",
+          "labels": [
+            "Initial stage",
+            "After adjustment",
+            "Follow-up",
+            "Final review"
+          ],
+          "values": [
+            95,
+            58,
+            88,
+            49
+          ],
+          "unit": "reported cases (fictional practice data)",
+          "prompt": "The bar chart compares four stages in a fictional programme related to business and sustainability. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "analysis_steps": [
+            "Identify the highest and lowest stages",
+            "Group similar values",
+            "Compare the first and final stages",
+            "Avoid describing every bar separately",
+            "Check category names and units"
+          ],
+          "data_note": "Original IELTS Boost practice dataset. All values and locations are illustrative/fictional, created for graph-description practice; they are not published statistics and must not be cited as real-world evidence.",
+          "x_axis_label": "Programme stage",
+          "y_axis_label": "Reported cases (fictional practice data)",
+          "series_label": "Recorded cases",
+          "source_type": "original_practice_dataset",
+          "display_units": "reported cases (fictional practice data)",
+          "visual_checklist": [
+            "Read the exact title and identify what is being measured.",
+            "Check every date, category, unit and legend before writing.",
+            "Select the most important pattern; do not describe every figure.",
+            "Write an overview that reports the main picture without explanation or opinion.",
+            "Check that every number in the report matches the visual."
+          ],
+          "series": [
+            {
+              "name": "Recorded cases",
+              "values": [
+                95.0,
+                58.0,
+                88.0,
+                49.0
+              ]
+            },
+            {
+              "name": "Comparison group",
+              "values": [
+                115.1,
+                40.4,
+                101.6,
+                41.7
+              ]
+            }
+          ],
+          "comparison_note": "Two-series comparison; original fictional practice data. Both series share the stated unit and categories."
+        },
+        "task2_prompt": "Discuss the advantages and disadvantages of recent changes related to business and sustainability.",
+        "official_criteria": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring/resources-for-setting-your-ielts-scores",
+        "official_writing_resources": "https://ielts.org/take-a-test/preparation-resources",
+        "official_task_samples": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "official_writing_criteria": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+        "task1_analysis_protocol": [
+          "Identify chart/process/map type",
+          "Read title, units, dates and categories",
+          "Find overall trend or process stages",
+          "Select 2–3 key features for body paragraphs",
+          "Compare figures or sequence stages accurately",
+          "Write an overview without unsupported explanation"
+        ],
+        "task2_quality_gate": [
+          "Answer every part of the prompt",
+          "Make position clear in introduction and conclusion",
+          "Develop each main idea with reason and example",
+          "Use precise topic vocabulary, not memorised phrases",
+          "Check paragraph logic and sentence accuracy"
+        ],
+        "stage27": {
+          "week": 12,
+          "day": 80,
+          "task1_data_status": "original fictional practice dataset",
+          "task2_status": "original IELTS-style prompt",
+          "source_use": "Weekly research sources are for idea generation and evidence literacy, not copied IELTS prompts.",
+          "source_pack_week": 12,
+          "source_pack_title": "Final synthesis and IELTS examiner expectations"
+        },
+        "task2_type": "Advantages and disadvantages",
+        "task2_requirements": [
+          "Explain the main advantages.",
+          "Explain the main disadvantages.",
+          "Make the comparison or judgement required by the exact wording."
+        ],
+        "stage64_source": {
+          "active_task": "task1",
+          "task1": {
+            "kind": "map_official_source_hub",
+            "test": null,
+            "printed_page": null,
+            "pdf_page": null,
+            "label": "Map / plan task — official sample task directory; no verified map item in Cambridge IELTS 10 upload",
+            "status": "official_source_hub_only",
+            "source": "IELTS.org",
+            "source_id": "IELTS_OFFICIAL_SAMPLE_TASKS",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "printed_page_note": "Official IELTS sample task page; exact map item must be selected there",
+            "requested_focus": "Map / plan"
+          },
+          "task2": null,
+          "day_method": "Faqat IELTS rasmiy sample tasks sahifasida mavjud Map/Plan namunasini tanla; joylashuv, qo‘shilgan/olib tashlangan/ko‘chirilgan elementlarni dalil bilan taqqosla."
+        },
+        "primary_prompt_policy": "SOURCE_REFERENCE_ONLY; do not display original fictional Stage 27 prompt/visual as the primary task."
+      },
+      "speaking": {
+        "source_only": true,
+        "official_speaking_sample_tasks": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_speaking_format": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_upload_status": "not_uploaded"
+      }
+    },
+    "task_completion": {
+      "reading": false,
+      "writing": false,
+      "speaking": false,
+      "listening": false
+    },
+    "daily_advice": "Dalilni ko‘rsat: Reading/Listening javobini matn yoki transcript bilan asosla; Writing/Speaking ishini rasmiy 4 mezon bilan tekshir. Bir xatoni tuzatmasdan yangi mockga o‘tma.",
+    "source_check_policy": {
+      "official_exam_format": "IELTS.org",
+      "practice": "British Council / Cambridge English",
+      "topic_input": "The Conversation / TED-Ed / TED / National Geographic Education",
+      "verify_individual_item": "Check exact publisher page, date, transcript availability and level before using."
+    },
+    "stage64_source_assignment": {
+      "day": 80,
+      "week": 12,
+      "weekday": "Chorshanba",
+      "day_in_week": 3,
+      "phase": "Imtihon rejimi va barqarorlik",
+      "phase_en": "Exam mode & consistency",
+      "phase_target": "Ko‘rilmagan yoki oldin ko‘rilgan deb belgilangan materialda qat’iy mock; natijani barqaror tekshirish.",
+      "theme": "Decoding the lost scripts of the ancient world",
+      "reading": {
+        "type": "user_pdf_page_reference",
+        "source_id": "USER_NATIONAL_GEOGRAPHIC_JAN_2026",
+        "source_title": "National Geographic UK · January 2026",
+        "title": "Decoding the lost scripts of the ancient world",
+        "pdf_pages": [
+          104,
+          107
+        ],
+        "page_label": "104-107",
+        "focus": "Undeciphered scripts and research context",
+        "publisher_glossary": false,
+        "vocabulary_rule": "Pick 5–8 useful words/chunks from these exact pages; verify them in a learner dictionary. No publisher glossary is claimed.",
+        "weekly_task_title": "Article + Completion",
+        "method": "Maqolani o‘qi; Matching va Summary mashqlarini bajar. Completion mashqida so‘z turkumini oldindan taxmin qil, word limit va word formni tekshir.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 1 + Part 2",
+        "method": "10 ta Part 1 savoli va 1 ta Part 2 kartochkasi — faqat manbadan; recording, transcript va tuzatib qayta gapirish.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task1",
+        "task1": {
+          "kind": "map_official_source_hub",
+          "test": null,
+          "printed_page": null,
+          "pdf_page": null,
+          "label": "Map / plan task — official sample task directory; no verified map item in Cambridge IELTS 10 upload",
+          "status": "official_source_hub_only",
+          "source": "IELTS.org",
+          "source_id": "IELTS_OFFICIAL_SAMPLE_TASKS",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "printed_page_note": "Official IELTS sample task page; exact map item must be selected there",
+          "requested_focus": "Map / plan"
+        },
+        "task2": null,
+        "day_method": "Faqat IELTS rasmiy sample tasks sahifasida mavjud Map/Plan namunasini tanla; joylashuv, qo‘shilgan/olib tashlangan/ko‘chirilgan elementlarni dalil bilan taqqosla."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-80.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  }
+}

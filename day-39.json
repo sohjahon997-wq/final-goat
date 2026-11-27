@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "day": 39,
+  "plan": {
+    "day": 39,
+    "week": 6,
+    "day_in_week": 4,
+    "phase": "Tezlik va murakkablik",
+    "weekly_focus": "Reading 27+; paraphrase va distractor tahlili; tabiiy cohesion; murakkab grammatika.",
+    "theme": "Why Play Is Important",
+    "article": 39,
+    "additional_article": null,
+    "modules": {
+      "reading": {
+        "title": "Day 39 · Why Play Is Important",
+        "steps": "Assigned maqolani o‘qi; A · Word-list (12), B · Match the words (12), C · Complete the summary mashqlarini kitobdagi sahifalarda bajar; answer key bilan tekshir.",
+        "required_output": "Source PDF locator; paragraph/gist note; A/B/C mashq holati; answer-key bilan tekshirilgan real raw total; xatolar jurnali.",
+        "quality_focus": "Source comprehension, word meaning in context, matching accuracy, summary completion and evidence-based error repair.",
+        "source": "61 Articles for IELTS · source PDF only",
+        "source_ref": {
+          "source_id": "USER_61_ARTICLES",
+          "article_id": 39,
+          "article_pages": [
+            160,
+            162
+          ],
+          "word_list_page": 163,
+          "matching_page": 164,
+          "summary_page": 164,
+          "answer_key_page": 254,
+          "page_indexing": "1-indexed physical PDF page"
+        }
+      },
+      "writing": {
+        "title": "Task 2 · Discussion + language laboratory",
+        "primary_task": "task2",
+        "steps": "Ikki qarashni xolis tushuntir, o‘z fikringni aniq bildir. 2 ta savol uchun paraphrased Introduction va Conclusion yoz; bitta rivojlangan Body paragraf tayyorla.",
+        "required_output": "A source-referenced report/essay plan or draft, four separate criterion notes and one evidence-based repair.",
+        "quality_focus": "Task Achievement/Response, Coherence & Cohesion, Lexical Resource and Grammatical Range & Accuracy. Internal 0–10 quality score only.",
+        "action_steps": [
+          "Ikki qarashni xolis tushuntir, o‘z fikringni aniq bildir. 2 ta savol uchun paraphrased Introduction va Conclusion yoz; bitta rivojlangan Body paragraf tayyorla.",
+          "Open the exact source title/page shown in the Writing Source card; use your own permitted copy.",
+          "Check the official IELTS public descriptors; Task 2 carries twice the weight of Task 1.",
+          "Save the draft, criterion evidence and one concrete rewrite."
+        ],
+        "source_ref": {
+          "task1": null,
+          "task2": {
+            "kind": "discussion",
+            "test": 2,
+            "printed_page": 55,
+            "pdf_page": 56,
+            "label": "University students: personal choice versus future usefulness",
+            "status": "verified_prompt",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.55; PDF page 56",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "requested_focus": "Discussion essay"
+          },
+          "mock_test": null,
+          "official_source_hub": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        }
+      },
+      "speaking": {
+        "title": "Part 3 · Grammar laboratory",
+        "steps": "Manbadan olingan Part 3 savollariga relative clauses, concession va conditionals bilan javob; 10 tasodifiy gapdan xatosiz gaplar ulushini tekshir.",
+        "required_output": "Source question reference, audio or raw transcript, replay/revision evidence and four-criterion self-review.",
+        "quality_focus": "Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation — only with audio/reviewer evidence.",
+        "source": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "action_steps": [
+          "Manbadan olingan Part 3 savollariga relative clauses, concession va conditionals bilan javob; 10 tasodifiy gapdan xatosiz gaplar ulushini tekshir.",
+          "Savollarni faqat IELTS rasmiy sample yoki shaxsiy litsenziyali manbadan tanla; prompt matnini source field’ga kirit.",
+          "1 daqiqa rejalashtir (Part 2), recording qil, transcriptni xatolar bilan saqla.",
+          "Bitta aniq xatoni to‘g‘rila va qayta gapir; 4 mezon bo‘yicha dalilga tayangan self-review qil."
+        ]
+      },
+      "listening": {
+        "title": "Listening support · Track 39",
+        "steps": "Mavjud kunlik MP3 trekni bir marta diqqat bilan tingla. Javoblarni yoz, keyin transcript/dictation bilan xato nuqtasini aniqlab qayta tingla. Bu qisqa yordamchi mashq, to‘liq IELTS Listening mock emas.",
+        "required_output": "Bitta tinglash natijasi, bitta audio evidence qaydi va 0–10 ichki sifat bahosi.",
+        "quality_focus": "Main idea, detail, paraphrase, distractor, spelling/number accuracy.",
+        "source": "Bundled synthetic-voice practice MP3; not official IELTS audio."
+      }
+    },
+    "optional_task": "Optional Grammar repair: choose one pattern from the personal Error Log and write three original examples.",
+    "daily_completion_rule": "Har bir skillni faqat real bajarilgan ish, saqlangan dalil va 0–10 ichki sifat bahosi bilan yakunla. Vaqt to‘ldirish uchun keraksiz vazifa qo‘shilmaydi."
+  },
+  "core": {
+    "day": 39,
+    "week": 6,
+    "weekday": "Payshanba",
+    "theme": "memory and brain",
+    "weekly_focus": "Mistakes, procrastination, brain, biology; problem/solution and cause/effect",
+    "reading": {
+      "title": "Source Reading · Day 39: Why Play Is Important",
+      "sourceOnly": true,
+      "sourceId": "USER_61_ARTICLES",
+      "sourceTitle": "61 Articles for IELTS",
+      "articleId": 39,
+      "pdfPage": 160,
+      "activityPages": {
+        "article_pages": [
+          160,
+          162
+        ],
+        "word_list_page": 163,
+        "match_words_page": 164,
+        "complete_summary_page": 164,
+        "answer_key_page": 254,
+        "page_indexing": "1-indexed physical PDF page"
+      },
+      "activityLabels": [
+        "Article reading",
+        "A · Word-list (12 source items)",
+        "B · Match the words (12 pairs)",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "note": "Legacy synthetic passage/question bank removed from active curriculum. Open your own lawful PDF copy and use the book’s A/B/C exercises."
+    },
+    "listening": {
+      "title": "In-App Listening · Day 39: Memory And Brain · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "script": "Host: This is an academic skills briefing on memory and brain. The aim is to identify factual details and the limits of a small investigation.\n\nGuest: I will describe the sequence, then explain what a listener should and should not infer from it.\n\nHost: Pay attention to the correction in the plan and to the exact detail confirmed at the end.\n\nThe account was prepared by Daniel Morris. It concerns “Headache 101” and describes work carried out at a local museum programme. The observation period was 7 weeks. The host stresses that this information describes the exercise itself, not a general population.\n\nHost: Could you explain how the team moved from an open discussion to a final arrangement?\n\nGuest: The decision was made after the first review. That is why the final wording in the project record is important for an accurate summary.\n\nToday we are looking at memory and brain, using the case titled Headache 101.\n\nWe began with 40 volunteers and followed the work for 7 weeks.\n\nThe final decision was a second trial in another group.\n\nGuest: We will meet on Friday at 09:15, then compare the notes with a second group.\n\nGuest: The clearest observation was that the group needed more time than expected to compare the options.\n\nHost: How should listeners interpret the observation about memory and brain?\n\nGuest: Carefully. The observation describes what happened in this group. It does not, by itself, show that one factor caused the result or that every other group would respond in the same way.\n\nThe team selected a small setting because it could observe the procedure consistently. The researcher explained that a narrow sample can be useful for testing a process, provided the report does not claim that the result applies everywhere. The notes recorded the work as it happened, rather than asking participants to remember every detail several months later.\n\nHost: What should a second team do before comparing its own work with this case?\n\nGuest: It should keep the same definitions where possible, explain any differences in method and report who was included. If the procedure changes, the comparison needs to say so openly.\n\nHost: Is there anything else that a reader should be careful about when interpreting work on memory and brain?\n\nGuest: Yes. A memorable example can be useful, but it is not a substitute for a wider evidence base. The next stage should test whether the pattern appears under different conditions, and the report should include results that do not fit the first expectation.\n\nThe final reminder is to listen for meaning rather than isolated keywords. The first option mentioned may be a distractor, the last figure may be the corrected one, and an observation should not be turned into a causal claim without supporting evidence.",
+      "questions": [
+        {
+          "type": "Multiple choice",
+          "question": "In Day 39’s audio segment about memory and brain, what issue do the host and guest primarily examine?",
+          "options": [
+            "A separate report on biology and classification that contains no discussion of a project decision.",
+            "A personal biography connected with academic discussion, rather than a discussion of evidence.",
+            "A discussion of memory and brain, including the project’s findings and the change made to its plan.",
+            "A commercial announcement about a product for language acquisition."
+          ],
+          "answer": 2,
+          "explanation": "The speakers discuss memory and brain, report an observation and explain how their project plan changed.",
+          "evidence": "Today we are looking at memory and brain, using the case titled Headache 101.",
+          "difficulty": "developing",
+          "cognitive_skill": "gist and purpose"
+        },
+        {
+          "type": "Number completion",
+          "question": "How many volunteers does the guest say took part in the Day 39 memory and brain project?",
+          "options": [
+            "33",
+            "44",
+            "40",
+            "18"
+          ],
+          "answer": 2,
+          "explanation": "The guest states that 40 volunteers joined the project.",
+          "evidence": "We began with 40 volunteers and followed the work for 7 weeks.",
+          "difficulty": "developing",
+          "cognitive_skill": "number recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Distractor / correction cue",
+          "question": "After reviewing the alternatives for Day 39’s memory and brain project, which arrangement do the speakers finally confirm?",
+          "options": [
+            "a shared digital record",
+            "a practical checklist",
+            "a second trial in another group",
+            "a follow-up interview"
+          ],
+          "answer": 2,
+          "explanation": "The speaker corrects the original plan and confirms a second trial in another group as the final arrangement.",
+          "evidence": "The final decision was a second trial in another group.",
+          "difficulty": "developing",
+          "cognitive_skill": "listening for correction and final decision"
+        },
+        {
+          "type": "Short answer",
+          "question": "When is the next meeting to review Day 39’s memory and brain project scheduled?",
+          "options": [
+            "Wednesday at 16:45",
+            "Friday at 11:45",
+            "Friday at 09:15",
+            "Tuesday at 15:30"
+          ],
+          "answer": 2,
+          "explanation": "The guest gives the appointment as Friday at 09:15.",
+          "evidence": "Guest: We will meet on Friday at 09:15, then compare the notes with a second group.",
+          "difficulty": "developing",
+          "cognitive_skill": "specific detail recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Inference / speaker purpose",
+          "question": "Which specific finding does the guest emphasise about the Day 39 memory and brain project?",
+          "options": [
+            "a small change improved the clarity of the final explanation",
+            "participants completed more tasks when the instructions were visible",
+            "the group needed more time than expected to compare the options",
+            "the results differed according to prior experience"
+          ],
+          "answer": 2,
+          "explanation": "The actual observation was that the group needed more time than expected to compare the options.",
+          "evidence": "Guest: The clearest observation was that the group needed more time than expected to compare the options.",
+          "difficulty": "developing",
+          "cognitive_skill": "inference grounded in stated observation"
+        }
+      ],
+      "dictation_chunk": "The final decision was a second trial in another group. The clearest observation was that the group needed more time than expected to compare the options.",
+      "facts": {
+        "participants": 40,
+        "duration": "7 weeks",
+        "final_plan": "a second trial in another group",
+        "follow_up_day": "Friday",
+        "meeting_time": "09:15",
+        "observation": "the group needed more time than expected to compare the options"
+      },
+      "source_note": "Original IELTS Boost practice script with bundled MP3 playback. Synthetic computer-generated voice; not an official IELTS, Cambridge or British Council recording.",
+      "content_status": "original_script_mp3_available_synthetic_voice_not_official_exam_audio",
+      "audio_format": "MP3 mono 22050 Hz 40 kbps",
+      "audio_asset": "./audio/listening-day-39.mp3",
+      "audio_duration_seconds": 173.79,
+      "audio_provenance": "Original IELTS Boost transcript-to-speech synthetic practice; British English; male and female voices in every dialogue; not official IELTS audio.",
+      "audio_engine": "eSpeak 1.48.15 local offline TTS",
+      "audio_gender_profiles": {
+        "Host": "male",
+        "Guest": "female"
+      },
+      "audio_transcript_sha256": "9bde4e40c5f078f875fc110933c56ce5c5fe1b44038d36aa14bf60825769a917",
+      "audio_sha256": "a8bc0724f00e483d39f85d97f1334a5727622bdb7182d05e60e065b44ce1cdee"
+    },
+    "writing": {
+      "task1_prompt": "The pie chart illustrates the fictional distribution of four responses related to memory and brain. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "task1_type": "pie_chart",
+      "task2_prompt": "Which problems are most closely associated with memory and brain, and what practical measures could reduce them?",
+      "task2_target_words": 250,
+      "task1_target_words": 150,
+      "criteria": [
+        "Task Achievement / Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ],
+      "advice": "Javobni savolning barcha qismlariga mosla; pozitsiyani aniq bildir; har bir asosiy fikrni sabab, dalil yoki misol bilan rivojlantir; to‘rtta rasmiy Writing mezoni bo‘yicha qayta tekshir."
+    },
+    "speaking": {
+      "part1": [],
+      "part2": "",
+      "part3": [],
+      "daily_chunk": "What matters most is whether the proposed change can be evaluated against a clear and realistic objective. In this case, that distinction is especially relevant to memory and brain.",
+      "follow_up_rule": "Javob tuzilishi: aniq fikr → sabab → konkret misol → natija yoki cheklov. Savolga javob ber; yodlangan iborani majburan tiqishtirma.",
+      "source_only": true,
+      "source_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf"
+    },
+    "stage64_source_assignment": {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "day_in_week": 4,
+      "phase": "Tezlik va murakkablik",
+      "phase_en": "Speed & complexity",
+      "phase_target": "Reading 27+; paraphrase va distractor tahlili; tabiiy cohesion; murakkab grammatika.",
+      "theme": "Why Play Is Important",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 39,
+        "title": "Why Play Is Important",
+        "printed_page": 159,
+        "expected_word_count": 1231,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 46,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Deep article + Passage 3",
+        "method": "Maqola argumentini paragrafma-paragraf kuzat. Cambridge Academic Reading Passage 3 ni manbadagi original testdan ishlat; notanish so‘zni kontekstdan taxmin qil.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 3 · Grammar laboratory",
+        "method": "Manbadan olingan Part 3 savollariga relative clauses, concession va conditionals bilan javob; 10 tasodifiy gapdan xatosiz gaplar ulushini tekshir.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task2",
+        "task1": null,
+        "task2": {
+          "kind": "discussion",
+          "test": 2,
+          "printed_page": 55,
+          "pdf_page": 56,
+          "label": "University students: personal choice versus future usefulness",
+          "status": "verified_prompt",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.55; PDF page 56",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "requested_focus": "Discussion essay"
+        },
+        "day_method": "Ikki qarashni xolis tushuntir, o‘z fikringni aniq bildir. 2 ta savol uchun paraphrased Introduction va Conclusion yoz; bitta rivojlangan Body paragraf tayyorla."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-39.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  },
+  "resources": {
+    "day": 39,
+    "week": 6,
+    "weekday": "Payshanba",
+    "phase": "Error repair & explanation",
+    "theme": "memory and brain",
+    "weekly_focus": "Mistakes, procrastination, brain, biology; problem/solution and cause/effect",
+    "resources": {
+      "reading": {
+        "in_app_article_id": 39,
+        "supplemental_topic_search": "https://www.theguardian.com/science",
+        "official_ielts": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "ted_ed_topic": "https://ed.ted.com/lessons",
+        "publisher_searches": [
+          {
+            "provider": "The Guardian Science",
+            "url": "https://www.theguardian.com/science",
+            "purpose": "Optional expert journalism; verify the specific article, author and date."
+          },
+          {
+            "provider": "National Geographic Science",
+            "url": "https://www.nationalgeographic.com/science",
+            "purpose": "Optional science and environment reading; verify the exact article and level."
+          },
+          {
+            "provider": "The Conversation",
+            "url": "https://theconversation.com/global",
+            "purpose": "Optional university-authored explainers; verify author, article and publication date."
+          }
+        ],
+        "daily_reading_output": [
+          "Read original passage once for gist",
+          "Mark evidence for each answer",
+          "Highlight 5 useful words/chunks",
+          "Write a one-sentence summary without copying"
+        ],
+        "note": "Day-specific original practice passage; the 61 Articles collection is a separate optional library.",
+        "stage64_reference": {
+          "type": "in_app_article",
+          "source_id": "USER_61_ARTICLES",
+          "source_title": "61 Articles for IELTS",
+          "article_id": 39,
+          "title": "Why Play Is Important",
+          "printed_page": 159,
+          "expected_word_count": 1231,
+          "vocabulary_items": 12,
+          "exercises": [
+            "Article reading",
+            "Contextual word list",
+            "Match the words",
+            "Complete the summary",
+            "Answer key"
+          ],
+          "spaced_review_day": 46,
+          "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+          "weekly_task_title": "Deep article + Passage 3",
+          "method": "Maqola argumentini paragrafma-paragraf kuzat. Cambridge Academic Reading Passage 3 ni manbadagi original testdan ishlat; notanish so‘zni kontekstdan taxmin qil.",
+          "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+        }
+      },
+      "listening": {
+        "ted_ed_video_search": "https://ed.ted.com/lessons",
+        "ted_talk_search": "https://www.ted.com/talks",
+        "transcript_help": "https://help.ted.com/hc/en-us/articles/360018572954-How-do-I-find-transcripts-for-TED-and-TEDx-talks",
+        "verification_status": "topic_search_link_not_an_individual_video_endorsement",
+        "ted_ed_topic": "https://www.ted.com/podcasts/ted-talks-daily",
+        "resource_selection_rule": "Choose a short, understandable source related to this day theme; prefer human-reviewed transcript; record exact URL and source date.",
+        "transcript_url": "",
+        "in_app_script_id": 39,
+        "primary_mode": "Bundled in-app MP3 from the original daily IELTS Boost script; transcript, comprehension questions and dictation are in the app. Synthetic computer-generated voice; not official IELTS audio.",
+        "optional_podcast_sources": [
+          {
+            "provider": "British Council LearnEnglish Podcasts",
+            "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts",
+            "note": "Optional A2/B1 podcast warm-up with transcript and interactive exercises; core daily practice remains inside IELTS Boost."
+          },
+          {
+            "provider": "British Council Audio Zone",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-zone",
+            "note": "Optional B2/C1 natural audio with transcript and interactive exercises."
+          },
+          {
+            "provider": "TED Talks Daily",
+            "url": "https://www.ted.com/podcasts/ted-talks-daily",
+            "note": "Optional expert-talk podcast for topic extension; use the individual talk page for a transcript where available."
+          }
+        ],
+        "internal_audio_note": "Bundled MP3 is an original scripted practice recording generated with computer speech. It is real playable audio but not a human-recorded official IELTS test recording.",
+        "external_share_target": "5_percent_optional",
+        "audio_asset": "./audio/listening-day-39.mp3",
+        "stage64_role": "supporting_short_track_only_not_full_mock"
+      },
+      "writing": {
+        "task1": {
+          "type": "pie_chart",
+          "title": "Memory And Brain: distribution of four response categories",
+          "labels": [
+            "Primary category",
+            "Secondary category",
+            "Alternative category",
+            "Other responses"
+          ],
+          "values": [
+            33,
+            24,
+            19,
+            24
+          ],
+          "unit": "percentage of responses",
+          "prompt": "The pie chart illustrates the fictional distribution of four responses related to memory and brain. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "analysis_steps": [
+            "Identify the largest and smallest shares",
+            "Compare the two leading categories",
+            "Group the remaining categories",
+            "Use percentage language precisely",
+            "Confirm that the total equals 100%"
+          ],
+          "data_note": "Original IELTS Boost practice dataset. All values and locations are illustrative/fictional, created for graph-description practice; they are not published statistics and must not be cited as real-world evidence.",
+          "x_axis_label": "Response category",
+          "y_axis_label": "Share of responses",
+          "source_type": "original_practice_dataset",
+          "display_units": "percentage of responses",
+          "visual_checklist": [
+            "Read the exact title and identify what is being measured.",
+            "Check every date, category, unit and legend before writing.",
+            "Select the most important pattern; do not describe every figure.",
+            "Write an overview that reports the main picture without explanation or opinion.",
+            "Check that every number in the report matches the visual."
+          ]
+        },
+        "task2_prompt": "In many societies, memory and brain is becoming increasingly important. What are the causes of this trend, and what effects might it have?",
+        "official_criteria": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring/resources-for-setting-your-ielts-scores",
+        "official_writing_resources": "https://ielts.org/take-a-test/preparation-resources",
+        "official_task_samples": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "official_writing_criteria": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+        "task1_analysis_protocol": [
+          "Identify chart/process/map type",
+          "Read title, units, dates and categories",
+          "Find overall trend or process stages",
+          "Select 2–3 key features for body paragraphs",
+          "Compare figures or sequence stages accurately",
+          "Write an overview without unsupported explanation"
+        ],
+        "task2_quality_gate": [
+          "Answer every part of the prompt",
+          "Make position clear in introduction and conclusion",
+          "Develop each main idea with reason and example",
+          "Use precise topic vocabulary, not memorised phrases",
+          "Check paragraph logic and sentence accuracy"
+        ],
+        "stage27": {
+          "week": 6,
+          "day": 39,
+          "task1_data_status": "original fictional practice dataset",
+          "task2_status": "original IELTS-style prompt",
+          "source_use": "Weekly research sources are for idea generation and evidence literacy, not copied IELTS prompts.",
+          "source_pack_week": 6,
+          "source_pack_title": "Climate, heat and adaptation"
+        },
+        "task2_type": "Causes + effects",
+        "task2_requirements": [
+          "Identify the main causes or reasons.",
+          "Explain the resulting effects.",
+          "Support the links with relevant examples."
+        ],
+        "stage64_source": {
+          "active_task": "task2",
+          "task1": null,
+          "task2": {
+            "kind": "discussion",
+            "test": 2,
+            "printed_page": 55,
+            "pdf_page": 56,
+            "label": "University students: personal choice versus future usefulness",
+            "status": "verified_prompt",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.55; PDF page 56",
+            "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+            "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+            "requested_focus": "Discussion essay"
+          },
+          "day_method": "Ikki qarashni xolis tushuntir, o‘z fikringni aniq bildir. 2 ta savol uchun paraphrased Introduction va Conclusion yoz; bitta rivojlangan Body paragraf tayyorla."
+        },
+        "primary_prompt_policy": "SOURCE_REFERENCE_ONLY; do not display original fictional Stage 27 prompt/visual as the primary task."
+      },
+      "speaking": {
+        "source_only": true,
+        "official_speaking_sample_tasks": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_speaking_format": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_upload_status": "not_uploaded"
+      }
+    },
+    "task_completion": {
+      "reading": false,
+      "writing": false,
+      "speaking": false,
+      "listening": false
+    },
+    "daily_advice": "Dalilni ko‘rsat: Reading/Listening javobini matn yoki transcript bilan asosla; Writing/Speaking ishini rasmiy 4 mezon bilan tekshir. Bir xatoni tuzatmasdan yangi mockga o‘tma.",
+    "source_check_policy": {
+      "official_exam_format": "IELTS.org",
+      "practice": "British Council / Cambridge English",
+      "topic_input": "The Conversation / TED-Ed / TED / National Geographic Education",
+      "verify_individual_item": "Check exact publisher page, date, transcript availability and level before using."
+    },
+    "stage64_source_assignment": {
+      "day": 39,
+      "week": 6,
+      "weekday": "Payshanba",
+      "day_in_week": 4,
+      "phase": "Tezlik va murakkablik",
+      "phase_en": "Speed & complexity",
+      "phase_target": "Reading 27+; paraphrase va distractor tahlili; tabiiy cohesion; murakkab grammatika.",
+      "theme": "Why Play Is Important",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 39,
+        "title": "Why Play Is Important",
+        "printed_page": 159,
+        "expected_word_count": 1231,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 46,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Deep article + Passage 3",
+        "method": "Maqola argumentini paragrafma-paragraf kuzat. Cambridge Academic Reading Passage 3 ni manbadagi original testdan ishlat; notanish so‘zni kontekstdan taxmin qil.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Part 3 · Grammar laboratory",
+        "method": "Manbadan olingan Part 3 savollariga relative clauses, concession va conditionals bilan javob; 10 tasodifiy gapdan xatosiz gaplar ulushini tekshir.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "task2",
+        "task1": null,
+        "task2": {
+          "kind": "discussion",
+          "test": 2,
+          "printed_page": 55,
+          "pdf_page": 56,
+          "label": "University students: personal choice versus future usefulness",
+          "status": "verified_prompt",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.55; PDF page 56",
+          "reuse_status": "First-cycle source in Weeks 1–4; review/retest thereafter",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+          "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+          "requested_focus": "Discussion essay"
+        },
+        "day_method": "Ikki qarashni xolis tushuntir, o‘z fikringni aniq bildir. 2 ta savol uchun paraphrased Introduction va Conclusion yoz; bitta rivojlangan Body paragraf tayyorla."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-39.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  }
+}

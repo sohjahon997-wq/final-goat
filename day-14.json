@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "day": 14,
+  "plan": {
+    "day": 14,
+    "week": 2,
+    "day_in_week": 7,
+    "phase": "Poydevor va aniqlik",
+    "weekly_focus": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+    "theme": "South Pole Adventurer",
+    "article": 14,
+    "additional_article": null,
+    "modules": {
+      "reading": {
+        "title": "Day 14 · South Pole Adventurer",
+        "steps": "Assigned maqolani o‘qi; A · Word-list (12), B · Match the words (12), C · Complete the summary mashqlarini kitobdagi sahifalarda bajar; answer key bilan tekshir.",
+        "required_output": "Source PDF locator; paragraph/gist note; A/B/C mashq holati; answer-key bilan tekshirilgan real raw total; xatolar jurnali.",
+        "quality_focus": "Source comprehension, word meaning in context, matching accuracy, summary completion and evidence-based error repair.",
+        "source": "61 Articles for IELTS · source PDF only",
+        "source_ref": {
+          "source_id": "USER_61_ARTICLES",
+          "article_id": 14,
+          "article_pages": [
+            56,
+            57
+          ],
+          "word_list_page": 58,
+          "matching_page": 59,
+          "summary_page": 59,
+          "answer_key_page": 253,
+          "page_indexing": "1-indexed physical PDF page"
+        }
+      },
+      "writing": {
+        "title": "Full Writing Mock · Task 1 + Task 2",
+        "primary_task": "both",
+        "steps": "Cambridge IELTS 10 Test 2 Reading + Writing. Haftalik full mock kalibrovkasi; 5-haftadan boshlab test takroriy deb belgilanadi. Cambridge audio fayli bu upload ichida yo‘q; Listening bo‘yicha full mock audio mavjud deb ko‘rsatilmaydi.",
+        "required_output": "Task 1 and Task 2 responses from the selected Cambridge test; four-criterion self-review; record any repeated source exposure.",
+        "quality_focus": "Task Achievement/Response, Coherence & Cohesion, Lexical Resource and Grammatical Range & Accuracy. Internal 0–10 quality score only.",
+        "action_steps": [
+          "Cambridge IELTS 10 Test 2 Reading + Writing. Haftalik full mock kalibrovkasi; 5-haftadan boshlab test takroriy deb belgilanadi. Cambridge audio fayli bu upload ichida yo‘q; Listening bo‘yicha full mock audio mavjud deb ko‘rsatilmaydi.",
+          "Open the exact source title/page shown in the Writing Source card; use your own permitted copy.",
+          "Check the official IELTS public descriptors; Task 2 carries twice the weight of Task 1.",
+          "Save the draft, criterion evidence and one concrete rewrite."
+        ],
+        "source_ref": {
+          "task1": {
+            "kind": "table",
+            "test": 2,
+            "printed_page": 54,
+            "pdf_page": 55,
+            "label": "Fairtrade coffee and bananas sales table",
+            "status": "verified_visual",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.54; PDF page 55",
+            "reuse_status": "First cycle",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+          },
+          "task2": {
+            "kind": "discussion",
+            "test": 2,
+            "printed_page": 55,
+            "pdf_page": 56,
+            "label": "University students: personal choice versus future usefulness",
+            "status": "verified_prompt",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.55; PDF page 56",
+            "reuse_status": "First cycle",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+          },
+          "mock_test": 2,
+          "official_source_hub": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        }
+      },
+      "speaking": {
+        "title": "Full Speaking mock",
+        "steps": "Rasmiy 3 qism formatida to‘liq mock; natijani faqat audio/transcript dalili va 4 mezon bilan qayd et.",
+        "required_output": "Source question reference, audio or raw transcript, replay/revision evidence and four-criterion self-review.",
+        "quality_focus": "Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation — only with audio/reviewer evidence.",
+        "source": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "action_steps": [
+          "Rasmiy 3 qism formatida to‘liq mock; natijani faqat audio/transcript dalili va 4 mezon bilan qayd et.",
+          "Savollarni faqat IELTS rasmiy sample yoki shaxsiy litsenziyali manbadan tanla; prompt matnini source field’ga kirit.",
+          "1 daqiqa rejalashtir (Part 2), recording qil, transcriptni xatolar bilan saqla.",
+          "Bitta aniq xatoni to‘g‘rila va qayta gapir; 4 mezon bo‘yicha dalilga tayangan self-review qil."
+        ]
+      },
+      "listening": {
+        "title": "Listening support · Track 14",
+        "steps": "Mavjud kunlik MP3 trekni bir marta diqqat bilan tingla. Javoblarni yoz, keyin transcript/dictation bilan xato nuqtasini aniqlab qayta tingla. Bu qisqa yordamchi mashq, to‘liq IELTS Listening mock emas.",
+        "required_output": "Bitta tinglash natijasi, bitta audio evidence qaydi va 0–10 ichki sifat bahosi.",
+        "quality_focus": "Main idea, detail, paraphrase, distractor, spelling/number accuracy.",
+        "source": "Bundled synthetic-voice practice MP3; not official IELTS audio."
+      }
+    },
+    "optional_task": "Restorative option: light review or no optional task. Mandatory plan remains separate.",
+    "daily_completion_rule": "Har bir skillni faqat real bajarilgan ish, saqlangan dalil va 0–10 ichki sifat bahosi bilan yakunla. Vaqt to‘ldirish uchun keraksiz vazifa qo‘shilmaydi."
+  },
+  "core": {
+    "day": 14,
+    "week": 2,
+    "weekday": "Yakshanba",
+    "theme": "nature and art",
+    "weekly_focus": "Biographies, history, art, science; Task 1 visual overview and comparison",
+    "reading": {
+      "title": "Source Reading · Day 14: South Pole Adventurer",
+      "sourceOnly": true,
+      "sourceId": "USER_61_ARTICLES",
+      "sourceTitle": "61 Articles for IELTS",
+      "articleId": 14,
+      "pdfPage": 56,
+      "activityPages": {
+        "article_pages": [
+          56,
+          57
+        ],
+        "word_list_page": 58,
+        "match_words_page": 59,
+        "complete_summary_page": 59,
+        "answer_key_page": 253,
+        "page_indexing": "1-indexed physical PDF page"
+      },
+      "activityLabels": [
+        "Article reading",
+        "A · Word-list (12 source items)",
+        "B · Match the words (12 pairs)",
+        "C · Complete the summary",
+        "Answer key"
+      ],
+      "note": "Legacy synthetic passage/question bank removed from active curriculum. Open your own lawful PDF copy and use the book’s A/B/C exercises."
+    },
+    "listening": {
+      "title": "In-App Listening · Day 14: Nature And Art · Research Briefing",
+      "format": "roundtable",
+      "script": "Host: In this programme, we examine a practical question about nature and art. The case comes from a small project rather than a national survey.\n\nGuest: That distinction is important. We should explain what happened without making the results sound more general than they are.\n\nHost: So let us separate the project’s original plan, its final arrangement and the observation that followed.\n\nThe guest, Nadia Karim, explained that the team used a student support office as its setting. The case title was “Weekly Reading consolidation”, and the observation period lasted 2 weeks. The report gives these details so the listener can judge how far the result might reasonably be transferred.\n\nHost: The initial proposal was an open discussion. Does that mean the project followed it exactly?\n\nGuest: No. The review process matters. The record needs to distinguish the first proposal from the arrangement confirmed after the team considered the practical details.\n\nToday we are looking at nature and art, using the case titled Weekly Reading consolidation.\n\nWe began with 24 volunteers and followed the work for 2 weeks.\n\nThe final decision was a second trial in another group.\n\nGuest: We will meet on Friday at 15:30, then compare the notes with a second group.\n\nGuest: The clearest observation was that the group needed more time than expected to compare the options.\n\nHost: How should listeners interpret the observation about nature and art?\n\nGuest: Carefully. The observation describes what happened in this group. It does not, by itself, show that one factor caused the result or that every other group would respond in the same way.\n\nThe guest noted that the project record is intended to support discussion, not to serve as a final policy recommendation. Any wider decision would need additional evidence, a larger range of settings and feedback from the people affected. Reporting the limitations is part of the result, not an apology for having them.\n\nHost: What should a second team do before comparing its own work with this case?\n\nGuest: It should keep the same definitions where possible, explain any differences in method and report who was included. If the procedure changes, the comparison needs to say so openly.\n\nHost: Is there anything else that a reader should be careful about when interpreting work on nature and art?\n\nGuest: Yes. A memorable example can be useful, but it is not a substitute for a wider evidence base. The next stage should test whether the pattern appears under different conditions, and the report should include results that do not fit the first expectation.\n\nThe case therefore offers a useful listening exercise in detail and qualification. A careful listener can identify the important number, distinguish the first suggestion from the confirmed choice, record the appointment accurately and recognise why a limited observation should be treated cautiously.",
+      "questions": [
+        {
+          "type": "Multiple choice",
+          "question": "In Day 14’s audio segment about nature and art, what issue do the host and guest primarily examine?",
+          "options": [
+            "A separate report on daily routines that contains no discussion of a project decision.",
+            "A discussion of nature and art, including the project’s findings and the change made to its plan.",
+            "A personal biography connected with technology in food, rather than a discussion of evidence.",
+            "A commercial announcement about a product for artists and writers."
+          ],
+          "answer": 1,
+          "explanation": "The speakers discuss nature and art, report an observation and explain how their project plan changed.",
+          "evidence": "Today we are looking at nature and art, using the case titled Weekly Reading consolidation.",
+          "difficulty": "foundation",
+          "cognitive_skill": "gist and purpose"
+        },
+        {
+          "type": "Sentence completion",
+          "question": "How many volunteers does the guest say took part in the Day 14 nature and art project?",
+          "options": [
+            "37",
+            "24",
+            "48",
+            "22"
+          ],
+          "answer": 1,
+          "explanation": "The guest states that 24 volunteers joined the project.",
+          "evidence": "We began with 24 volunteers and followed the work for 2 weeks.",
+          "difficulty": "foundation",
+          "cognitive_skill": "number recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Distractor / correction cue",
+          "question": "After reviewing the alternatives for Day 14’s nature and art project, which arrangement do the speakers finally confirm?",
+          "options": [
+            "a practical checklist",
+            "a second trial in another group",
+            "a follow-up interview",
+            "a shorter session with clearer instructions"
+          ],
+          "answer": 1,
+          "explanation": "The speaker corrects the original plan and confirms a second trial in another group as the final arrangement.",
+          "evidence": "The final decision was a second trial in another group.",
+          "difficulty": "foundation",
+          "cognitive_skill": "listening for correction and final decision"
+        },
+        {
+          "type": "Date / time completion",
+          "question": "When is the next meeting to review Day 14’s nature and art project scheduled?",
+          "options": [
+            "Thursday at 15:30",
+            "Friday at 15:30",
+            "Monday at 10:30",
+            "Wednesday at 14:00"
+          ],
+          "answer": 1,
+          "explanation": "The guest gives the appointment as Friday at 15:30.",
+          "evidence": "Guest: We will meet on Friday at 15:30, then compare the notes with a second group.",
+          "difficulty": "foundation",
+          "cognitive_skill": "specific detail recognition",
+          "instruction": "Write the exact word, number or date stated in the recording; respect the answer limit."
+        },
+        {
+          "type": "Inference / speaker purpose",
+          "question": "Which specific finding does the guest emphasise about the Day 14 nature and art project?",
+          "options": [
+            "participants completed more tasks when the instructions were visible",
+            "the group needed more time than expected to compare the options",
+            "the results differed according to prior experience",
+            "people remembered the main point but missed two supporting details"
+          ],
+          "answer": 1,
+          "explanation": "The actual observation was that the group needed more time than expected to compare the options.",
+          "evidence": "Guest: The clearest observation was that the group needed more time than expected to compare the options.",
+          "difficulty": "foundation",
+          "cognitive_skill": "inference grounded in stated observation"
+        }
+      ],
+      "dictation_chunk": "The final decision was a second trial in another group. The clearest observation was that the group needed more time than expected to compare the options.",
+      "facts": {
+        "participants": 24,
+        "duration": "2 weeks",
+        "final_plan": "a second trial in another group",
+        "follow_up_day": "Friday",
+        "meeting_time": "15:30",
+        "observation": "the group needed more time than expected to compare the options"
+      },
+      "source_note": "Original IELTS Boost practice script with bundled MP3 playback. Synthetic computer-generated voice; not an official IELTS, Cambridge or British Council recording.",
+      "content_status": "original_script_mp3_available_synthetic_voice_not_official_exam_audio",
+      "audio_format": "MP3 mono 22050 Hz 40 kbps",
+      "audio_asset": "./audio/listening-day-14.mp3",
+      "audio_duration_seconds": 64.16,
+      "audio_provenance": "Original IELTS Boost transcript-to-speech synthetic practice; British English; male and female voices in every dialogue; not official IELTS audio.",
+      "audio_engine": "eSpeak 1.48.15 local offline TTS",
+      "audio_gender_profiles": {
+        "Host": "female",
+        "Guest": "male"
+      },
+      "audio_transcript_sha256": "db8a2dc4745b6f9671deb493dfc70b2264d79bddb67cdda545a94a1546ae1d08",
+      "audio_sha256": "adf39bbc708cbb86ea3696d149fca3238ced6514a08154d6e4ed70d2a3bb082f"
+    },
+    "writing": {
+      "task1_prompt": "The bar chart compares four stages in a fictional programme related to nature and art. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "task1_type": "bar_chart",
+      "task2_prompt": "Discuss the main advantages and disadvantages of recent changes in nature and art.",
+      "task2_target_words": 250,
+      "task1_target_words": 150,
+      "criteria": [
+        "Task Achievement / Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ],
+      "advice": "Javobni savolning barcha qismlariga mosla; pozitsiyani aniq bildir; har bir asosiy fikrni sabab, dalil yoki misol bilan rivojlantir; to‘rtta rasmiy Writing mezoni bo‘yicha qayta tekshir."
+    },
+    "speaking": {
+      "part1": [],
+      "part2": "",
+      "part3": [],
+      "daily_chunk": "The evidence may point in one direction, but the conclusion should remain proportionate to what was actually observed. In this case, that distinction is especially relevant to nature and art.",
+      "follow_up_rule": "Javob tuzilishi: aniq fikr → sabab → konkret misol → natija yoki cheklov. Savolga javob ber; yodlangan iborani majburan tiqishtirma.",
+      "source_only": true,
+      "source_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf"
+    },
+    "stage64_source_assignment": {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "day_in_week": 7,
+      "phase": "Poydevor va aniqlik",
+      "phase_en": "Foundation & accuracy",
+      "phase_target": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+      "theme": "South Pole Adventurer",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 14,
+        "title": "South Pole Adventurer",
+        "printed_page": 55,
+        "expected_word_count": 914,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 21,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Full Reading mock + recovery",
+        "method": "Cambridge IELTS 10 tanlangan Testning 3 Passage/40 savolini 60 daqiqada bajar (manba nusxasi qo‘lingda bo‘lsa). Keyin dalil va raw score tahlili; yangi maqola yuklamasdan tiklanish.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Full Speaking mock",
+        "method": "Rasmiy 3 qism formatida to‘liq mock; natijani faqat audio/transcript dalili va 4 mezon bilan qayd et.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "both",
+        "task1": {
+          "kind": "table",
+          "test": 2,
+          "printed_page": 54,
+          "pdf_page": 55,
+          "label": "Fairtrade coffee and bananas sales table",
+          "status": "verified_visual",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.54; PDF page 55",
+          "reuse_status": "First cycle",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        },
+        "task2": {
+          "kind": "discussion",
+          "test": 2,
+          "printed_page": 55,
+          "pdf_page": 56,
+          "label": "University students: personal choice versus future usefulness",
+          "status": "verified_prompt",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.55; PDF page 56",
+          "reuse_status": "First cycle",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        },
+        "mock_test": 2,
+        "day_method": "Cambridge IELTS 10 Test 2 Reading + Writing. Haftalik full mock kalibrovkasi; 5-haftadan boshlab test takroriy deb belgilanadi. Cambridge audio fayli bu upload ichida yo‘q; Listening bo‘yicha full mock audio mavjud deb ko‘rsatilmaydi."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-14.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  },
+  "resources": {
+    "day": 14,
+    "week": 2,
+    "weekday": "Yakshanba",
+    "phase": "Text structures & description",
+    "theme": "nature and art",
+    "weekly_focus": "Biographies, history, art, science; Task 1 visual overview and comparison",
+    "resources": {
+      "reading": {
+        "in_app_article_id": 14,
+        "supplemental_topic_search": "https://www.theguardian.com/science",
+        "official_ielts": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "ted_ed_topic": "https://ed.ted.com/lessons",
+        "publisher_searches": [
+          {
+            "provider": "The Guardian Science",
+            "url": "https://www.theguardian.com/science",
+            "purpose": "Optional expert journalism; verify the specific article, author and date."
+          },
+          {
+            "provider": "National Geographic Science",
+            "url": "https://www.nationalgeographic.com/science",
+            "purpose": "Optional science and environment reading; verify the exact article and level."
+          },
+          {
+            "provider": "The Conversation",
+            "url": "https://theconversation.com/global",
+            "purpose": "Optional university-authored explainers; verify author, article and publication date."
+          }
+        ],
+        "daily_reading_output": [
+          "Read original passage once for gist",
+          "Mark evidence for each answer",
+          "Highlight 5 useful words/chunks",
+          "Write a one-sentence summary without copying"
+        ],
+        "note": "Day-specific original practice passage; the 61 Articles collection is a separate optional library.",
+        "stage64_reference": {
+          "type": "in_app_article",
+          "source_id": "USER_61_ARTICLES",
+          "source_title": "61 Articles for IELTS",
+          "article_id": 14,
+          "title": "South Pole Adventurer",
+          "printed_page": 55,
+          "expected_word_count": 914,
+          "vocabulary_items": 12,
+          "exercises": [
+            "Article reading",
+            "Contextual word list",
+            "Match the words",
+            "Complete the summary",
+            "Answer key"
+          ],
+          "spaced_review_day": 21,
+          "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+          "weekly_task_title": "Full Reading mock + recovery",
+          "method": "Cambridge IELTS 10 tanlangan Testning 3 Passage/40 savolini 60 daqiqada bajar (manba nusxasi qo‘lingda bo‘lsa). Keyin dalil va raw score tahlili; yangi maqola yuklamasdan tiklanish.",
+          "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+        }
+      },
+      "listening": {
+        "ted_ed_video_search": "https://ed.ted.com/lessons",
+        "ted_talk_search": "https://www.ted.com/talks",
+        "transcript_help": "https://help.ted.com/hc/en-us/articles/360018572954-How-do-I-find-transcripts-for-TED-and-TEDx-talks",
+        "verification_status": "topic_search_link_not_an_individual_video_endorsement",
+        "ted_ed_topic": "https://www.ted.com/podcasts/ted-talks-daily",
+        "resource_selection_rule": "Choose a short, understandable source related to this day theme; prefer human-reviewed transcript; record exact URL and source date.",
+        "transcript_url": "",
+        "in_app_script_id": 14,
+        "primary_mode": "Bundled in-app MP3 from the original daily IELTS Boost script; transcript, comprehension questions and dictation are in the app. Synthetic computer-generated voice; not official IELTS audio.",
+        "optional_podcast_sources": [
+          {
+            "provider": "British Council LearnEnglish Podcasts",
+            "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts",
+            "note": "Optional A2/B1 podcast warm-up with transcript and interactive exercises; core daily practice remains inside IELTS Boost."
+          },
+          {
+            "provider": "British Council Audio Zone",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-zone",
+            "note": "Optional B2/C1 natural audio with transcript and interactive exercises."
+          },
+          {
+            "provider": "TED Talks Daily",
+            "url": "https://www.ted.com/podcasts/ted-talks-daily",
+            "note": "Optional expert-talk podcast for topic extension; use the individual talk page for a transcript where available."
+          }
+        ],
+        "internal_audio_note": "Bundled MP3 is an original scripted practice recording generated with computer speech. It is real playable audio but not a human-recorded official IELTS test recording.",
+        "external_share_target": "5_percent_optional",
+        "audio_asset": "./audio/listening-day-14.mp3",
+        "stage64_role": "supporting_short_track_only_not_full_mock"
+      },
+      "writing": {
+        "task1": {
+          "type": "bar_chart",
+          "title": "Nature And Art: comparison across four programme stages",
+          "labels": [
+            "Initial stage",
+            "After adjustment",
+            "Follow-up",
+            "Final review"
+          ],
+          "values": [
+            58,
+            59,
+            51,
+            69
+          ],
+          "unit": "reported cases (fictional practice data)",
+          "prompt": "The bar chart compares four stages in a fictional programme related to nature and art. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "analysis_steps": [
+            "Identify the highest and lowest stages",
+            "Group similar values",
+            "Compare the first and final stages",
+            "Avoid describing every bar separately",
+            "Check category names and units"
+          ],
+          "data_note": "Original IELTS Boost practice dataset. All values and locations are illustrative/fictional, created for graph-description practice; they are not published statistics and must not be cited as real-world evidence.",
+          "x_axis_label": "Programme stage",
+          "y_axis_label": "Reported cases (fictional practice data)",
+          "series_label": "Recorded cases",
+          "source_type": "original_practice_dataset",
+          "display_units": "reported cases (fictional practice data)",
+          "visual_checklist": [
+            "Read the exact title and identify what is being measured.",
+            "Check every date, category, unit and legend before writing.",
+            "Select the most important pattern; do not describe every figure.",
+            "Write an overview that reports the main picture without explanation or opinion.",
+            "Check that every number in the report matches the visual."
+          ],
+          "series": [
+            {
+              "name": "Recorded cases",
+              "values": [
+                58.0,
+                59.0,
+                51.0,
+                69.0
+              ]
+            },
+            {
+              "name": "Comparison group",
+              "values": [
+                66.0,
+                52.0,
+                61.2,
+                49.9
+              ]
+            }
+          ],
+          "comparison_note": "Two-series comparison; original fictional practice data. Both series share the stated unit and categories."
+        },
+        "task2_prompt": "Discuss the advantages and disadvantages of recent changes related to nature and art.",
+        "official_criteria": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring/resources-for-setting-your-ielts-scores",
+        "official_writing_resources": "https://ielts.org/take-a-test/preparation-resources",
+        "official_task_samples": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+        "official_writing_criteria": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+        "task1_analysis_protocol": [
+          "Identify chart/process/map type",
+          "Read title, units, dates and categories",
+          "Find overall trend or process stages",
+          "Select 2–3 key features for body paragraphs",
+          "Compare figures or sequence stages accurately",
+          "Write an overview without unsupported explanation"
+        ],
+        "task2_quality_gate": [
+          "Answer every part of the prompt",
+          "Make position clear in introduction and conclusion",
+          "Develop each main idea with reason and example",
+          "Use precise topic vocabulary, not memorised phrases",
+          "Check paragraph logic and sentence accuracy"
+        ],
+        "stage27": {
+          "week": 2,
+          "day": 14,
+          "task1_data_status": "original fictional practice dataset",
+          "task2_status": "original IELTS-style prompt",
+          "source_use": "Weekly research sources are for idea generation and evidence literacy, not copied IELTS prompts.",
+          "source_pack_week": 2,
+          "source_pack_title": "Education, screens and technology"
+        },
+        "task2_type": "Advantages and disadvantages",
+        "task2_requirements": [
+          "Explain the main advantages.",
+          "Explain the main disadvantages.",
+          "Make the comparison or judgement required by the exact wording."
+        ],
+        "stage64_source": {
+          "active_task": "both",
+          "task1": {
+            "kind": "table",
+            "test": 2,
+            "printed_page": 54,
+            "pdf_page": 55,
+            "label": "Fairtrade coffee and bananas sales table",
+            "status": "verified_visual",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.54; PDF page 55",
+            "reuse_status": "First cycle",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+          },
+          "task2": {
+            "kind": "discussion",
+            "test": 2,
+            "printed_page": 55,
+            "pdf_page": 56,
+            "label": "University students: personal choice versus future usefulness",
+            "status": "verified_prompt",
+            "source": "Cambridge IELTS 10",
+            "source_id": "USER_CAMBRIDGE_IELTS_10",
+            "printed_page_note": "Printed p.55; PDF page 56",
+            "reuse_status": "First cycle",
+            "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+          },
+          "mock_test": 2,
+          "day_method": "Cambridge IELTS 10 Test 2 Reading + Writing. Haftalik full mock kalibrovkasi; 5-haftadan boshlab test takroriy deb belgilanadi. Cambridge audio fayli bu upload ichida yo‘q; Listening bo‘yicha full mock audio mavjud deb ko‘rsatilmaydi."
+        },
+        "primary_prompt_policy": "SOURCE_REFERENCE_ONLY; do not display original fictional Stage 27 prompt/visual as the primary task."
+      },
+      "speaking": {
+        "source_only": true,
+        "official_speaking_sample_tasks": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_speaking_format": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_upload_status": "not_uploaded"
+      }
+    },
+    "task_completion": {
+      "reading": false,
+      "writing": false,
+      "speaking": false,
+      "listening": false
+    },
+    "daily_advice": "Dalilni ko‘rsat: Reading/Listening javobini matn yoki transcript bilan asosla; Writing/Speaking ishini rasmiy 4 mezon bilan tekshir. Bir xatoni tuzatmasdan yangi mockga o‘tma.",
+    "source_check_policy": {
+      "official_exam_format": "IELTS.org",
+      "practice": "British Council / Cambridge English",
+      "topic_input": "The Conversation / TED-Ed / TED / National Geographic Education",
+      "verify_individual_item": "Check exact publisher page, date, transcript availability and level before using."
+    },
+    "stage64_source_assignment": {
+      "day": 14,
+      "week": 2,
+      "weekday": "Yakshanba",
+      "day_in_week": 7,
+      "phase": "Poydevor va aniqlik",
+      "phase_en": "Foundation & accuracy",
+      "phase_target": "Oddiy grammatik xatolarni kamaytirish; Reading 23+; Task 1 overview; Part 2’da izchil uzoq javob.",
+      "theme": "South Pole Adventurer",
+      "reading": {
+        "type": "in_app_article",
+        "source_id": "USER_61_ARTICLES",
+        "source_title": "61 Articles for IELTS",
+        "article_id": 14,
+        "title": "South Pole Adventurer",
+        "printed_page": 55,
+        "expected_word_count": 914,
+        "vocabulary_items": 12,
+        "exercises": [
+          "Article reading",
+          "Contextual word list",
+          "Match the words",
+          "Complete the summary",
+          "Answer key"
+        ],
+        "spaced_review_day": 21,
+        "rendering": "Daily Reading UI will show the source article and its original vocabulary/exercise data.",
+        "weekly_task_title": "Full Reading mock + recovery",
+        "method": "Cambridge IELTS 10 tanlangan Testning 3 Passage/40 savolini 60 daqiqada bajar (manba nusxasi qo‘lingda bo‘lsa). Keyin dalil va raw score tahlili; yangi maqola yuklamasdan tiklanish.",
+        "core_passage_status": "The original IELTS Boost passage remains labelled as supplementary practice, not a Cambridge/official source."
+      },
+      "speaking": {
+        "focus": "Full Speaking mock",
+        "method": "Rasmiy 3 qism formatida to‘liq mock; natijani faqat audio/transcript dalili va 4 mezon bilan qayd et.",
+        "prompt_policy": "SOURCE_ONLY_NO_GENERATED_QUESTIONS",
+        "official_source": "IELTS official Speaking sample tasks PDF",
+        "official_url": "https://ielts.org/cdn/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+        "official_format_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+        "collins_status": "Awaiting user upload; do not claim Collins/Barron’s question bank is installed."
+      },
+      "writing": {
+        "active_task": "both",
+        "task1": {
+          "kind": "table",
+          "test": 2,
+          "printed_page": 54,
+          "pdf_page": 55,
+          "label": "Fairtrade coffee and bananas sales table",
+          "status": "verified_visual",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.54; PDF page 55",
+          "reuse_status": "First cycle",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        },
+        "task2": {
+          "kind": "discussion",
+          "test": 2,
+          "printed_page": 55,
+          "pdf_page": 56,
+          "label": "University students: personal choice versus future usefulness",
+          "status": "verified_prompt",
+          "source": "Cambridge IELTS 10",
+          "source_id": "USER_CAMBRIDGE_IELTS_10",
+          "printed_page_note": "Printed p.55; PDF page 56",
+          "reuse_status": "First cycle",
+          "official_extension_url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+        },
+        "mock_test": 2,
+        "day_method": "Cambridge IELTS 10 Test 2 Reading + Writing. Haftalik full mock kalibrovkasi; 5-haftadan boshlab test takroriy deb belgilanadi. Cambridge audio fayli bu upload ichida yo‘q; Listening bo‘yicha full mock audio mavjud deb ko‘rsatilmaydi."
+      },
+      "listening": {
+        "type": "supporting_daily_drill",
+        "track_id": "listening-day-14.mp3",
+        "label": "IELTS Boost scripted synthetic-voice practice; not an official IELTS recording",
+        "purpose": "Short supportive listening drill; it does not replace a full 30-minute IELTS Listening test.",
+        "daily_method": "Bir marta to‘liq tingla, javobni yoz, keyin transcript/dictation bilan xato nuqtasini top. 0–10 sifat bahosi; vaqtni sun’iy uzaytirma."
+      },
+      "quality_score": {
+        "scale": "0-10 internal practice quality; not IELTS band",
+        "skill_score_max": 10,
+        "rubric": "Use evidence from the completed task; do not score a task that was not done."
+      },
+      "copyright_policy": "Only source titles/page references and official links are included in public package; use personal licensed copies for publisher questions."
+    }
+  }
+}
