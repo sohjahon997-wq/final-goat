@@ -1,0 +1,185 @@
+{
+  "release": "116.0.0-platform-optimization",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "command_range": [
+    23,
+    43
+  ],
+  "commands_run": 21,
+  "passed": 21,
+  "failed": 0,
+  "duration_seconds": 15.27,
+  "results": [
+    {
+      "index": 23,
+      "command": [
+        "node",
+        "tests/run_stage75_unified_focus.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 24,
+      "command": [
+        "python3",
+        "tests/run_stage75_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 25,
+      "command": [
+        "python3",
+        "tests/run_stage76_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 26,
+      "command": [
+        "node",
+        "tests/run_stage77_integrity.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 27,
+      "command": [
+        "node",
+        "tests/run_stage78_curriculum.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 28,
+      "command": [
+        "node",
+        "tests/run_stage79_reading_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 29,
+      "command": [
+        "node",
+        "tests/run_stage80_reading_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 30,
+      "command": [
+        "node",
+        "tests/run_stage81_listening_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 31,
+      "command": [
+        "node",
+        "tests/run_stage82_listening_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 32,
+      "command": [
+        "node",
+        "tests/run_stage83_speaking_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 33,
+      "command": [
+        "node",
+        "tests/run_stage84_speaking_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 34,
+      "command": [
+        "node",
+        "tests/run_stage85_writing_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 35,
+      "command": [
+        "node",
+        "tests/run_stage86_writing_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 36,
+      "command": [
+        "node",
+        "tests/run_stage87_writing_assessment.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 37,
+      "command": [
+        "node",
+        "tests/run_stage88_vocabulary_master.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 38,
+      "command": [
+        "python3",
+        "tests/run_stage87_88_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 39,
+      "command": [
+        "node",
+        "tests/run_stage89_fsrs_scheduler.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 40,
+      "command": [
+        "node",
+        "tests/run_stage90_learning_loop.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 41,
+      "command": [
+        "python3",
+        "tests/run_stage89_90_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 42,
+      "command": [
+        "node",
+        "tests/run_stage91_production_hardening.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 43,
+      "command": [
+        "node",
+        "tests/run_stage92_final_release.js"
+      ],
+      "returncode": 0
+    }
+  ]
+}

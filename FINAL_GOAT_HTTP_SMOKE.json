@@ -1,0 +1,966 @@
+{
+  "release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Local HTTP smoke under /final-goat/",
+  "passed": 191,
+  "failed": 0,
+  "total": 191,
+  "checks": [
+    {
+      "name": "HTTP HEAD /final-goat/index.html",
+      "pass": true,
+      "detail": "200 · text/html"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/manifest.webmanifest",
+      "pass": true,
+      "detail": "200 · application/manifest+json"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/sw.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/release-check.html",
+      "pass": true,
+      "detail": "200 · text/html"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/core/boot.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/core/contract.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/core/module-registry.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/release-check.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/stages/stage91-production-hardening.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/assets/js/stages/stage92-final-release.js",
+      "pass": true,
+      "detail": "200 · text/javascript"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/data/stage91-production-hardening.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/data/stage92-final-release.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/data/app-data.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/data/vocabulary-index.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "HTTP HEAD /final-goat/data/listening-voice-manifest.json",
+      "pass": true,
+      "detail": "200 · application/json"
+    },
+    {
+      "name": "SW shell asset ./",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./index.html",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./manifest.webmanifest",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./release-check.html",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/release-check.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/release-check.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./favicon.svg",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./icons/icon-192.png",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./icons/icon-512.png",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./icons/icon-192-maskable.png",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./icons/icon-512-maskable.png",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/app-core.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage40-50.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage51.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage56.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage58.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage59-scoring.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage60-listening.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage64-curriculum.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage65-reading.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage66-speaking.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage67-task1.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage68-task2.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage69-resource-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage70-reading-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage71-listening-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage72-speaking-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage73-task1-ultimate.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage74-task2-ultimate.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage75-unified-focus.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage78-curriculum.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage79-reading-source-bridge.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage80-reading-studio.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage81-listening-source-bridge.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage82-listening-studio.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage112-source-audio-import.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage113-writing-calibration.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage115-vocabulary-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage116-accessibility-ux.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage84-speaking-studio.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/core/contract.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/core/module-registry.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/core/boot.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage97-computer-mode.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage98-listening-mock-voice.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage99-speaking-mock.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage108-speaking-exam-mode.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage109-speaking-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage110-weekly-mentor-review.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage110-weekly-mentor-review.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage100-full-mock.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage101-mock-diagnostic.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage102-mock-progress-timeline.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage103-acl-collocation.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage107-writing-revision.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage115-vocabulary-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage116-platform-optimization.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/core/stage96-data-loader.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage95-storage.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/compat/legacy-core.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/modules/backup-manager.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage59-scoring-engine.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/modules/advanced-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage58-adaptive.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage60-listening-hub.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage65-reading-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage66-speaking-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage69-resource-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage70-reading-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage71-listening-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage72-speaking-intelligence.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage73-writing-task1.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage74-writing-task2.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage75-unified-focus.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage77-integrity-guard.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage78-curriculum-route.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage79-reading-source-bridge.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage80-reading-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage81-listening-source-bridge.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage82-listening-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage112-source-audio-import.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage113-writing-calibration.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage83-speaking-source-bridge.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage84-speaking-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stage40-50.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/app-data.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage96-manifest.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage98-listening-mocks.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage99-speaking-mocks.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage108-speaking-exam-mode.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage109-speaking-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage110-weekly-mentor-review.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage100-full-mock.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage101-mock-diagnostic.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage102-mock-progress.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage103-acl-manifest.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage103-original-practice.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage64-curriculum.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage65-national-geographic-vocabulary.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage63-speaking-phrase-bank.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage66-speaking-source-registry.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage67-task1-source-bank.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage67-task1-day-map.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage68-task2-source-bank.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage68-task2-day-map.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage69-resource-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage70-reading-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage71-listening-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage72-speaking-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage73-task1-ultimate.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage74-task2-ultimate.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage75-focus-arena.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage78-learning-route.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage79-reading-source-bridge.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage80-reading-studio.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage81-listening-source-bridge.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage82-listening-studio.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage112-source-audio-map.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage113-writing-reference-index.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage83-speaking-source-bridge.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage84-speaking-studio.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage85-writing-source-bridge.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage86-writing-studio.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage87-writing-assessment.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage105-writing-guardrails.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage106-ai-writing-scoring.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage107-writing-revision.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage88-vocabulary-master.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage89-90-learning-loop.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage85-writing-source-bridge.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage86-writing-studio.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage87-writing-assessment.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage105-writing-guardrails.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage106-ai-writing-scoring.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage88-vocabulary-master.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage89-fsrs-scheduler.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage104-fsrs-study-plan.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage90-learning-loop.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage85-writing-source-bridge.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage86-writing-studio.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage87-writing-assessment.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage105-writing-guardrails.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage106-ai-writing-scoring.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage106-writing-rubric-map.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage115-vocabulary-intelligence.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage116-platform-optimization.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage88-vocabulary-master.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage89-fsrs.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage104-fsrs-study-plan.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage90-learning-loop.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/listening-voice-manifest.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage47-skill-resources.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage47-listening-companions.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage47-task1-datasets.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage48-vocabulary-coverage.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage58-vocabulary.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage91-92-final-goat.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage96-lazy-data.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage97-computer-mode.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage98-listening-mock-voice.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage99-speaking-mock.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage108-speaking-exam-mode.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage109-speaking-intelligence.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage100-full-mock.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage101-mock-diagnostic.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage102-mock-progress.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/css/stage103-acl-collocation.css",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage91-production-hardening.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./assets/js/stages/stage92-final-release.js",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage91-production-hardening.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "SW shell asset ./data/stage92-final-release.json",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "All 84 Listening MP3 routes are served",
+      "pass": true,
+      "detail": "84/84; errors=[]"
+    },
+    {
+      "name": "Manifest remains relative and works under /final-goat/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contract final identity served",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91/92 configs are served from the Pages base path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Path traversal blocked",
+      "pass": true,
+      "detail": "Parent traversal did not expose project files"
+    }
+  ],
+  "limitation": "Local HTTP base-path validation only; not a public GitHub Pages or physical Android acceptance test."
+}

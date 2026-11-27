@@ -1,0 +1,25 @@
+{
+  "release": "112.0.0-final-goat-stage112-source-audio",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "command_range": [
+    58,
+    58
+  ],
+  "commands_run": 1,
+  "passed": 1,
+  "failed": 0,
+  "duration_seconds": 6.76,
+  "results": [
+    {
+      "index": 58,
+      "command": [
+        "python3",
+        "tests/browser_stage100_smoke.py"
+      ],
+      "returncode": 0
+    }
+  ]
+}

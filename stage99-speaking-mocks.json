@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "stage": 99,
+  "release": "99.0.0-speaking-mock-engine",
+  "policy": {
+    "source": "Original IELTS-style supplementary practice prompts authored for IELTS Boost; not official IELTS questions.",
+    "timing": "Designed to approximate the 11–14 minute three-part interview; flexible practice pacing is available.",
+    "scoring": "No automated IELTS band prediction. Four criterion ratings are learner self-reflection only.",
+    "audio": "Microphone recordings are stored locally in browser IndexedDB and are never uploaded by this module."
+  },
+  "test_count": 8,
+  "tests": [
+    {
+      "id": "mock-01",
+      "title": "Technology, Learning & Everyday Life",
+      "level": "5.5–7.5",
+      "focus": "Clear explanations and balanced examples",
+      "part1": [
+        {
+          "topic": "Technology at home",
+          "questions": [
+            "Which piece of technology do you use most often at home?",
+            "Has technology changed the way you organise your day?",
+            "Do you prefer using a phone or a computer for important tasks?",
+            "Is there a technology skill you would like to improve?"
+          ]
+        },
+        {
+          "topic": "Learning",
+          "questions": [
+            "What is something useful you learned recently?",
+            "Do you prefer learning alone or with other people?",
+            "Did you enjoy learning new things when you were younger?",
+            "What helps you remember information?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a useful skill you learned outside a classroom.",
+        "bullets": [
+          "what the skill is",
+          "when and how you learned it",
+          "who or what helped you",
+          "and explain why this skill is useful in your life"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "Why do some people learn practical skills more easily than academic subjects?",
+        "How can schools make learning more connected to everyday life?",
+        "Do online courses offer the same benefits as learning with a teacher in person?",
+        "Should employers provide opportunities for workers to learn new skills?",
+        "How might the skills people need change over the next twenty years?",
+        "Is it more important to become very good at one skill or reasonably good at several?"
+      ]
+    },
+    {
+      "id": "mock-02",
+      "title": "Cities, Transport & the Environment",
+      "level": "5.5–7.5",
+      "focus": "Comparing options and explaining consequences",
+      "part1": [
+        {
+          "topic": "Your neighbourhood",
+          "questions": [
+            "What do you like most about the area where you live?",
+            "Has your neighbourhood changed in recent years?",
+            "Is there a place near your home where you like to relax?",
+            "Would you prefer to live in a quieter or busier area?"
+          ]
+        },
+        {
+          "topic": "Transport",
+          "questions": [
+            "How do you usually travel short distances?",
+            "Is public transport convenient where you live?",
+            "Did you use a different form of transport as a child?",
+            "What would make you walk or cycle more often?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a place in your area that has become better to visit.",
+        "bullets": [
+          "where the place is",
+          "what it was like before",
+          "what has changed there",
+          "and explain why people may enjoy visiting it now"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "What makes a city comfortable for people of different ages?",
+        "Who should be most responsible for reducing traffic in cities?",
+        "Why do some people choose to live far from city centres?",
+        "How can public spaces encourage people to care for the environment?",
+        "Do environmental improvements always require expensive technology?",
+        "What could governments do to make cycling safer?"
+      ]
+    },
+    {
+      "id": "mock-03",
+      "title": "Work, Responsibility & Teamwork",
+      "level": "5.5–7.5",
+      "focus": "Giving reasons, examples and contrasting views",
+      "part1": [
+        {
+          "topic": "Daily responsibilities",
+          "questions": [
+            "What is one responsibility you have every week?",
+            "Do you prefer to finish difficult tasks early or later?",
+            "Who taught you to be responsible?",
+            "Has the way you organise your tasks changed over time?"
+          ]
+        },
+        {
+          "topic": "Working with others",
+          "questions": [
+            "Do you enjoy working on a task with other people?",
+            "What makes someone a helpful teammate?",
+            "Would you rather lead a small group or support its leader?",
+            "How do you deal with a difference of opinion in a group?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a time when you worked with other people to achieve something.",
+        "bullets": [
+          "what you wanted to achieve",
+          "who you worked with",
+          "what you did together",
+          "and explain what you learned from the experience"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "Why is teamwork important in some jobs but less important in others?",
+        "Can people learn leadership skills at school?",
+        "What problems can occur when a team has no clear leader?",
+        "How has remote work changed communication between colleagues?",
+        "Should successful teams reward individuals or the whole group?",
+        "What qualities will be important for workers in the future?"
+      ]
+    },
+    {
+      "id": "mock-04",
+      "title": "Culture, Traditions & Travel",
+      "level": "5.5–7.5",
+      "focus": "Narrative detail and respectful evaluation",
+      "part1": [
+        {
+          "topic": "Special occasions",
+          "questions": [
+            "What kind of special occasions do people celebrate in your family?",
+            "Do you prefer large celebrations or small gatherings?",
+            "How do people usually prepare for an important celebration?",
+            "Have the celebrations you enjoy changed since childhood?"
+          ]
+        },
+        {
+          "topic": "Travel",
+          "questions": [
+            "Do you enjoy visiting places you have never been to?",
+            "What do you usually prepare before a trip?",
+            "Would you rather travel with friends or with family?",
+            "What kind of place would you like to visit in the future?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a tradition that is important to a community you know.",
+        "bullets": [
+          "what the tradition involves",
+          "when people usually follow it",
+          "how you first learned about it",
+          "and explain why you think it is important"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "Why do traditions sometimes change from one generation to another?",
+        "Can tourism help protect local culture?",
+        "What are the advantages of learning about other cultures?",
+        "Should historic places be adapted for modern visitors?",
+        "How can communities include newcomers in local celebrations?",
+        "Do you think international travel will become more accessible in the future?"
+      ]
+    },
+    {
+      "id": "mock-05",
+      "title": "Health, Habits & Free Time",
+      "level": "5.5–7.5",
+      "focus": "Explaining routines without overgeneralising",
+      "part1": [
+        {
+          "topic": "Daily habits",
+          "questions": [
+            "Is there a daily habit that makes your day better?",
+            "Do you usually plan your free time?",
+            "What helps you relax after a busy day?",
+            "Are you more active in the morning or in the evening?"
+          ]
+        },
+        {
+          "topic": "Leisure",
+          "questions": [
+            "What do you like doing when you have an hour free?",
+            "Do you prefer indoor or outdoor activities?",
+            "Have your hobbies changed in the last few years?",
+            "Is it easy to find places for leisure where you live?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe an activity that helps you feel refreshed.",
+        "bullets": [
+          "what the activity is",
+          "when and where you do it",
+          "whether you do it alone or with others",
+          "and explain how it affects your mood or energy"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "Why do people find it difficult to maintain healthy routines?",
+        "How can schools encourage balanced lifestyles?",
+        "Do modern working patterns leave people enough time for leisure?",
+        "Why do some people prefer team activities while others prefer individual ones?",
+        "Should local authorities invest more in public sports facilities?",
+        "How might leisure activities change as technology develops?"
+      ]
+    },
+    {
+      "id": "mock-06",
+      "title": "Communication, Media & Information",
+      "level": "5.5–7.5",
+      "focus": "Evaluating information and supporting opinions",
+      "part1": [
+        {
+          "topic": "Communication",
+          "questions": [
+            "How do you usually keep in touch with friends?",
+            "Do you prefer voice messages or text messages?",
+            "Is there someone you enjoy having long conversations with?",
+            "Has the way you communicate changed in recent years?"
+          ]
+        },
+        {
+          "topic": "News and media",
+          "questions": [
+            "Where do you usually hear about important news?",
+            "Do you read news more often online or offline?",
+            "What kind of information do you find most useful?",
+            "Do you think people spend too much time looking at screens?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a time when you received information that was useful to you.",
+        "bullets": [
+          "what the information was about",
+          "where or from whom you received it",
+          "how you used the information",
+          "and explain why it was valuable"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "How can people distinguish reliable information from misleading information?",
+        "Should schools teach students how to evaluate online sources?",
+        "Why do some stories spread quickly on social media?",
+        "How has digital communication affected face-to-face relationships?",
+        "Should media organisations be responsible for correcting false information?",
+        "Do you think people will trust traditional media more or less in the future?"
+      ]
+    },
+    {
+      "id": "mock-07",
+      "title": "Places, Design & Public Services",
+      "level": "5.5–7.5",
+      "focus": "Describing features and proposing improvements",
+      "part1": [
+        {
+          "topic": "Buildings",
+          "questions": [
+            "Is there a building in your area that you find interesting?",
+            "Do you prefer modern buildings or traditional ones?",
+            "What facilities should every public building have?",
+            "Would you like to live in a tall building?"
+          ]
+        },
+        {
+          "topic": "Public services",
+          "questions": [
+            "Which public service do you use most often?",
+            "Are libraries still useful in modern communities?",
+            "What public facility would you like to see improved?",
+            "Do people in your area have enough green spaces?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a public place that you think should be improved.",
+        "bullets": [
+          "where it is",
+          "what people currently use it for",
+          "what changes you would make",
+          "and explain how these changes would benefit the community"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "What should architects consider when designing public buildings?",
+        "Why are green spaces important in crowded cities?",
+        "Who should decide how public money is spent on local facilities?",
+        "How can public places be made accessible to everyone?",
+        "Do attractive buildings make a city more successful?",
+        "What challenges might cities face when updating old infrastructure?"
+      ]
+    },
+    {
+      "id": "mock-08",
+      "title": "Goals, Creativity & Personal Development",
+      "level": "5.5–7.5",
+      "focus": "Reflecting on change and explaining future plans",
+      "part1": [
+        {
+          "topic": "Goals",
+          "questions": [
+            "Do you often set goals for yourself?",
+            "Is it easier for you to make short-term or long-term plans?",
+            "Who encourages you when you are working towards a goal?",
+            "Have you achieved something recently that made you proud?"
+          ]
+        },
+        {
+          "topic": "Creativity",
+          "questions": [
+            "Do you enjoy making or creating things?",
+            "When do you usually get your best ideas?",
+            "Did you enjoy creative activities at school?",
+            "Can people become more creative through practice?"
+          ]
+        }
+      ],
+      "part2": {
+        "title": "Describe a goal you would like to achieve in the next few years.",
+        "bullets": [
+          "what the goal is",
+          "why it is important to you",
+          "what steps you may need to take",
+          "and explain how you would feel if you achieved it"
+        ],
+        "followup": "You have one minute to prepare. Speak for up to two minutes."
+      },
+      "part3": [
+        "Why do some people give up on long-term goals?",
+        "How can families and schools help young people develop confidence?",
+        "Is creativity important in careers that are not usually considered creative?",
+        "Do people learn more from success or from setbacks?",
+        "How can technology help people organise their personal development?",
+        "Should schools place more emphasis on practical projects or examinations?"
+      ]
+    }
+  ]
+}

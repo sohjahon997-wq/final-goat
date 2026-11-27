@@ -1,0 +1,286 @@
+{
+  "release": "92.0.0-final-goat",
+  "extension": "117.0.0-final-acceptance",
+  "repository": "final-goat",
+  "suite": "Final GOAT production, storage, hash, PWA, skill-module, media, CI/CD and Stage117 acceptance preflight",
+  "passed": 55,
+  "failed": 0,
+  "total": 55,
+  "checks": [
+    {
+      "name": "Contract release identity is 92.0.0-final-goat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Architecture registry, index, and manifest share Final GOAT identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manifest uses project-relative id/start_url/scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical app-data SHA-256 remains contract-matched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Canonical 19K vocabulary SHA-256 remains contract-matched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Core curriculum bootstrap retains 84 day descriptors and 84 MP3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage115 active Reading schedule is source-only: 61 Articles + 23 National Geographic = 84 days",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage115 84-day migration manifest passes exact SHA/byte and field-scope validation",
+      "pass": true,
+      "detail": "84/84 day shards verified"
+    },
+    {
+      "name": "Stage115 exact source PDF registry includes two SHA-256 and byte-size identities",
+      "pass": true,
+      "detail": "sources=2; exact identity registry=True"
+    },
+    {
+      "name": "Stage65 PDF hash verification is required by Stage80 and dashboard completion",
+      "pass": true,
+      "detail": "local exact-byte/SHA verification must persist through source log, rubric and progress gate"
+    },
+    {
+      "name": "Boot registry contains unique module IDs",
+      "pass": true,
+      "detail": "55 modules, 55 unique"
+    },
+    {
+      "name": "Stage95 storage initializes before legacy core and keeps Stage91/92 release gates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage91 config matches parent release, slug and cache namespaces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage92 final gate requires every preceding feature module",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker shell array is complete and unique",
+      "pass": true,
+      "detail": "162 paths; missing=[]"
+    },
+    {
+      "name": "Stage95 storage module is part of the offline shell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 Reading/Writing Computer Mode is demand-loaded, runtime-cached and versioned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 Reading interface has 40 answer slots, split pane, navigator, highlights and notes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 Writing editor enforces browser spellcheck off and tracks official minimum word targets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 progress is persisted through Stage95 core IndexedDB adapter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage97 remains a source-only practice interface, not an official IELTS result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage96 skill ES modules are route-loaded, excluded from install shell and runtime-cached",
+      "pass": true,
+      "detail": "five modules exist; install-shell entries=0/5; module cache=True"
+    },
+    {
+      "name": "Five Stage96 skill module contracts are versioned and installable",
+      "pass": true,
+      "detail": "Reading, Listening, Writing, Speaking and Vocabulary"
+    },
+    {
+      "name": "Stage96 module loader handles the real four-skill practice route and dependency adapters",
+      "pass": true,
+      "detail": "route dependency map and retry path are present"
+    },
+    {
+      "name": "Full-device backup v3 includes Stage99 Speaking Mock recordings and preserves them on v1/v2 imports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker install uses required core plus optional best-effort caching",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker cache names match Final GOAT release and preserve audio/vocabulary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Offline navigation fallback references scoped index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio Range and lazy-cache handlers remain present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Listening source still provides 84 complete dual-voice MP3 tracks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 84 Stage98 MP3 headers, refreshed checksums, voice assignments and shard transcript hashes match",
+      "pass": true,
+      "detail": "84/84; shards=84/84; bad=[]"
+    },
+    {
+      "name": "Stage96 bootstrap and 864-pattern bank integrity",
+      "pass": true,
+      "detail": "base=1458878 bytes; patterns verified=True; shards=84"
+    },
+    {
+      "name": "PWA install shell excludes all day shards and daily MP3 tracks",
+      "pass": true,
+      "detail": "162 shell entries; data is cached on demand"
+    },
+    {
+      "name": "PR CI workflow exists and invokes final-goat CI harness",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pages deploy waits for successful Final GOAT CI on the exact commit and uses official Pages actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No elevated token or write permission is granted to CI job",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage117 CI runs the Stage117 acceptance harness and exact Node 26 Active LTS runtime",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage117 Pages publication uses a strict allowlist and local plus live smoke",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage117 Pages deployment protects against fork, PR and stale commit publication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final release-check UI expects the final-goat slug and Stage92 identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 manifest contains 2,469 expected records across eight POS families",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 is locally imported and no full Pearson list is bundled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 uses shared Stage89 FSRS-6 and keeps recognition/application separate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 original starter pack is independently authored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 launcher is added to Vocabulary Master and writes only to its own state namespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage103 assets are included in offline shell and required release modules",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 module is required by Stage92 and initialized after Stage84 Speaking Studio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 exact timing contract is 30s Part1, 45s Part3, 60s prep and 120s speaking",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 reuses Stage99 IndexedDB database and Stage95 Backup Manager mapping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 audio remains local with playback, download and deletion controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage108 CSS, JS and config are linked/cached and no duplicate database is created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All JavaScript source and test files pass node --check",
+      "pass": true,
+      "detail": "173/173; errors=[]"
+    },
+    {
+      "name": "GitHub Pages root layout is intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No copyrighted publisher PDFs or page renders are included",
+      "pass": true,
+      "detail": "publisher PDF files found=0"
+    },
+    {
+      "name": "No obvious temporary render or TTS work files are included",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

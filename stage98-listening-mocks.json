@@ -1,0 +1,2230 @@
+{
+  "schema_version": 1,
+  "stage": 98,
+  "release": "98.0.0-listening-mock-voice",
+  "title": "IELTS Boost Listening Mock & Natural Device Voice Engine",
+  "purpose": "10 original 40-question exam-style practice sets built from 80 existing supplementary Listening tracks (400 questions); the remaining 4 days stay in the adaptive pool. Browser-native speech synthesis uses two separately assigned device voices for the Host/Guest roles when available; bundled MP3s remain the offline fallback. Not official IELTS tests.",
+  "format": {
+    "sets": 10,
+    "questions_per_set": 40,
+    "sections_per_set": 4,
+    "questions_per_section": 10,
+    "source_tracks_per_set": 8,
+    "questions_per_track": 5,
+    "question_options_per_item": 4,
+    "delivery": "Each section joins two original five-question scripts and plays the bundled recordings sequentially, or speaks the same scripts paragraph-by-paragraph using two selected native device voices.",
+    "one_play_per_section": true,
+    "timer_minutes": 30,
+    "raw_score_only": true
+  },
+  "voice_engine": {
+    "preferred": "browser-native speechSynthesis with two distinct user-assigned English voices",
+    "voice_selection": "manual assignment to Female-role and Male-role profiles; browser voice metadata does not reliably identify gender, so preview and choose the roles yourself",
+    "fallback": "bundled dual-profile eSpeak British-English MP3s; each track is cached for offline replay after its first successful fetch",
+    "naturalness": "depends on voices installed by the user device/browser; Stage98 does not claim human or neural recordings are bundled"
+  },
+  "tests": [
+    {
+      "id": "mock-01",
+      "title": "Listening Mock 01",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1430.22,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            1,
+            2
+          ],
+          "question_count": 10,
+          "audio_seconds": 361.22,
+          "title": "Section 1: Sleep And Work · Food And Culture"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            3,
+            4
+          ],
+          "question_count": 10,
+          "audio_seconds": 358.01,
+          "title": "Section 2: Historical Objects · Daily Routines"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            5,
+            6
+          ],
+          "question_count": 10,
+          "audio_seconds": 353.3,
+          "title": "Section 3: Technology In Food · Technology In Food"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            7,
+            8
+          ],
+          "question_count": 10,
+          "audio_seconds": 357.69,
+          "title": "Section 4: Technology In Food · Artists And Writers"
+        }
+      ]
+    },
+    {
+      "id": "mock-02",
+      "title": "Listening Mock 02",
+      "days": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1435.76,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            9,
+            10
+          ],
+          "question_count": 10,
+          "audio_seconds": 356.21,
+          "title": "Section 1: Scientific Biographies · Travel And Exploration"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            11,
+            12
+          ],
+          "question_count": 10,
+          "audio_seconds": 353.17,
+          "title": "Section 2: Literary Movements · Nature And Art"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            13,
+            14
+          ],
+          "question_count": 10,
+          "audio_seconds": 364.17,
+          "title": "Section 3: Nature And Art · Nature And Art"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            15,
+            16
+          ],
+          "question_count": 10,
+          "audio_seconds": 362.21,
+          "title": "Section 4: Scientific Discoveries · Culture And Identity"
+        }
+      ]
+    },
+    {
+      "id": "mock-03",
+      "title": "Listening Mock 03",
+      "days": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1428.14,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            17,
+            18
+          ],
+          "question_count": 10,
+          "audio_seconds": 352.26,
+          "title": "Section 1: Education And Language · Attention And Media"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            19,
+            20
+          ],
+          "question_count": 10,
+          "audio_seconds": 357.91,
+          "title": "Section 2: Health And Cognition · Health And Cognition"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            21,
+            22
+          ],
+          "question_count": 10,
+          "audio_seconds": 354.22,
+          "title": "Section 3: Health And Cognition · Learning And Research"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            23,
+            24
+          ],
+          "question_count": 10,
+          "audio_seconds": 363.75,
+          "title": "Section 4: Management And Business · Technology Development"
+        }
+      ]
+    },
+    {
+      "id": "mock-04",
+      "title": "Listening Mock 04",
+      "days": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1439.26,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            25,
+            26
+          ],
+          "question_count": 10,
+          "audio_seconds": 370.15,
+          "title": "Section 1: Biology And Classification · Academic Discussion"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            27,
+            28
+          ],
+          "question_count": 10,
+          "audio_seconds": 351.95,
+          "title": "Section 2: Academic Discussion · Academic Discussion"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            29,
+            30
+          ],
+          "question_count": 10,
+          "audio_seconds": 357.59,
+          "title": "Section 3: Language Acquisition · Attention Economy"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            31,
+            32
+          ],
+          "question_count": 10,
+          "audio_seconds": 359.57,
+          "title": "Section 4: Nutrition And Sleep · Thinking And Focus"
+        }
+      ]
+    },
+    {
+      "id": "mock-05",
+      "title": "Listening Mock 05",
+      "days": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1439.77,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            33,
+            34
+          ],
+          "question_count": 10,
+          "audio_seconds": 361.02,
+          "title": "Section 1: Learning Strategies · Learning Strategies"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            35,
+            36
+          ],
+          "question_count": 10,
+          "audio_seconds": 354.22,
+          "title": "Section 2: Learning Strategies · Mistakes And Learning"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            37,
+            38
+          ],
+          "question_count": 10,
+          "audio_seconds": 369.82,
+          "title": "Section 3: Procrastination · Health Communication"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            39,
+            40
+          ],
+          "question_count": 10,
+          "audio_seconds": 354.71,
+          "title": "Section 4: Memory And Brain · Biology And Systems"
+        }
+      ]
+    },
+    {
+      "id": "mock-06",
+      "title": "Listening Mock 06",
+      "days": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1420.36,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            41,
+            42
+          ],
+          "question_count": 10,
+          "audio_seconds": 358.61,
+          "title": "Section 1: Biology And Systems · Biology And Systems"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            43,
+            44
+          ],
+          "question_count": 10,
+          "audio_seconds": 353.67,
+          "title": "Section 2: Online Education · Productivity"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            45,
+            46
+          ],
+          "question_count": 10,
+          "audio_seconds": 358.27,
+          "title": "Section 3: Ageing Society · Stress Management"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            47,
+            48
+          ],
+          "question_count": 10,
+          "audio_seconds": 349.81,
+          "title": "Section 4: Wellbeing · Wellbeing"
+        }
+      ]
+    },
+    {
+      "id": "mock-07",
+      "title": "Listening Mock 07",
+      "days": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1430.12,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            49,
+            50
+          ],
+          "question_count": 10,
+          "audio_seconds": 362.06,
+          "title": "Section 1: Wellbeing · Happiness And Evidence"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            51,
+            52
+          ],
+          "question_count": 10,
+          "audio_seconds": 352.86,
+          "title": "Section 2: Intelligence Claims · Memory"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            53,
+            54
+          ],
+          "question_count": 10,
+          "audio_seconds": 355.97,
+          "title": "Section 3: Play And Development · Space And Science"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            55,
+            56
+          ],
+          "question_count": 10,
+          "audio_seconds": 359.23,
+          "title": "Section 4: Space And Science · Space And Science"
+        }
+      ]
+    },
+    {
+      "id": "mock-08",
+      "title": "Listening Mock 08",
+      "days": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1474.61,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            57,
+            58
+          ],
+          "question_count": 10,
+          "audio_seconds": 366.29,
+          "title": "Section 1: Uzbekistan And Innovation · Meaning And Lifestyle"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            59,
+            60
+          ],
+          "question_count": 10,
+          "audio_seconds": 370.1,
+          "title": "Section 2: History And Biography · Migration And Navigation"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            61,
+            62
+          ],
+          "question_count": 10,
+          "audio_seconds": 368.56,
+          "title": "Section 3: Medical Technology · Medical Technology"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            63,
+            64
+          ],
+          "question_count": 10,
+          "audio_seconds": 369.66,
+          "title": "Section 4: Medical Technology · Probability And Research"
+        }
+      ]
+    },
+    {
+      "id": "mock-09",
+      "title": "Listening Mock 09",
+      "days": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1429.49,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            65,
+            66
+          ],
+          "question_count": 10,
+          "audio_seconds": 357.25,
+          "title": "Section 1: Adaptation And Climate · Digital Media"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            67,
+            68
+          ],
+          "question_count": 10,
+          "audio_seconds": 361.98,
+          "title": "Section 2: Computing Innovation · Research Quality"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            69,
+            70
+          ],
+          "question_count": 10,
+          "audio_seconds": 354.61,
+          "title": "Section 3: Research Quality · Research Quality"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            71,
+            72
+          ],
+          "question_count": 10,
+          "audio_seconds": 355.65,
+          "title": "Section 4: Marine Biology · Writing And Communication"
+        }
+      ]
+    },
+    {
+      "id": "mock-10",
+      "title": "Listening Mock 10",
+      "days": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "question_count": 40,
+      "section_count": 4,
+      "audio_seconds": 1459.48,
+      "sections": [
+        {
+          "section": 1,
+          "question_start": 1,
+          "question_end": 10,
+          "days": [
+            73,
+            74
+          ],
+          "question_count": 10,
+          "audio_seconds": 373.34,
+          "title": "Section 1: Literature And Culture · Climate And Geography"
+        },
+        {
+          "section": 2,
+          "question_start": 11,
+          "question_end": 20,
+          "days": [
+            75,
+            76
+          ],
+          "question_count": 10,
+          "audio_seconds": 357.33,
+          "title": "Section 2: Space Ethics · Space Ethics"
+        },
+        {
+          "section": 3,
+          "question_start": 21,
+          "question_end": 30,
+          "days": [
+            77,
+            78
+          ],
+          "question_count": 10,
+          "audio_seconds": 361.9,
+          "title": "Section 3: Space Ethics · Public Health"
+        },
+        {
+          "section": 4,
+          "question_start": 31,
+          "question_end": 40,
+          "days": [
+            79,
+            80
+          ],
+          "question_count": 10,
+          "audio_seconds": 366.91,
+          "title": "Section 4: Genes And Environment · Business And Sustainability"
+        }
+      ]
+    }
+  ],
+  "day_catalog": [
+    {
+      "day": 1,
+      "title": "In-App Listening · Day 1: Sleep And Work · Interview",
+      "format": "expert_interview",
+      "theme": "sleep and work",
+      "duration_seconds": 183.46,
+      "audio_asset": "./audio/listening-day-01.mp3",
+      "script_sha256": "cb5164cd1df71539bb4ac1479ffba3ef4ae57183ecbff20ea1bdc5bc35df1361",
+      "audio_sha256": "dcade65bbe8614221e20f39034ffda3d44c3a12e65065a430d7cb35d690c6914",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "In-App Listening · Day 2: Food And Culture · Research Briefing",
+      "format": "student_conversation",
+      "theme": "food and culture",
+      "duration_seconds": 177.76,
+      "audio_asset": "./audio/listening-day-02.mp3",
+      "script_sha256": "f79279451dd7ae0e8af4884c91dec97ef57a2b3d377495e8c216b0e18fe72a2e",
+      "audio_sha256": "ee8952e96a41320ff4ed1f8825161010f16804c3b384b528635ce03004b97e91",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "In-App Listening · Day 3: Historical Objects · Seminar Discussion",
+      "format": "podcast_explainer",
+      "theme": "historical objects",
+      "duration_seconds": 176.38,
+      "audio_asset": "./audio/listening-day-03.mp3",
+      "script_sha256": "7b5215d1697eea1a7e7b2ab891329b1f24064db5c1affd9b7d8aa5772c8b31d3",
+      "audio_sha256": "c60610bc282ebda35b1e23978fd0ad0b12cc92b29bbd01463610e15c2c60d64a",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 4,
+      "title": "In-App Listening · Day 4: Daily Routines · Project Meeting",
+      "format": "seminar_extract",
+      "theme": "daily routines",
+      "duration_seconds": 181.63,
+      "audio_asset": "./audio/listening-day-04.mp3",
+      "script_sha256": "ada4228c6d152301a06b672ab6e896c1d7bfb94aec5e409fba9c7e0e611e6160",
+      "audio_sha256": "0437b225845abbe7fd478aaca9a6c0649dbe01c873ae4db466e86a3b38eb2ea1",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 5,
+      "title": "In-App Listening · Day 5: Technology In Food · Podcast Review",
+      "format": "project_update",
+      "theme": "technology in food",
+      "duration_seconds": 177.21,
+      "audio_asset": "./audio/listening-day-05.mp3",
+      "script_sha256": "1cef9768c45c19044727cb6afa300ac866d03c44946482477332872150d6e794",
+      "audio_sha256": "a5388f3b20a473d03087cad302729755d522447955bbd1974c73dc0bc300e2ff",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 6,
+      "title": "In-App Listening · Day 6: Technology In Food · Field Report",
+      "format": "roundtable",
+      "theme": "technology in food",
+      "duration_seconds": 176.09,
+      "audio_asset": "./audio/listening-day-06.mp3",
+      "script_sha256": "964061eaff31c632a1c1c240c34a8d13cae931fab3d6e89efafa13f5fc136250",
+      "audio_sha256": "e83880d6736b76b4441ec42759ba244ab81851f7ae3022d15183266514dd75f3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 7,
+      "title": "In-App Listening · Day 7: Technology In Food · Advisory Session",
+      "format": "museum_audio_guide",
+      "theme": "technology in food",
+      "duration_seconds": 180.4,
+      "audio_asset": "./audio/listening-day-07.mp3",
+      "script_sha256": "a49759fd76b4cdd0039d8cdf4e8cb171027926157c56f5f570e53457d771057c",
+      "audio_sha256": "129dd9cdf73e75ed8e85ced89325822d466a1fe73668a1bf45cd41088855d66f",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 8,
+      "title": "In-App Listening · Day 8: Artists And Writers · Panel Exchange",
+      "format": "researcher_reflection",
+      "theme": "artists and writers",
+      "duration_seconds": 177.29,
+      "audio_asset": "./audio/listening-day-08.mp3",
+      "script_sha256": "bc7e808d632fece549e841ddd3ecaa84a183a31899d09b48ada9087a705200cd",
+      "audio_sha256": "6721a55e997bbf2830eee5efb5f7a403c7a9a4fc114512d76ebf8aa3c0aca29b",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 9,
+      "title": "In-App Listening · Day 9: Scientific Biographies · Study Tutorial",
+      "format": "expert_interview",
+      "theme": "scientific biographies",
+      "duration_seconds": 171.34,
+      "audio_asset": "./audio/listening-day-09.mp3",
+      "script_sha256": "7063cea21b11e364a56f0507da83e1960238bc6e985007b9441f776d959b8a46",
+      "audio_sha256": "f81a1cd3e77fe1853d7f1cc1ed719a8c341bc02cf05e81ba912c599144ffbfb8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 10,
+      "title": "In-App Listening · Day 10: Travel And Exploration · Public Briefing",
+      "format": "student_conversation",
+      "theme": "travel and exploration",
+      "duration_seconds": 184.87,
+      "audio_asset": "./audio/listening-day-10.mp3",
+      "script_sha256": "f194c46e1a64f7a034dbfa5b5f8c328571975b4c0dc4b855a3afe1f55223f402",
+      "audio_sha256": "072610696160a6aa9e1f26b8679db4645f07b641309cd9d27789c2ea41f12dc4",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 11,
+      "title": "In-App Listening · Day 11: Literary Movements · Case Review",
+      "format": "podcast_explainer",
+      "theme": "literary movements",
+      "duration_seconds": 175.75,
+      "audio_asset": "./audio/listening-day-11.mp3",
+      "script_sha256": "cee55e6d3bbdb90e68763ad3bc2e6a9342f7975d882861af72b51c971ccc098f",
+      "audio_sha256": "09d979b4902646272256187dcffd14fe1623734270275baaa4c4574278475f5b",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 12,
+      "title": "In-App Listening · Day 12: Nature And Art · Audio Guide",
+      "format": "seminar_extract",
+      "theme": "nature and art",
+      "duration_seconds": 177.42,
+      "audio_asset": "./audio/listening-day-12.mp3",
+      "script_sha256": "ed20f34abb6a1bf97dc71b965ad162732899f77c77d8f01920dcba2bbe168364",
+      "audio_sha256": "ee1a49837fe9dc12465b3b87e51150c7aeb654a368a3c75ee45cede8519662ad",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 13,
+      "title": "In-App Listening · Day 13: Nature And Art · Interview",
+      "format": "project_update",
+      "theme": "nature and art",
+      "duration_seconds": 182.67,
+      "audio_asset": "./audio/listening-day-13.mp3",
+      "script_sha256": "bcdb9b0ea2f71ac5d6c87639fe97e1672ef61c696a0ef9743bf3d54a1fd60ef5",
+      "audio_sha256": "dec40718cdc84a92a5c958eca3013c6c0f3eca931487da847abc358a91bc3fe1",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 14,
+      "title": "In-App Listening · Day 14: Nature And Art · Research Briefing",
+      "format": "roundtable",
+      "theme": "nature and art",
+      "duration_seconds": 181.5,
+      "audio_asset": "./audio/listening-day-14.mp3",
+      "script_sha256": "db8a2dc4745b6f9671deb493dfc70b2264d79bddb67cdda545a94a1546ae1d08",
+      "audio_sha256": "99422b67fb9a663a2f6ab308e34b51570ee7505c0d5282f52b86dbb59bc63fa9",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 15,
+      "title": "In-App Listening · Day 15: Scientific Discoveries · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "theme": "scientific discoveries",
+      "duration_seconds": 182.96,
+      "audio_asset": "./audio/listening-day-15.mp3",
+      "script_sha256": "f49719f2fd4db957a2be286d85e6506806e7492dc84f0f57b6b5c263584a1103",
+      "audio_sha256": "0da5e058e13902f9b6b91789a9e81ffa017bee99994cd1f94d62924dde82d755",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 16,
+      "title": "In-App Listening · Day 16: Culture And Identity · Project Meeting",
+      "format": "researcher_reflection",
+      "theme": "culture and identity",
+      "duration_seconds": 179.25,
+      "audio_asset": "./audio/listening-day-16.mp3",
+      "script_sha256": "2cffb4c55ac55fe38327e7f81994cd6a388d5b24ef79b619c9fa8302483afeda",
+      "audio_sha256": "5f2962ddd0a01294d1cd20a77ba4fea216bb8a025312d593b823809b38941caa",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 17,
+      "title": "In-App Listening · Day 17: Education And Language · Podcast Review",
+      "format": "expert_interview",
+      "theme": "education and language",
+      "duration_seconds": 177.63,
+      "audio_asset": "./audio/listening-day-17.mp3",
+      "script_sha256": "13ce925c1a618fd9257a9fb8c0ce2c6b497fed02f615b1b6d9b2fd0eb9eff901",
+      "audio_sha256": "a2b3efd8a47f8fa3ec872c98ce4f0750e4853673096cd4fa954a183083718be7",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 18,
+      "title": "In-App Listening · Day 18: Attention And Media · Field Report",
+      "format": "student_conversation",
+      "theme": "attention and media",
+      "duration_seconds": 174.63,
+      "audio_asset": "./audio/listening-day-18.mp3",
+      "script_sha256": "3933213d8757b42782a5c0c6f53c74acc3f05ee154c03e3163e2e28c096c1641",
+      "audio_sha256": "3559eb6e075d3a6b648cefcca58ffb2d6bb99c134eac4eb2c928571568f76069",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 19,
+      "title": "In-App Listening · Day 19: Health And Cognition · Advisory Session",
+      "format": "podcast_explainer",
+      "theme": "health and cognition",
+      "duration_seconds": 183.54,
+      "audio_asset": "./audio/listening-day-19.mp3",
+      "script_sha256": "eeed1237499083dcc7d7293f953de5d4453a595be3ebf88b813bd485ca6da1d1",
+      "audio_sha256": "e55041f5d0e4f755a7afe37d706f2c3a3eb0770b3d57ac63902a867e2f6ed9b8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 20,
+      "title": "In-App Listening · Day 20: Health And Cognition · Panel Exchange",
+      "format": "seminar_extract",
+      "theme": "health and cognition",
+      "duration_seconds": 174.37,
+      "audio_asset": "./audio/listening-day-20.mp3",
+      "script_sha256": "b92d2fb339f5a8db571bee5068b1e40fec834d2e37c0b9b33fadd61a676e232e",
+      "audio_sha256": "0eab8e0fd10e7697effe85c6512ae7e3bbbb7e2af7f50092c1f30bae23d2bdf3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 21,
+      "title": "In-App Listening · Day 21: Health And Cognition · Study Tutorial",
+      "format": "project_update",
+      "theme": "health and cognition",
+      "duration_seconds": 173.82,
+      "audio_asset": "./audio/listening-day-21.mp3",
+      "script_sha256": "aee2cf5217bfe61ce82ef5f2a0c28f15c945630edcc2dd6c1777cc0be955c81f",
+      "audio_sha256": "f0003015752b6846372f39d16a7a4bc470bb2fae6aed62afe0c05f73f0f5cdf1",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 22,
+      "title": "In-App Listening · Day 22: Learning And Research · Public Briefing",
+      "format": "roundtable",
+      "theme": "learning and research",
+      "duration_seconds": 180.4,
+      "audio_asset": "./audio/listening-day-22.mp3",
+      "script_sha256": "01239a1238a1ad2a55c5c20ac550f6c98625e0b15bada85920c240cc0692b87a",
+      "audio_sha256": "eac3318e6b1f5aadfaee3820d5afb9d149466043110b4c244c702d9f2a0247ef",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 23,
+      "title": "In-App Listening · Day 23: Management And Business · Case Review",
+      "format": "museum_audio_guide",
+      "theme": "management and business",
+      "duration_seconds": 185.23,
+      "audio_asset": "./audio/listening-day-23.mp3",
+      "script_sha256": "d92e0011db1f27b245ac6c4001790715c6d632bb83fc81d778890f618ee0922a",
+      "audio_sha256": "cfdfa609d6fc1aa485ff4feb6a767a9be19e0df86c197542ae0e76040392d5e9",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 24,
+      "title": "In-App Listening · Day 24: Technology Development · Audio Guide",
+      "format": "researcher_reflection",
+      "theme": "technology development",
+      "duration_seconds": 178.52,
+      "audio_asset": "./audio/listening-day-24.mp3",
+      "script_sha256": "0827cc28a02b7f982ab692af285ecde7059421963213ab331817ecf19f32361b",
+      "audio_sha256": "a511dbfa1e525418b62409091427657d59bf62ba2ebf395bcca67ba9594a06c1",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 25,
+      "title": "In-App Listening · Day 25: Biology And Classification · Interview",
+      "format": "expert_interview",
+      "theme": "biology and classification",
+      "duration_seconds": 188.89,
+      "audio_asset": "./audio/listening-day-25.mp3",
+      "script_sha256": "b4ede7cdceaa4d1754bf7b0456d2ed47043f645be8d8a1f10f0248840213c03e",
+      "audio_sha256": "4788eefe360c645f42bb9b1ffad1319bb67084d9050f3170e99051ddc74992a5",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 26,
+      "title": "In-App Listening · Day 26: Academic Discussion · Research Briefing",
+      "format": "student_conversation",
+      "theme": "academic discussion",
+      "duration_seconds": 181.26,
+      "audio_asset": "./audio/listening-day-26.mp3",
+      "script_sha256": "b797b42b24fdbec250d374e925308fca85d4a8e730e4c69eed0044001d6dcd6e",
+      "audio_sha256": "08c5f51c43581936e681af50fb7528d5297244832552ce7da6cd6de88ef04719",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 27,
+      "title": "In-App Listening · Day 27: Academic Discussion · Seminar Discussion",
+      "format": "podcast_explainer",
+      "theme": "academic discussion",
+      "duration_seconds": 174.45,
+      "audio_asset": "./audio/listening-day-27.mp3",
+      "script_sha256": "02e4061d36208d5a92604e110a9d179aab5b0fd524e342c4224c4bafa3f83222",
+      "audio_sha256": "40837d9a89fdcc36a4a4604693ece6afec634bc1bce63335e0c8b8a68b364f08",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 28,
+      "title": "In-App Listening · Day 28: Academic Discussion · Project Meeting",
+      "format": "seminar_extract",
+      "theme": "academic discussion",
+      "duration_seconds": 177.5,
+      "audio_asset": "./audio/listening-day-28.mp3",
+      "script_sha256": "eb97ad770986923c200b6c87e484efd5f13ec6c4be23cd2df7842988bc2bc1de",
+      "audio_sha256": "4069b527e3fa283cd4ae1e97adfd35711bf9e6ccfc93fba7e72cdb97c5ce77c8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 29,
+      "title": "In-App Listening · Day 29: Language Acquisition · Podcast Review",
+      "format": "project_update",
+      "theme": "language acquisition",
+      "duration_seconds": 180.92,
+      "audio_asset": "./audio/listening-day-29.mp3",
+      "script_sha256": "5b06a9b147aee0c8df2bb51daa78b7e4b06f3026a497d9c3dd8fd992bb88bae8",
+      "audio_sha256": "4c34a3c89ad55424a09e24ce5861071f904fd00353d14d47867fc1a508da2378",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 30,
+      "title": "In-App Listening · Day 30: Attention Economy · Field Report",
+      "format": "roundtable",
+      "theme": "attention economy",
+      "duration_seconds": 176.67,
+      "audio_asset": "./audio/listening-day-30.mp3",
+      "script_sha256": "6f8c41f31ef12c66aa5b0535858217a77ffbfe7453c64d97b159ecd925e7f834",
+      "audio_sha256": "73379ade85fc308b8bfde4427ba9b679ece073fa269ce057e50d0b0227af9170",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 31,
+      "title": "In-App Listening · Day 31: Nutrition And Sleep · Advisory Session",
+      "format": "museum_audio_guide",
+      "theme": "nutrition and sleep",
+      "duration_seconds": 182.54,
+      "audio_asset": "./audio/listening-day-31.mp3",
+      "script_sha256": "b4343c56b4f3d273aa883cd93e728278fed68e76ae307ee8a8290e56f1d34a80",
+      "audio_sha256": "0a8ffc3b42bc9021413f0a0c7daa384d706003d921b571be23b090c1488183fb",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 32,
+      "title": "In-App Listening · Day 32: Thinking And Focus · Panel Exchange",
+      "format": "researcher_reflection",
+      "theme": "thinking and focus",
+      "duration_seconds": 177.03,
+      "audio_asset": "./audio/listening-day-32.mp3",
+      "script_sha256": "09d2ed259d77ba9959077bd1bc4543c4feab2d5050421217b0e196cd7470731c",
+      "audio_sha256": "15945a775d1a7127e54c2295663ebbbdff4cf4128c594f6d4fb7b99cd8f198bb",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 33,
+      "title": "In-App Listening · Day 33: Learning Strategies · Study Tutorial",
+      "format": "expert_interview",
+      "theme": "learning strategies",
+      "duration_seconds": 179.7,
+      "audio_asset": "./audio/listening-day-33.mp3",
+      "script_sha256": "5dfbcb7a07ef2b0e55f61c1a25efecf951f2fb38000a466d369d0a5dfd31bad8",
+      "audio_sha256": "fe2dee6d0e7d2bde92db4843545724aaf4844be0ce1c52d47d7635998ab660b7",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 34,
+      "title": "In-App Listening · Day 34: Learning Strategies · Public Briefing",
+      "format": "student_conversation",
+      "theme": "learning strategies",
+      "duration_seconds": 181.32,
+      "audio_asset": "./audio/listening-day-34.mp3",
+      "script_sha256": "3ac5391e37308923eec138fa857295367e82163f6b7a5e7e1757271276f2b105",
+      "audio_sha256": "35bc6a944be9eb6b6e17776ab36a9fb83b0b08f9370b38e474c0655d767c3ac0",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 35,
+      "title": "In-App Listening · Day 35: Learning Strategies · Case Review",
+      "format": "podcast_explainer",
+      "theme": "learning strategies",
+      "duration_seconds": 176.67,
+      "audio_asset": "./audio/listening-day-35.mp3",
+      "script_sha256": "3d95a58c0ba054e5b601b9023ff6be646d790386987172cde20489bbc93830df",
+      "audio_sha256": "796bf1ebeb89ec503210ad1da96a44b14a86fb6dfcbb31b523bf11764cd29b46",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 36,
+      "title": "In-App Listening · Day 36: Mistakes And Learning · Audio Guide",
+      "format": "seminar_extract",
+      "theme": "mistakes and learning",
+      "duration_seconds": 177.55,
+      "audio_asset": "./audio/listening-day-36.mp3",
+      "script_sha256": "d6529af1c02f5b4f24100ebf1943f5ce2b077d900a1e14596f98a54efe0cb896",
+      "audio_sha256": "d9ab8e92494f69fb6bbc03ce69f12a40756da7e503a53056a129eaa6d34c577a",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 37,
+      "title": "In-App Listening · Day 37: Procrastination · Interview",
+      "format": "project_update",
+      "theme": "procrastination",
+      "duration_seconds": 184.95,
+      "audio_asset": "./audio/listening-day-37.mp3",
+      "script_sha256": "09a3f6661fac1f51111347167dedcf9760ab626c4ce6b5537085dd4d7fba1ede",
+      "audio_sha256": "688e1d6f3aba57784f4df67f0c39a4f8de49e56e7a73749076d7d63cea66f73c",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 38,
+      "title": "In-App Listening · Day 38: Health Communication · Research Briefing",
+      "format": "roundtable",
+      "theme": "health communication",
+      "duration_seconds": 184.87,
+      "audio_asset": "./audio/listening-day-38.mp3",
+      "script_sha256": "facf346bd870e4cf7cc6b8e589fa5515588037cf5ea37ca3711cf426fae068e4",
+      "audio_sha256": "010049eed5d13cd01f3a8e76a0403e4223956b04edc7e682ab7767910e005093",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 39,
+      "title": "In-App Listening · Day 39: Memory And Brain · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "theme": "memory and brain",
+      "duration_seconds": 173.79,
+      "audio_asset": "./audio/listening-day-39.mp3",
+      "script_sha256": "9bde4e40c5f078f875fc110933c56ce5c5fe1b44038d36aa14bf60825769a917",
+      "audio_sha256": "a8bc0724f00e483d39f85d97f1334a5727622bdb7182d05e60e065b44ce1cdee",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 40,
+      "title": "In-App Listening · Day 40: Biology And Systems · Project Meeting",
+      "format": "researcher_reflection",
+      "theme": "biology and systems",
+      "duration_seconds": 180.92,
+      "audio_asset": "./audio/listening-day-40.mp3",
+      "script_sha256": "6a36539a2b2d13dd0eed0f52208bc40617ef2bbe49455c27c3fa1c9311cf948c",
+      "audio_sha256": "c1d736c31bd8dd5bb1888dc86c4dea6e11da9d3d265af95a60856cdb8829aea3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 41,
+      "title": "In-App Listening · Day 41: Biology And Systems · Podcast Review",
+      "format": "expert_interview",
+      "theme": "biology and systems",
+      "duration_seconds": 180.72,
+      "audio_asset": "./audio/listening-day-41.mp3",
+      "script_sha256": "463d8359825c3f6e4610ddb043df5c2dbfba46515119552a149174834afa2cbb",
+      "audio_sha256": "e344514ae06b84727ba0da7d2b61cd31d9b9c8eae2e2fa1b61f01223d0e8f010",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 42,
+      "title": "In-App Listening · Day 42: Biology And Systems · Field Report",
+      "format": "student_conversation",
+      "theme": "biology and systems",
+      "duration_seconds": 177.89,
+      "audio_asset": "./audio/listening-day-42.mp3",
+      "script_sha256": "acb1f550e386f28a99a894d827eb996fd36d1474f429930053d856fde3d2dea0",
+      "audio_sha256": "8676dbee252dbb8eb59e4e0f1e882fc9af62881473ca7a06c5620d9c62a068ab",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 43,
+      "title": "In-App Listening · Day 43: Online Education · Advisory Session",
+      "format": "podcast_explainer",
+      "theme": "online education",
+      "duration_seconds": 176.85,
+      "audio_asset": "./audio/listening-day-43.mp3",
+      "script_sha256": "db806e334ecf2b4ca386a1a14b9fc5c3b96c85a81aa867d10fbd2e900d39e078",
+      "audio_sha256": "05159528976c3c7eff232d395f4b9910dc2f47b0ad47479e101614b516b52519",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 44,
+      "title": "In-App Listening · Day 44: Productivity · Panel Exchange",
+      "format": "seminar_extract",
+      "theme": "productivity",
+      "duration_seconds": 176.82,
+      "audio_asset": "./audio/listening-day-44.mp3",
+      "script_sha256": "7703f89927755e4731cc98ad2a5de2b27907d992b740d6600ab96ee02de819eb",
+      "audio_sha256": "957cd9abb04931707fe44bf7b371da8b2e1ae7ada5a61cf08ee01c6b8ad7f182",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 45,
+      "title": "In-App Listening · Day 45: Ageing Society · Study Tutorial",
+      "format": "project_update",
+      "theme": "ageing society",
+      "duration_seconds": 178.44,
+      "audio_asset": "./audio/listening-day-45.mp3",
+      "script_sha256": "4d0b1f271c694a26156051a95fef60a38c2775560c0659e46a49c0fc1a2041c7",
+      "audio_sha256": "e62c4193dc55c733a889284511fbceea60b38cc704e02e1cd0e7883049a149e8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 46,
+      "title": "In-App Listening · Day 46: Stress Management · Public Briefing",
+      "format": "roundtable",
+      "theme": "stress management",
+      "duration_seconds": 179.83,
+      "audio_asset": "./audio/listening-day-46.mp3",
+      "script_sha256": "d5f8f49fc3aa468deece45248cbdaba6a88e003ca02bacd8b97de32f0a68b661",
+      "audio_sha256": "68042dbb5e0f585ace045a9cdd8501723691042c711590298a864a12db03ce10",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 47,
+      "title": "In-App Listening · Day 47: Wellbeing · Case Review",
+      "format": "museum_audio_guide",
+      "theme": "wellbeing",
+      "duration_seconds": 174.45,
+      "audio_asset": "./audio/listening-day-47.mp3",
+      "script_sha256": "9961f612b201b99eadd5149333af41a6071b78752af235224af0e269fb8f64fc",
+      "audio_sha256": "14916d64994817615a448cfc074bf8b2f7a3e9f777429b538f79d13e9d0aa8b8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 48,
+      "title": "In-App Listening · Day 48: Wellbeing · Audio Guide",
+      "format": "researcher_reflection",
+      "theme": "wellbeing",
+      "duration_seconds": 175.36,
+      "audio_asset": "./audio/listening-day-48.mp3",
+      "script_sha256": "633965e45b5ce4251c96bbfaaf9488694a75f237c9d1998219b824516137c91c",
+      "audio_sha256": "a1853452257e77be718143fccc4bef30403ce13c351d44e336f8b221ba5079d8",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 49,
+      "title": "In-App Listening · Day 49: Wellbeing · Interview",
+      "format": "expert_interview",
+      "theme": "wellbeing",
+      "duration_seconds": 180.22,
+      "audio_asset": "./audio/listening-day-49.mp3",
+      "script_sha256": "27c60b7f7746e82fe2d79e8e02847e400a8924f701483df6177832a1c18ebd68",
+      "audio_sha256": "b68798f96ce4dfac0476f7cc6fa6b1e51d7372fc0c6003e7187572e1fcf4bc15",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 50,
+      "title": "In-App Listening · Day 50: Happiness And Evidence · Research Briefing",
+      "format": "student_conversation",
+      "theme": "happiness and evidence",
+      "duration_seconds": 181.84,
+      "audio_asset": "./audio/listening-day-50.mp3",
+      "script_sha256": "ce39b540c96983862baf88197d3eb0d7d5778075eef14ca6db5e02b114a5fad7",
+      "audio_sha256": "ec2db9b5d5c275d3a4608f0e5a7fce2935c01917ed5c11017f4ef36677075379",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 51,
+      "title": "In-App Listening · Day 51: Intelligence Claims · Seminar Discussion",
+      "format": "podcast_explainer",
+      "theme": "intelligence claims",
+      "duration_seconds": 177.03,
+      "audio_asset": "./audio/listening-day-51.mp3",
+      "script_sha256": "05a2c3f5ca5550c238d8d0add403ed7bead38d8ee130d095b11bc9e3f1d809b5",
+      "audio_sha256": "d23f973f9980a866cb76d84b33d386f8cb94fff9cfb93815771e97042c7520ca",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 52,
+      "title": "In-App Listening · Day 52: Memory · Project Meeting",
+      "format": "seminar_extract",
+      "theme": "memory",
+      "duration_seconds": 175.83,
+      "audio_asset": "./audio/listening-day-52.mp3",
+      "script_sha256": "ffde1ee7ea4334da638c4f201f8c3776cf731cbc666d7b96bfb3a2a749a68f15",
+      "audio_sha256": "2f2cb25140f7462df1a434dc2f9c7686a86353a19982b084cd9a039c75d83897",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 53,
+      "title": "In-App Listening · Day 53: Play And Development · Podcast Review",
+      "format": "project_update",
+      "theme": "play and development",
+      "duration_seconds": 180.58,
+      "audio_asset": "./audio/listening-day-53.mp3",
+      "script_sha256": "dccba101865305c8df95ef6253966d63b4c7cc49df53176f92ff29215fb4e368",
+      "audio_sha256": "f74e527ccec717b2a68510543f655e33f3ce30955f21627fe4ef1ae3ea34a7e3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 54,
+      "title": "In-App Listening · Day 54: Space And Science · Field Report",
+      "format": "roundtable",
+      "theme": "space and science",
+      "duration_seconds": 175.39,
+      "audio_asset": "./audio/listening-day-54.mp3",
+      "script_sha256": "bb495de7a33415a9b4e4c7f33d9874dfa095258d89e4634e2845c83237b6e6fc",
+      "audio_sha256": "f735ba5646dbeab43c30e7a1df1e45357efd99a467668884af8bcf439278d10b",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 55,
+      "title": "In-App Listening · Day 55: Space And Science · Advisory Session",
+      "format": "museum_audio_guide",
+      "theme": "space and science",
+      "duration_seconds": 184.97,
+      "audio_asset": "./audio/listening-day-55.mp3",
+      "script_sha256": "0442e04ae7d7cf0d48bdbbdc3268facb95113a5e57e36cc8e20f2a905e972d63",
+      "audio_sha256": "e2236e95deb2d12b0f075024f2869db6a6c288be7a10702e6c3dc399080ab59b",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 56,
+      "title": "In-App Listening · Day 56: Space And Science · Panel Exchange",
+      "format": "researcher_reflection",
+      "theme": "space and science",
+      "duration_seconds": 174.26,
+      "audio_asset": "./audio/listening-day-56.mp3",
+      "script_sha256": "f547933e0e601ea64b3c967a08df7c0ea93487775f82fe2ef334c3ae11c32467",
+      "audio_sha256": "898559a60bfbd11790021b0101e96da82e3244430cb3fd6c17676fc29d63b5f2",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 57,
+      "title": "In-App Listening · Day 57: Uzbekistan And Innovation · Study Tutorial",
+      "format": "expert_interview",
+      "theme": "Uzbekistan and innovation",
+      "duration_seconds": 182.07,
+      "audio_asset": "./audio/listening-day-57.mp3",
+      "script_sha256": "b9deeb38effd8655d04d82b6d1d8430b6c69f4f7c52a9dcdf0652287307e7e64",
+      "audio_sha256": "dc19d511b989712fcc08f02c8d57dc07213974bd90040b15372db57ba060d040",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 58,
+      "title": "In-App Listening · Day 58: Meaning And Lifestyle · Public Briefing",
+      "format": "student_conversation",
+      "theme": "meaning and lifestyle",
+      "duration_seconds": 184.22,
+      "audio_asset": "./audio/listening-day-58.mp3",
+      "script_sha256": "e433fd50f41ca0310c299be89a0e8ccbf7eeebeccee3eb43c28e661aea1009af",
+      "audio_sha256": "6ff4cf4fa4f8de8d580a282f82c3b1fb0e16c494da7ba0fb2ffd79fbabed91b6",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 59,
+      "title": "In-App Listening · Day 59: History And Biography · Case Review",
+      "format": "podcast_explainer",
+      "theme": "history and biography",
+      "duration_seconds": 187.61,
+      "audio_asset": "./audio/listening-day-59.mp3",
+      "script_sha256": "aebebfcabb62a1b1055baf9933309bef8c084e760efeed26de6aedccd7525659",
+      "audio_sha256": "d3fb8d61bc92625ca93f231e2e2ee007cb012a624e31a37be9ba43f262c0f8f9",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 60,
+      "title": "In-App Listening · Day 60: Migration And Navigation · Audio Guide",
+      "format": "seminar_extract",
+      "theme": "migration and navigation",
+      "duration_seconds": 182.49,
+      "audio_asset": "./audio/listening-day-60.mp3",
+      "script_sha256": "55d95faba149dc7b863237a66274088e9a6dabe6527644ccf89b249df070e77a",
+      "audio_sha256": "a578d160667891ec201ad7766b1f2b96fb7f48ee97deae022f4f6cf1b0e8501a",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 61,
+      "title": "In-App Listening · Day 61: Medical Technology · Interview",
+      "format": "project_update",
+      "theme": "medical technology",
+      "duration_seconds": 182.33,
+      "audio_asset": "./audio/listening-day-61.mp3",
+      "script_sha256": "dc59d91ad7b1bec99c42503de9e4c87beb62b1e0761d318b5724b1f60c17dd65",
+      "audio_sha256": "2405a7613fd0ee9680bbae23409d70158f75c97553d1cc9bb413b8f22a67992f",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 62,
+      "title": "In-App Listening · Day 62: Medical Technology · Research Briefing",
+      "format": "roundtable",
+      "theme": "medical technology",
+      "duration_seconds": 186.23,
+      "audio_asset": "./audio/listening-day-62.mp3",
+      "script_sha256": "3fee5ea16d3f931d6fd621891d386ed25615b1f575b28646ff498790a836297f",
+      "audio_sha256": "259ff383bce7aeca857f392e5c0ef0ac2dae2d01377dc15f55135cfd4cc375bc",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 63,
+      "title": "In-App Listening · Day 63: Medical Technology · Seminar Discussion",
+      "format": "museum_audio_guide",
+      "theme": "medical technology",
+      "duration_seconds": 176.01,
+      "audio_asset": "./audio/listening-day-63.mp3",
+      "script_sha256": "4ed3e15252623f33d45883130aa704abdbb9c181b64e18bcfd9917306df9ed3c",
+      "audio_sha256": "0bd0ceea6df0fa193dfd5a3c55b72937413f3804af4e4a7538f437b4915c2cb5",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 64,
+      "title": "In-App Listening · Day 64: Probability And Research · Project Meeting",
+      "format": "researcher_reflection",
+      "theme": "probability and research",
+      "duration_seconds": 193.65,
+      "audio_asset": "./audio/listening-day-64.mp3",
+      "script_sha256": "d8fbe9c0439dc23c13b267e455cf1b278818661781f1aa6eeddb21ac7efac991",
+      "audio_sha256": "8a2d91b66bfc9a62f0215af476533e6f17fe2d39dceba7bd1cbf4b65328ec432",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 65,
+      "title": "In-App Listening · Day 65: Adaptation And Climate · Podcast Review",
+      "format": "expert_interview",
+      "theme": "adaptation and climate",
+      "duration_seconds": 182.75,
+      "audio_asset": "./audio/listening-day-65.mp3",
+      "script_sha256": "bebf0421fc379e6d935a690f33b74bdfc30841faa08e85fea2146efb8cb553b6",
+      "audio_sha256": "40585ddfe74e88d59c5a6157cb9c56876071aeab5e488e9906d6e2147efb8c69",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 66,
+      "title": "In-App Listening · Day 66: Digital Media · Field Report",
+      "format": "student_conversation",
+      "theme": "digital media",
+      "duration_seconds": 174.5,
+      "audio_asset": "./audio/listening-day-66.mp3",
+      "script_sha256": "3e7d09bebf9d0442df7655befda9f65d5ccf275dd299e1f441cdb8366801800c",
+      "audio_sha256": "71f0d4217e17e3be69e149b5bcd530dc9cb056ac4ca480be40f53e4ed59a3403",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 67,
+      "title": "In-App Listening · Day 67: Computing Innovation · Advisory Session",
+      "format": "podcast_explainer",
+      "theme": "computing innovation",
+      "duration_seconds": 183.77,
+      "audio_asset": "./audio/listening-day-67.mp3",
+      "script_sha256": "c47486d983c59acd7a20dae01f475e12b1b57ba282b5678217847d18ce1f030a",
+      "audio_sha256": "4c76e9cf5e0083ca78b966b97c18b2c200acbd6c5f93860761690dd890885c19",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 68,
+      "title": "In-App Listening · Day 68: Research Quality · Panel Exchange",
+      "format": "seminar_extract",
+      "theme": "research quality",
+      "duration_seconds": 178.21,
+      "audio_asset": "./audio/listening-day-68.mp3",
+      "script_sha256": "542490c806e3634f5d15680f463a3efe034f459321b913b47b6239e5626ad5f3",
+      "audio_sha256": "d76f4315e94cec7793c3d0096a0435bad1958171eb1967a62af156534b67f37c",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 69,
+      "title": "In-App Listening · Day 69: Research Quality · Study Tutorial",
+      "format": "project_update",
+      "theme": "research quality",
+      "duration_seconds": 172.46,
+      "audio_asset": "./audio/listening-day-69.mp3",
+      "script_sha256": "f5d3274609f8e7d388dd9681e61579d2c69ff5783892cea64b0c32a3ab03a205",
+      "audio_sha256": "0297a02d8e7a2cc4834bf51492991ee5c53dc69cb6b0d38060d5c456f7974420",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 70,
+      "title": "In-App Listening · Day 70: Research Quality · Public Briefing",
+      "format": "roundtable",
+      "theme": "research quality",
+      "duration_seconds": 182.15,
+      "audio_asset": "./audio/listening-day-70.mp3",
+      "script_sha256": "385280661b0e49c091cd91dd465e5ceebdc05c8dd57417749c8452874e9ebc49",
+      "audio_sha256": "7b5c1d7731efb290e210c42588b2576222845e865e7b6e99386c50381d2adbd9",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 71,
+      "title": "In-App Listening · Day 71: Marine Biology · Case Review",
+      "format": "museum_audio_guide",
+      "theme": "marine biology",
+      "duration_seconds": 181.39,
+      "audio_asset": "./audio/listening-day-71.mp3",
+      "script_sha256": "49747ab88ac5c138a5a55883bff1543891b13d69b2e3df1271f08d49e2530319",
+      "audio_sha256": "a8d3c49c9160d112b068bcdcefb8481fa801bcd17ec60d7233d4fd4cd10d82f3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 72,
+      "title": "In-App Listening · Day 72: Writing And Communication · Audio Guide",
+      "format": "researcher_reflection",
+      "theme": "writing and communication",
+      "duration_seconds": 174.26,
+      "audio_asset": "./audio/listening-day-72.mp3",
+      "script_sha256": "03762bef238e428a7af9b3400182430d2682412db60c356ca9270a9307086c62",
+      "audio_sha256": "01712505ba8a815f90ca5aaafffa320be71d0cbe26a64a065746c71d0645957e",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 73,
+      "title": "In-App Listening · Day 73: Literature And Culture · Interview",
+      "format": "expert_interview",
+      "theme": "literature and culture",
+      "duration_seconds": 184.89,
+      "audio_asset": "./audio/listening-day-73.mp3",
+      "script_sha256": "ac9722e3c2c277e8f5073d4ba0d4b0643c9d8eb696aa3287cc07fcb5c7a17668",
+      "audio_sha256": "bcec17d907378e6d3d5bd98c8fd6a9c44f29bea68e44ee4e3d8e6e9137bc35ea",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 74,
+      "title": "In-App Listening · Day 74: Climate And Geography · Research Briefing",
+      "format": "student_conversation",
+      "theme": "climate and geography",
+      "duration_seconds": 188.45,
+      "audio_asset": "./audio/listening-day-74.mp3",
+      "script_sha256": "7339fbc15996027b4305f0d6aab8ec19b644dbb280e0f785e73bd390bf515534",
+      "audio_sha256": "e0f092a7ac07ccec22b6deaac1ac4d806d48246e91bd0e9632363421ebc59a3e",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 75,
+      "title": "In-App Listening · Day 75: Space Ethics · Seminar Discussion",
+      "format": "podcast_explainer",
+      "theme": "space ethics",
+      "duration_seconds": 183.2,
+      "audio_asset": "./audio/listening-day-75.mp3",
+      "script_sha256": "8ec99e53ae670eb4bcb62f20e8b0ce3888e98f7831d182229d9feafbe40d1430",
+      "audio_sha256": "d6fbb97bf7b73822a30c391f8bff4cbc9990edc294a0212b46ad192db88722d3",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 76,
+      "title": "In-App Listening · Day 76: Space Ethics · Project Meeting",
+      "format": "seminar_extract",
+      "theme": "space ethics",
+      "duration_seconds": 174.13,
+      "audio_asset": "./audio/listening-day-76.mp3",
+      "script_sha256": "481121137041b413dcc6f1e8b393764ace06f6505c4ee7dfda234c16ed074dde",
+      "audio_sha256": "9363cae2c6f057695902f86675e407da1417237d20a4562b1fc6cf16c0f567f9",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 77,
+      "title": "In-App Listening · Day 77: Space Ethics · Podcast Review",
+      "format": "project_update",
+      "theme": "space ethics",
+      "duration_seconds": 178.68,
+      "audio_asset": "./audio/listening-day-77.mp3",
+      "script_sha256": "d9fb623ccb73af1c50dbf50b63406709e6c479148153b70e2645da07d94db155",
+      "audio_sha256": "61fac54b45314a9720349c0b7ac856b488d3ef6633fb9ccbedf09ca75150438e",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 78,
+      "title": "In-App Listening · Day 78: Public Health · Field Report",
+      "format": "roundtable",
+      "theme": "public health",
+      "duration_seconds": 183.22,
+      "audio_asset": "./audio/listening-day-78.mp3",
+      "script_sha256": "e8594fd506f3fa2530081a24b21d3a219a22fc977a5fce19ce0f222dae75980f",
+      "audio_sha256": "f9ce819499f12909875b73d99fb5a6137b4a263fb8b11d98d91e2ab78ff6b5a2",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 79,
+      "title": "In-App Listening · Day 79: Genes And Environment · Advisory Session",
+      "format": "museum_audio_guide",
+      "theme": "genes and environment",
+      "duration_seconds": 186.25,
+      "audio_asset": "./audio/listening-day-79.mp3",
+      "script_sha256": "1aaa74ef1aca4fd09754e4eae1e4d0a7cf86e3b59131b1c9bf7703e6a6b681af",
+      "audio_sha256": "1b98bfdc3cb4adf67dd89255dab192a0f2d125b2ea9cbfa267c6c98ce5d9780e",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 80,
+      "title": "In-App Listening · Day 80: Business And Sustainability · Panel Exchange",
+      "format": "researcher_reflection",
+      "theme": "business and sustainability",
+      "duration_seconds": 180.66,
+      "audio_asset": "./audio/listening-day-80.mp3",
+      "script_sha256": "b630e179d923ee1618ce97a07673ba7d40134188fefc4dc5313aaaf7ba4316da",
+      "audio_sha256": "2de4d0b4163bcb7fbb25bda8553581fc8d5b1db71a6243ec050c5150ffeb17d7",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Table completion",
+        "Distractor / correction cue",
+        "Sentence completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 81,
+      "title": "In-App Listening · Day 81: Forest Ecology · Study Tutorial",
+      "format": "expert_interview",
+      "theme": "forest ecology",
+      "duration_seconds": 177.32,
+      "audio_asset": "./audio/listening-day-81.mp3",
+      "script_sha256": "fa28dca66d638763c24db3f705cd9c4eefbbacc641ec464d6ebcc5301b7e2225",
+      "audio_sha256": "63f1ef3dfc43a88de86a21581d25e95861650ec02aa7d569f11d638a2116043c",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Number completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 82,
+      "title": "In-App Listening · Day 82: Energy Transition · Public Briefing",
+      "format": "student_conversation",
+      "theme": "energy transition",
+      "duration_seconds": 186.12,
+      "audio_asset": "./audio/listening-day-82.mp3",
+      "script_sha256": "c40563ea18dda98f2ad04fbd8ba9e2e9263275d685864651a7b2c074dc570f6a",
+      "audio_sha256": "2edc8537ff8f619c47c35e34e2cf83c95109bdb4929acf15ceb24dafc169a706",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Form completion",
+        "Distractor / correction cue",
+        "Form completion",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 83,
+      "title": "In-App Listening · Day 83: Nutrition And Measurement · Case Review",
+      "format": "podcast_explainer",
+      "theme": "nutrition and measurement",
+      "duration_seconds": 177.06,
+      "audio_asset": "./audio/listening-day-83.mp3",
+      "script_sha256": "cc07d071865cf9410b9ef393aa98f8a805b40647adaf55b1ac47967a7475027e",
+      "audio_sha256": "dc9877dbf0ecf80cc10bdedee48e56a2fe228c365fed2e164bb3c6f85848ba65",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Note completion",
+        "Distractor / correction cue",
+        "Short answer",
+        "Inference / speaker purpose"
+      ]
+    },
+    {
+      "day": 84,
+      "title": "In-App Listening · Day 84: Nutrition And Measurement · Audio Guide",
+      "format": "seminar_extract",
+      "theme": "nutrition and measurement",
+      "duration_seconds": 176.64,
+      "audio_asset": "./audio/listening-day-84.mp3",
+      "script_sha256": "a315206b4a38ed9b17455ce548284898c52dde7b090c8fdb50f717ce520c37c2",
+      "audio_sha256": "2500d07b7b70e5bb1aef3349e7e24d7174ebebebfb6465bdd196b923ef6084b1",
+      "question_count": 5,
+      "question_types": [
+        "Multiple choice",
+        "Sentence completion",
+        "Distractor / correction cue",
+        "Date / time completion",
+        "Inference / speaker purpose"
+      ]
+    }
+  ],
+  "adaptive_pool_days": [
+    81,
+    82,
+    83,
+    84
+  ],
+  "content_policy": {
+    "source": "Original IELTS Boost day scripts and question records from data/days/day-01.json through day-84.json",
+    "publisher_content_copied": false,
+    "official_ielts_audio": false,
+    "band_score_claim": false,
+    "limitations": [
+      "The 400 source questions are preserved as authored four-option items; question-type labels are retained for review, but the UI uses the original four-option answer key.",
+      "Four-section shell is exam-style practice; original source scripts are supplementary conversations/interviews and are not represented as official IELTS section scripts.",
+      "Device-native speech is generated at playback and depends on the installed OS/browser voices.",
+      "No official IELTS band conversion is calculated; only raw correct answers out of 40 are reported."
+    ]
+  }
+}

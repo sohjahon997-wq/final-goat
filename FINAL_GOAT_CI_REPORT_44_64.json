@@ -1,0 +1,199 @@
+{
+  "release": "116.0.0-platform-optimization",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "command_range": [
+    44,
+    64
+  ],
+  "commands_run": 21,
+  "passed": 21,
+  "failed": 0,
+  "verified_in_subranges": [
+    [
+      44,
+      52
+    ],
+    [
+      53,
+      58
+    ],
+    [
+      59,
+      64
+    ]
+  ],
+  "results": [
+    {
+      "index": 44,
+      "command": [
+        "node",
+        "tests/run_service_worker_sim_final_goat.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 45,
+      "command": [
+        "node",
+        "tests/run_final_goat_release_check.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 46,
+      "command": [
+        "python3",
+        "tests/run_final_goat_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 47,
+      "command": [
+        "python3",
+        "tests/run_final_goat_http_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 48,
+      "command": [
+        "node",
+        "tests/run_stage97_computer_mode.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 49,
+      "command": [
+        "python3",
+        "tests/run_stage97_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 50,
+      "command": [
+        "node",
+        "tests/run_stage98_listening_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 51,
+      "command": [
+        "python3",
+        "tests/run_stage98_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 52,
+      "command": [
+        "python3",
+        "tests/browser_stage98_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 53,
+      "command": [
+        "node",
+        "tests/run_stage99_speaking_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 54,
+      "command": [
+        "python3",
+        "tests/run_stage99_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 55,
+      "command": [
+        "python3",
+        "tests/browser_stage99_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 56,
+      "command": [
+        "node",
+        "tests/run_stage100_full_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 57,
+      "command": [
+        "python3",
+        "tests/run_stage100_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 58,
+      "command": [
+        "python3",
+        "tests/browser_stage100_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 59,
+      "command": [
+        "node",
+        "tests/run_stage101_mock_diagnostic.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 60,
+      "command": [
+        "python3",
+        "tests/run_stage101_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 61,
+      "command": [
+        "python3",
+        "tests/browser_stage101_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 62,
+      "command": [
+        "node",
+        "tests/run_stage102_mock_progress.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 63,
+      "command": [
+        "python3",
+        "tests/run_stage102_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 64,
+      "command": [
+        "python3",
+        "tests/browser_stage102_smoke.py"
+      ],
+      "returncode": 0
+    }
+  ],
+  "note": "Command groups 44–64 passed in three adjacent CI batches (44–52, 53–58, 59–64); each command index is present exactly once."
+}

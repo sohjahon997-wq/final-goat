@@ -1,0 +1,775 @@
+{
+  "release": "116.0.0-platform-optimization",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "commands_run": 90,
+  "passed": 90,
+  "failed": 0,
+  "verified_in_batches": [
+    [
+      1,
+      22
+    ],
+    [
+      23,
+      43
+    ],
+    [
+      44,
+      64
+    ],
+    [
+      65,
+      70
+    ],
+    [
+      71,
+      74
+    ],
+    [
+      75,
+      78
+    ],
+    [
+      79,
+      81
+    ],
+    [
+      82,
+      85
+    ],
+    [
+      86,
+      88
+    ],
+    [
+      89,
+      90
+    ]
+  ],
+  "results": [
+    {
+      "index": 1,
+      "command": [
+        "node",
+        "tests/run_stage65_reading_tests.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 2,
+      "command": [
+        "node",
+        "tests/run_stage65_runtime_integration.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 3,
+      "command": [
+        "node",
+        "tests/run_stage69_resource_ui.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 4,
+      "command": [
+        "node",
+        "tests/run_stage66_speaking_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 5,
+      "command": [
+        "node",
+        "tests/run_stage70_reading_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 6,
+      "command": [
+        "node",
+        "tests/run_stage71_listening_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 7,
+      "command": [
+        "python3",
+        "tests/run_stage72_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 8,
+      "command": [
+        "node",
+        "tests/run_stage72_speaking_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 9,
+      "command": [
+        "node",
+        "tests/run_stage73_task1_ultimate.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 10,
+      "command": [
+        "python3",
+        "tests/run_stage73_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 11,
+      "command": [
+        "node",
+        "tests/run_stage74_task2_ultimate.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 12,
+      "command": [
+        "python3",
+        "tests/run_stage74_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 13,
+      "command": [
+        "node",
+        "tests/run_backup_manager_tests_60.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 14,
+      "command": [
+        "python3",
+        "tests/run_stage93_baseline.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 15,
+      "command": [
+        "python3",
+        "tests/run_stage94_resource_registry.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 16,
+      "command": [
+        "python3",
+        "tests/run_stage96_lazy_data.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 17,
+      "command": [
+        "node",
+        "tests/run_stage96_data_loader.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 18,
+      "command": [
+        "node",
+        "tests/run_stage96_skill_modules.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 19,
+      "command": [
+        "node",
+        "tests/run_stage95_storage.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 20,
+      "command": [
+        "node",
+        "tests/run_stage95_backup_manager.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 21,
+      "command": [
+        "python3",
+        "tests/run_stage70_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 22,
+      "command": [
+        "python3",
+        "tests/run_stage71_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 23,
+      "command": [
+        "node",
+        "tests/run_stage75_unified_focus.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 24,
+      "command": [
+        "python3",
+        "tests/run_stage75_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 25,
+      "command": [
+        "python3",
+        "tests/run_stage76_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 26,
+      "command": [
+        "node",
+        "tests/run_stage77_integrity.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 27,
+      "command": [
+        "node",
+        "tests/run_stage78_curriculum.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 28,
+      "command": [
+        "node",
+        "tests/run_stage79_reading_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 29,
+      "command": [
+        "node",
+        "tests/run_stage80_reading_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 30,
+      "command": [
+        "node",
+        "tests/run_stage81_listening_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 31,
+      "command": [
+        "node",
+        "tests/run_stage82_listening_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 32,
+      "command": [
+        "node",
+        "tests/run_stage83_speaking_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 33,
+      "command": [
+        "node",
+        "tests/run_stage84_speaking_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 34,
+      "command": [
+        "node",
+        "tests/run_stage85_writing_source_bridge.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 35,
+      "command": [
+        "node",
+        "tests/run_stage86_writing_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 36,
+      "command": [
+        "node",
+        "tests/run_stage87_writing_assessment.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 37,
+      "command": [
+        "node",
+        "tests/run_stage88_vocabulary_master.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 38,
+      "command": [
+        "python3",
+        "tests/run_stage87_88_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 39,
+      "command": [
+        "node",
+        "tests/run_stage89_fsrs_scheduler.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 40,
+      "command": [
+        "node",
+        "tests/run_stage90_learning_loop.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 41,
+      "command": [
+        "python3",
+        "tests/run_stage89_90_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 42,
+      "command": [
+        "node",
+        "tests/run_stage91_production_hardening.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 43,
+      "command": [
+        "node",
+        "tests/run_stage92_final_release.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 44,
+      "command": [
+        "node",
+        "tests/run_service_worker_sim_final_goat.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 45,
+      "command": [
+        "node",
+        "tests/run_final_goat_release_check.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 46,
+      "command": [
+        "python3",
+        "tests/run_final_goat_preflight.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 47,
+      "command": [
+        "python3",
+        "tests/run_final_goat_http_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 48,
+      "command": [
+        "node",
+        "tests/run_stage97_computer_mode.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 49,
+      "command": [
+        "python3",
+        "tests/run_stage97_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 50,
+      "command": [
+        "node",
+        "tests/run_stage98_listening_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 51,
+      "command": [
+        "python3",
+        "tests/run_stage98_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 52,
+      "command": [
+        "python3",
+        "tests/browser_stage98_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 53,
+      "command": [
+        "node",
+        "tests/run_stage99_speaking_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 54,
+      "command": [
+        "python3",
+        "tests/run_stage99_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 55,
+      "command": [
+        "python3",
+        "tests/browser_stage99_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 56,
+      "command": [
+        "node",
+        "tests/run_stage100_full_mock.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 57,
+      "command": [
+        "python3",
+        "tests/run_stage100_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 58,
+      "command": [
+        "python3",
+        "tests/browser_stage100_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 59,
+      "command": [
+        "node",
+        "tests/run_stage101_mock_diagnostic.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 60,
+      "command": [
+        "python3",
+        "tests/run_stage101_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 61,
+      "command": [
+        "python3",
+        "tests/browser_stage101_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 62,
+      "command": [
+        "node",
+        "tests/run_stage102_mock_progress.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 63,
+      "command": [
+        "python3",
+        "tests/run_stage102_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 64,
+      "command": [
+        "python3",
+        "tests/browser_stage102_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 65,
+      "command": [
+        "node",
+        "tests/run_stage104_fsrs_study_plan.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 66,
+      "command": [
+        "python3",
+        "tests/run_stage104_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 67,
+      "command": [
+        "python3",
+        "tests/browser_stage104_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 68,
+      "command": [
+        "node",
+        "tests/run_stage105_writing_guardrails.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 69,
+      "command": [
+        "python3",
+        "tests/run_stage105_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 70,
+      "command": [
+        "python3",
+        "tests/browser_stage105_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 71,
+      "command": [
+        "node",
+        "tests/run_stage106_worker.mjs"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 72,
+      "command": [
+        "node",
+        "tests/run_stage106_client.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 73,
+      "command": [
+        "python3",
+        "tests/run_stage106_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 74,
+      "command": [
+        "python3",
+        "tests/browser_stage106_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 75,
+      "command": [
+        "node",
+        "tests/run_stage107_revision.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 76,
+      "command": [
+        "python3",
+        "tests/run_stage107_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 77,
+      "command": [
+        "python3",
+        "tests/browser_stage107_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 78,
+      "command": [
+        "python3",
+        "tests/run_stage106_handoff_static.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 79,
+      "command": [
+        "node",
+        "tests/run_stage108_speaking_exam_mode.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 80,
+      "command": [
+        "python3",
+        "tests/run_stage108_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 81,
+      "command": [
+        "python3",
+        "tests/browser_stage108_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 82,
+      "command": [
+        "node",
+        "tests/run_stage109_speaking_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 83,
+      "command": [
+        "node",
+        "tests/run_stage109_speech_worker.mjs"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 84,
+      "command": [
+        "python3",
+        "tests/run_stage109_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 85,
+      "command": [
+        "python3",
+        "tests/browser_stage109_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 86,
+      "command": [
+        "node",
+        "tests/run_stage110_mentor_review.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 87,
+      "command": [
+        "python3",
+        "tests/run_stage110_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 88,
+      "command": [
+        "python3",
+        "tests/browser_stage110_smoke.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 89,
+      "command": [
+        "python3",
+        "tests/run_stage112_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 90,
+      "command": [
+        "node",
+        "tests/run_stage112_source_audio.js"
+      ],
+      "returncode": 0
+    }
+  ],
+  "note": "All 90 command groups passed in ten adjacent CI batches (1–22, 23–43, 44–64, 65–70, 71–74, 75–78, 79–81, 82–85, 86–88, 89–90); no command group was skipped."
+}

@@ -1,0 +1,49 @@
+{
+  "release": "116.0.0-platform-optimization",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "command_range": [
+    71,
+    74
+  ],
+  "commands_run": 4,
+  "passed": 4,
+  "failed": 0,
+  "duration_seconds": 3.15,
+  "results": [
+    {
+      "index": 71,
+      "command": [
+        "node",
+        "tests/run_stage106_worker.mjs"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 72,
+      "command": [
+        "node",
+        "tests/run_stage106_client.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 73,
+      "command": [
+        "python3",
+        "tests/run_stage106_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 74,
+      "command": [
+        "python3",
+        "tests/browser_stage106_smoke.py"
+      ],
+      "returncode": 0
+    }
+  ]
+}

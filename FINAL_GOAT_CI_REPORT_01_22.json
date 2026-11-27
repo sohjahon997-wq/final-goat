@@ -1,0 +1,193 @@
+{
+  "release": "116.0.0-platform-optimization",
+  "compatibility_release": "92.0.0-final-goat",
+  "repository": "final-goat",
+  "suite": "Final GOAT full regression and production gate",
+  "commands_total": 90,
+  "command_range": [
+    1,
+    22
+  ],
+  "commands_run": 22,
+  "passed": 22,
+  "failed": 0,
+  "duration_seconds": 12.97,
+  "results": [
+    {
+      "index": 1,
+      "command": [
+        "node",
+        "tests/run_stage65_reading_tests.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 2,
+      "command": [
+        "node",
+        "tests/run_stage65_runtime_integration.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 3,
+      "command": [
+        "node",
+        "tests/run_stage69_resource_ui.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 4,
+      "command": [
+        "node",
+        "tests/run_stage66_speaking_studio.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 5,
+      "command": [
+        "node",
+        "tests/run_stage70_reading_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 6,
+      "command": [
+        "node",
+        "tests/run_stage71_listening_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 7,
+      "command": [
+        "python3",
+        "tests/run_stage72_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 8,
+      "command": [
+        "node",
+        "tests/run_stage72_speaking_intelligence.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 9,
+      "command": [
+        "node",
+        "tests/run_stage73_task1_ultimate.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 10,
+      "command": [
+        "python3",
+        "tests/run_stage73_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 11,
+      "command": [
+        "node",
+        "tests/run_stage74_task2_ultimate.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 12,
+      "command": [
+        "python3",
+        "tests/run_stage74_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 13,
+      "command": [
+        "node",
+        "tests/run_backup_manager_tests_60.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 14,
+      "command": [
+        "python3",
+        "tests/run_stage93_baseline.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 15,
+      "command": [
+        "python3",
+        "tests/run_stage94_resource_registry.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 16,
+      "command": [
+        "python3",
+        "tests/run_stage96_lazy_data.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 17,
+      "command": [
+        "node",
+        "tests/run_stage96_data_loader.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 18,
+      "command": [
+        "node",
+        "tests/run_stage96_skill_modules.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 19,
+      "command": [
+        "node",
+        "tests/run_stage95_storage.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 20,
+      "command": [
+        "node",
+        "tests/run_stage95_backup_manager.js"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 21,
+      "command": [
+        "python3",
+        "tests/run_stage70_static_qa.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "index": 22,
+      "command": [
+        "python3",
+        "tests/run_stage71_static_qa.py"
+      ],
+      "returncode": 0
+    }
+  ]
+}
