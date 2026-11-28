@@ -1,0 +1,162 @@
+name: Final GOAT · Pull Request CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: final-goat-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Final GOAT full regression and Stage 120–121 acceptance gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    permissions:
+      contents: read
+    env:
+      CHROMIUM_EXECUTABLE: /usr/bin/chromium
+      CI: 'true'
+      npm_config_engine_strict: 'true'
+
+    steps:
+      - name: Checkout the commit being validated
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up the pinned Node.js Active LTS runtime
+        uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 26.13.1
+          check-latest: false
+          package-manager-cache: false
+
+      - name: Set up Python for browser acceptance
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Confirm supported runtime versions
+        run: |
+          set -euo pipefail
+          node --version
+          npm --version
+          test "$(npm config get engine-strict)" = "true"
+          python --version
+          node -e "if (Number(process.versions.node.split('.')[0]) < 24) process.exit(1)"
+          python -m pip --version
+
+      - name: Install the pinned Python browser dependency
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --requirement requirements-ci.txt
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = Path(p.chromium.executable_path)
+          if not browser.is_file():
+              raise SystemExit(f'Playwright Chromium is missing: {browser}')
+          print(f'Playwright Chromium: {browser}')
+          PY
+          PLAYWRIGHT_CHROMIUM="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          sudo ln -sfn "$PLAYWRIGHT_CHROMIUM" /usr/bin/chromium
+          test -x /usr/bin/chromium
+
+      - name: Install exact project dependencies
+        run: |
+          set -euo pipefail
+          npm install --ignore-scripts --no-audit --no-fund --no-package-lock --no-save
+          npm ls ts-fsrs @open-spaced-repetition/srs-kit
+
+      - name: Verify committed source checksums before tests
+        run: sha256sum --check SHA256SUMS.txt
+
+      - name: Verify FSRS v6 integration on Node 26 Active LTS
+        run: node tests/run_stage104_ts_fsrs_v6.mjs
+
+      - name: Run historical regression groups 1–43
+        run: |
+          python tests/run_final_goat_ci.py 1 22
+          python tests/run_final_goat_ci.py 23 43
+
+      - name: Run historical regression groups 44–90
+        run: |
+          python tests/run_final_goat_ci.py 44 52
+          python tests/run_final_goat_ci.py 53 58
+          python tests/run_final_goat_ci.py 59 64
+          python tests/merge_final_goat_ci_44_64.py
+          python tests/run_final_goat_ci.py 65 70
+          python tests/run_final_goat_ci.py 71 74
+          python tests/run_final_goat_ci.py 75 78
+          python tests/run_final_goat_ci.py 79 81
+          python tests/run_final_goat_ci.py 82 85
+          python tests/run_final_goat_ci.py 86 88
+          python tests/run_final_goat_ci.py 89 90
+          python tests/merge_final_goat_ci_reports.py
+
+      - name: Run Stage 103 ACL importer regression
+        run: |
+          node tests/run_stage103_acl.js
+          python tests/run_stage103_static_qa.py
+          python tests/browser_stage103_smoke.py
+
+      - name: Run Stage 111 backup, restore and offline acceptance
+        run: |
+          python tests/run_stage111_static_qa.py
+          python tests/browser_stage111_acceptance.py
+
+      - name: Run Stage 112 source and audio integrity
+        run: |
+          python tests/run_stage112_static_qa.py
+          node tests/run_stage112_source_audio.js
+
+      - name: Run Stage 113 Writing evidence calibration tests
+        run: npm run test:stage113
+
+      - name: Run Stage 114 source-reading integrity tests
+        run: npm run test:stage114
+
+      - name: Run Stage 115 Vocabulary Intelligence tests
+        run: npm run test:stage115
+
+      - name: Run Stage 116 platform optimization regression
+        run: npm run test:stage116
+
+      - name: Restore source reports before final whole-tree acceptance
+        run: |
+          git restore --worktree -- docs
+          git clean -fd -- docs
+          sha256sum --check SHA256SUMS.txt
+
+      - name: Run Stage 117 release and public artifact acceptance
+        run: npm run test:stage117
+
+      - name: Run Stage 118 foundation reconstruction acceptance
+        run: npm run test:stage118
+
+      - name: Run Stage 119 intelligence integration acceptance
+        run: npm run test:stage119
+
+      - name: Run Stage 120 final architecture and learner-flow acceptance
+        run: npm run test:stage120
+
+      - name: Run Stage 121 repository and release workflow gate
+        run: npm run test:stage121
+
+      - name: Restore test-generated reports and verify source tree again
+        run: |
+          git restore --worktree -- docs
+          git clean -fd -- docs
+          sha256sum --check SHA256SUMS.txt
